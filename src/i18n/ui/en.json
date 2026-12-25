@@ -4,5 +4,7 @@
   "home.description": "A photo journey through Ukraine.",
   "language.label": "Language",
   "notFound.home": "Go to the homepage",
-  "notFound.title": "Page not found"
+  "notFound.title": "Page not found",
+  "unit.squareKilometer": "{value} km²",
+  "unit.tonne": "{value} t"
 }

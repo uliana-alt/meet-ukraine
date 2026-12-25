@@ -1,0 +1,77 @@
+/**
+ * Every item is a folder, `src/content/<type>/<slug>/`, holding `shared.yaml`
+ * (the same for all languages) and one text file per language, such as `en.md`.
+ */
+import { defineCollection, reference } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+import {
+  factSchema,
+  factTextSchema,
+  pageTextSchema,
+  photoSchema,
+  photoTextSchema,
+} from './content/schemas';
+
+const shared = (type: string) =>
+  glob({
+    base: `./src/content/${type}`,
+    pattern: '*/shared.yaml',
+    generateId: ({ entry }) => entry.replace(/\/shared\.yaml$/, ''),
+  });
+
+/** Ids look like `air/en`. */
+const texts = (type: string, extension: 'md' | 'yaml') =>
+  glob({
+    base: `./src/content/${type}`,
+    pattern: `*/!(shared).${extension}`,
+    generateId: ({ entry }) => entry.replace(/\.\w+$/, ''),
+  });
+
+export const collections = {
+  chapters: defineCollection({
+    loader: shared('chapters'),
+    schema: z.strictObject({
+      order: z.int().nonnegative(),
+      /** A language can only be live when it has all core chapters. */
+      core: z.boolean(),
+      cover: reference('photos'),
+      photos: z.array(reference('photos')).default([]),
+      facts: z.array(reference('facts')).default([]),
+    }),
+  }),
+  chapterTexts: defineCollection({
+    loader: texts('chapters', 'md'),
+    schema: pageTextSchema,
+  }),
+
+  /** "It's actually Ukrainian" cards. */
+  cards: defineCollection({
+    loader: shared('cards'),
+    schema: z.strictObject({
+      /** The chapter this card follows. */
+      after: reference('chapters'),
+      photo: reference('photos'),
+      facts: z.array(reference('facts')).default([]),
+    }),
+  }),
+  cardTexts: defineCollection({
+    loader: texts('cards', 'md'),
+    schema: pageTextSchema,
+  }),
+
+  facts: defineCollection({ loader: shared('facts'), schema: factSchema }),
+  factTexts: defineCollection({
+    loader: texts('facts', 'yaml'),
+    schema: factTextSchema,
+  }),
+
+  photos: defineCollection({
+    loader: shared('photos'),
+    schema: ({ image }) => photoSchema(image()),
+  }),
+  photoTexts: defineCollection({
+    loader: texts('photos', 'yaml'),
+    schema: photoTextSchema,
+  }),
+};

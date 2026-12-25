@@ -63,7 +63,7 @@ Extras: a map and a pronunciation glossary (audio later).
 Launch languages: English (`en`, default) and Ukrainian (`uk`, not `ua`). Many more will follow, so adding a language must not require changing components.
 
 - Every language has a URL prefix: `/en/...`, `/uk/...`. The root `/` sends visitors to `/en/`.
-- One file per chapter per language, e.g. `src/content/chapters/air/en.md` and `uk.md`.
+- One file per chapter per language, e.g. `src/content/chapters/air/en.md` and `uk.md`. Data shared by all languages goes in `shared.yaml` beside them.
 - UI strings in one JSON file per language. No hard-coded UI text in components.
 - Shared facts (numbers, dates, sources, photo references) are stored once, outside translations. Format numbers and dates with `Intl`.
 - Visible language switcher that opens the same page in the other language. A small script may suggest a language, but must never force a redirect.
@@ -110,7 +110,7 @@ Do not build the other chapters until a design direction is chosen.
 
 - Site name and domain. Candidates: `ukrainemadeit.com`, `meetukraine.com`. Keep the name in one config value.
 - Design direction and fonts.
-- Repository name, and whether it belongs to a personal or an NGO GitHub account.
+- Whether the repository later moves from the personal account to an NGO one. For now it is `uliana-alt/meet-ukraine`, private.
 - Final chapter order and titles.
 - Licences for the code and for the content.
 

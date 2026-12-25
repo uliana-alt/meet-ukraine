@@ -4,5 +4,7 @@
   "home.description": "Фотомандрівка Україною.",
   "language.label": "Мова",
   "notFound.home": "На головну",
-  "notFound.title": "Сторінку не знайдено"
+  "notFound.title": "Сторінку не знайдено",
+  "unit.squareKilometer": "{value} км²",
+  "unit.tonne": "{value} т"
 }

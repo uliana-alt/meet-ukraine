@@ -10,4 +10,6 @@ export const siteConfig = {
   base: process.env.BASE_PATH || '/',
   // TODO: set to true at launch, so search engines can list the site.
   indexable: false,
+  /** Shows draft languages and draft texts. Never set this for the published site. */
+  includeDrafts: process.env.INCLUDE_DRAFTS === 'true',
 };

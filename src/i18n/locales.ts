@@ -1,3 +1,5 @@
+import { siteConfig } from '../../site.config';
+
 /**
  * All site languages. To add one: add an entry here, a `ui/<code>.json` file
  * and the translated content. No component needs changing.
@@ -21,9 +23,7 @@ export const locales: Locale[] = [
 /** English is the master text that other languages are checked against. */
 export const defaultLocale = 'en';
 
-const includeDrafts = process.env.INCLUDE_DRAFT_LOCALES === 'true';
-
 /** The languages included in this build. */
 export const activeLocales = locales.filter(
-  ({ status }) => status === 'live' || includeDrafts,
+  ({ status }) => status === 'live' || siteConfig.includeDrafts,
 );

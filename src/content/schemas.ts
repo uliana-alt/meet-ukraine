@@ -1,0 +1,97 @@
+import { z } from 'astro/zod';
+
+const text = z.string().trim().min(1);
+
+/** YAML reads 1988 as a number and 1988-12-21 as a date, so turn both back into text. */
+const partialDate = z.preprocess(
+  (value) => {
+    if (value instanceof Date) return value.toISOString().slice(0, 10);
+    return typeof value === 'number' ? String(value) : value;
+  },
+  z.union([
+    z.string().regex(/^\d{4}(-(0[1-9]|1[0-2]))?$/, 'Use YYYY or YYYY-MM'),
+    z.iso.date(),
+  ]),
+);
+
+const source = z.strictObject({
+  title: text,
+  publisher: text,
+  /** Leave out only for sources that are not online, such as books. */
+  url: z.url().optional(),
+  accessed: partialDate.optional(),
+});
+
+export const units = [
+  'meter',
+  'kilometer',
+  'square-kilometer',
+  'kilogram',
+  'tonne',
+  'kilometer-per-hour',
+  'percent',
+] as const;
+
+const factValue = z.discriminatedUnion('type', [
+  z.strictObject({
+    type: z.literal('number'),
+    value: z.number(),
+    unit: z.enum(units).optional(),
+  }),
+  z.strictObject({ type: z.literal('date'), value: partialDate }),
+]);
+
+export type FactValue = z.infer<typeof factValue>;
+
+/** A number or date, stored once for all languages. */
+export const factSchema = z
+  .strictObject({
+    /** What exactly is claimed, in English. For editors, never published. */
+    claim: text,
+    value: factValue,
+    /** True only after a person has checked the value against the sources. */
+    verified: z.boolean(),
+    sources: z.array(source).default([]),
+  })
+  .refine((fact) => !fact.verified || fact.sources.length > 0, {
+    path: ['sources'],
+    message: 'A verified fact needs at least one source',
+  });
+
+export const factTextSchema = z.strictObject({ label: text });
+
+/** `image` is Astro's image helper, passed in by the content config. */
+export const photoSchema = <Image extends z.ZodType>(image: Image) =>
+  z.discriminatedUnion('kind', [
+    z.strictObject({
+      kind: z.literal('photo'),
+      file: image,
+      author: text,
+      /** Where the photo comes from, e.g. an archive or website. */
+      source: text,
+      sourceUrl: z.url().optional(),
+      /** For example "CC BY-SA 4.0" or "Used with permission". */
+      licence: text,
+      licenceUrl: z.url().optional(),
+      /** Changes made to the original, which some licences require us to state. */
+      changes: text.optional(),
+    }),
+    /** Stands in for a photo that is not chosen yet. Cannot be published. */
+    z.strictObject({
+      kind: z.literal('placeholder'),
+      width: z.int().positive(),
+      height: z.int().positive(),
+    }),
+  ]);
+
+export const photoTextSchema = z.strictObject({
+  alt: text,
+  caption: text.optional(),
+});
+
+/** Text of a chapter or card in one language. Only `ready` text is published. */
+export const pageTextSchema = z.strictObject({
+  title: text,
+  description: text,
+  status: z.enum(['draft', 'ready']),
+});

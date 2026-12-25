@@ -7,8 +7,9 @@
     "node": ">=24.16.0"
   },
   "scripts": {
-    "dev": "INCLUDE_DRAFT_LOCALES=true astro dev",
+    "dev": "INCLUDE_DRAFTS=true astro dev",
     "build": "astro build",
+    "build:drafts": "INCLUDE_DRAFTS=true astro build",
     "preview": "astro preview",
     "typecheck": "astro check",
     "lint": "eslint .",

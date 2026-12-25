@@ -1,4 +1,4 @@
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { AstroIntegration } from 'astro';
@@ -18,23 +18,13 @@ function hasText(value: unknown): boolean {
   return typeof value === 'string' && value.trim() !== '';
 }
 
-/** Compares every language with the master language: UI text and chapter files. */
+/** Compares every language's UI text with the master language's. Chapters and cards are checked in `src/content/check.ts`. */
 export function findTranslationGaps(
   srcDir: string,
   locales: Locale[],
   master: string,
 ): TranslationGap[] {
   const masterKeys = Object.keys(readUi(srcDir, master));
-  const chaptersDir = join(srcDir, 'content/chapters');
-  const chapterExists = (slug: string, code: string) =>
-    ['md', 'mdx'].some((ext) =>
-      existsSync(join(chaptersDir, slug, `${code}.${ext}`)),
-    );
-  const chapters = existsSync(chaptersDir)
-    ? readdirSync(chaptersDir, { withFileTypes: true })
-        .filter((entry) => entry.isDirectory())
-        .map((entry) => entry.name)
-    : [];
 
   return locales
     .map((locale) => {
@@ -48,16 +38,13 @@ export function findTranslationGaps(
           ...Object.keys(ui)
             .filter((key) => !masterKeys.includes(key))
             .map((key) => `UI text not in ${master}: ${key}`),
-          ...chapters
-            .filter((slug) => !chapterExists(slug, locale.code))
-            .map((slug) => `missing chapter: ${slug}`),
         ],
       };
     })
     .filter(({ problems }) => problems.length > 0);
 }
 
-/** Reports missing translations during a build, and fails it if a live language has any. */
+/** Reports missing UI text during a build, and fails it if a live language has any. */
 export default function translations(
   locales: Locale[],
   master: string,
@@ -77,11 +64,10 @@ export default function translations(
           else logger.warn(report);
         }
         if (gaps.some(({ locale }) => locale.status === 'live')) {
-          throw new Error(
-            'A live language has translation problems, see above.',
-          );
+          throw new Error('A live language has UI text problems, see above.');
         }
-        if (gaps.length === 0) logger.info('All languages are complete.');
+        if (gaps.length === 0)
+          logger.info('UI text is complete in all languages.');
       },
     },
   };

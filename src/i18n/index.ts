@@ -1,3 +1,4 @@
+import { assertContent } from '../content';
 import { activeLocales, defaultLocale, type Locale } from './locales';
 import en from './ui/en.json';
 
@@ -21,7 +22,8 @@ export function useTranslations(code: string) {
 }
 
 /** Every page under `[locale]` uses this to build one version per language. */
-export function localePaths() {
+export async function localePaths() {
+  await assertContent();
   return activeLocales.map(({ code }) => ({ params: { locale: code } }));
 }
 
