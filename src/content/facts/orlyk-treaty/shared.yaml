@@ -1,0 +1,8 @@
+claim: "Pylyp Orlyk's treaty was agreed on 5 April 1710 by the old calendar, which was 16 April by the new one."
+value: { type: date, value: '1710-04' }
+verified: false
+sources:
+  - title: 'Конституція козацької України 1710 року'
+    publisher: 'Національний заповідник «Софія Київська»'
+    url: https://gora-rada.gov.ua/wp-content/uploads/2023/06/orlyk-s-constitution.pdf
+    accessed: 2026-12-25

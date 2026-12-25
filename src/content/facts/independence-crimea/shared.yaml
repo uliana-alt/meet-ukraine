@@ -1,0 +1,8 @@
+claim: 'In the referendum of 1 December 1991, 54.19 percent of those who voted in Crimea confirmed the independence of Ukraine.'
+value: { type: number, value: 54.19, unit: percent }
+verified: false
+sources:
+  - title: '35 років референдуму за незалежність'
+    publisher: 'Слово і діло'
+    url: https://slovoidilo.ua/2026/11/30/infografika/suspilstvo/35-rokiv-referendumu-nezalezhnist-yakoyu-bula-yavka-ta-pidtrymka-rehionax-ukrayiny
+    accessed: 2026-12-25

@@ -13,6 +13,26 @@ interface Props {
 }
 
 const { name, locale } = Astro.props;
+
+/** The Sich council seen from above: circles of people round the one they choose. */
+const council = [62, 82, 102, 122, 142].flatMap((radius, ring) => {
+  const count = Math.round(radius / 2.9);
+  return Array.from({ length: count }, (_, i) => {
+    const angle = ((i + ring / 2) / count) * 2 * Math.PI;
+    return {
+      x: (160 + radius * Math.cos(angle)).toFixed(1),
+      y: (160 + radius * Math.sin(angle)).toFixed(1),
+      at: (ring * 0.15 + ((i * 7) % count) / count / 8).toFixed(3),
+    };
+  });
+});
+
+/** The weeks of a year. The three long marks are Christmas, Easter and the Intercession in 1710, by the calendar then in use. */
+const weeks = Array.from({ length: 52 }, (_, i) => ({
+  turn: ((i + 0.5) * 360) / 52,
+  council: [14, 39, 51].includes(i),
+  at: (i / 60).toFixed(3),
+}));
 const t = useTranslations(locale);
 
 /** Longitude and latitude to drawing units. */
@@ -738,6 +758,114 @@ const field = Array.from({ length: 60 }, (_, i) => {
         <path d={ear} transform="translate(0 6) scale(1.250)" />
       </g>
     ))}
+  </svg>
+)}
+
+{name === 'inset' && (
+  <svg
+    class="art art-inset"
+    viewBox="0 0 400 270"
+    aria-hidden="true"
+    data-scroll
+  >
+    <rect class="screen" x="4" y="4" width="392" height="240" rx="14" />
+    <path d="M150 262h100l-14 -18h-72Z" />
+    <g class="presenter">
+      <circle cx="150" cy="104" r="30" />
+      <path d="M84 214C84 162 112 142 150 142S216 162 216 214Z" />
+      <rect x="24" y="214" width="250" height="8" />
+    </g>
+    <rect class="window" x="270" y="104" width="108" height="122" rx="8" />
+    <g class="signer">
+      <circle cx="324" cy="142" r="13" />
+      <path d="M302 226V192L286 202L278 194L304 166Q312 160 324 160T344 166L370 194L362 202L346 192V226Z" />
+      <path class="arm left" d="M283 197L280 164" />
+      <path class="arm right" d="M365 197L368 164" />
+    </g>
+  </svg>
+)}
+
+{name === 'council' && (
+  <svg
+    class="art art-council"
+    viewBox="0 0 320 320"
+    aria-hidden="true"
+    data-scroll
+  >
+    {council.map(({ x, y, at }) => (
+      <circle class="cossack" cx={x} cy={y} r="5" style={`--at: ${at}`} />
+    ))}
+    <circle class="chosen" cx="160" cy="160" r="8" />
+    <path class="earth" d="M152 157C155 149 165 149 168 157Q160 161 152 157Z" />
+  </svg>
+)}
+
+{name === 'year' && (
+  <svg
+    class="art art-year"
+    viewBox="0 0 300 300"
+    aria-hidden="true"
+    data-scroll
+  >
+    {weeks.map(({ turn, council, at }) => (
+      <path
+        class:list={[{ council }]}
+        d={council ? 'M150 6V52' : 'M150 20V38'}
+        transform={`rotate(${turn} 150 150)`}
+        style={`--at: ${at}`}
+      />
+    ))}
+  </svg>
+)}
+
+{name === 'tents' && (
+  <svg
+    class="art art-tents"
+    viewBox="0 0 820 200"
+    aria-hidden="true"
+    data-scroll
+  >
+    {[0, 1].map((row) => (
+      <path
+        class="slabs"
+        d={`M0 ${168 + row * 16}H820${Array.from({ length: 11 }, (_, i) => `M${20 + i * 80 + row * 40} ${168 + row * 16}v16`).join('')}`}
+      />
+    ))}
+    {[0, 1, 2, 3, 4, 5, 6].map((i) => (
+      <g
+        transform={`translate(${70 + i * 113} 168)`}
+        style={`--at: ${0.1 + i * 0.09}`}
+      >
+        <path class="tent" d="M-46 0L-6 -62L46 0Z" />
+        <path class="door" d="M-20 0L-6 -44L4 0Z" />
+        <path class="flag" d="M-7 -60V-104H-5V-60ZM-5 -104H26V-92H-5Z" />
+        <path class="flag lower" d="M-5 -92H26V-80H-5Z" />
+      </g>
+    ))}
+  </svg>
+)}
+
+{name === 'bell' && (
+  <svg
+    class="art art-bell"
+    viewBox="0 0 320 420"
+    aria-hidden="true"
+    data-scroll
+  >
+    {[90, 125, 160, 195, 230].map((r, i) => (
+      <circle
+        class="ring"
+        cx="160"
+        cy="190"
+        r={r}
+        style={`--at: ${0.08 + i * 0.16}`}
+      />
+    ))}
+    <path d="M60 76H260V86H60Z" />
+    <g class="swing">
+      <circle class="clapper" cx="160" cy="262" r="13" />
+      <path d="M152 84H168V106C194 110 206 132 208 166C210 206 216 226 232 246V256H88V246C104 226 110 206 112 166C114 132 126 110 152 106Z" />
+    </g>
   </svg>
 )}
 

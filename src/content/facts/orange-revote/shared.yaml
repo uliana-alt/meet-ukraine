@@ -1,0 +1,8 @@
+claim: 'The second round of the 2004 presidential election was held again on 26 December 2004.'
+value: { type: date, value: '2004-12-26' }
+verified: false
+sources:
+  - title: 'Помаранчева революція'
+    publisher: 'Енциклопедія Сучасної України'
+    url: https://esu.com.ua/article-883267
+    accessed: 2026-12-25

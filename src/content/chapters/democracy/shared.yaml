@@ -1,0 +1,114 @@
+order: 1
+core: true
+art: inset
+sections:
+  - art: council
+  - art: year
+    facts: [orlyk-treaty]
+  - {}
+  - art: tents
+    facts: [granite-students, independence-yes, independence-crimea]
+  - facts: [orange-revote]
+  - art: bell
+  - facts: [debate-crowd]
+sources:
+  - title: 'Ведуча сурдоперекладу УТ-1 Наталя Дмитрук розповіла 100-тисячній аудиторії глухих українців про фальсифікацію виборів'
+    publisher: 'Детектор медіа'
+    url: https://detector.media/withoutsection/article/21611/2004-11-25-veducha-surdoperekladu-ut-1-natalya-dmytruk-rozpovila-100-tysyachniy-audytorii-glukhykh-ukraintsiv-pro-falsyfikatsiyu-vyboriv/
+    accessed: 2026-12-25
+  - title: 'Наталя Дмитрук узяла правду у власні руки'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/929926.html
+    accessed: 2026-12-25
+  - title: 'Кошовий отаман'
+    publisher: 'Енциклопедія історії України'
+    url: https://resource.history.org.ua/cgi-bin/eiu/history.exe?Z21ID=&I21DBN=DOP&P21DBN=EIU&S21STN=1&S21REF=10&S21FMT=eiu_all&C21COM=S&S21CNR=20&S21P01=0&S21P02=0&S21P03=TRN%3D&S21COLORTERMS=0&S21STR=Koshoviy_Otaman
+    accessed: 2026-12-25
+  - title: 'Політико-адміністративний устрій Запорозької Січі'
+    publisher: 'Інститут історії України НАН України'
+    url: https://history.org.ua/LiberUA/Book/narusu/17.pdf
+    accessed: 2026-12-25
+  - title: 'Опис України'
+    publisher: 'Ізборник'
+    url: http://litopys.org.ua/boplan/bop2.htm
+    accessed: 2026-12-25
+  - title: 'Примітки до «Опису України» Боплана'
+    publisher: 'Ізборник'
+    url: http://litopys.org.ua/boplan/opysprym2.htm
+    accessed: 2026-12-25
+  - title: 'Конституція Пилипа Орлика'
+    publisher: 'Вікіджерела'
+    url: https://uk.wikisource.org/wiki/Конституція_Пилипа_Орлика
+    accessed: 2026-12-25
+  - title: 'Конституція козацької України 1710 року'
+    publisher: 'Національний заповідник «Софія Київська»'
+    url: https://gora-rada.gov.ua/wp-content/uploads/2023/06/orlyk-s-constitution.pdf
+    accessed: 2026-12-25
+  - title: 'The Constitution of the United States'
+    publisher: 'US National Archives'
+    url: https://www.archives.gov/founding-docs/constitution-transcript
+    accessed: 2026-12-25
+  - title: 'Георгій Нарбут: банкноти й марки'
+    publisher: 'Ukrainavi'
+    url: https://ukrainavi.com/uk/heorhii-narbut-banknotes-stamps/
+    accessed: 2026-12-25
+  - title: 'Українська революція і національні меншини'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/969833.html
+    accessed: 2026-12-25
+  - title: 'Початок студентської «Революції на граніті»'
+    publisher: 'Український інститут національної памʼяті'
+    url: https://uinp.gov.ua/istorychnyy-kalendar/zhovten/2/1990-pochatok-studentskoyi-revolyuciyi-na-graniti
+    accessed: 2026-12-25
+  - title: 'Революція на граніті'
+    publisher: 'Національний музей Революції Гідності'
+    url: https://www.maidanmuseum.org/uk/storinka/revolyuciya-na-graniti
+    accessed: 2026-12-25
+  - title: 'Історії трьох «майданів»: Революція на граніті'
+    publisher: 'Хмарочос'
+    url: https://hmarochos.kiev.ua/partner/rng/
+    accessed: 2026-12-25
+  - title: '35 років референдуму за незалежність'
+    publisher: 'Слово і діло'
+    url: https://slovoidilo.ua/2026/11/30/infografika/suspilstvo/35-rokiv-referendumu-nezalezhnist-yakoyu-bula-yavka-ta-pidtrymka-rehionax-ukrayiny
+    accessed: 2026-12-25
+  - title: 'Помаранчева революція'
+    publisher: 'Енциклопедія Сучасної України'
+    url: https://esu.com.ua/article-883267
+    accessed: 2026-12-25
+  - title: 'Помаранчева революція 2004: як Майдан у Києві не дав украсти вибори'
+    publisher: 'Ракурс'
+    url: https://racurs.ua/ua/n218572-pomarancheva-revoluciya-2004-yak-maydan-u-kiievi-ne-dav-ukrasti.html
+    accessed: 2026-12-25
+  - title: 'Колонка до річниці початку Євромайдану'
+    publisher: 'Українська правда'
+    url: https://www.pravda.com.ua/columns/2026/11/21/8063650/
+    accessed: 2026-12-25
+  - title: 'Матеріали про Революцію Гідності'
+    publisher: 'Український інститут національної памʼяті'
+    url: https://nk.gov.ua/wp-content/uploads/2025/11/news2025112003-1.pdf
+    accessed: 2026-12-25
+  - title: 'Паламар Михайлівського монастиря розповів, як бив у набат два роки тому'
+    publisher: 'РІСУ'
+    url: https://risu.ua/palamar-mihaylivskogo-monastirya-rozpoviv-yak-biv-u-nabat-dva-roki-tomu_n77283
+    accessed: 2026-12-25
+  - title: 'Як дзвони Михайлівського монастиря рятували майданівців'
+    publisher: '24 Канал'
+    url: https://24tv.ua/kyivnews/yak_dzvoni_mihaylivskogo_monastirya_ryatuvali_maydanivtsiv_pid_chas_revolyutsiyi_n639014
+    accessed: 2026-12-25
+  - title: 'Помер Леонід Кравчук: що відомо про першого президента незалежної України'
+    publisher: 'УНІАН'
+    url: https://www.unian.ua/politics/pomer-kravchuk-shcho-vidomo-pro-pershogo-prezidenta-nezalezhnoji-ukrajini-novini-ukrajina-11821263.html
+    accessed: 2026-12-25
+  - title: 'Підсумки дня голосування у другому турі президентських виборів-2019'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/29895107.html
+    accessed: 2026-12-25
+  - title: 'Вибори Президента: стрічка новин'
+    publisher: 'Інтерфакс-Україна'
+    url: https://interfax.com.ua/news/election-103.html
+    accessed: 2026-12-25
+  - title: 'Виборча система у запорозьких козаків'
+    publisher: 'Спадок'
+    url: https://spadok.org.ua/ukrayinske-kozatstvo/vyborcha-systema-u-kozakiv
+    accessed: 2026-12-25

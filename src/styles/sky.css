@@ -47,9 +47,9 @@
     overflow: clip;
     background: linear-gradient(
       var(--night),
-      var(--day) 45%,
-      #a9cdec 72%,
-      var(--dawn)
+      var(--day) 60svh,
+      #a9cdec 100svh,
+      var(--dawn) 150svh
     );
     color: #fff;
   }
@@ -308,6 +308,58 @@
     }
   }
 
+  /* The democracy chapter: a winter morning, parchment, money, a square in October, an orange winter, a night of bells */
+  & [data-chapter='democracy'] .part {
+    padding-block-start: 30svh;
+    color: var(--ink);
+
+    &:nth-of-type(1) {
+      --sky: var(--haze);
+    }
+
+    &:nth-of-type(2) {
+      --from: var(--haze);
+      --sky: var(--dawn);
+    }
+
+    &:nth-of-type(3) {
+      --from: var(--dawn);
+      --sky: var(--wheat);
+
+      padding-block-start: 18svh;
+    }
+
+    &:nth-of-type(4) {
+      --from: var(--wheat);
+      --sky: var(--day);
+
+      padding-block-start: 40svh;
+      color: #fff;
+    }
+
+    &:nth-of-type(5) {
+      --from: var(--day);
+      --sky: var(--sun);
+
+      padding-block-start: 40svh;
+    }
+
+    &:nth-of-type(6) {
+      --from: var(--sun);
+      --sky: var(--night);
+
+      padding-block-start: 40svh;
+      color: #fff;
+    }
+
+    &:nth-of-type(7) {
+      --from: var(--night);
+      --sky: var(--haze);
+
+      padding-block-start: 44svh;
+    }
+  }
+
   & .wrap {
     max-inline-size: 44rem;
   }
@@ -531,6 +583,98 @@
 
   & .art-chumak .cart {
     fill: var(--wheat);
+  }
+
+  & .opener .art-inset {
+    align-self: start;
+    justify-self: center;
+    inline-size: min(88vw, 34rem, 68svh);
+    margin-block-start: 46svh;
+    fill: var(--night);
+  }
+
+  & .art-inset .screen {
+    fill: var(--day);
+    stroke: var(--night);
+    stroke-width: 8;
+  }
+
+  & .art-inset .presenter {
+    fill: #7fa3d8;
+  }
+
+  & .art-inset .window {
+    fill: var(--sun);
+  }
+
+  & .art-inset .arm {
+    stroke: var(--night);
+  }
+
+  & .art-council,
+  & .art-bell {
+    max-block-size: 80svh;
+    margin-block-end: var(--space-l);
+  }
+
+  & .art-council :is(.cossack, .earth) {
+    fill: var(--night);
+  }
+
+  & .art-council .chosen {
+    fill: var(--sun);
+  }
+
+  & .art-year {
+    inline-size: min(80vw, 22rem);
+    margin: 0 auto var(--space-l);
+  }
+
+  & .art-year path {
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 2;
+  }
+
+  & .art-year .council {
+    stroke: var(--day);
+    stroke-width: 9;
+  }
+
+  & .art-tents {
+    inline-size: min(100% - 2 * var(--edge), 60rem);
+    margin: 0 auto var(--space-l);
+  }
+
+  & .art-tents .slabs {
+    fill: none;
+    stroke: currentcolor;
+    stroke-width: 1.5;
+    opacity: 0.6;
+  }
+
+  & .art-tents .tent {
+    fill: #fff;
+  }
+
+  & .art-tents .door {
+    fill: var(--night);
+  }
+
+  & .art-tents .flag {
+    fill: #8fc1f0;
+  }
+
+  & .art-tents .lower {
+    fill: var(--wheat);
+  }
+
+  & .art-bell {
+    fill: var(--sun);
+  }
+
+  & .art-bell .ring {
+    stroke: var(--wheat);
   }
 
   & .art-lanterns,
