@@ -1,0 +1,54 @@
+---
+import { getFact } from '../content';
+import { useTranslations } from '../i18n';
+import { formatFactValue } from '../i18n/format';
+
+interface Props {
+  slugs: string[];
+  locale: string;
+}
+
+const { slugs, locale } = Astro.props;
+const t = useTranslations(locale);
+const facts = await Promise.all(slugs.map((slug) => getFact(slug, locale)));
+---
+
+{facts.length > 0 && (
+  <dl>
+    {facts.map((fact) => (
+      <div>
+        <dt>{fact.text.label}</dt>
+        <dd>
+          <strong>{formatFactValue(fact.value, locale, t)}</strong>
+          {!fact.verified && <small>{t('fact.unverified')}</small>}
+        </dd>
+      </div>
+    ))}
+  </dl>
+)}
+
+<style>
+  dl {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: var(--space-m);
+    margin-block: var(--space-m);
+  }
+
+  div {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+  }
+
+  dd {
+    margin: 0;
+  }
+
+  strong {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+    line-height: 1.2;
+  }
+</style>

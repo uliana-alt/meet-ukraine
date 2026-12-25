@@ -23,7 +23,7 @@ const title = useTranslations(defaultLocale)('notFound.title');
     <title>{`${title} | ${siteConfig.name}`}</title>
   </head>
   <body>
-    <main>
+    <main class="wrap">
       {activeLocales.map(({ code, dir }) => {
         const t = useTranslations(code);
         const Heading = code === defaultLocale ? 'h1' : 'h2';

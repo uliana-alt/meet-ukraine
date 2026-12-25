@@ -1,0 +1,39 @@
+order: 5
+core: true
+cover: air-cover
+sections:
+  - photo: sikorsky
+    facts: [sikorsky-grand, sikorsky-vs300]
+  - photo: antonov-ruslan
+    facts: [antonov-kyiv]
+  - photo: mriya-ground
+    facts:
+      - mriya-first-flight
+      - mriya-wingspan
+      - mriya-takeoff-weight
+      - mriya-heaviest-item
+sources:
+  - title: 'The Life of Igor Sikorsky'
+    publisher: 'Igor I. Sikorsky Historical Archives'
+    url: https://sikorskyarchives.com/home/igor-sikorsky/
+    accessed: 2026-12-25
+  - title: 'Case Files: Igor Sikorsky'
+    publisher: 'The Franklin Institute'
+    url: https://fi.edu/en/news/case-files-igor-sikorsky
+    accessed: 2026-12-25
+  - title: 'Sikorsky R-4B Hoverfly'
+    publisher: 'National Museum of the United States Air Force'
+    url: https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195868/sikorsky-r-4b-hoverfly/
+    accessed: 2026-12-25
+  - title: 'Antonov'
+    publisher: 'Science Museum Group'
+    url: https://collection.sciencemuseumgroup.org.uk/people/ap32651
+    accessed: 2026-12-25
+  - title: 'Largest aircraft by weight (ever)'
+    publisher: 'Guinness World Records'
+    url: https://www.guinnessworldrecords.com/world-records/largest-aircraft-by-weight-present-day
+    accessed: 2026-12-25
+  - title: "Antonov's Heavy Hauler for Hire"
+    publisher: 'HistoryNet'
+    url: https://historynet.com/antonovs-heavy-hauler-hire/
+    accessed: 2026-12-25

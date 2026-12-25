@@ -1,0 +1,8 @@
+claim: 'The An-225 Mriya had a maximum take-off weight of 640 tonnes after strengthening in 2000-2001, the highest of any aircraft.'
+value: { type: number, value: 640, unit: tonne }
+verified: false
+sources:
+  - title: 'Largest aircraft by weight (ever)'
+    publisher: 'Guinness World Records'
+    url: https://www.guinnessworldrecords.com/world-records/largest-aircraft-by-weight-present-day
+    accessed: 2026-12-25

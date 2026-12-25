@@ -6,7 +6,7 @@ import type { Locale } from '../i18n/locales';
 
 interface Texts {
   /** Language code to that language's text. */
-  texts: Record<string, { ready: boolean; todo: boolean }>;
+  texts: Record<string, { ready: boolean; todo: boolean; sections?: number }>;
 }
 
 export interface Page extends Texts {
@@ -15,6 +15,8 @@ export interface Page extends Texts {
   after?: string;
   photos: string[];
   facts: string[];
+  /** How many sections every language must have. Chapters only. */
+  sections?: number;
 }
 
 export interface ContentModel {
@@ -65,6 +67,13 @@ export function checkContent(
       if (!photos[slug]) error(`${page.name}: unknown photo "${slug}"`);
     for (const slug of page.facts)
       if (!facts[slug]) error(`${page.name}: unknown fact "${slug}"`);
+
+    for (const [code, text] of Object.entries(page.texts)) {
+      if (page.sections !== undefined && text.sections !== page.sections)
+        error(
+          `${page.name} (${code}): has ${text.sections} sections, but shared.yaml lists ${page.sections}`,
+        );
+    }
 
     const languagesReady = codes.filter((code) => page.texts[code]?.ready);
 

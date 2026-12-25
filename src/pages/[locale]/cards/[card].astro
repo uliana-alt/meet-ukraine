@@ -1,0 +1,53 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import FactList from '../../../components/FactList.astro';
+import Photo from '../../../components/Photo.astro';
+import SourceList from '../../../components/SourceList.astro';
+import { getCards } from '../../../content';
+import { localePaths, useTranslations } from '../../../i18n';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+export async function getStaticPaths() {
+  const pages = await Promise.all(
+    (await localePaths()).map(async ({ params: { locale } }) =>
+      (await getCards(locale)).map((card) => ({
+        params: { locale, card: card.slug },
+        props: { card },
+      })),
+    ),
+  );
+  return pages.flat();
+}
+
+const { locale } = Astro.params;
+const { card } = Astro.props;
+const t = useTranslations(locale);
+const { title, description, status } = card.text.data;
+const { photo, sources } = card.shared.data;
+const facts = card.shared.data.facts.map(({ id }) => id);
+---
+
+<BaseLayout
+  locale={locale}
+  title={title}
+  description={description}
+  path={`cards/${card.slug}`}
+  available={card.available}
+  draft={status === 'draft'}
+>
+  <article>
+    <Photo slug={photo.id} locale={locale} priority />
+    <div class="wrap">
+      <p>{t('card.label')}</p>
+      <h1>{title}</h1>
+      <Fragment set:html={card.text.rendered?.html} />
+      <FactList slugs={facts} locale={locale} />
+      <SourceList sources={sources} facts={facts} locale={locale} />
+    </div>
+  </article>
+  <nav class="wrap" aria-label={t('chapter.label')}>
+    <p>
+      <a href={getRelativeLocaleUrl(locale)}>{t('chapter.all')}</a>
+    </p>
+  </nav>
+</BaseLayout>

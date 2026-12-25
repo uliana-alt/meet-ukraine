@@ -1,0 +1,46 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import type { Card } from '../content';
+import { useTranslations } from '../i18n';
+import Photo from './Photo.astro';
+
+interface Props {
+  card: Card;
+  locale: string;
+}
+
+const { card, locale } = Astro.props;
+const t = useTranslations(locale);
+const { title, description } = card.text.data;
+---
+
+<article>
+  <Photo slug={card.shared.data.photo.id} locale={locale} />
+  <div>
+    <p>{t('card.label')}</p>
+    <h2>
+      <a href={getRelativeLocaleUrl(locale, `cards/${card.slug}`)}>{title}</a>
+    </h2>
+    <p>{description}</p>
+  </div>
+</article>
+
+<style>
+  article {
+    max-inline-size: 42rem;
+    margin: var(--space-l) auto;
+    border: 1px solid;
+  }
+
+  div {
+    padding: var(--space-m);
+  }
+
+  h2 {
+    margin-block: var(--space-s);
+  }
+
+  p {
+    margin: 0;
+  }
+</style>

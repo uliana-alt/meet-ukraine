@@ -1,5 +1,5 @@
 ---
-import { getAbsoluteLocaleUrl } from 'astro:i18n';
+import { getAbsoluteLocaleUrl, getRelativeLocaleUrl } from 'astro:i18n';
 import { siteConfig } from '../../site.config';
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
 import {
@@ -18,6 +18,8 @@ interface Props {
   path?: string;
   /** Codes of the languages this page exists in. Defaults to all of them. */
   available?: string[];
+  /** Shows a notice that the text is not final. */
+  draft?: boolean;
 }
 
 const {
@@ -26,6 +28,7 @@ const {
   description,
   path = '',
   available = activeLocales.map(({ code }) => code),
+  draft = false,
 } = Astro.props;
 
 const t = useTranslations(locale);
@@ -68,10 +71,29 @@ const fullTitle =
       {t('a11y.skipToContent')}
     </a>
     <header>
+      <a href={getRelativeLocaleUrl(locale)}>{siteConfig.name}</a>
       <LanguageSwitcher locale={locale} path={path} available={available} />
     </header>
     <main id="content" tabindex="-1">
+      {draft && <p class="wrap">{t('draft.notice')}</p>}
       <slot />
     </main>
   </body>
 </html>
+
+<style>
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-s) var(--space-m);
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: var(--space-m);
+  }
+
+  header > a {
+    padding-block: var(--space-s);
+    color: inherit;
+    font-weight: 700;
+  }
+</style>

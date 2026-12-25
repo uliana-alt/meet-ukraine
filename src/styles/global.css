@@ -2,10 +2,12 @@
 :root {
   --color-background: #fff;
   --color-text: #1a1a1a;
+  --color-placeholder: #d9d9d9;
   --font-body: system-ui, sans-serif;
   --font-heading: var(--font-body);
   --space-s: 0.75rem;
   --space-m: 1.5rem;
+  --space-l: 4rem;
 }
 
 /* Per-language fonts go here, e.g. :lang(uk) { --font-heading: ...; } */
@@ -18,7 +20,6 @@
 
 body {
   margin: 0;
-  padding: var(--space-m);
   background: var(--color-background);
   color: var(--color-text);
   font-family: var(--font-body);
@@ -31,6 +32,24 @@ h3 {
   font-family: var(--font-heading);
   line-height: 1.15;
   overflow-wrap: break-word;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+a {
+  color: inherit;
+}
+
+.wrap {
+  max-inline-size: 42rem;
+  margin-inline: auto;
+  padding-inline: var(--space-m);
 }
 
 .skip-link:not(:focus) {

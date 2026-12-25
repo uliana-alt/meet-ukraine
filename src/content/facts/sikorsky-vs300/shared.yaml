@@ -1,0 +1,8 @@
+claim: "Sikorsky's VS-300 helicopter first left the ground, tethered, on 14 September 1939 in Stratford, Connecticut."
+value: { type: date, value: 1939-09-14 }
+verified: false
+sources:
+  - title: "Igor Sikorsky's VS-300 Helicopter Transformed Aviation 75 Years Ago"
+    publisher: 'Lockheed Martin'
+    url: https://news.lockheedmartin.com/2014-09-12-Igor-Sikorsky-s-VS-300-Helicopter-Transformed-Aviation-75-Years-Ago
+    accessed: 2026-12-25

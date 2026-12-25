@@ -1,0 +1,12 @@
+claim: 'The Antonov design bureau moved from Novosibirsk to Kyiv in 1952.'
+value: { type: date, value: 1952 }
+verified: false
+sources:
+  - title: 'Antonov'
+    publisher: 'Science Museum Group'
+    url: https://collection.sciencemuseumgroup.org.uk/people/ap32651
+    accessed: 2026-12-25
+  - title: 'Antonov Design Bureau History'
+    publisher: 'FundingUniverse'
+    url: https://www.fundinguniverse.com/company-histories/antonov-design-bureau-history/
+    accessed: 2026-12-25

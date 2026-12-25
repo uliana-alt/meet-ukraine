@@ -1,10 +1,20 @@
 {
   "a11y.skipToContent": "Skip to content",
+  "card.label": "It's actually Ukrainian",
+  "card.more": "Read more",
+  "chapter.all": "All chapters",
+  "chapter.label": "Chapters",
+  "chapter.next": "Next chapter",
   "draft.notice": "Draft: the text and photos will change.",
+  "fact.unverified": "Not checked yet",
   "home.description": "A photo journey through Ukraine.",
+  "home.intro": "You already know more of Ukraine than you think.",
   "language.label": "Language",
   "notFound.home": "Go to the homepage",
   "notFound.title": "Page not found",
+  "photo.credit": "Photo: {author}. Source: {source}.",
+  "photo.placeholder": "Photo to come",
+  "sources.label": "Sources",
   "unit.squareKilometer": "{value} km²",
   "unit.tonne": "{value} t"
 }

@@ -11,6 +11,7 @@ import {
   pageTextSchema,
   photoSchema,
   photoTextSchema,
+  sourceSchema,
 } from './content/schemas';
 
 const shared = (type: string) =>
@@ -36,8 +37,17 @@ export const collections = {
       /** A language can only be live when it has all core chapters. */
       core: z.boolean(),
       cover: reference('photos'),
-      photos: z.array(reference('photos')).default([]),
-      facts: z.array(reference('facts')).default([]),
+      /** One per `## Heading` in the text files, in the same order. */
+      sections: z
+        .array(
+          z.strictObject({
+            photo: reference('photos'),
+            facts: z.array(reference('facts')).default([]),
+          }),
+        )
+        .min(1),
+      /** Sources for claims made in the text itself. */
+      sources: z.array(sourceSchema).default([]),
     }),
   }),
   chapterTexts: defineCollection({
@@ -53,6 +63,7 @@ export const collections = {
       after: reference('chapters'),
       photo: reference('photos'),
       facts: z.array(reference('facts')).default([]),
+      sources: z.array(sourceSchema).default([]),
     }),
   }),
   cardTexts: defineCollection({

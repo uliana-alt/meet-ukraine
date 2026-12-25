@@ -100,6 +100,15 @@ test('unknown languages and references are errors', () => {
   ]);
 });
 
+test('every language needs the sections listed in shared.yaml', () => {
+  const content = model();
+  const [en, uk] = [2, 1].map((sections) => ({ ...done, sections }));
+  const air = { ...content.chapters.air, sections: 2, texts: { en, uk } };
+  assert.deepEqual(errors({ ...content, chapters: { air } } as ContentModel), [
+    'chapters/air (uk): has 1 sections, but shared.yaml lists 2',
+  ]);
+});
+
 test('TODO markers are found in data and text', () => {
   assert.ok(hasTodo({ a: ['TODO: verify'] }));
   assert.ok(hasTodo({}, 'Built in 1988 <!-- todo verify -->'));

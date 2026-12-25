@@ -1,0 +1,37 @@
+---
+import { getFact } from '../content';
+import type { Source } from '../content/schemas';
+import { useTranslations } from '../i18n';
+
+interface Props {
+  sources: Source[];
+  /** Facts shown on the page. Their sources are added to the list. */
+  facts: string[];
+  locale: string;
+}
+
+const { sources, facts, locale } = Astro.props;
+const t = useTranslations(locale);
+const factSources = await Promise.all(
+  facts.map(async (slug) => (await getFact(slug, locale)).sources),
+);
+const unique = new Map(
+  [...sources, ...factSources.flat()].map((source) => [
+    source.url ?? source.title,
+    source,
+  ]),
+);
+---
+
+{unique.size > 0 && (
+  <section>
+    <h2>{t('sources.label')}</h2>
+    <ul>
+      {[...unique.values()].map(({ title, publisher, url }) => (
+        <li>
+          {url ? <a href={url}>{title}</a> : title}, {publisher}
+        </li>
+      ))}
+    </ul>
+  </section>
+)}

@@ -14,7 +14,7 @@ const partialDate = z.preprocess(
   ]),
 );
 
-const source = z.strictObject({
+export const sourceSchema = z.strictObject({
   title: text,
   publisher: text,
   /** Leave out only for sources that are not online, such as books. */
@@ -41,6 +41,7 @@ const factValue = z.discriminatedUnion('type', [
   z.strictObject({ type: z.literal('date'), value: partialDate }),
 ]);
 
+export type Source = z.infer<typeof sourceSchema>;
 export type FactValue = z.infer<typeof factValue>;
 
 /** A number or date, stored once for all languages. */
@@ -51,7 +52,7 @@ export const factSchema = z
     value: factValue,
     /** True only after a person has checked the value against the sources. */
     verified: z.boolean(),
-    sources: z.array(source).default([]),
+    sources: z.array(sourceSchema).default([]),
   })
   .refine((fact) => !fact.verified || fact.sources.length > 0, {
     path: ['sources'],

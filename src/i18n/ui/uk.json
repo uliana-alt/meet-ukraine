@@ -1,10 +1,20 @@
 {
   "a11y.skipToContent": "Перейти до вмісту",
+  "card.label": "Насправді це українське",
+  "card.more": "Читати далі",
+  "chapter.all": "Усі розділи",
+  "chapter.label": "Розділи",
+  "chapter.next": "Наступний розділ",
   "draft.notice": "Чернетка: текст і фото ще зміняться.",
+  "fact.unverified": "Ще не перевірено",
   "home.description": "Фотомандрівка Україною.",
+  "home.intro": "Ви знаєте про Україну більше, ніж здається.",
   "language.label": "Мова",
   "notFound.home": "На головну",
   "notFound.title": "Сторінку не знайдено",
+  "photo.credit": "Фото: {author}. Джерело: {source}.",
+  "photo.placeholder": "Тут буде фото",
+  "sources.label": "Джерела",
   "unit.squareKilometer": "{value} км²",
   "unit.tonne": "{value} т"
 }

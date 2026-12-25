@@ -1,4 +1,4 @@
-import { getCollection, type CollectionEntry } from 'astro:content';
+import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
 import { siteConfig } from '../../site.config';
 import { defaultLocale, locales } from '../i18n/locales';
 import { checkContent, hasTodo, type ContentModel, type Page } from './check';
@@ -18,6 +18,7 @@ async function textStates(collection: TextCollection) {
     (states[slug] ??= {})[code] = {
       ready: 'status' in entry.data && entry.data.status === 'ready',
       todo: hasTodo(entry.data, entry.body),
+      sections: (entry.body ?? '').match(/^## /gm)?.length ?? 0,
     };
   }
   return states;
@@ -58,8 +59,9 @@ async function loadModel(): Promise<ContentModel> {
         {
           name: `chapters/${id}`,
           core: data.core,
-          photos: ids([data.cover, ...data.photos]),
-          facts: ids(data.facts),
+          photos: ids([data.cover, ...data.sections.map(({ photo }) => photo)]),
+          facts: ids(data.sections.flatMap(({ facts }) => facts)),
+          sections: data.sections.length,
           texts: chapterTexts[id] ?? {},
         },
       ]),
@@ -126,18 +128,69 @@ export function assertContent(): Promise<void> {
 const isVisible = ({ data }: CollectionEntry<'chapterTexts' | 'cardTexts'>) =>
   data.status === 'ready' || siteConfig.includeDrafts;
 
+/** Joins shared data with one language's text, for the pages visible in that language. */
+function inLanguage<
+  Shared extends { id: string },
+  Text extends CollectionEntry<'chapterTexts' | 'cardTexts'>,
+>(items: Shared[], texts: Text[], locale: string) {
+  return items.flatMap((shared) => {
+    const versions = texts.filter(({ id }) => splitId(id)[0] === shared.id);
+    const text = versions.find(({ id }) => splitId(id)[1] === locale);
+    const available = versions.map(({ id }) => splitId(id)[1]);
+    return text ? [{ slug: shared.id, shared, text, available }] : [];
+  });
+}
+
 /** Chapters to show in one language, in order, with the languages each exists in. */
 export async function getChapters(locale: string) {
-  const [chapters, texts] = await Promise.all([
+  const [items, texts] = await Promise.all([
     getCollection('chapters'),
     getCollection('chapterTexts', isVisible),
   ]);
-  return chapters
-    .flatMap((shared) => {
-      const versions = texts.filter(({ id }) => splitId(id)[0] === shared.id);
-      const text = versions.find(({ id }) => splitId(id)[1] === locale);
-      const available = versions.map(({ id }) => splitId(id)[1]);
-      return text ? [{ slug: shared.id, shared, text, available }] : [];
-    })
-    .sort((a, b) => a.shared.data.order - b.shared.data.order);
+  return inLanguage(items, texts, locale).sort(
+    (a, b) => a.shared.data.order - b.shared.data.order,
+  );
+}
+
+/** "It's actually Ukrainian" cards to show in one language. */
+export async function getCards(locale: string) {
+  const [items, texts] = await Promise.all([
+    getCollection('cards'),
+    getCollection('cardTexts', isVisible),
+  ]);
+  return inLanguage(items, texts, locale);
+}
+
+export type Chapter = Awaited<ReturnType<typeof getChapters>>[number];
+export type Card = Awaited<ReturnType<typeof getCards>>[number];
+
+/** Text in one language, or in English while a draft is still being translated. */
+async function getText<C extends 'photoTexts' | 'factTexts'>(
+  collection: C,
+  slug: string,
+  locale: string,
+) {
+  const text =
+    (await getEntry(collection, `${slug}/${locale}`)) ??
+    (await getEntry(collection, `${slug}/${defaultLocale}`));
+  if (!text) throw new Error(`${collection}: "${slug}" has no text`);
+  return text.data as CollectionEntry<C>['data'];
+}
+
+export async function getPhoto(slug: string, locale: string) {
+  const photo = await getEntry('photos', slug);
+  if (!photo) throw new Error(`Unknown photo "${slug}"`);
+  return { ...photo.data, text: await getText('photoTexts', slug, locale) };
+}
+
+export async function getFact(slug: string, locale: string) {
+  const fact = await getEntry('facts', slug);
+  if (!fact) throw new Error(`Unknown fact "${slug}"`);
+  return { ...fact.data, text: await getText('factTexts', slug, locale) };
+}
+
+/** Splits a chapter's HTML into its introduction and its `##` sections. */
+export function splitSections(html: string) {
+  const [lead = '', ...sections] = html.split(/(?=<h2[ >])/);
+  return { lead, sections };
 }

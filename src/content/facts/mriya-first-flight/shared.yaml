@@ -1,0 +1,8 @@
+claim: 'The An-225 Mriya first flew on 21 December 1988.'
+value: { type: date, value: 1988-12-21 }
+verified: false
+sources:
+  - title: 'Largest aircraft by weight (ever)'
+    publisher: 'Guinness World Records'
+    url: https://www.guinnessworldrecords.com/world-records/largest-aircraft-by-weight-present-day
+    accessed: 2026-12-25

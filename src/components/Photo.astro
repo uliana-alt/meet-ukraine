@@ -1,0 +1,91 @@
+---
+import { Picture } from 'astro:assets';
+import { siteConfig } from '../../site.config';
+import { getPhoto } from '../content';
+import { useTranslations } from '../i18n';
+
+interface Props {
+  slug: string;
+  locale: string;
+  /** Set for the photo visible first on a page, so it loads at once. */
+  priority?: boolean;
+}
+
+const { slug, locale, priority = false } = Astro.props;
+const t = useTranslations(locale);
+const photo = await getPhoto(slug, locale);
+if (photo.kind === 'placeholder' && !siteConfig.includeDrafts)
+  throw new Error(`Photo "${slug}" is still a placeholder`);
+---
+
+<figure>
+  {photo.kind === 'photo' ? (
+    <Picture
+      src={photo.file}
+      alt={photo.text.alt}
+      formats={['avif', 'webp']}
+      widths={[480, 960, 1600, 2400]}
+      sizes="100vw"
+      loading={priority ? 'eager' : 'lazy'}
+      fetchpriority={priority ? 'high' : 'auto'}
+    />
+  ) : (
+    <div
+      class="placeholder"
+      style={`aspect-ratio: ${photo.width} / ${photo.height}`}
+    >
+      <strong>{t('photo.placeholder')}</strong>
+      <span>{photo.text.alt}</span>
+    </div>
+  )}
+  <figcaption>
+    {photo.text.caption}
+    {photo.kind === 'photo' && (
+      <small>
+        {t('photo.credit')
+          .replace('{author}', photo.author)
+          .replace('{source}', photo.source)}{' '}
+        {photo.licenceUrl ? (
+          <a href={photo.licenceUrl}>{photo.licence}</a>
+        ) : (
+          photo.licence
+        )}
+        {photo.changes && ` (${photo.changes})`}
+      </small>
+    )}
+  </figcaption>
+</figure>
+
+<style>
+  figure {
+    margin: 0;
+  }
+
+  figure :global(img) {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  .placeholder {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-s);
+    align-items: center;
+    justify-content: center;
+    inline-size: 100%;
+    padding: var(--space-m);
+    background: var(--color-placeholder);
+    color: var(--color-text);
+    text-align: center;
+  }
+
+  figcaption {
+    padding: var(--space-s) var(--space-m);
+    font-size: 0.875rem;
+  }
+
+  figcaption:empty {
+    display: none;
+  }
+</style>

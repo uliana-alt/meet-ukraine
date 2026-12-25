@@ -1,5 +1,9 @@
 ---
+import { getRelativeLocaleUrl } from 'astro:i18n';
 import { siteConfig } from '../../../site.config';
+import CardTeaser from '../../components/CardTeaser.astro';
+import Photo from '../../components/Photo.astro';
+import { getCards, getChapters, getPhoto } from '../../content';
 import { localePaths, useTranslations } from '../../i18n';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
@@ -7,14 +11,47 @@ export const getStaticPaths = localePaths;
 
 const { locale } = Astro.params;
 const t = useTranslations(locale);
+const chapters = await getChapters(locale);
+const cards = await getCards(locale);
+
+const hero = 'home';
+const showHero =
+  siteConfig.includeDrafts || (await getPhoto(hero, locale)).kind === 'photo';
 ---
 
 <BaseLayout
   locale={locale}
   title={siteConfig.name}
   description={t('home.description')}
+  draft
 >
-  <h1>{siteConfig.name}</h1>
-  <p>{t('home.description')}</p>
-  <p>{t('draft.notice')}</p>
+  {showHero && <Photo slug={hero} locale={locale} priority />}
+  <div class="wrap">
+    <h1>{siteConfig.name}</h1>
+    <p>{t('home.intro')}</p>
+  </div>
+  {chapters.length > 0 && (
+    <nav class="wrap" aria-label={t('chapter.label')}>
+      <ol role="list">
+        {chapters.map(({ slug, text }) => (
+          <li>
+            <h2>
+              <a href={getRelativeLocaleUrl(locale, slug)}>{text.data.title}</a>
+            </h2>
+            <p>{text.data.description}</p>
+          </li>
+        ))}
+      </ol>
+    </nav>
+  )}
+  {cards.map((card) => (
+    <CardTeaser card={card} locale={locale} />
+  ))}
 </BaseLayout>
+
+<style>
+  ol {
+    padding: 0;
+    list-style: none;
+  }
+</style>
