@@ -59,7 +59,10 @@ async function loadModel(): Promise<ContentModel> {
         {
           name: `chapters/${id}`,
           core: data.core,
-          photos: ids([data.cover, ...data.sections.map(({ photo }) => photo)]),
+          photos: ids([
+            data.cover,
+            ...data.sections.flatMap(({ photo }) => photo ?? []),
+          ]),
           facts: ids(data.sections.flatMap(({ facts }) => facts)),
           sections: data.sections.length,
           texts: chapterTexts[id] ?? {},

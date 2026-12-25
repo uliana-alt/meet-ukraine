@@ -46,6 +46,23 @@ a {
   color: inherit;
 }
 
+article p {
+  font-size: 1.1875rem;
+  line-height: 1.65;
+}
+
+blockquote {
+  margin: var(--space-m) 0;
+  padding-inline-start: var(--space-m);
+  border-inline-start: 4px solid currentcolor;
+}
+
+blockquote p {
+  font-size: 1.5rem;
+  line-height: 1.35;
+  white-space: pre-line;
+}
+
 .wrap {
   max-inline-size: 42rem;
   margin-inline: auto;

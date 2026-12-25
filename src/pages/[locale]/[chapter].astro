@@ -48,7 +48,7 @@ const cards = (await getCards(locale)).filter(
     </div>
     {sections.map(({ photo, facts }, index) => (
       <section>
-        <Photo slug={photo.id} locale={locale} />
+        {photo && <Photo slug={photo.id} locale={locale} />}
         <div class="wrap">
           <Fragment set:html={html.sections[index]} />
           <FactList slugs={facts.map(({ id }) => id)} locale={locale} />

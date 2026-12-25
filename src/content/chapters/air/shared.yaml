@@ -3,7 +3,8 @@ core: true
 cover: air-cover
 sections:
   - photo: sikorsky
-    facts: [sikorsky-grand, muromets-kyiv, sikorsky-vs300]
+  - facts: [sikorsky-grand, muromets-kyiv]
+  - facts: [sikorsky-vs300]
   - photo: antonov-ruslan
     facts: [antonov-kyiv, an2-built]
   - photo: mriya-ground
@@ -13,6 +14,8 @@ sections:
       - mriya-takeoff-weight
       - mriya-heaviest-item
       - mriya-longest-item
+      - mriya-records
+  - {}
 sources:
   - title: 'The Life of Igor Sikorsky'
     publisher: 'Igor I. Sikorsky Historical Archives'
@@ -49,4 +52,52 @@ sources:
   - title: 'Antonov corrects statement on construction of new Mriya aircraft'
     publisher: 'The Kyiv Independent'
     url: https://kyivindependent.com/news-feed/antonov-corrects-statement-on-construction-of-new-mriya-aircraft
+    accessed: 2026-12-25
+  - title: 'Igor Sikorsky'
+    publisher: 'KPI (Igor Sikorsky Kyiv Polytechnic Institute)'
+    url: https://kpi.ua/en/sikorsky-about
+    accessed: 2026-12-25
+  - title: 'Igor Sikorsky'
+    publisher: 'EBSCO Research Starters'
+    url: https://ebsco.com/research-starters/history/igor-sikorsky
+    accessed: 2026-12-25
+  - title: 'First helicopter hoist rescue'
+    publisher: 'Guinness World Records'
+    url: https://www.guinnessworldrecords.com/world-records/761154-first-helicopter-hoist-rescue
+    accessed: 2026-12-25
+  - title: 'Батько “Анів”'
+    publisher: 'Локальна історія'
+    url: https://localhistory.org.ua/texts/statti/batko-aniv-oleg-antonov/
+    accessed: 2026-12-25
+  - title: 'Імʼя на фюзеляжі'
+    publisher: 'Дзеркало тижня'
+    url: https://zn.ua/ukr/SOCIUM/imya_na_fyuzelyazhi_aviakonstruktoru_olegu_antonovu_nini_bulo_b_sto.html
+    accessed: 2026-12-25
+  - title: 'Перший політ «Мрії»: як це було'
+    publisher: 'Ти Київ'
+    url: https://tykyiv.com/ce-kyiv/pershii-polit-mriyi-iak-tse-bulo/
+    accessed: 2026-12-25
+  - title: 'An-225 Mriya'
+    publisher: 'Antonov'
+    url: https://antonov.com/en/history/an-225-mriya
+    accessed: 2026-12-25
+  - title: "Correction: World's biggest plane is from Ukraine"
+    publisher: 'SBS News'
+    url: https://www.sbs.com.au/news/article/correction-worlds-biggest-plane-is-from-ukraine-not-russia-as-reported-on-sbs-world-news-tv/wyat6a28s
+    accessed: 2026-12-25
+  - title: "Sergei Rachmaninoff's Investment in Igor Sikorsky's Vision"
+    publisher: 'Sikorsky Archives'
+    url: https://sikorskyarchives.com/igor-sikorsky-sergei-rachmaninoff/
+    accessed: 2026-12-25
+  - title: 'The Day the Skies Carried a Locomotive'
+    publisher: 'Airways Magazine'
+    url: https://www.airwaysmag.com/new-post/the-skies-carried-a-locomotive
+    accessed: 2026-12-25
+  - title: 'Aksum obelisk returns to Ethiopia'
+    publisher: 'UNESCO World Heritage Centre'
+    url: https://whc.unesco.org/en/news/116
+    accessed: 2026-12-25
+  - title: 'Special Report: Obelisk'
+    publisher: 'Archaeology Magazine'
+    url: https://archive.archaeology.org/0507/etc/specialreport.html
     accessed: 2026-12-25

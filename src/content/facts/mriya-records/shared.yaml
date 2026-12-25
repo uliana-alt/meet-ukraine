@@ -1,0 +1,12 @@
+claim: 'In March 1989 Mriya set 110 world records in one flight of 3 hours 45 minutes, carrying 156.3 tonnes.'
+value: { type: number, value: 110 }
+verified: false
+sources:
+  - title: '33 роки тому Ан-225 «Мрія» вперше піднявся у небо'
+    publisher: 'Бабель'
+    url: https://babel.ua/texts/74420-33-roki-tomu-an-225-mriya-vpershe-pidnyavsya-u-nebo-i-vidtodi-vstanoviv-ponad-200-svitovih-rekordiv-zgaduyemo-istoriyu-naybilshogo-ta-yedinogo-u-sviti-litaka-u-15-arhivnih-foto
+    accessed: 2026-12-25
+  - title: 'An-225 Mriya'
+    publisher: 'Antonov'
+    url: https://antonov.com/en/history/an-225-mriya
+    accessed: 2026-12-25

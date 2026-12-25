@@ -41,7 +41,7 @@ export const collections = {
       sections: z
         .array(
           z.strictObject({
-            photo: reference('photos'),
+            photo: reference('photos').optional(),
             facts: z.array(reference('facts')).default([]),
           }),
         )
