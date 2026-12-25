@@ -2,7 +2,7 @@
 
 A multilingual, photo-led website that introduces Ukraine. See [CLAUDE.md](CLAUDE.md) for the brief.
 
-Requires Node 24.16 or later.
+Requires Node 24.16 or later. New to this? See [RUNNING.md](RUNNING.md) for step-by-step instructions.
 
 | Command           | What it does                            |
 | ----------------- | --------------------------------------- |
