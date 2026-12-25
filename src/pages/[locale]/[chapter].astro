@@ -6,6 +6,7 @@ import FactList from '../../components/FactList.astro';
 import Photo from '../../components/Photo.astro';
 import SourceList from '../../components/SourceList.astro';
 import { getCards, getChapters, splitSections } from '../../content';
+import { pinnedArt } from '../../content/schemas';
 import { localePaths, useTranslations } from '../../i18n';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
@@ -51,7 +52,10 @@ const cards = (await getCards(locale)).filter(
       </div>
     </div>
     {sections.map(({ photo, art, facts }, index) => (
-      <section class="part" data-art={art}>
+      <section
+        class="part"
+        data-pinned={art && pinnedArt.includes(art) ? '' : undefined}
+      >
         {photo && <Photo slug={photo.id} locale={locale} />}
         {art && <Art name={art} locale={locale} />}
         <div class="wrap">

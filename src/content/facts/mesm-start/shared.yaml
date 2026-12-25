@@ -1,0 +1,8 @@
+claim: 'The first trial run of the MESM prototype took place on 6 November 1950.'
+value: { type: date, value: 1950-11-06 }
+verified: false
+sources:
+  - title: 'Мала електронна обчислювальна машина'
+    publisher: 'Вікіпедія'
+    url: https://uk.wikipedia.org/wiki/Мала_електронна_обчислювальна_машина
+    accessed: 2026-12-25

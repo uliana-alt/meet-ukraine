@@ -1,0 +1,16 @@
+claim: 'Yurii Voronyi performed the first human-to-human kidney transplant on 3 April 1933, in Kherson or Kharkiv.'
+value: { type: date, value: 1933-04-03 }
+verified: false
+sources:
+  - title: 'Вижив у бою під Крутами і став першим у світі трансплантологом'
+    publisher: '5 канал'
+    url: https://www.5.ua/nauka/vyzhyv-u-boiu-pid-krutamy-i-stav-pershym-u-sviti-transplantolohom-zhyttia-yuriia-voronoho-211804.html
+    accessed: 2026-12-25
+  - title: 'Юрій Вороний — новатор вітчизняної трансплантології'
+    publisher: 'Харківський національний медичний університет'
+    url: https://knmu.edu.ua/news/yurij-voronyj-novator-vitchyznyanoyi-transplantologiyi/
+    accessed: 2026-12-25
+  - title: 'Стаття про братів Вороних'
+    publisher: 'Практикуючий лікар'
+    url: https://plr.com.ua/index.php/journal/article/download/539/462/
+    accessed: 2026-12-25

@@ -78,7 +78,7 @@ A card works the same way, in `src/content/cards/<slug>/`, with `after` naming t
 
 1. Add its name to `artNames` in `src/content/schemas.ts`.
 2. Draw it as SVG in `src/components/art/Art.astro`. Use `currentcolor` or variables, never fixed text: labels come from `src/i18n/ui/`.
-3. To make it follow scrolling, add `data-scroll`. CSS then gets `--p`, from 0 to 1.
+3. To make it follow scrolling, add `data-scroll`. CSS then gets `--p`, from 0 to 1. To keep it in view beside the text on wide screens, add it to `pinnedArt` in `src/content/schemas.ts`.
 4. Use it with `art: <name>` in a chapter's or card's `shared.yaml`.
 
 ## Adding a language

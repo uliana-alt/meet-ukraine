@@ -5,6 +5,7 @@ import { useTranslations, type UiKey } from '../../i18n';
 import { formatFactValue } from '../../i18n/format';
 import { planePath, type PlaneName } from './planes';
 import { rocketPaths, type RocketName } from './rockets';
+import { cells, size as city, walkPath } from './voronoi';
 
 interface Props {
   name: ArtName;
@@ -138,6 +139,98 @@ const notes = Array.from({ length: 16 }, (_, i) => ({
   x: 25 + i * 30,
   y: [40, 62, 40, 106][i % 4] ?? 40,
 }));
+
+type Point = [number, number];
+
+/** Joints of each finger, from the wrist to the tip. */
+const fingers: { joints: Point[] }[] = [
+  {
+    joints: [
+      [128, 310],
+      [88, 262],
+      [58, 226],
+      [36, 194],
+    ],
+  },
+  {
+    joints: [
+      [140, 296],
+      [108, 208],
+      [94, 142],
+      [87, 100],
+      [83, 68],
+    ],
+  },
+  {
+    joints: [
+      [153, 292],
+      [142, 200],
+      [138, 122],
+      [136, 74],
+      [135, 38],
+    ],
+  },
+  {
+    joints: [
+      [166, 294],
+      [174, 206],
+      [181, 132],
+      [186, 86],
+      [189, 52],
+    ],
+  },
+  {
+    joints: [
+      [178, 300],
+      [202, 222],
+      [221, 166],
+      [232, 132],
+      [240, 104],
+    ],
+  },
+];
+const wrist: Point[] = [
+  [134, 318],
+  [153, 314],
+  [172, 318],
+  [143, 336],
+  [165, 336],
+];
+const bone = (points: Point[]) =>
+  `M${points.map((p) => p.join(' ')).join('L')}`;
+/** Leaves a gap at both ends, where the joints are. */
+const shorten = ([ax, ay]: Point, [bx, by]: Point) => {
+  const gap = 9 / Math.hypot(bx - ax, by - ay);
+  const [dx, dy] = [(bx - ax) * gap, (by - ay) * gap];
+  return bone([
+    [Math.round(ax + dx), Math.round(ay + dy)],
+    [Math.round(bx - dx), Math.round(by - dy)],
+  ]);
+};
+
+/** Cells of the starfish larva: scattered at first, then gathered around the thorn. */
+const guards = Array.from({ length: 34 }, (_, i) => {
+  const angle = (i / 34) * 2 * Math.PI;
+  const far = 88 + ((i * 37) % 30);
+  // The thorn points up and to the right, so the ring around it is a tilted oval.
+  const [along, across] = [
+    Math.cos(angle) * (72 + (i % 2) * 9),
+    Math.sin(angle) * (25 + (i % 2) * 11),
+  ];
+  const [cos, sin] = [Math.cos(-0.65), Math.sin(-0.65)];
+  const round = (n: number) => Math.round(n * 10) / 10;
+  return {
+    from: [
+      round(160 + Math.cos(angle * 5) * far),
+      round(165 + Math.sin(angle * 5) * far),
+    ] as const,
+    to: [
+      round(162 + along * cos - across * sin),
+      round(168 + along * sin + across * cos),
+    ] as const,
+    r: 6 + (i % 3),
+  };
+});
 ---
 
 {name === 'mriya' && (
@@ -358,6 +451,123 @@ const notes = Array.from({ length: 16 }, (_, i) => ({
       <path d="M81 78C58 80 40 68 34 46C58 44 76 56 81 78ZM82 64C84 40 100 24 124 20C126 44 110 62 82 64ZM83 50C74 38 74 24 84 12C94 24 94 38 83 50Z" />
       <path d="M80 120C70 126 62 126 54 134C64 134 72 132 80 126C82 132 86 136 92 139C90 132 86 126 82 120Z" />
     </g>
+  </svg>
+)}
+
+{name === 'lamp' && (
+  <svg class="art art-opener" viewBox="-60 -60 120 120" aria-hidden="true">
+    <g class="plane">
+      <path
+        fill-rule="evenodd"
+        d="M0 -40C16 -40 23 -27 23 -13C23 3 12 10 9 22H-9C-12 10 -23 3 -23 -13C-23 -27 -16 -40 0 -40ZM0 -38C-14 -38 -21 -26 -21 -13C-21 2 -10.500 9 -7.500 20H7.500C10.500 9 21 2 21 -13C21 -26 14 -38 0 -38Z"
+      />
+      <path d="M-13 -5L10 -24L12.500 -21L-10.500 -2ZM-0.700 -15H0.700V20H-0.700ZM-1 -46H1V-34H-1ZM-6 -34H6V-32.500H-6Z" />
+      <path d="M-9 23.500H9V28H-9ZM-6 29.500H6V33H-6ZM-16 34.500H16V38H-16Z" />
+    </g>
+  </svg>
+)}
+
+{name === 'hand' && (
+  <svg
+    class="art art-hand"
+    viewBox="0 0 300 420"
+    role="img"
+    aria-label={t('hand.label')}
+    data-scroll
+  >
+    <g class="flesh">
+      {fingers.map(({ joints }) => (
+        <path d={bone(joints)} />
+      ))}
+      <path class="palm" d="M100 215L196 215L188 290L122 290Z" />
+      <path class="wrist" d="M155 290V440" />
+    </g>
+    <g class="bones">
+      {fingers.map(({ joints }) =>
+        joints
+          .slice(1)
+          .map((end, i) => <path d={shorten(joints[i] ?? end, end)} />),
+      )}
+      {wrist.map(([cx, cy]) => (
+        <circle cx={cx} cy={cy} r="9" />
+      ))}
+      <path class="arm" d="M137 350V440M172 350V440" />
+    </g>
+  </svg>
+)}
+
+{name === 'thorn' && (
+  <svg
+    class="art art-thorn"
+    viewBox="0 0 320 320"
+    aria-hidden="true"
+    data-scroll
+  >
+    <path
+      class="larva"
+      d="M160 14C200 14 206 60 236 72C268 84 306 92 304 132C302 168 270 178 268 208C266 246 276 292 238 302C204 311 190 280 160 280C130 280 116 311 82 302C44 292 54 246 52 208C50 178 18 168 16 132C14 92 52 84 84 72C114 60 120 14 160 14Z"
+    />
+    <path
+      class="spine"
+      d="M112 196C140 176 172 154 214 122C194 162 166 190 130 214Z"
+    />
+    {guards.map(({ from, to, r }) => (
+      <circle
+        r={r}
+        cx={to[0]}
+        cy={to[1]}
+        style={`--x: ${from[0] - to[0]}px; --y: ${from[1] - to[1]}px`}
+      />
+    ))}
+  </svg>
+)}
+
+{name === 'voronoi' && (
+  <svg
+    class="art art-voronoi"
+    viewBox={`-4 -4 ${city.width + 8} ${city.height + 8}`}
+    role="img"
+    aria-label={t('voronoi.label')}
+    data-scroll
+  >
+    {cells.map(({ d, visit }) => (
+      <path
+        class:list={['cell', visit && 'visited']}
+        style={visit && `--in: ${visit[0]}; --out: ${visit[1]}`}
+        d={d}
+      />
+    ))}
+    {cells.map(({ site: [x, y] }) => (
+      <path
+        class="hospital"
+        transform={`translate(${x} ${y})`}
+        d="M-4 -12H4V-4H12V4H4V12H-4V4H-12V-4H-4Z"
+      />
+    ))}
+    <path class="route ghost" d={walkPath} />
+    <path class="route drawn" d={walkPath} pathLength="1" />
+    <g class="traveller">
+      <circle r="10" />
+    </g>
+  </svg>
+)}
+
+{name === 'tubes' && (
+  <svg
+    class="art art-tubes"
+    viewBox="0 0 400 200"
+    aria-hidden="true"
+    data-scroll
+  >
+    {Array.from({ length: 50 }, (_, i) => (
+      <g
+        transform={`translate(${20 + (i % 10) * 40} ${20 + Math.floor(i / 10) * 40})`}
+        style={`--at: ${((i * 7) % 50) / 60}`}
+      >
+        <path d="M-7 12V-4A7 7 0 0 1 7 -4V12Z" />
+        <path class="glow" d="M-7 12V-4A7 7 0 0 1 7 -4V12Z" />
+      </g>
+    ))}
   </svg>
 )}
 

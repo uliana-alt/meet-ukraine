@@ -24,7 +24,8 @@ If two files disagree, `CLAUDE.md` wins.
 | `air` chapter               | Full draft in both languages. Needs the owner's edits and a fact check       |
 | `shchedryk` card            | Short draft in both languages. Needs the same, and no source document yet    |
 | `space` chapter             | Full draft in both languages. Needs the owner's edits and a fact check       |
-| Other six chapters          | Not started. Research notes exist for all except `art`, which has only ideas |
+| `science` chapter           | Full draft in both languages. Needs the owner's edits and a fact check       |
+| Other five chapters         | Not started. Research notes exist for all except `art`, which has only ideas |
 | Map, pronunciation glossary | Not started                                                                  |
 | Social preview images       | Not started                                                                  |
 | Public website              | Never deployed. The deploy workflow exists but has not been tested           |
@@ -51,13 +52,20 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [ ] Approve the Ukrainian wording of two Kondratyuk quotes and one Houbolt quote, which are our translations
 - [ ] Name the cosmonaut who welded in open space in 1984? Suggested: no, because she is now a Russian politician
 
+**To publish the `science` chapter**
+
+- [ ] Read `science` in both languages (`src/content/chapters/science/`) and correct what sounds wrong or flat, above all the Ukrainian
+- [ ] Check the facts with `../meet-ukraine-sources/science.md`. Its first section lists what to check first. All 8 figures still say “Not checked yet”
+- [ ] Approve the Ukrainian wording of the Mechnikov and Waksman quotes, which are our translations
+- [ ] Ask a specialist about the part on Ivan Puluj
+
 **Decisions**
 
-- [ ] Which chapter comes next? Suggested: `science`
+- [ ] Which chapter comes next? Suggested: `land`
 - [ ] Site name and domain: `ukrainemadeit.com`, `meetukraine.com` or another
 - [ ] Final chapter order and titles
 - [ ] Licences for the code and for the content
-- [ ] Alexander Smakula in the `science` chapter? Suggested: leave him out
+- [ ] Oleksandr Smakula in the `science` chapter? He is left out for now, because sources say he worked for the Nazi regime
 - [ ] Which population figure for `overview`? Suggested: the UN figure, with its date
 - [ ] When the repository becomes public, should `research/` stay? Suggested: remove it, including from the history
 
@@ -73,7 +81,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 ## Next steps
 
 1. The owner's list above.
-2. Write the next chapter. `science` was suggested, not decided: ask the owner.
+2. Write the next chapter. `land` was suggested, not decided: ask the owner.
 
 Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner's approval to deploy.
 
@@ -93,9 +101,11 @@ Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner'
 ## Easy to get wrong
 
 - A chapter needs exactly one `## Heading` for each entry under `sections` in its `shared.yaml`, in every language. Otherwise the build stops.
-- The colours of the sky are set by a section's position in the chapter (`.part:nth-of-type` in `src/styles/sky.css`). The default was chosen for `air`. `space` has its own set under `[data-chapter='space']`; do the same for other chapters.
+- The colours of the sky are set by a section's position in the chapter (`.part:nth-of-type` in `src/styles/sky.css`). The default was chosen for `air`. `space` and `science` have their own sets, such as `[data-chapter='space']`; do the same for other chapters.
 - In the `rockets` drawing the golden parts are the ones made in Dnipro. Heights come from facts, outlines from `src/components/art/rockets.ts`.
 - Kondratyuk did not give NASA its route to the Moon, although many websites say so. `space.md` in the source documents explains why the text is worded as it is.
+- Ivan Puluj did not discover X-rays before Röntgen, although many websites say so. He had the lamp, but did not know what it emitted. `science.md` in the source documents explains the wording.
+- The first kidney transplant was in Kherson or in Kharkiv. Sources disagree, and the owner decided to name both cities.
 - The wingspans in the `scale` drawing come from facts, but the outlines are in `src/components/art/planes.ts`. Change both.
 - `src/content/planned.ts` lists working titles shown only in drafts. Remove a title when its chapter exists, and the file when all do.
 - Lighthouse gives about 66 for SEO because the site is hidden from search engines on purpose. All other scores should be 90 or more.

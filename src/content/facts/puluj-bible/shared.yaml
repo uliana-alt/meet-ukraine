@@ -1,0 +1,12 @@
+claim: 'The first complete Ukrainian Bible, translated by Kulish, Puluj and Nechui-Levytskyi, was published in 1903.'
+value: { type: date, value: 1903 }
+verified: false
+sources:
+  - title: 'Переклад Біблії Пантелеймона Куліша, Івана Пулюя та Івана Нечуя-Левицького'
+    publisher: 'Вікіпедія'
+    url: https://uk.wikipedia.org/wiki/Переклад_Біблії_Пантелеймона_Куліша,_Івана_Пулюя_та_Івана_Нечуя-Левицького
+    accessed: 2026-12-25
+  - title: 'Великий українець Іван Пулюй'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/30372144.html
+    accessed: 2026-12-25

@@ -1,0 +1,12 @@
+claim: 'A bacteriological station offering rabies vaccination opened in Odesa in 1886.'
+value: { type: date, value: 1886 }
+verified: false
+sources:
+  - title: 'Одеська бактеріологічна станція'
+    publisher: 'Вікіпедія'
+    url: https://uk.wikipedia.org/wiki/Одеська_бактеріологічна_станція
+    accessed: 2026-12-25
+  - title: 'Ilya Mechnikov: Biographical'
+    publisher: 'The Nobel Prize'
+    url: https://www.nobelprize.org/prizes/medicine/1908/mechnikov/biographical/
+    accessed: 2026-12-25

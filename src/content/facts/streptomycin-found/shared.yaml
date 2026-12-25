@@ -1,0 +1,8 @@
+claim: "Albert Schatz saw streptomycin kill tuberculosis bacteria in Waksman's department on 19 October 1943."
+value: { type: date, value: 1943-10-19 }
+verified: false
+sources:
+  - title: 'Albert Schatz (scientist)'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/Albert_Schatz_(scientist)
+    accessed: 2026-12-25

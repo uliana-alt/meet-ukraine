@@ -1,0 +1,12 @@
+claim: 'MESM contained about 6,000 vacuum tubes.'
+value: { type: number, value: 6000 }
+verified: false
+sources:
+  - title: "Як народжувався перший комп'ютер"
+    publisher: 'UA Computing'
+    url: https://uacomputing.com/stories/mesm/
+    accessed: 2026-12-25
+  - title: 'Мала електронна обчислювальна машина'
+    publisher: 'Вікіпедія'
+    url: https://uk.wikipedia.org/wiki/Мала_електронна_обчислювальна_машина
+    accessed: 2026-12-25

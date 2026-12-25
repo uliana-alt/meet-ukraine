@@ -18,6 +18,7 @@
   "flight.petersburg": "Saint Petersburg",
   "flight.takeoff": "30 June 1914, ~1 am",
   "flight.vitebsk": "Vitebsk",
+  "hand.label": "Drawing of a hand in which the bones appear as you scroll",
   "home.description": "The people, ideas and machines that Ukraine has given the world.",
   "home.intro": "You know more about Ukraine than you think.",
   "language.label": "Language",
@@ -34,5 +35,6 @@
   "rockets.legend": "The golden parts were made in Dnipro",
   "sources.label": "Sources",
   "unit.squareKilometer": "{value} km²",
-  "unit.tonne": "{value} t"
+  "unit.tonne": "{value} t",
+  "voronoi.label": "Map of a city divided into areas, each showing which hospital is nearest"
 }

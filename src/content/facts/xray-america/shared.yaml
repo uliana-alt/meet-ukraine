@@ -1,0 +1,12 @@
+claim: 'The first clinical X-ray in America was taken at Dartmouth College on 3 February 1896 with a Puluj tube.'
+value: { type: date, value: 1896-02-03 }
+verified: false
+sources:
+  - title: 'The First Medical X-ray in America'
+    publisher: 'Dartmouth Undergraduate Journal of Science'
+    url: https://bpb-us-e1.wpmucdn.com/sites.dartmouth.edu/dist/0/2024/files/2008/04/xray.pdf
+    accessed: 2026-12-25
+  - title: 'The first X-ray examination in the US: the Ukrainian connection'
+    publisher: 'European Society of Radiology'
+    url: https://epos.myesr.org/poster/esr/ecr2022/C-10787
+    accessed: 2026-12-25

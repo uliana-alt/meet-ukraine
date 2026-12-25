@@ -18,6 +18,7 @@
   "flight.petersburg": "Санкт-Петербург",
   "flight.takeoff": "30 червня 1914, ~1:00",
   "flight.vitebsk": "Вітебськ",
+  "hand.label": "Малюнок руки, у якій під час гортання проступають кістки",
   "home.description": "Люди, ідеї й машини, які Україна дала світові.",
   "home.intro": "Ви знаєте про Україну більше, ніж здається.",
   "language.label": "Мова",
@@ -34,5 +35,6 @@
   "rockets.legend": "Золоті частини зроблено в Дніпрі",
   "sources.label": "Джерела",
   "unit.squareKilometer": "{value} км²",
-  "unit.tonne": "{value} т"
+  "unit.tonne": "{value} т",
+  "voronoi.label": "Мапа міста, поділена на ділянки: кожна показує, котра лікарня найближча"
 }

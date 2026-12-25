@@ -1,0 +1,12 @@
+claim: 'Volodymyr Khavkin injected himself with his cholera vaccine on 18 July 1892.'
+value: { type: date, value: 1892-07-18 }
+verified: false
+sources:
+  - title: 'Володимир Аронович Хавкін'
+    publisher: 'Одеська національна наукова бібліотека'
+    url: https://odnb.odessa.ua/view_post.php?id=4900
+    accessed: 2026-12-25
+  - title: 'Waldemar Haffkine'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/Waldemar_Haffkine
+    accessed: 2026-12-25

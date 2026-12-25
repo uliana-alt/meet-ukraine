@@ -211,6 +211,55 @@
     }
   }
 
+  /* The science chapter: the dark of an X-ray room, then sea, soil, a city and glowing tubes */
+  & [data-chapter='science'] .part {
+    padding-block-start: 34svh;
+    color: var(--ink);
+
+    &:nth-of-type(1) {
+      --sky: var(--night);
+
+      color: #fff;
+    }
+
+    &:nth-of-type(2) {
+      --from: var(--night);
+      --sky: var(--haze);
+    }
+
+    &:nth-of-type(3) {
+      --from: var(--haze);
+      --sky: var(--dawn);
+
+      padding-block-start: 18svh;
+    }
+
+    &:nth-of-type(4) {
+      --sky: var(--wheat);
+
+      padding-block-start: 18svh;
+    }
+
+    &:nth-of-type(5) {
+      --from: var(--wheat);
+      --sky: var(--day);
+
+      color: #fff;
+    }
+
+    &:nth-of-type(6) {
+      --from: var(--day);
+      --sky: var(--night);
+
+      color: #fff;
+    }
+
+    &:nth-of-type(7) {
+      --from: var(--night);
+      --sky: var(--haze);
+    }
+  }
+
   & .wrap {
     max-inline-size: 44rem;
   }
@@ -315,6 +364,79 @@
   }
 
   & .art-moon :is(.stop, .traveller) circle {
+    fill: var(--sun);
+  }
+
+  & .art-hand,
+  & .art-voronoi {
+    max-block-size: 90svh;
+    margin-block-end: var(--space-l);
+  }
+
+  & .art-hand .flesh {
+    stroke: #35527f;
+  }
+
+  & .art-hand .flesh path {
+    fill: #35527f;
+  }
+
+  & .art-hand .bones {
+    fill: #fff;
+    stroke: #fff;
+  }
+
+  & .art-thorn {
+    block-size: min(80vw, 28rem);
+    padding-inline: var(--edge);
+    margin-block-end: var(--space-l);
+  }
+
+  & .art-thorn .larva {
+    fill: #fff;
+    stroke: var(--day);
+    stroke-width: 2;
+  }
+
+  & .art-thorn .spine {
+    fill: #a5283c;
+  }
+
+  & .art-thorn circle {
+    fill: var(--day);
+  }
+
+  & .art-voronoi .cell {
+    fill: transparent;
+    stroke: #fff;
+    stroke-width: 2;
+  }
+
+  & .art-voronoi .visited {
+    fill: var(--night);
+  }
+
+  & .art-voronoi .hospital {
+    fill: #fff;
+  }
+
+  & .art-voronoi .route {
+    stroke: var(--sun);
+    stroke-width: 4;
+  }
+
+  & .art-voronoi .traveller {
+    fill: var(--sun);
+  }
+
+  & .art-tubes {
+    max-inline-size: 60rem;
+    margin: 0 auto var(--space-l);
+    padding-inline: var(--edge);
+    fill: #35527f;
+  }
+
+  & .art-tubes .glow {
     fill: var(--sun);
   }
 
@@ -461,20 +583,14 @@
 
   @media (width >= 60rem) {
     /* The drawing stays in place while the text moves past it */
-    &
-      .part:is(
-        [data-art='flight'],
-        [data-art='scale'],
-        [data-art='moon'],
-        [data-art='rockets']
-      ) {
+    & .part[data-pinned] {
       display: grid;
       grid-template-columns: 1fr minmax(0, 36rem);
       gap: 0 4rem;
       padding-inline: var(--edge);
     }
 
-    & .part > :is(.art-flight, .art-scale, .art-moon, .art-rockets) {
+    & .part[data-pinned] > .art {
       position: sticky;
       inset-block-start: 5svh;
       grid-column: 1;
@@ -483,14 +599,7 @@
       margin: 0;
     }
 
-    &
-      .part:is(
-        [data-art='flight'],
-        [data-art='scale'],
-        [data-art='moon'],
-        [data-art='rockets']
-      )
-      > .wrap {
+    & .part[data-pinned] > .wrap {
       grid-column: 2;
       padding-inline: 0;
     }

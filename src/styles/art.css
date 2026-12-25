@@ -81,3 +81,58 @@
   font-size: 1rem;
   text-align: center;
 }
+
+.art-hand :is(.flesh, .bones) {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.art-hand path {
+  fill: none;
+}
+
+.art-hand .flesh {
+  stroke-width: 34;
+}
+
+.art-hand .wrist {
+  stroke-width: 82;
+}
+
+.art-hand .bones {
+  stroke-width: 9;
+  opacity: clamp(0, calc(var(--p) * 1.6 - 0.2), 1);
+}
+
+.art-hand circle {
+  stroke: none;
+}
+
+.art-hand .arm {
+  stroke-width: 18;
+}
+
+.art-thorn circle {
+  /* All the cells have arrived a little before the end */
+  --left: clamp(0, calc(1 - var(--p) * 1.3), 1);
+
+  transform: translate(
+    calc(var(--x) * var(--left)),
+    calc(var(--y) * var(--left))
+  );
+}
+
+/* A cell lights up while the walker is inside it */
+.art-voronoi .visited {
+  fill-opacity: clamp(
+    0,
+    calc(
+      min((var(--p) - var(--in)) * 40 + 1, (var(--out) - var(--p)) * 40 + 1)
+    ),
+    1
+  );
+}
+
+.art-tubes .glow {
+  opacity: clamp(0, calc((var(--p) - var(--at)) * 8), 1);
+}

@@ -28,8 +28,24 @@ export const artNames = [
   'sputnik',
   'rockets',
   'sprout',
+  'lamp',
+  'hand',
+  'thorn',
+  'voronoi',
+  'tubes',
 ] as const;
 export type ArtName = (typeof artNames)[number];
+
+/** On wide screens these drawings stay in place while the text moves past them. */
+export const pinnedArt: ArtName[] = [
+  'flight',
+  'scale',
+  'moon',
+  'rockets',
+  'hand',
+  'thorn',
+  'voronoi',
+];
 
 export const sourceSchema = z.strictObject({
   title: text,
