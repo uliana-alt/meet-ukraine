@@ -6,6 +6,3 @@ dist/
 .DS_Store
 *.log
 .claude/settings.local.json
-
-# Full copies of other people's articles, for private checking only
-source-texts/

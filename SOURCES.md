@@ -29,7 +29,7 @@ What the texts rest on, and what is still needed. The exact source for each numb
 
 ## Claims in the draft texts that still need checking
 
-- The new `air` text: “Liudmyla” as Mriya's first name has only one source (Ти Київ). Every claim, passage and check is in `source-texts/air.md`, on the owner's computer.
+- The new `air` text: “Liudmyla” as Mriya's first name has only one source (Ти Київ). Every claim, passage and check is in `../meet-ukraine-sources/air.md`, on the owner's computer.
 - Sources disagree on the crowd in Perth: 15,000, 20,000 or 35,000. The text uses the lowest.
 - That Mriya brought relief to Haiti and Japan, and that the An-22 and An-124 were each the largest aeroplane when first flown: only HistoryNet so far. Antonov could confirm both.
 - That only one Mriya was completed: Guinness says two were built, HistoryNet says one, with a second unfinished.

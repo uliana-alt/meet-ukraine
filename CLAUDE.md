@@ -121,5 +121,5 @@ Do not build the other chapters until a design direction is chosen.
 - Propose a short plan before large changes, and make small commits.
 - Ask before adding a dependency, and explain why it is needed.
 - Ask before pushing, making the repository public or deploying for the first time.
-- For each chapter, keep `source-texts/<slug>.md` up to date for the owner: each claim with the exact passage behind it, a verification log (every check, the sources compared, the result), all links used or found useful, and the full source texts. The folder is not in git, because the articles are copyrighted.
+- For each chapter, keep `../meet-ukraine-sources/<slug>.md` up to date for the owner: each claim with the exact passage behind it, a verification log (every check, the sources compared, the result), all links used or found useful, and the full source texts. That folder sits beside this repository, never inside it, because the articles are copyrighted.
 - Update this file when a decision is made.
