@@ -1,0 +1,12 @@
+claim: 'About 18,000 An-2 aircraft were built.'
+value: { type: number, value: 18000 }
+verified: false
+sources:
+  - title: 'Antonov'
+    publisher: 'Science Museum Group'
+    url: https://collection.sciencemuseumgroup.org.uk/people/ap32651
+    accessed: 2026-12-25
+  - title: "Antonov's Heavy Hauler for Hire"
+    publisher: 'HistoryNet'
+    url: https://historynet.com/antonovs-heavy-hauler-hire/
+    accessed: 2026-12-25

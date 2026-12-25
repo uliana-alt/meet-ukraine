@@ -1,0 +1,12 @@
+claim: 'On 30 June 1914 Igor Sikorsky and three crew members took off from near Saint Petersburg in an Ilya Muromets, on a round trip to Kyiv.'
+value: { type: date, value: 1914-06-30 }
+verified: false
+sources:
+  - title: "Il'ya Muromets"
+    publisher: 'Smithsonian National Air and Space Museum'
+    url: https://airandspace.si.edu/multimedia-gallery/web11916-2011hjpg
+    accessed: 2026-12-25
+  - title: "Igor Sikorsky's Bold Pursuit to Build the World's First Multi-Engine Airplane"
+    publisher: 'Igor I. Sikorsky Historical Archives'
+    url: https://sikorskyarchives.com/igor-sikorskys-bold-pursuit-to-build-the-first-multi-engine-airplane/
+    accessed: 2026-12-25

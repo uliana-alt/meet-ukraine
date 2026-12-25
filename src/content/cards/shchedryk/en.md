@@ -6,4 +6,4 @@ status: draft
 
 You know the tune: four notes, round and round, like bells. It was written by the Ukrainian composer Mykola Leontovych, who built it on a folk song.
 
-The original has no bells in it. “Shchedryk” is a New Year song about a swallow that flies in to promise a household a generous year. The English words came later, from Peter Wilhousky, an American of Ukrainian descent.
+The original has no bells in it. “Shchedryk” is a New Year song about a swallow that flies in to promise a household a generous year. The Ukrainian National Chorus brought it to America. The bells rang out later, in 1936, when the American choir director Peter Wilhousky wrote English words for it.

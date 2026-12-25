@@ -3,19 +3,24 @@ core: true
 cover: air-cover
 sections:
   - photo: sikorsky
-    facts: [sikorsky-grand, sikorsky-vs300]
+    facts: [sikorsky-grand, muromets-kyiv, sikorsky-vs300]
   - photo: antonov-ruslan
-    facts: [antonov-kyiv]
+    facts: [antonov-kyiv, an2-built]
   - photo: mriya-ground
     facts:
       - mriya-first-flight
       - mriya-wingspan
       - mriya-takeoff-weight
       - mriya-heaviest-item
+      - mriya-longest-item
 sources:
   - title: 'The Life of Igor Sikorsky'
     publisher: 'Igor I. Sikorsky Historical Archives'
     url: https://sikorskyarchives.com/home/igor-sikorsky/
+    accessed: 2026-12-25
+  - title: "Igor Sikorsky's Bold Pursuit to Build the World's First Multi-Engine Airplane"
+    publisher: 'Igor I. Sikorsky Historical Archives'
+    url: https://sikorskyarchives.com/igor-sikorskys-bold-pursuit-to-build-the-first-multi-engine-airplane/
     accessed: 2026-12-25
   - title: 'Case Files: Igor Sikorsky'
     publisher: 'The Franklin Institute'
@@ -36,4 +41,12 @@ sources:
   - title: "Antonov's Heavy Hauler for Hire"
     publisher: 'HistoryNet'
     url: https://historynet.com/antonovs-heavy-hauler-hire/
+    accessed: 2026-12-25
+  - title: 'VH-92A'
+    publisher: 'United States Navy'
+    url: https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2809749/vh-92a
+    accessed: 2026-12-25
+  - title: 'Antonov corrects statement on construction of new Mriya aircraft'
+    publisher: 'The Kyiv Independent'
+    url: https://kyivindependent.com/news-feed/antonov-corrects-statement-on-construction-of-new-mriya-aircraft
     accessed: 2026-12-25
