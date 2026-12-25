@@ -43,6 +43,11 @@ export const artNames = [
   'year',
   'tents',
   'bell',
+  'phone',
+  'pointer',
+  'well',
+  'carousel',
+  'vows',
 ] as const;
 export type ArtName = (typeof artNames)[number];
 
@@ -59,6 +64,7 @@ export const pinnedArt: ArtName[] = [
   'chumak',
   'council',
   'bell',
+  'pointer',
 ];
 
 export const sourceSchema = z.strictObject({

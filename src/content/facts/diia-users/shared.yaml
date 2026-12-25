@@ -1,0 +1,8 @@
+claim: 'In 2026 more than 24 million people use the Diia app.'
+value: { type: number, value: 24000000 }
+verified: false
+sources:
+  - title: 'Застосунком Дія користуються понад 24 мільйони українців'
+    publisher: 'Київська обласна військова адміністрація'
+    url: https://koda.gov.ua/minczyfry-zastosunkom-diya-korystuyutsya-ponad-24-miljony-ukrayincziv/
+    accessed: 2026-12-25

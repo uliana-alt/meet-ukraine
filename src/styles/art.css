@@ -199,3 +199,36 @@
   stroke-width: 2;
   opacity: clamp(0, calc((var(--p) - var(--at)) * 6), 0.6);
 }
+
+.art-phone .bubble {
+  opacity: clamp(0, calc((var(--p) - var(--at, 0)) * 8 + 0.2), 1);
+}
+
+.art-pointer .route {
+  fill: none;
+}
+
+.art-pointer .found {
+  opacity: clamp(0, calc((var(--p) - 0.9) * 12), 1);
+}
+
+/* The bucket comes up as the reader scrolls */
+.art-well .bucket {
+  translate: 0 calc((1 - var(--p)) * 90px);
+}
+
+.art-carousel .luggage {
+  translate: calc(var(--p) * 420px - 160px) 0;
+}
+
+/* Two phones lean towards each other */
+.art-vows .caller {
+  transform-origin: 128px 270px;
+  translate: calc(var(--p) * 46px) 0;
+  rotate: calc(var(--p) * 6deg);
+}
+
+.art-vows .heart {
+  transform-origin: 320px 146px;
+  scale: clamp(0, calc((var(--p) - 0.6) * 4), 1);
+}

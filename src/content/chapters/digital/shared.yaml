@@ -1,0 +1,90 @@
+order: 6
+core: true
+art: phone
+sections:
+  - art: pointer
+  - art: well
+    facts: [gitlab-first-commit]
+  - {}
+  - facts: [diia-users, diia-passport]
+  - art: carousel
+  - art: vows
+    facts: [online-weddings]
+  - {}
+sources:
+  - title: 'How Jan Koum Built WhatsApp'
+    publisher: 'Forbes'
+    url: https://www.forbes.com/sites/parmyolson/2014/02/19/exclusive-inside-story-how-jan-koum-built-whatsapp-into-facebooks-new-19-billion-baby/
+    accessed: 2026-12-25
+  - title: 'Ян Кум і Фастів'
+    publisher: 'Економічна правда'
+    url: https://epravda.com.ua/columns/2017/02/27/622038/
+    accessed: 2026-12-25
+  - title: 'Історія української науковиці Катерини Ющенко'
+    publisher: 'DOU'
+    url: https://dou.ua/lenta/interviews/about-kateryna-yushchenko/
+    accessed: 2026-12-25
+  - title: 'Катерина Ющенко, піонерка українського програмування'
+    publisher: '24 Канал'
+    url: https://24tv.ua/people/katerina-yushhenko-yak-ukrayinka-zminila-istoriyu-svitovogo-programuvannya_n3221852
+    accessed: 2026-12-25
+  - title: 'History of GitLab'
+    publisher: 'GitLab'
+    url: https://about.gitlab.com/company/history/
+    accessed: 2026-12-25
+  - title: 'Disagree, commit, and disagree'
+    publisher: 'GitLab'
+    url: https://about.gitlab.com/blog/origin-of-devsecops-platform-category/
+    accessed: 2026-12-25
+  - title: '10 global companies you didn’t know have Ukrainian roots'
+    publisher: 'The Kyiv Independent'
+    url: https://kyivindependent.com/paypal-whatsapp-grammarly-10-global-companies-you-didnt-know-have-ukrainian-roots/
+    accessed: 2026-12-25
+  - title: '2015 рік. Держзакупівлі'
+    publisher: 'Forbes Україна'
+    url: https://forbes.ua/30-rokiv-ukrainskogo-biznesu/2015-rik-derzhzakupivli-istoriya-ukrainskogo-biznesu-16082021-1979
+    accessed: 2026-12-25
+  - title: 'ProZorro: How a volunteer project led to nation-wide procurement reform in Ukraine'
+    publisher: 'Open Contracting Partnership'
+    url: https://www.open-contracting.org/2016/07/28/prozorro-volunteer-project-led-nation-wide-procurement-reform-ukraine/
+    accessed: 2026-12-25
+  - title: 'Суми намагалися купити через ProZorro мавпу'
+    publisher: 'Тексти'
+    url: https://texty.org.ua/fragments/74041/Sumy_namagalysa_kupyty_cherez_prozorro_mavpu_VIDeO-74041/
+    accessed: 2026-12-25
+  - title: 'Україна — перша держава світу, що повністю узаконила цифрові паспорти у смартфоні'
+    publisher: 'Кабінет Міністрів України'
+    url: https://www.kmu.gov.ua/news/mihajlo-fedorov-ukrayina-persha-derzhava-svitu-v-yakij-cifrovi-pasporti-u-smartfoni-stali-povnimi-yuridichnimi-analogami-zvichajnih-dokumentiv
+    accessed: 2026-12-25
+  - title: 'Ukraine’s Digital Transformation'
+    publisher: 'Harvard Kennedy School'
+    url: https://www.hks.harvard.edu/centers/cid/voices/ukraines-digital-transformation-innovation-resilience
+    accessed: 2026-12-25
+  - title: 'Застосунком Дія користуються понад 24 мільйони українців'
+    publisher: 'Київська обласна військова адміністрація'
+    url: https://koda.gov.ua/minczyfry-zastosunkom-diya-korystuyutsya-ponad-24-miljony-ukrayincziv/
+    accessed: 2026-12-25
+  - title: 'Україна — друга в Європі за якістю онлайн-послуг: дослідження ООН'
+    publisher: 'Міністерство охорони здоровʼя України'
+    url: https://moz.gov.ua/uk/ukrayina-druga-v-yevropi-za-yakistyu-onlajn-poslug-doslidzhennya-oon
+    accessed: 2026-12-25
+  - title: 'Amazon, the war in Ukraine and cloud data'
+    publisher: 'Los Angeles Times'
+    url: https://www.latimes.com/business/story/2022-12-15/amazon-ukraine-war-cloud-data
+    accessed: 2026-12-25
+  - title: 'Three digital boxes that saved Ukraine’s government data'
+    publisher: 'The Irish Times'
+    url: https://www.irishtimes.com/technology/big-tech/2022/12/08/three-digital-boxes-that-saved-ukraines-government-data
+    accessed: 2026-12-25
+  - title: 'Safeguarding Ukraine’s data to preserve its present and build its future'
+    publisher: 'Amazon'
+    url: https://www.aboutamazon.com/news/aws/safeguarding-ukraines-data-to-preserve-its-present-and-build-its-future
+    accessed: 2026-12-25
+  - title: 'Першою парою, що одружилася онлайн через «Дію», стали нардеп і викладачка УКУ'
+    publisher: 'LB.ua'
+    url: https://lb.ua/society/2024/06/24/620537_pershoyu_paroyu_shcho_odruzhilasya_onlayn.html
+    accessed: 2026-12-25
+  - title: 'На 16% зросла кількість шлюбів: майже половину реєструють онлайн'
+    publisher: 'Kyiv Post'
+    url: https://www.kyivpost.com/uk/post/81450
+    accessed: 2026-12-25

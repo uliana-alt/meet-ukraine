@@ -27,7 +27,8 @@ If two files disagree, `CLAUDE.md` wins.
 | `science` chapter           | Full draft in both languages. Needs the owner's edits and a fact check       |
 | `land` chapter              | Full draft in both languages. Needs the owner's edits and a fact check       |
 | `democracy` chapter         | Full draft in both languages. Needs the owner's edits and a fact check       |
-| Other three chapters        | Not started. Research notes exist for all except `art`, which has only ideas |
+| `digital` chapter           | Full draft in both languages. Needs the owner's edits and a fact check       |
+| Other two chapters          | Not started. Research notes exist for all except `art`, which has only ideas |
 | Map, pronunciation glossary | Not started                                                                  |
 | Social preview images       | Not started                                                                  |
 | Public website              | Never deployed. The deploy workflow exists but has not been tested           |
@@ -76,9 +77,17 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [ ] Approve the English wording of Orlyk's line about not taking offence, which is our translation
 - [ ] Is it right to name living politicians in the last part (Poroshenko, Zelenskyy)? Suggested: yes, because it shows power changing hands peacefully
 
+**To publish the `digital` chapter**
+
+- [ ] Read `digital` in both languages (`src/content/chapters/digital/`) and correct what sounds wrong or flat, above all the Ukrainian
+- [ ] Check the facts with `../meet-ukraine-sources/digital.md`. Its first section lists what to check first. All 4 figures still say “Not checked yet”
+- [ ] Approve the Ukrainian wording of Liam Maxwell's two quotes, which are our translations
+- [ ] Is the part about February 2022 right for the site? It tells how the state's data was carried out in three suitcases. Suggested: keep it, because it shows Ukraine prepared and in control
+- [ ] Update the figures before publishing: Diia users, the UN ranking, online weddings
+
 **Decisions**
 
-- [ ] Which chapter comes next? Suggested: `digital`
+- [ ] Which chapter comes next? Suggested: `overview`
 - [ ] Site name and domain: `ukrainemadeit.com`, `meetukraine.com` or another
 - [ ] Final chapter order and titles
 - [ ] Licences for the code and for the content
@@ -98,7 +107,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 ## Next steps
 
 1. The owner's list above.
-2. Write the next chapter. `digital` was suggested, not decided: ask the owner.
+2. Write the next chapter. `overview` was suggested, not decided: ask the owner.
 
 Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner's approval to deploy.
 
@@ -118,13 +127,15 @@ Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner'
 ## Easy to get wrong
 
 - A chapter needs exactly one `## Heading` for each entry under `sections` in its `shared.yaml`, in every language. Otherwise the build stops.
-- The colours of the sky are set by a section's position in the chapter (`.part:nth-of-type` in `src/styles/sky.css`). The default was chosen for `air`. `space`, `science`, `land` and `democracy` have their own sets, such as `[data-chapter='space']`; do the same for other chapters.
+- The colours of the sky are set by a section's position in the chapter (`.part:nth-of-type` in `src/styles/sky.css`). The default was chosen for `air`. `space`, `science`, `land`, `democracy` and `digital` have their own sets, such as `[data-chapter='space']`; do the same for other chapters.
 - In the `rockets` drawing the golden parts are the ones made in Dnipro. Heights come from facts, outlines from `src/components/art/rockets.ts`.
 - Kondratyuk did not give NASA its route to the Moon, although many websites say so. `space.md` in the source documents explains why the text is worded as it is.
 - Ivan Puluj did not discover X-rays before Röntgen, although many websites say so. He had the lamp, but did not know what it emitted. `science.md` in the source documents explains the wording.
 - Ukraine does not have a quarter of the world's chornozem, although our own notes and many websites say so. It has 6 to 9 percent. It was also no longer first in sunflower oil exports in 2025/26. `land.md` in the source documents explains both.
 - Pylyp Orlyk's treaty of 1710 is not called “the world's first constitution”, although many websites do so. It also gave only one faith the right to live in the country, and the text says so. `democracy.md` in the source documents explains the wording.
 - The three long marks in the `year` drawing are Christmas, Easter and the Intercession of 1710, by the calendar then in use.
+- Kateryna Yushchenko is called the author of “one of the first” programming languages, not of the first one, although many websites say so. `digital.md` in the source documents explains why.
+- Diia is not the base of an Estonian state app today: Estonia tested one built on it and then stopped.
 - The first kidney transplant was in Kherson or in Kharkiv. Sources disagree, and the owner decided to name both cities.
 - The wingspans in the `scale` drawing come from facts, but the outlines are in `src/components/art/planes.ts`. Change both.
 - `src/content/planned.ts` lists working titles shown only in drafts. Remove a title when its chapter exists, and the file when all do.

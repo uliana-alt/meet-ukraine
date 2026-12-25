@@ -1,0 +1,8 @@
+claim: 'Dmytro Zaporozhets made the first commit to GitLab on 8 October 2011.'
+value: { type: date, value: '2011-10-08' }
+verified: false
+sources:
+  - title: 'The history of GitLab: the tanuki that came out of Ukraine'
+    publisher: 'LinuxPro'
+    url: https://www.linuxpro.com.br/en/2026/09/a-historia-do-gitlab/
+    accessed: 2026-12-25

@@ -869,6 +869,157 @@ const field = Array.from({ length: 60 }, (_, i) => {
   </svg>
 )}
 
+{name === 'phone' && (
+  <svg
+    class="art art-opener art-phone"
+    viewBox="0 0 400 560"
+    aria-hidden="true"
+    data-scroll
+  >
+    <rect class="body" x="90" y="10" width="220" height="440" rx="30" />
+    <rect class="screen" x="100" y="20" width="200" height="420" rx="22" />
+    {[
+      { x: 114, y: 66, w: 120, h: 40 },
+      { x: 156, y: 120, w: 130, h: 58, own: true },
+      { x: 114, y: 192, w: 146, h: 40 },
+      { x: 196, y: 246, w: 90, h: 40, own: true },
+      { x: 114, y: 300, w: 100, h: 58 },
+    ].map(({ x, y, w, h, own }, i) => (
+      <g class:list={['bubble', { own }]} style={`--at: ${i * 0.1}`}>
+        <rect x={x} y={y} width={w} height={h} rx="14" />
+        {own && (
+          <path
+            d={`M${x + w - 34} ${y + h - 13}l5 5l9 -11M${x + w - 25} ${y + h - 9}l1 1l9 -11`}
+          />
+        )}
+      </g>
+    ))}
+    <rect class="bubble" x="114" y="390" width="172" height="30" rx="15" />
+  </svg>
+)}
+
+{name === 'pointer' && (
+  <svg
+    class="art art-pointer"
+    viewBox="0 0 320 440"
+    aria-hidden="true"
+    data-scroll
+  >
+    {Array.from({ length: 48 }, (_, i) => (
+      <rect
+        class:list={['cell', { hop: [1, 22, 33].includes(i), key: i === 44 }]}
+        x={16 + (i % 6) * 49}
+        y={16 + Math.floor(i / 6) * 51}
+        width="43"
+        height="43"
+        rx="6"
+      />
+    ))}
+    <path
+      class="route drawn"
+      pathLength="1"
+      d="M86 38C86 110 233 90 233 180C233 240 184 230 184 282C184 330 135 330 135 384"
+    />
+    <g class="found" transform="translate(135 395)">
+      <path
+        fill-rule="evenodd"
+        d="M-13 -6a7 7 0 1 0 0.100 0ZM-13 -2a3 3 0 1 1 -0.100 0ZM-6 -1H14V6H11V3H8V7H5V3H-6Z"
+      />
+    </g>
+  </svg>
+)}
+
+{name === 'well' && (
+  <svg
+    class="art art-well"
+    viewBox="0 0 400 340"
+    aria-hidden="true"
+    data-scroll
+  >
+    <path class="roof" d="M110 84L200 24L290 84Z" />
+    <path
+      class="wood"
+      d="M128 84h10v136h-10ZM262 84h10v136h-10ZM122 112h170v9H122Z"
+    />
+    <path class="wood" d="M292 100h6v34h16v6h-22Z" />
+    <g class="bucket">
+      <path class="rope" d="M200 -100V150" />
+      <path d="M182 150H218L213 186H187Z" />
+      <path class="rope" d="M183 151Q200 128 217 151" />
+    </g>
+    <path class="shaft" d="M112 204H288V320H112Z" />
+    <path class="logs" d="M104 204H296M104 233H296M104 262H296M104 291H296" />
+  </svg>
+)}
+
+{name === 'carousel' && (
+  <svg
+    class="art art-carousel"
+    viewBox="0 0 820 220"
+    aria-hidden="true"
+    data-scroll
+  >
+    <g class="luggage">
+      <path
+        class="bag"
+        d="M-300 160v-80h70v80ZM-280 80v-16h30v16h-5v-11h-20v11Z"
+      />
+      <path class="bag round" d="M-190 160q0 -56 50 -56t50 56Z" />
+      {[0, 1, 2].map((i) => (
+        <g class="case" transform={`translate(${i * 128} 0)`}>
+          <rect width="104" height="76" y="84" rx="7" />
+          <path d="M36 84v-10h32v10h-6v-4H42v4Z" />
+          <path class="lines" d="M12 102H92M12 142H92" />
+          <circle class="light" cx="84" cy="122" r="5" />
+        </g>
+      ))}
+      <path
+        class="bag"
+        d="M420 160v-108h62v108ZM434 52v-22h34v22h-5v-17h-24v17Z"
+      />
+      <path class="bag round" d="M520 160q0 -50 58 -50t58 50Z" />
+    </g>
+    <path class="belt" d="M0 160H820V178H0Z" />
+    <path
+      class="lines"
+      d="M0 178L20 160M60 178L80 160M120 178L140 160M180 178L200 160M240 178L260 160M300 178L320 160M360 178L380 160M420 178L440 160M480 178L500 160M540 178L560 160M600 178L620 160M660 178L680 160M720 178L740 160M780 178L800 160"
+    />
+  </svg>
+)}
+
+{name === 'vows' && (
+  <svg
+    class="art art-vows"
+    viewBox="0 0 640 300"
+    aria-hidden="true"
+    data-scroll
+  >
+    {[0, 1].map((side) => (
+      <g transform={side ? 'translate(640 0) scale(-1 1)' : undefined}>
+        <g class="caller">
+          <rect class="body" x="60" y="20" width="136" height="250" rx="20" />
+          <rect class="screen" x="68" y="28" width="120" height="234" rx="14" />
+          <circle class="face" cx="128" cy="126" r="28" />
+          <path
+            class="face"
+            d="M80 262V236C80 194 100 170 128 170S176 194 176 236V262Z"
+          />
+          {side === 1 && (
+            <path
+              class="veil"
+              d="M128 88C92 88 88 140 86 200L104 192C100 150 104 112 128 108S156 150 152 192L170 200C168 140 164 88 128 88Z"
+            />
+          )}
+        </g>
+      </g>
+    ))}
+    <path
+      class="heart"
+      d="M320 178C288 152 282 118 304 114C313 112 319 120 320 126C321 120 327 112 336 114C358 118 352 152 320 178Z"
+    />
+  </svg>
+)}
+
 <script>
   const items = [
     ...document.querySelectorAll<SVGElement | HTMLElement>('[data-scroll]'),

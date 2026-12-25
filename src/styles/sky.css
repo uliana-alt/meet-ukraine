@@ -360,6 +360,62 @@
     }
   }
 
+  /* The digital chapter: a dark screen, a morning at the well, an ordinary day, a night flight, a wedding */
+  & [data-chapter='digital'] .part {
+    color: var(--ink);
+
+    &:nth-of-type(1) {
+      --sky: var(--night);
+
+      padding-block-start: 34svh;
+      color: #fff;
+    }
+
+    &:nth-of-type(2) {
+      --from: var(--night);
+      --sky: var(--dawn);
+
+      padding-block-start: 44svh;
+    }
+
+    &:nth-of-type(3) {
+      --from: var(--dawn);
+      --sky: var(--haze);
+
+      padding-block-start: 18svh;
+    }
+
+    &:nth-of-type(4) {
+      --from: var(--haze);
+      --sky: var(--day);
+
+      padding-block-start: 30svh;
+      color: #fff;
+    }
+
+    &:nth-of-type(5) {
+      --from: var(--day);
+      --sky: var(--night);
+
+      padding-block-start: 34svh;
+      color: #fff;
+    }
+
+    &:nth-of-type(6) {
+      --from: var(--night);
+      --sky: var(--dawn);
+
+      padding-block-start: 44svh;
+    }
+
+    &:nth-of-type(7) {
+      --from: var(--dawn);
+      --sky: var(--wheat);
+
+      padding-block-start: 22svh;
+    }
+  }
+
   & .wrap {
     max-inline-size: 44rem;
   }
@@ -675,6 +731,155 @@
 
   & .art-bell .ring {
     stroke: var(--wheat);
+  }
+
+  /* Beside the text, so that it never sits behind a long title */
+  @media (width >= 60rem) {
+    & .opener .art-phone {
+      justify-self: end;
+      inline-size: auto;
+      block-size: 62svh;
+      margin-block-start: 88svh;
+      margin-inline-end: 8vw;
+    }
+  }
+
+  & .art-phone .body {
+    fill: var(--night);
+  }
+
+  & .art-phone .screen {
+    fill: #17428c;
+  }
+
+  & .art-phone .bubble {
+    fill: #dbe8f8;
+  }
+
+  & .art-phone .own {
+    fill: var(--sun);
+  }
+
+  & .art-phone path {
+    fill: none;
+    stroke: var(--night);
+    stroke-width: 2.2;
+  }
+
+  & .art-pointer {
+    max-block-size: 80svh;
+    margin-block-end: var(--space-l);
+  }
+
+  & .art-pointer .cell {
+    fill: #1c3a6b;
+  }
+
+  & .art-pointer .hop {
+    fill: #3f74c4;
+  }
+
+  & .art-pointer .key {
+    fill: var(--sun);
+  }
+
+  & .art-pointer .route {
+    stroke: #fff;
+    stroke-width: 3;
+  }
+
+  & .art-pointer .found {
+    fill: var(--night);
+  }
+
+  & .art-well {
+    inline-size: min(84vw, 26rem);
+    margin: 0 auto var(--space-l);
+  }
+
+  & .art-well .roof {
+    fill: #a5502b;
+  }
+
+  & .art-well .wood {
+    fill: #6b4226;
+  }
+
+  & .art-well .shaft {
+    fill: #8a5a35;
+  }
+
+  & .art-well .logs {
+    fill: none;
+    stroke: #6b4226;
+    stroke-width: 7;
+    stroke-linecap: round;
+  }
+
+  & .art-well .bucket {
+    fill: var(--day);
+  }
+
+  & .art-well .rope {
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 2.5;
+  }
+
+  & .art-carousel {
+    max-inline-size: 70rem;
+    margin: 0 auto var(--space-l);
+  }
+
+  & .art-carousel .bag {
+    fill: #35527f;
+  }
+
+  & .art-carousel .round {
+    fill: #46699f;
+  }
+
+  & .art-carousel .case {
+    fill: #aab6c6;
+  }
+
+  & .art-carousel .light {
+    fill: var(--sun);
+  }
+
+  & .art-carousel .belt {
+    fill: #060f22;
+  }
+
+  & .art-carousel .lines {
+    fill: none;
+    stroke: #35527f;
+    stroke-width: 2;
+  }
+
+  & .art-vows {
+    max-inline-size: 44rem;
+    margin: 0 auto var(--space-l);
+  }
+
+  & .art-vows .body {
+    fill: var(--night);
+  }
+
+  & .art-vows .screen {
+    fill: #7fa9e0;
+  }
+
+  & .art-vows .face {
+    fill: var(--night);
+  }
+
+  & .art-vows .veil {
+    fill: #fff;
+  }
+
+  & .art-vows .heart {
+    fill: #d8432b;
   }
 
   & .art-lanterns,
