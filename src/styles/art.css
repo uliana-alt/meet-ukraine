@@ -1,4 +1,4 @@
-/* Behaviour the drawings share in every design. --p runs from 0 to 1 while scrolling. */
+/* Behaviour the drawings share. --p runs from 0 to 1 while scrolling. */
 .art {
   --p: 1;
 }

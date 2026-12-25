@@ -1,0 +1,97 @@
+# Handoff
+
+Start here if you are taking over the project. This page says where things stand and what is not obvious from the code. **Last updated: 25 December 2026.**
+
+## Read in this order
+
+| File                                     | What it answers                                              |
+| ---------------------------------------- | ------------------------------------------------------------ |
+| This page                                | Where are we, and what comes next?                           |
+| [CLAUDE.md](CLAUDE.md)                   | What are we making, and by which rules? The source of truth  |
+| [README.md](README.md)                   | How does the code work, and how do I add things?             |
+| [RUNNING.md](RUNNING.md)                 | How do I run it, step by step, if I am not a developer?      |
+| [SOURCES.md](SOURCES.md)                 | Which sources do we use, and which are suggested?            |
+| [research/README.md](research/README.md) | What raw material is there for the chapters not yet written? |
+
+If two files disagree, `CLAUDE.md` wins.
+
+## Where things stand
+
+| Part                        | State                                                                        |
+| --------------------------- | ---------------------------------------------------------------------------- |
+| Site, languages, checks     | Working, in English and Ukrainian                                            |
+| Design                      | Chosen: “the sky”                                                            |
+| `air` chapter               | Full draft in both languages. Needs the owner's edits and a fact check       |
+| `shchedryk` card            | Short draft in both languages. Needs the same, and no source document yet    |
+| Other seven chapters        | Not started. Research notes exist for all except `art`, which has only ideas |
+| Map, pronunciation glossary | Not started                                                                  |
+| Social preview images       | Not started                                                                  |
+| Public website              | Never deployed. The deploy workflow exists but has not been tested           |
+
+Nothing is `ready` yet, so the published build has only an almost empty homepage. That is intended.
+
+## Needed from the owner
+
+Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decision.
+
+**To publish the `air` chapter and the card**
+
+- [ ] Read `air` in both languages (`src/content/chapters/air/`) and correct what sounds wrong or flat, above all the Ukrainian
+- [ ] Read the `shchedryk` card in both languages
+- [ ] Check the facts of `air` with `../meet-ukraine-sources/air.md`. All 15 figures on the site, including the card's two, still say “Not checked yet”
+- [ ] Open the pages that could not be read automatically. They are listed in Part 4 of that document. The most important is the US Navy page on the president's helicopter, because the chapter opens with it
+- [ ] Decide on “Liudmyla” as Mriya's almost-name: it has only one source. Find a second one, or cut it
+- [ ] Approve the Ukrainian wording of Sikorsky's quote about flowers, which is our translation
+
+**Decisions**
+
+- [ ] Which chapter comes next? Suggested: `space`
+- [ ] Site name and domain: `ukrainemadeit.com`, `meetukraine.com` or another
+- [ ] Final chapter order and titles
+- [ ] Licences for the code and for the content
+- [ ] Alexander Smakula in the `science` chapter? Suggested: leave him out
+- [ ] Which population figure for `overview`? Suggested: the UN figure, with its date
+- [ ] When the repository becomes public, should `research/` stay? Suggested: remove it, including from the history
+
+**To go live**
+
+- [ ] Approve making the repository public, or pay for a GitHub plan that allows a private one
+- [ ] Approve the first deployment
+
+**Always**
+
+- [ ] Keep a backup of `../meet-ukraine-sources/`. It exists only on the owner's computer
+
+## Next steps
+
+1. The owner's list above.
+2. Write the next chapter. `space` was suggested, not decided: ask the owner.
+
+Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner's approval to deploy.
+
+## Things that live outside this repository
+
+- **Source documents**, in a folder beside this one: `../meet-ukraine-sources/<slug>.md`. For each chapter: every claim with the passage behind it, a verification log, all links and the full source texts. They hold copyrighted articles, so they must never be committed. **Git does not carry them: ask the owner for the folder.**
+- **GitHub:** `uliana-alt/meet-ukraine`, private.
+
+## Decisions and their reasons
+
+- **Text leads, photos are optional.** We have no exclusive photos, so drawings are made in code and the writing carries the site.
+- **Two designs were built and compared.** The other one, a Ukrainian avant-garde poster style, is in commit `4a9af4f`.
+- **Only typefaces by Ukrainian designers.** The owner rejected Fixel. Kyiv\*Type may not be modified, so do not subset or convert its files.
+- **Facts are kept apart from the text**, each with its source, so one correction updates every language. A person must confirm each one before it can be published.
+- **Two sources, two stories:** where sources disagree, the text avoids the detail or uses the cautious version. The verification log says which.
+
+## Easy to get wrong
+
+- A chapter needs exactly one `## Heading` for each entry under `sections` in its `shared.yaml`, in every language. Otherwise the build stops.
+- The colours of the sky are set by a section's position in the chapter (`.part:nth-of-type` in `src/styles/sky.css`). They were chosen for `air`. Another chapter will need its own.
+- The wingspans in the `scale` drawing come from facts, but the outlines are in `src/components/art/planes.ts`. Change both.
+- `src/content/planned.ts` lists working titles shown only in drafts. Remove a title when its chapter exists, and the file when all do.
+- Lighthouse gives about 66 for SEO because the site is hidden from search engines on purpose. All other scores should be 90 or more.
+- Building into a folder on another disk (`--outDir`) fails with `EXDEV`. Use the normal `dist/`.
+- Some sources block automatic reading. The source document lists them, to be opened by hand.
+
+## Keep this page true
+
+Update it whenever a chapter, a decision or the next step changes. Rules belong in `CLAUDE.md`, and how-to in `README.md`. This page is only for the current state and the reasons.

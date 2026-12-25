@@ -1,7 +1,7 @@
 # Ukraine website: project brief
 
 A multilingual website, led by its writing, that introduces Ukraine to foreigners who know almost nothing about it.
-This file is the source of truth. Items under "Open decisions" are not settled: ask, don't assume.
+This file is the source of truth. For the current state see `HANDOFF.md`, and for how the code works `README.md`. Items under "Open decisions" are not settled: ask, don't assume.
 
 ## Goal
 
@@ -91,21 +91,21 @@ The owner chose the interactive scrolling story, “the sky” (December 2026): 
 
 - Use Astro's image tools for responsive AVIF/WebP. Do not commit huge originals. Host video elsewhere.
 - Every photo needs an author, source and licence in its metadata. The build should fail if any is missing.
-- Until real photos are chosen, use clearly labelled neutral placeholders.
+- Photos are optional. Where there is none, use a drawing or nothing, not a grey box.
 
 ### Sharing
 
 Each page has its own title, description and social preview image in its language. Each fact card has its own shareable URL.
 
-## First milestone
+## First milestone (built)
 
 1. Set up Astro, TypeScript, formatting, linting and the GitHub Pages workflow.
 2. Build localization with `en` and `uk`, including the switcher.
 3. Define content schemas for chapters, fact cards, shared facts and photos.
-4. Build the homepage and the `air` chapter in both languages, with placeholder photos and text marked as draft.
+4. Build the homepage and the `air` chapter in both languages, with drawings and text marked as draft.
 5. Design direction: done, see Design.
 
-**Done when:** the build passes, both languages work on phone and desktop, links work both with and without a `base` path, and Lighthouse scores 90 or more in every category on both screens.
+**Done when:** the build passes, both languages work on phone and desktop, links work both with and without a `base` path, and Lighthouse scores 90 or more in every category on both screens (SEO stays lower until the site may be indexed).
 
 ## Open decisions (ask the owner)
 
@@ -119,6 +119,7 @@ Each page has its own title, description and social preview image in its languag
 - Search in Ukrainian by default. Add English searches only for international matters, such as UN statistics.
 - Propose a short plan before large changes, and make small commits.
 - Ask before adding a dependency, and explain why it is needed.
-- Ask before pushing, making the repository public or deploying for the first time.
+- Finished, checked steps may be pushed to the private repository. Ask before making it public or deploying for the first time.
 - For each chapter, keep `../meet-ukraine-sources/<slug>.md` up to date for the owner: each claim with the exact passage behind it, a verification log (every check, the sources compared, the result), all links used or found useful, and the full source texts. That folder sits beside this repository, never inside it, because the articles are copyrighted.
-- Update this file when a decision is made.
+- Someone new must be able to pick the project up at once. Follow the conventions in `README.md`, and leave nothing important only in a chat.
+- Update this file when a decision is made, and `HANDOFF.md` when the state or next step changes.
