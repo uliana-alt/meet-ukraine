@@ -1,9 +1,9 @@
 ---
 title: Carol of the Bells
-description: The melody you hear every December is a Ukrainian song called “Shchedryk”.
+description: The melody that the whole world hears every December is a Ukrainian song called “Shchedryk”.
 status: draft
 ---
 
-You know the tune: four notes, round and round, like bells. It was written by the Ukrainian composer Mykola Leontovych, who built it on a folk song.
+The whole world knows these four notes, which go round and round like the ringing of bells. They come from a choral piece by the Ukrainian composer Mykola Leontovych, who based it on a folk song for the New Year.
 
-The original has no bells in it. “Shchedryk” is a New Year song about a swallow that flies in to promise a household a generous year. The Ukrainian National Chorus brought it to America. The bells rang out later, in 1936, when the American choir director Peter Wilhousky wrote English words for it.
+There are no bells in the original, which is called “Shchedryk” (<span lang="uk">«Щедрик»</span>). In it, a swallow flies to the master of a house with good news. A Ukrainian choir brought the song to America. The bells came later, in 1936, when the American choir director Peter Wilhousky wrote the English words.

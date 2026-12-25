@@ -20,7 +20,7 @@ export const locales: Locale[] = [
   { code: 'uk', name: 'Українська', dir: 'ltr', status: 'live' },
 ];
 
-/** English is the master text that other languages are checked against. */
+/** The default language: the build checks every other language against it. */
 export const defaultLocale = 'en';
 
 /** The languages included in this build. */

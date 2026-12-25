@@ -1,87 +1,89 @@
 ---
 title: Space
-description: A notebook in Poltava, a boy who delivered newspapers in Kyiv, a city that built rockets, and a song in orbit.
+description: A notebook from Poltava, a boy who delivered newspapers in Kyiv, a city that built rockets, and a song in orbit.
 status: draft
 ---
 
-In August 1962 a man was circling the Earth, alone in a small capsule, with his radio switched on. He began to sing.
+In August 1962 a man was flying around the Earth, alone in a cramped capsule with his radio switched on. All of a sudden, he began to sing.
 
-It was an old Ukrainian song, and it opens with a question: why am I not a falcon, why can't I fly? The words were written in 1841, sixty years before the first aeroplane. The singer was Pavlo Popovych, from the little town of Uzyn near Kyiv, and **he changed the line**.
+It was an old Ukrainian song that opens with a question: “Why am I not a falcon, why can't I fly?” (<span lang="uk">«Чому я не сокіл, чому не літаю?»</span>). Those words were written in 1841, sixty years before the first aeroplane. The man singing them was Pavlo Popovych, from the small town of Uzyn near Kyiv, and **he changed one of the lines**.
 
-We will come to how. First, the people without whom there would have been nowhere to sing it.
+We will tell you how at the end. First, meet the people who made it possible to sing up there at all.
 
 ## Do not be frightened
 
-While a world war and then a revolution rolled over everything around him, a young man from Poltava filled a notebook with calculations. He had left university for the army after forty days. Where he did not know the proper scientific term, he made one up, and said so. He called his manuscript “To Whomsoever Will Read in Order to Build”, and it begins like this:
+While a world war thundered around him, and then a revolution, a young man from Poltava was filling a notebook with calculations. He had spent just forty days at university before he was called up to the army. When he did not know a scientific term he invented his own, and he honestly warned his readers about it. He called the manuscript “To Whomsoever Will Read in Order to Build”, and it begins like this:
 
 > “Above all, do not be frightened by the theme of this paper.”
 > Yurii Kondratyuk
 
-The theme was flying to other worlds. The notebook has rockets, bases near the Moon and giant mirrors in orbit to light up cities. And it has one very practical thought. Why land the whole ship? **Leave it in orbit, he wrote, and send down only the part you need** for landing and coming back. The ship should carry large sheets of paper, so that the crew could spot it from far away.
+The theme was how to fly to other worlds. The notebook describes rockets, bases near the Moon and enormous mirrors in orbit that would light up cities. It also contains one very practical idea. Why land the whole ship? **Let it stay in orbit, and send down only the part you need** to land and come back. He advised spreading large sheets of paper on the ship, so that the returning crew could spot it from a distance.
 
-Even his name was an invention of a kind. He was born Oleksandr Sharhei. He had been an officer in the old army, which was dangerous under the new rulers, so in 1921 he took the papers of a man who had died. He remained Yurii Kondratyuk for the rest of his life.
+Even his name was not his own. He was born Oleksandr Sharhei, and he had been an officer in the old army. Under the new regime it was wiser not to remind anyone of that, so in 1921 he took the papers of a man who had died. He remained Yurii Kondratyuk for the rest of his life.
 
-He earned his living with grain. Once he built a wooden store for ten thousand tonnes of it, without a single nail. Officials were certain that it would fall down. It stood for about sixty years. In 1929 he published his book about space at his own expense: two thousand copies.
+He earned his bread from grain, by building the stores that held it. One of them was made of wood, held ten thousand tonnes and was put together without a single nail. His superiors had no doubt that it would collapse. It stood for about sixty years. In 1929 Kondratyuk published a book about space at his own expense, in an edition of two thousand copies.
 
-In 1962 NASA had to decide how to land people on the Moon. Its engineers had worked out for themselves the answer from the notebook: the ship waits in orbit, and a small craft goes down. The man who fought for the idea was John Houbolt, and for a long time nobody would listen to him. Years later he read about Kondratyuk.
+In 1962 NASA was deciding how to land people on the Moon. Its engineers had arrived on their own at the answer that was already in the notebook: the ship waits in orbit while a small craft goes down. The idea was championed by John Houbolt, and for a long time people did not want to listen to him. Some years later he read about Kondratyuk.
 
 > “My God, he went through the same thing I did.”
 > John Houbolt
 
-In July 1969 two men walked on the Moon while a third circled above them, waiting. NASA's own history of that decision names Kondratyuk among those who had seen it first.
+In July 1969 two men walked on the Moon while a third circled above and waited for them. NASA's own published history of the decision names Kondratyuk among the people who saw this route first.
 
-On the last page of the manuscript, he imagines that it has all worked. Then, he says, **“we could carve our initials in the universe.”** A crater on the far side of the Moon now bears his name. The borrowed one.
+On the last page of his manuscript, Kondratyuk imagines that everything has worked out. Then, he writes, **“we could carve our initials in the universe.”** Today there is a crater on the far side of the Moon that bears his name, the one he borrowed.
 
 ## The Chief Designer
 
-When Serhii Korolov was a small boy in Nizhyn, he saw an aeroplane for the first time. At seventeen, in Odesa, he designed a glider good enough to be recommended for building. Then he went to the Kyiv Polytechnic, where Igor Sikorsky had studied before him. On the form, under nationality, he wrote “Ukrainian”.
+Serhii Korolov was a small boy in Nizhyn when he first saw an aeroplane in the sky. At seventeen, in Odesa, he designed a glider so good that it was recommended for construction. Then he entered the Kyiv Polytechnic, where Igor Sikorsky had once studied. On the application form, next to “nationality”, he wrote “Ukrainian”.
 
-He had to pay his own way. “I get up early, at five,” he wrote to his mother. “I run to the newspaper office, collect the papers, and then dash off to Solomianka to deliver them. That is how I earn my eight karbovantsi.”
+He had to pay for his studies. “I wake up early, at about five,” he wrote to his mother. “I run to the newspaper office, pick up the papers, and then race off to Solomianka to deliver them. That is how I earn my eight karbovantsi.”
 
-In Odesa in those same years, another teenager was learning the violin at the conservatoire and writing letters to a famous rocket theorist. At about sixteen he published an article called “The Earth's Conquest of the Moon”. His name was Valentyn Hlushko. **One of the two would build the rockets, and the other the engines.**
+In the same city of Odesa, in those same years, another teenager was studying the violin at the conservatoire and exchanging letters with a famous rocket theorist. At about sixteen he published an article called “The Earth's Conquest of the Moon”. His name was Valentyn Hlushko. **One of these two boys would go on to build rockets, and the other would build the engines for them.**
 
-Korolov, whose name you may have seen spelled Korolyov, survived Stalin's labour camps and went back to drawing rockets. He came to lead the Soviet space programme. On 4 October 1957 it put a polished metal ball into orbit, no bigger than a beach ball, and the space age began. In April 1961 it sent up the first human being.
+Korolov, whose name you may have seen spelled Korolyov, survived Stalin's labour camps and returned to his drawing board. He became the head of the Soviet space programme. On 4 October 1957 it put a shiny metal ball, no bigger than a beach ball, into orbit, and the space age began. In April 1961 it sent the first human being into space.
 
-The whole world wanted to know who had done it. It was a secret. In the newspapers he was only “the Chief Designer”. **People learned his name in January 1966, from the announcement of his death.**
+The whole world wanted to know who was behind this, but it was a secret. The newspapers simply wrote “the Chief Designer”. **People learned his name in January 1966, from the announcement of his death.**
 
 ## The city that built rockets
 
-In the 1940s Dnipro began to build a car factory. In 1951 the factory was told to make something else.
+In the 1940s work began on a car factory in Dnipro. In 1951 the factory was given a different job.
 
-It made missiles, and then it made rockets that carried satellites, and in the end one became the other. The rocket called Dnipro was a missile taken off duty and given a peaceful job. In November 2013 one of them put **32 satellites into orbit in a single launch**, a record at the time.
+It made missiles, and later it made rockets that launch satellites. Eventually, the missiles themselves became launch rockets. The rocket named Dnipro was simply a missile that had been taken off combat duty and given peaceful work. In November 2013 one of them put **32 satellites into orbit in a single launch**, which was a record at the time.
 
-When the Buran shuttle flew in November 1988, it rode on Energia, a rocket with four boosters around its waist. The boosters were made in Dnipro. Five weeks later the aircraft built to carry the shuttle took off from Kyiv. It was called Mriya, and it has a story of its own.
+When the Buran space shuttle flew in November 1988, it was lifted by Energia, a rocket with four boosters around it. Those boosters were made in Dnipro. Five weeks later, an aircraft created to carry the shuttle took off in Kyiv. It was called Mriya, and we tell its story separately.
 
-Then Dnipro's rockets went to sea. At the equator the spinning Earth gives a rocket an extra push, so that it can carry more. There is not much land there, but there is plenty of ocean. American, Norwegian, Russian and Ukrainian companies took an old oil platform and turned it into a launch pad. It sailed out from California for eleven days, to the middle of the Pacific, and from there **a rocket from Dnipro rose with nothing around it but water**. They did it thirty-six times.
+Later, Dnipro's rockets went to sea. A rocket gets its strongest push from the spinning Earth at the equator, so it can lift more from there. There is not much land along the equator, but there is as much ocean as anyone could want. Americans, Norwegians, Russians and Ukrainians took an old oil platform and turned it into a spaceport. It spent eleven days sailing from California to the middle of the Pacific, and there **a rocket from Dnipro took off with nothing but water all around**. This happened thirty-six times.
 
-Dnipro worked for others too. For ten years the American rocket Antares set off for the International Space Station on a first stage made there. And the last stage of Vega, a European rocket, was given an engine from Dnipro that weighs sixteen kilograms. You could carry it under your arm.
+Dnipro also worked for others. For ten years the American rocket Antares set off for the International Space Station on a first stage made in the city. The last stage of Europe's Vega rocket was given an engine from Dnipro that weighs sixteen kilograms, so you could carry it under your arm.
 
 ## Kharkiv steers, Kyiv welds
 
-On 20 November 1998 the first piece of the International Space Station went into orbit, on its own, with nobody inside. Something had to keep it steady until the others arrived. **Its control system was developed in Kharkiv**, by a company called Khartron.
+On 20 November 1998 the first part of the International Space Station went into orbit, all alone and with nobody inside. Until the other parts arrived, something had to keep it steady. **Its control system was developed in Kharkiv**, by a company called Khartron.
 
-To build a house in space, the parts have to find each other. In October 1967 two spacecraft did it for the first time without a single person on board: they searched, approached and docked by themselves. The equipment that guided them was produced in Kyiv.
+To build a home in space, you need its parts to find each other. In October 1967 two spacecraft managed this for the first time with no people on board. They searched for each other, moved closer and docked, all by themselves. The equipment that guided them was made in Kyiv.
 
-And then somebody has to join the pieces. In Kyiv there is an institute that knows more than most about welding, the Paton Institute, and in the 1960s it asked a question nobody had needed to ask before: can you weld where nothing weighs anything? In October 1969 its apparatus, Vulkan, **made the first welds in space**. In 1984 two cosmonauts went outside a station with a hand tool from the same institute, and cut, soldered and welded metal with open space all around them.
+Then the parts have to be joined together. Kyiv is home to the Paton Institute, where they know just about everything there is to know about welding. In the 1960s its people were asked a question that nobody had ever had to ask before: can you weld metal in a place where nothing weighs anything? In October 1969 their apparatus, called Vulkan, **carried out the first welding in space**. In 1984 two cosmonauts left their station with a hand tool from the same institute, and they cut, soldered and welded metal out in open space.
 
 ## Twenty more seconds
 
-Leonid Kadeniuk was ten years old when the first human flew into space, and he decided that he would go too. He became a test pilot and trained for two decades. On 19 November 1997 he sat in the space shuttle Columbia in Florida, the first astronaut of independent Ukraine, and listened to the countdown. He was surprised at how calm he felt.
+Leonid Kadeniuk was ten when the first human flew into space, and he decided that he would go too. He became a test pilot and spent two decades preparing. On 19 November 1997 he was sitting in the space shuttle Columbia in Florida, the first astronaut of independent Ukraine, listening to the countdown. His own calmness surprised him.
 
-> “I waited twenty years while I was getting ready. I can wait another twenty seconds.”
+> “I thought: I waited 20 years while I was training, so I can wait another 20 seconds.”
+> (<span lang="uk">«Думав, 20 років чекав, поки готувався, то тепер 20 секунд дочекаюся»</span>)
 > Leonid Kadeniuk
 
-His work in orbit was gardening. He grew turnips, soya and moss, to find out what plants do when there is no up or down. On the ground, **some forty thousand schoolchildren in Ukraine and the United States** took part, and grew the same plants as he did.
+In orbit he looked after a garden. He grew turnips, soya and moss to find out how plants behave in a place with no up and no down. Back on Earth, **about forty thousand schoolchildren from Ukraine and the United States** joined the experiment and grew the same plants as he did.
 
-He had packed a Ukrainian flag and the “Kobzar”, the poems of Taras Shevchenko. Twice the crew of Columbia, four Americans, a Japanese and a Ukrainian, were woken by the anthem of Ukraine.
+He had brought along a Ukrainian flag and the “Kobzar”, the poems of Taras Shevchenko. Twice, the crew of Columbia, made up of four Americans, a Japanese astronaut and a Ukrainian, woke up to the anthem of Ukraine.
 
 ## The falcon
 
-So, back to August 1962, and the man with the radio.
+So let us return to August 1962 and the man with the radio.
 
-He was singing for Korolov. The Chief Designer, whose name nobody was allowed to know, loved that song. Some say that he asked for it, and that he sang along from the ground.
+He was singing for Korolov. The Chief Designer, whose name could not be spoken in public, loved this song. Some say that he asked for it himself, and that he sang along from the ground.
 
-Why am I not a falcon? Why can't I fly? Generations of Ukrainians had sung those words with their feet on the earth. From where Popovych was, they no longer made sense. So he sang it differently.
+Why am I not a falcon, why can't I fly? Generations of Ukrainians had sung those words standing on the ground. Up where Popovych was, the question no longer made sense, so he sang it differently.
 
 > “Here I am, a falcon, and here I am, flying!”
+> (<span lang="uk">«Ось я сокіл, і ось я літаю!»</span>)
 > Pavlo Popovych

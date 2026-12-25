@@ -65,7 +65,7 @@ Drafts appear in `npm run dev` and `npm run build:drafts`, never in the publishe
 ## Adding a chapter
 
 1. Read the notes in `research/<slug>.md` and the editorial rules in [CLAUDE.md](CLAUDE.md).
-2. Create `src/content/chapters/<slug>/` with `shared.yaml`, `en.md` and `uk.md`. Copy the shape of `air`. English is the master, Ukrainian an adaptation.
+2. Create `src/content/chapters/<slug>/` with `shared.yaml`, `en.md` and `uk.md`. Copy the shape of `air`. Write the Ukrainian first, then translate it into natural English (rules in `CLAUDE.md`, Localization).
 3. Put each number and date that is shown as a figure in `src/content/facts/<slug>/`, with its source and `verified: false`.
 4. Keep the source document `../meet-ukraine-sources/<slug>.md` as you go, outside this repository.
 5. Give the chapter its colours in `src/styles/sky.css`.
