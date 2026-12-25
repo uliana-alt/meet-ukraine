@@ -1,0 +1,43 @@
+/* Neutral placeholder values. The design direction is not chosen yet. */
+:root {
+  --color-background: #fff;
+  --color-text: #1a1a1a;
+  --font-body: system-ui, sans-serif;
+  --font-heading: var(--font-body);
+  --space-s: 0.75rem;
+  --space-m: 1.5rem;
+}
+
+/* Per-language fonts go here, e.g. :lang(uk) { --font-heading: ...; } */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: var(--space-m);
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  line-height: 1.15;
+  overflow-wrap: break-word;
+}
+
+.skip-link:not(:focus) {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

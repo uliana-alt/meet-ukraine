@@ -1,0 +1,55 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { getLocale, useTranslations } from '../i18n';
+
+interface Props {
+  locale: string;
+  /** Page path without the language prefix, e.g. `air`. Empty for the homepage. */
+  path: string;
+  /** Codes of the languages this page exists in. */
+  available: string[];
+}
+
+const { locale, path, available } = Astro.props;
+const t = useTranslations(locale);
+---
+
+<nav aria-label={t('language.label')}>
+  <ul>
+    {available.map((code) => (
+      <li>
+        <a
+          href={getRelativeLocaleUrl(code, path)}
+          lang={code}
+          hreflang={code}
+          dir={getLocale(code).dir}
+          aria-current={code === locale ? 'page' : undefined}
+        >
+          {getLocale(code).name}
+        </a>
+      </li>
+    ))}
+  </ul>
+</nav>
+
+<style>
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-s);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    display: inline-block;
+    padding-block: var(--space-s);
+    color: inherit;
+  }
+
+  a[aria-current] {
+    font-weight: 700;
+    text-decoration: none;
+  }
+</style>

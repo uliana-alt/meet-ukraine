@@ -1,0 +1,77 @@
+---
+import { getAbsoluteLocaleUrl } from 'astro:i18n';
+import { siteConfig } from '../../site.config';
+import LanguageSwitcher from '../components/LanguageSwitcher.astro';
+import {
+  activeLocales,
+  defaultLocale,
+  getLocale,
+  useTranslations,
+} from '../i18n';
+import '../styles/global.css';
+
+interface Props {
+  locale: string;
+  title: string;
+  description: string;
+  /** Page path without the language prefix, e.g. `air`. Empty for the homepage. */
+  path?: string;
+  /** Codes of the languages this page exists in. Defaults to all of them. */
+  available?: string[];
+}
+
+const {
+  locale,
+  title,
+  description,
+  path = '',
+  available = activeLocales.map(({ code }) => code),
+} = Astro.props;
+
+const t = useTranslations(locale);
+const canonical = getAbsoluteLocaleUrl(locale, path);
+const fullTitle =
+  title === siteConfig.name ? title : `${title} | ${siteConfig.name}`;
+---
+
+<!doctype html>
+<html lang={locale} dir={getLocale(locale).dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {!siteConfig.indexable && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={canonical} />
+    {available.map((code) => (
+      <link
+        rel="alternate"
+        hreflang={code}
+        href={getAbsoluteLocaleUrl(code, path)}
+      />
+    ))}
+    {available.includes(defaultLocale) && (
+      <link
+        rel="alternate"
+        hreflang="x-default"
+        href={getAbsoluteLocaleUrl(defaultLocale, path)}
+      />
+    )}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={siteConfig.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">
+      {t('a11y.skipToContent')}
+    </a>
+    <header>
+      <LanguageSwitcher locale={locale} path={path} available={available} />
+    </header>
+    <main id="content" tabindex="-1">
+      <slot />
+    </main>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+---
+// GitHub Pages serves this one page for every missing address, whatever the
+// language, so it speaks all of them.
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { siteConfig } from '../../site.config';
+import {
+  activeLocales,
+  defaultLocale,
+  getLocale,
+  useTranslations,
+} from '../i18n';
+import '../styles/global.css';
+
+const title = useTranslations(defaultLocale)('notFound.title');
+---
+
+<!doctype html>
+<html lang={defaultLocale} dir={getLocale(defaultLocale).dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="robots" content="noindex" />
+    <title>{`${title} | ${siteConfig.name}`}</title>
+  </head>
+  <body>
+    <main>
+      {activeLocales.map(({ code, dir }) => {
+        const t = useTranslations(code);
+        const Heading = code === defaultLocale ? 'h1' : 'h2';
+        return (
+          <section lang={code} dir={dir}>
+            <Heading>{t('notFound.title')}</Heading>
+            <a href={getRelativeLocaleUrl(code)}>{t('notFound.home')}</a>
+          </section>
+        );
+      })}
+    </main>
+  </body>
+</html>

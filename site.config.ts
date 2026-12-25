@@ -8,4 +8,6 @@ export const siteConfig = {
   // TODO: replace once the domain is decided.
   url: process.env.SITE_URL || 'https://example.com',
   base: process.env.BASE_PATH || '/',
+  // TODO: set to true at launch, so search engines can list the site.
+  indexable: false,
 };

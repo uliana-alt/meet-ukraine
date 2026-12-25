@@ -1,17 +1,24 @@
 ---
-// Temporary page that proves the build works. Localized routes replace it.
+// Sends visitors to the default language. GitHub Pages has no server redirects,
+// and Astro's own redirect page waits two seconds, so this one is hand-made.
+import { getAbsoluteLocaleUrl, getRelativeLocaleUrl } from 'astro:i18n';
 import { siteConfig } from '../../site.config';
+import { defaultLocale, getLocale } from '../i18n';
+
+const target = getRelativeLocaleUrl(defaultLocale);
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={defaultLocale} dir={getLocale(defaultLocale).dir}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
-    <meta name="robots" content="noindex" />
     <title>{siteConfig.name}</title>
+    <meta http-equiv="refresh" content={`0;url=${target}`} />
+    <link rel="canonical" href={getAbsoluteLocaleUrl(defaultLocale)} />
+    {!siteConfig.indexable && <meta name="robots" content="noindex" />}
   </head>
   <body>
-    <h1>{siteConfig.name}</h1>
+    <a href={target}>{siteConfig.name}</a>
   </body>
 </html>

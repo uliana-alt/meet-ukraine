@@ -1,0 +1,20 @@
+---
+import { siteConfig } from '../../../site.config';
+import { localePaths, useTranslations } from '../../i18n';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+export const getStaticPaths = localePaths;
+
+const { locale } = Astro.params;
+const t = useTranslations(locale);
+---
+
+<BaseLayout
+  locale={locale}
+  title={siteConfig.name}
+  description={t('home.description')}
+>
+  <h1>{siteConfig.name}</h1>
+  <p>{t('home.description')}</p>
+  <p>{t('draft.notice')}</p>
+</BaseLayout>
