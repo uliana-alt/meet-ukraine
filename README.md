@@ -40,3 +40,7 @@ Drafts appear in `npm run dev` and `npm run build:drafts`, never in the publishe
 2. Translate `src/i18n/ui/en.json` into `src/i18n/ui/<code>.json`.
 3. Run `npm run build`. It lists everything that is still missing.
 4. Change the status to `live` once nothing is missing. Gaps in a live language stop the build.
+
+## Research
+
+Notes for the chapters are in [research/](research/README.md), and all suggested books and links in [SOURCES.md](SOURCES.md).
