@@ -1,0 +1,8 @@
+claim: 'In November 2013 a Dnepr rocket placed 32 satellites into orbit in a single launch, then a record.'
+value: { type: number, value: 32 }
+verified: false
+sources:
+  - title: 'Dnepr (rocket)'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/Dnepr_(rocket)
+    accessed: 2026-12-25

@@ -41,7 +41,7 @@ const cards = (await getCards(locale)).filter(
   available={chapter.available}
   draft={status === 'draft'}
 >
-  <article class="chapter">
+  <article class="chapter" data-chapter={chapter.slug}>
     <div class="opener">
       {cover && <Photo slug={cover.id} locale={locale} priority />}
       {art && <Art name={art} locale={locale} />}
@@ -59,8 +59,12 @@ const cards = (await getCards(locale)).filter(
           <FactList
             slugs={facts
               .map(({ id }) => id)
-              // The scale drawing already shows the wingspans.
-              .filter((id) => !(art === 'scale' && id.endsWith('-wingspan')))}
+              // These drawings already show the sizes.
+              .filter(
+                (id) =>
+                  !(art === 'scale' && id.endsWith('-wingspan')) &&
+                  !(art === 'rockets' && id.endsWith('-height')),
+              )}
             locale={locale}
           />
         </div>

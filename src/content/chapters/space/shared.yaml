@@ -1,0 +1,109 @@
+order: 4
+core: true
+art: vostok
+sections:
+  - art: moon
+    facts: [kondratyuk-book]
+  - art: sputnik
+    facts: [sputnik-launch]
+  - art: rockets
+    facts:
+      - energia-height
+      - zenit-height
+      - antares-height
+      - vega-height
+      - dnipro-satellites
+      - sea-launch-count
+  - facts: [space-welding, zoria-launch]
+  - art: sprout
+    facts: [kadeniuk-launch, kadeniuk-pupils]
+  - {}
+sources:
+  - title: 'Pioneers of Rocket Technology: Selected Works (NASA TT F-9285)'
+    publisher: 'NASA, 1965'
+    url: https://www.tsiolkovsky.org/wp-content/uploads/2022/04/310-tsiolkovsky-pioneers-of-rocket-technology-selected-works-english-1965.pdf
+    accessed: 2026-12-25
+  - title: 'Enchanted Rendezvous: John C. Houbolt and the Genesis of the Lunar-Orbit Rendezvous Concept'
+    publisher: 'NASA'
+    url: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4504-enchanted-rendezvous.pdf
+    accessed: 2026-12-25
+  - title: 'How the KGB Attempted to Uncover the Enigma Surrounding Yurii Kondratiuk'
+    publisher: 'Universe Magazine'
+    url: https://universemagazine.com/en/how-the-kgb-attempted-to-uncover-the-enigma-surrounding-yurii-kondratiuk/
+    accessed: 2026-12-25
+  - title: 'До 120-річчя від дня народження Юрія Васильовича Кондратюка'
+    publisher: 'Бібліотека ім. О. Гончара'
+    url: https://libgonchar.org/images/stories/KONDRAT.pdf
+    accessed: 2026-12-25
+  - title: 'Kondratyuk (crater)'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/Kondratyuk_(crater)
+    accessed: 2026-12-25
+  - title: 'Корольов Сергій Павлович'
+    publisher: 'Енциклопедія історії України'
+    url: https://www.history.org.ua/?termin=Korolov_S
+    accessed: 2026-12-25
+  - title: 'Корольов Сергій Павлович'
+    publisher: 'Енциклопедія Сучасної України'
+    url: https://esu.com.ua/article-5104
+    accessed: 2026-12-25
+  - title: 'Людина Всесвіту. С. Корольов'
+    publisher: 'Управління культури Житомирської ОДА'
+    url: https://www.libertyspace.org.ua/wp-content/uploads/2020/05/liudyna-vsesvitu.-s.-korolov.pdf
+    accessed: 2026-12-25
+  - title: 'Корольов Сергій Павлович'
+    publisher: 'Вікіпедія'
+    url: https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D1%8C%D0%BE%D0%B2_%D0%A1%D0%B5%D1%80%D0%B3%D1%96%D0%B9_%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B8%D1%87
+    accessed: 2026-12-25
+  - title: 'Музей на батьківщині головного конструктора ракетно-космічної техніки'
+    publisher: 'Країна Знань'
+    url: https://www.krainaz.org/202608/1208-mus-kor
+    accessed: 2026-12-25
+  - title: 'Valentin Glushko'
+    publisher: 'KPI'
+    url: https://kpi.ua/en/glushko-about
+    accessed: 2026-12-25
+  - title: 'Янгель Михайло Кузьмич'
+    publisher: 'Вікіпедія'
+    url: https://uk.wikipedia.org/wiki/%D0%AF%D0%BD%D0%B3%D0%B5%D0%BB%D1%8C_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE_%D0%9A%D1%83%D0%B7%D1%8C%D0%BC%D0%B8%D1%87
+    accessed: 2026-12-25
+  - title: 'До 33-річчя польоту системи «Енергія-Буран»'
+    publisher: 'Аерокосмічний портал України'
+    url: https://space.com.ua/2021/11/15/do-32-richchya-polotu-bagatorazovoyi-transportnoyi-kosmichnoyi-sistemi-energiya-buran/
+    accessed: 2026-12-25
+  - title: 'Здійснено успішний пуск ракети-носія Antares, перший ступінь якої виготовили в Україні'
+    publisher: 'Міністерство з питань стратегічних галузей промисловості України'
+    url: https://mspu.gov.ua/news/zdijsneno-uspishnij-pusk-raketi-nosiya-antares
+    accessed: 2026-12-25
+  - title: 'RD-843'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/RD-843
+    accessed: 2026-12-25
+  - title: 'Як Україна розробляла бортові компʼютери для радянських ракет'
+    publisher: 'Історична правда'
+    url: https://www.istpravda.com.ua/articles/2016/09/13/143205/
+    accessed: 2026-12-25
+  - title: 'Kosmos 186'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/Kosmos_186
+    accessed: 2026-12-25
+  - title: 'Символ української науки'
+    publisher: 'Укрпатент'
+    url: https://ukrpatent.org/i_upload/file/paton-112018.pdf
+    accessed: 2026-12-25
+  - title: 'Леонід Каденюк брав із собою у космос «Кобзаря» Шевченка і прапор України'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/29010288.html
+    accessed: 2026-12-25
+  - title: 'Українська пісня в космосі та на Землі: Павло Попович'
+    publisher: 'Alpha Centauri'
+    url: https://thealphacentauri.net/56125-ukrayinska-pisnya-v-kosmosi-ta-na-zemli-pavlo-popovich/
+    accessed: 2026-12-25
+  - title: 'Дивлюсь я на небо, та й думку гадаю…'
+    publisher: 'Вікіпедія'
+    url: https://uk.wikipedia.org/wiki/%D0%94%D0%B8%D0%B2%D0%BB%D1%8E%D1%81%D1%8C_%D1%8F_%D0%BD%D0%B0_%D0%BD%D0%B5%D0%B1%D0%BE,_%D1%82%D0%B0_%D0%B9_%D0%B4%D1%83%D0%BC%D0%BA%D1%83_%D0%B3%D0%B0%D0%B4%D0%B0%D1%8E%E2%80%A6
+    accessed: 2026-12-25
+  - title: 'Ось я сокіл, і ось я літаю!'
+    publisher: 'Листи до приятелів'
+    url: https://lysty.net.ua/os-ya-sokil/
+    accessed: 2026-12-25

@@ -23,6 +23,11 @@ export const artNames = [
   'an2',
   'scale',
   'notes',
+  'vostok',
+  'moon',
+  'sputnik',
+  'rockets',
+  'sprout',
 ] as const;
 export type ArtName = (typeof artNames)[number];
 

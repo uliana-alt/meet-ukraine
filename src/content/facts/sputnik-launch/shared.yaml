@@ -1,0 +1,8 @@
+claim: 'Sputnik 1, the first artificial satellite, was launched on 4 October 1957.'
+value: { type: date, value: 1957-10-04 }
+verified: false
+sources:
+  - title: 'Sputnik'
+    publisher: 'NASA History'
+    url: https://www.nasa.gov/history/sputnik/index.html
+    accessed: 2026-12-25

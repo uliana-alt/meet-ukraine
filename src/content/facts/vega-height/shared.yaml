@@ -1,0 +1,8 @@
+claim: 'The Vega rocket was 30 m tall.'
+value: { type: number, value: 30, unit: meter }
+verified: false
+sources:
+  - title: 'Vega (rocket)'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/Vega_(rocket)
+    accessed: 2026-12-25

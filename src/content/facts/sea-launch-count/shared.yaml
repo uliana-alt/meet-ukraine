@@ -1,0 +1,8 @@
+claim: 'Sea Launch launched 36 Zenit-3SL rockets between 1999 and 2014, 32 of them successfully.'
+value: { type: number, value: 36 }
+verified: false
+sources:
+  - title: 'Sea Launch'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/Sea_Launch
+    accessed: 2026-12-25

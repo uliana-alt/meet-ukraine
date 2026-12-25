@@ -23,7 +23,8 @@ If two files disagree, `CLAUDE.md` wins.
 | Design                      | Chosen: “the sky”                                                            |
 | `air` chapter               | Full draft in both languages. Needs the owner's edits and a fact check       |
 | `shchedryk` card            | Short draft in both languages. Needs the same, and no source document yet    |
-| Other seven chapters        | Not started. Research notes exist for all except `art`, which has only ideas |
+| `space` chapter             | Full draft in both languages. Needs the owner's edits and a fact check       |
+| Other six chapters          | Not started. Research notes exist for all except `art`, which has only ideas |
 | Map, pronunciation glossary | Not started                                                                  |
 | Social preview images       | Not started                                                                  |
 | Public website              | Never deployed. The deploy workflow exists but has not been tested           |
@@ -38,14 +39,21 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 - [ ] Read `air` in both languages (`src/content/chapters/air/`) and correct what sounds wrong or flat, above all the Ukrainian
 - [ ] Read the `shchedryk` card in both languages
-- [ ] Check the facts of `air` with `../meet-ukraine-sources/air.md`. All 15 figures on the site, including the card's two, still say “Not checked yet”
+- [ ] Check the facts of `air` with `../meet-ukraine-sources/air.md`. All 15 figures, including the card's two, still say “Not checked yet”
 - [ ] Open the pages that could not be read automatically. They are listed in Part 4 of that document. The most important is the US Navy page on the president's helicopter, because the chapter opens with it
 - [ ] Decide on “Liudmyla” as Mriya's almost-name: it has only one source. Find a second one, or cut it
 - [ ] Approve the Ukrainian wording of Sikorsky's quote about flowers, which is our translation
 
+**To publish the `space` chapter**
+
+- [ ] Read `space` in both languages (`src/content/chapters/space/`) and correct what sounds wrong or flat, above all the Ukrainian
+- [ ] Check the facts with `../meet-ukraine-sources/space.md`. Its first section lists what to check first. All 12 figures still say “Not checked yet”
+- [ ] Approve the Ukrainian wording of two Kondratyuk quotes and one Houbolt quote, which are our translations
+- [ ] Name the cosmonaut who welded in open space in 1984? Suggested: no, because she is now a Russian politician
+
 **Decisions**
 
-- [ ] Which chapter comes next? Suggested: `space`
+- [ ] Which chapter comes next? Suggested: `science`
 - [ ] Site name and domain: `ukrainemadeit.com`, `meetukraine.com` or another
 - [ ] Final chapter order and titles
 - [ ] Licences for the code and for the content
@@ -65,7 +73,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 ## Next steps
 
 1. The owner's list above.
-2. Write the next chapter. `space` was suggested, not decided: ask the owner.
+2. Write the next chapter. `science` was suggested, not decided: ask the owner.
 
 Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner's approval to deploy.
 
@@ -85,7 +93,9 @@ Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner'
 ## Easy to get wrong
 
 - A chapter needs exactly one `## Heading` for each entry under `sections` in its `shared.yaml`, in every language. Otherwise the build stops.
-- The colours of the sky are set by a section's position in the chapter (`.part:nth-of-type` in `src/styles/sky.css`). They were chosen for `air`. Another chapter will need its own.
+- The colours of the sky are set by a section's position in the chapter (`.part:nth-of-type` in `src/styles/sky.css`). The default was chosen for `air`. `space` has its own set under `[data-chapter='space']`; do the same for other chapters.
+- In the `rockets` drawing the golden parts are the ones made in Dnipro. Heights come from facts, outlines from `src/components/art/rockets.ts`.
+- Kondratyuk did not give NASA its route to the Moon, although many websites say so. `space.md` in the source documents explains why the text is worded as it is.
 - The wingspans in the `scale` drawing come from facts, but the outlines are in `src/components/art/planes.ts`. Change both.
 - `src/content/planned.ts` lists working titles shown only in drafts. Remove a title when its chapter exists, and the file when all do.
 - Lighthouse gives about 66 for SEO because the site is hidden from search engines on purpose. All other scores should be 90 or more.

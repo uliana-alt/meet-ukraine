@@ -4,6 +4,7 @@ import type { ArtName } from '../../content/schemas';
 import { useTranslations, type UiKey } from '../../i18n';
 import { formatFactValue } from '../../i18n/format';
 import { planePath, type PlaneName } from './planes';
+import { rocketPaths, type RocketName } from './rockets';
 
 interface Props {
   name: ArtName;
@@ -98,6 +99,40 @@ const spans =
       )
     : [];
 
+/** Kondratyuk's route: into orbit around the Moon, once over the top, and home. */
+const moonRoute =
+  'M150 470C300 420 330 260 295 150A100 100 0 0 0 95 150C60 260 60 380 112 462';
+const moonStops: {
+  x: number;
+  y: number;
+  key: UiKey;
+  start: number;
+  anchor?: 'end' | 'middle';
+  dy?: number;
+}[] = [
+  { x: 150, y: 470, key: 'moon.leave', start: 0 },
+  { x: 295, y: 150, key: 'moon.orbit', start: 0.35 },
+  { x: 266, y: 79, key: 'moon.land', start: 0.43 },
+  { x: 124, y: 79, key: 'moon.meet', start: 0.6, anchor: 'end' },
+  { x: 72, y: 330, key: 'moon.home', start: 0.86, anchor: 'end' },
+];
+
+const rockets: { rocket: RocketName; x: number; start: number }[] = [
+  { rocket: 'energia', x: 11, start: 0 },
+  { rocket: 'zenit', x: 32, start: 0.25 },
+  { rocket: 'antares', x: 48, start: 0.5 },
+  { rocket: 'vega', x: 62, start: 0.75 },
+];
+const heights =
+  name === 'rockets'
+    ? await Promise.all(
+        rockets.map(async (item) => ({
+          ...item,
+          data: await getFact(`${item.rocket}-height`, locale),
+        })),
+      )
+    : [];
+
 /** The four notes of “Shchedryk”, over and over. */
 const notes = Array.from({ length: 16 }, (_, i) => ({
   x: 25 + i * 30,
@@ -106,7 +141,7 @@ const notes = Array.from({ length: 16 }, (_, i) => ({
 ---
 
 {name === 'mriya' && (
-  <svg class="art art-mriya" viewBox="-60 -60 120 120" aria-hidden="true">
+  <svg class="art art-opener" viewBox="-60 -60 120 120" aria-hidden="true">
     <path class="plane" d={planePath('mriya')} />
   </svg>
 )}
@@ -228,6 +263,101 @@ const notes = Array.from({ length: 16 }, (_, i) => ({
         <path d={`M${x + 8} ${y}V${y - 32}h3V${y}Z`} />
       </g>
     ))}
+  </svg>
+)}
+
+{name === 'vostok' && (
+  <svg class="art art-opener" viewBox="-60 -60 120 120" aria-hidden="true">
+    <g class="plane">
+      <path d="M0 -34A17 17 0 0 1 14.5 -8.2H-14.5A17 17 0 0 1 0 -34ZM-14.5 -6.8H14.5A17 17 0 0 1 9 -2.6H-9A17 17 0 0 1 -14.5 -6.8Z" />
+      <path d="M-9.5 -1H9.5L18 9H-18ZM-18 10.4H18L8 24H-8ZM-6 25.4H6L8.5 31H-8.5Z" />
+      <path d="M-17 9.2L-38 33L-37.4 33.5L-15.8 11ZM17 9.2L38 33L37.4 33.5L15.8 11ZM-3 -34L-9 -52L-8.3 -52.2L-2 -34ZM3 -34L9 -52L8.3 -52.2L2 -34Z" />
+    </g>
+  </svg>
+)}
+
+{name === 'moon' && (
+  <svg
+    class="art art-moon"
+    viewBox="-40 0 470 540"
+    role="img"
+    aria-label={t('moon.label')}
+    data-scroll
+  >
+    <circle class="earth" cx="130" cy="640" r="180" />
+    <circle class="moon" cx="195" cy="150" r="60" />
+    <path class="route ghost" d={moonRoute} />
+    <path class="route drawn" d={moonRoute} pathLength="1" />
+    <path
+      class="lander stop"
+      style="--at: 0.43"
+      d="M266 79Q238 76 212 92M178 92Q152 76 124 79"
+    />
+    {moonStops.map(({ x, y, key, start, anchor = 'start' }) => (
+      <g class="stop" style={`--at: ${start}`}>
+        <circle cx={x} cy={y} r="5" />
+        <text
+          x={x + (anchor === 'end' ? -13 : 13)}
+          y={y + 5}
+          text-anchor={anchor}
+        >
+          {t(key)}
+        </text>
+      </g>
+    ))}
+    <g class="traveller">
+      <circle r="9" />
+    </g>
+  </svg>
+)}
+
+{name === 'sputnik' && (
+  <svg class="art art-sputnik" viewBox="0 0 200 130" aria-hidden="true">
+    <g class="plane">
+      <circle cx="140" cy="50" r="21" />
+      <path d="M126 36L12 22L12 23.6L124 40ZM122 46L6 58L6 59.6L122 50ZM124 58L18 98L18.6 99.4L126 62ZM131 66L48 126L49 127.2L135 69Z" />
+    </g>
+  </svg>
+)}
+
+{name === 'rockets' && (
+  <figure class="art art-rockets" data-scroll>
+    <svg viewBox="0 -62 70 63" aria-hidden="true">
+      {rockets.map(({ rocket, x, start }) => {
+        const { dnipro, others } = rocketPaths(rocket);
+        return (
+          <g
+            class="stop"
+            style={`--at: ${start}`}
+            transform={`translate(${x} 0)`}
+          >
+            <path class="others" d={others} />
+            <path class="dnipro" d={dnipro} />
+          </g>
+        );
+      })}
+    </svg>
+    <figcaption>
+      <p>{t('rockets.legend')}</p>
+      <ul>
+        {heights.map(({ start, data }) => (
+          <li class="stop" style={`--at: ${start}`}>
+            <strong>{formatFactValue(data.value, locale, t)}</strong>
+            <span>{data.text.label}</span>
+          </li>
+        ))}
+      </ul>
+    </figcaption>
+  </figure>
+)}
+
+{name === 'sprout' && (
+  <svg class="art art-sprout" viewBox="0 0 160 140" aria-hidden="true">
+    <g class="plane hover">
+      <path d="M79 122C76 96 78 74 82 50L85 50.6C81 74 80 96 82 122Z" />
+      <path d="M81 78C58 80 40 68 34 46C58 44 76 56 81 78ZM82 64C84 40 100 24 124 20C126 44 110 62 82 64ZM83 50C74 38 74 24 84 12C94 24 94 38 83 50Z" />
+      <path d="M80 120C70 126 62 126 54 134C64 134 72 132 80 126C82 132 86 136 92 139C90 132 86 126 82 120Z" />
+    </g>
   </svg>
 )}
 

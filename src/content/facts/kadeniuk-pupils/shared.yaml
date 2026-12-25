@@ -1,0 +1,12 @@
+claim: "About 40,000 Ukrainian and American schoolchildren took part in the educational programme of Kadeniuk's plant experiment."
+value: { type: number, value: 40000 }
+verified: false
+sources:
+  - title: 'Леонід Каденюк'
+    publisher: 'Музей космонавтики ім. С. П. Корольова'
+    url: https://cosmosmuseum.info/leonid-kadenjuk/
+    accessed: 2026-12-25
+  - title: '24-та річниця польоту українського космонавта Леоніда Каденюка'
+    publisher: 'Аерокосмічний портал України'
+    url: https://space.com.ua/2021/11/19/24-richnitsya-polotu-ukrayinskogo-kosmonavta-leonida-kadenyuka/
+    accessed: 2026-12-25

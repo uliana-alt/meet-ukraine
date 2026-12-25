@@ -1,0 +1,8 @@
+claim: 'The Energia rocket was 58.8 m tall (58.765 m).'
+value: { type: number, value: 58.8, unit: meter }
+verified: false
+sources:
+  - title: 'Energia (rocket)'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/Energia_(rocket)
+    accessed: 2026-12-25

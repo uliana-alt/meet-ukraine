@@ -1,0 +1,12 @@
+claim: 'Leonid Kadeniuk was launched aboard the space shuttle Columbia (STS-87) on 19 November 1997.'
+value: { type: date, value: 1997-11-19 }
+verified: false
+sources:
+  - title: 'STS-87'
+    publisher: 'NASA'
+    url: https://www.nasa.gov/mission/sts-87/
+    accessed: 2026-12-25
+  - title: 'Леонід Каденюк'
+    publisher: 'Музей космонавтики ім. С. П. Корольова'
+    url: https://cosmosmuseum.info/leonid-kadenjuk/
+    accessed: 2026-12-25

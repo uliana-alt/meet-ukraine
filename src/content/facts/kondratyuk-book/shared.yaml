@@ -1,0 +1,8 @@
+claim: "Yurii Kondratyuk published 'The Conquest of Interplanetary Space' at his own expense in Novosibirsk in 1929."
+value: { type: date, value: 1929 }
+verified: false
+sources:
+  - title: 'Кондратюк Юрій Васильович'
+    publisher: 'Енциклопедія історії України'
+    url: https://www.history.org.ua/?termin=Kondratyuk_Yu
+    accessed: 2026-12-25
