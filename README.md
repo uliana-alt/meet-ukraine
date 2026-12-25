@@ -1,6 +1,6 @@
 # Meet Ukraine (working name)
 
-A multilingual, photo-led website that introduces Ukraine. See [CLAUDE.md](CLAUDE.md) for the brief.
+A multilingual, text-led website that introduces Ukraine. See [CLAUDE.md](CLAUDE.md) for the brief.
 
 Requires Node 24.16 or later. New to this? See [RUNNING.md](RUNNING.md) for step-by-step instructions.
 
@@ -20,7 +20,7 @@ The site name, address and base path are set in `site.config.ts`. To build for a
 Every item is a folder, `src/content/<type>/<slug>/`, with one `shared.yaml` for all languages and one text file per language:
 
 - `chapters` and `cards`: `en.md`, `uk.md` with a title, description and `status: draft` or `ready`
-  A chapter's text has one `## Heading` for each section listed in its `shared.yaml`, which sets that section's photo and facts
+  A chapter's text has one `## Heading` for each section listed in its `shared.yaml`, which sets that section's facts and optional photo
 - `photos`: `en.yaml`, `uk.yaml` with alt text and an optional caption
 - `facts`: `en.yaml`, `uk.yaml` with a label. The value and its sources are in `shared.yaml`
 

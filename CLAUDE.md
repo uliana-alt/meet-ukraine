@@ -1,6 +1,6 @@
 # Ukraine website: project brief
 
-A multilingual, photo-led website that introduces Ukraine to foreigners who know almost nothing about it.
+A multilingual website, led by its writing, that introduces Ukraine to foreigners who know almost nothing about it.
 This file is the source of truth. Items under "Open decisions" are not settled: ask, don't assume.
 
 ## Goal
@@ -18,7 +18,8 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 - No downbeat topics such as Chornobyl. Mriya's destruction in 2022 gets one line, no more.
 - No chapters on hospitality, food, sport or Eurovision. Sports champions can appear as fact cards.
 - Chapters are concrete and focused. Do not group them into parts.
-- Convey beauty through photographs more than text.
+- **The text is the main attraction.** We have no exclusive photos, so the writing must be outstanding: real scenes, people and surprising details, a clear rhythm, and emphasis where it counts. Photos support it.
+- Chapters are full stories, not captions. Sections may have no photo.
 - Never use Russian: not in content, UI, locales, placeholders or sample text.
 - Use Ukrainian-based spellings: Kyiv, Chornozem, Mriya. Keep established English forms of personal names (Sikorsky). Exception: use "Korolov", and mention the familiar spelling "Korolyov" once so readers recognise him.
 - Every number, date, record and "first" or "largest" claim needs a source. Never invent facts, quotes or sources. Mark anything unverified `TODO: verify` and keep it out of the published build.
@@ -77,7 +78,7 @@ Launch languages: English (`en`, default) and Ukrainian (`uk`, not `ua`). Many m
 
 The look is not decided yet. Do not use a ready-made theme; the site must not look like a blog.
 
-- Directions to compare: (a) premium photo book, (b) bold Ukrainian avant-garde, (c) interactive scrolling story.
+- Directions to compare: (a) premium illustrated book, led by typography, (b) bold Ukrainian avant-garde, (c) interactive scrolling story.
 - Core blocks: chapter opener, full-screen photo with caption and credit, text section, "It's actually Ukrainian" card, country comparison, chapter navigation.
 - Put colours, type, spacing and fonts in CSS custom properties so the look can change without rewriting components.
 - Fonts are per-language variables using `:lang()`. Prefer one family covering Latin and Ukrainian Cyrillic; headline fonts may differ by language. Test with: «Ґанок, їжак, єдність, Київ». Self-host fonts, and check that licences allow web use.
@@ -116,7 +117,9 @@ Do not build the other chapters until a design direction is chosen.
 
 ## Working style
 
+- Search in Ukrainian by default. Add English searches only for international matters, such as UN statistics.
 - Propose a short plan before large changes, and make small commits.
 - Ask before adding a dependency, and explain why it is needed.
 - Ask before pushing, making the repository public or deploying for the first time.
+- For each chapter, keep `source-texts/<slug>.md` up to date for the owner: each claim with the exact passage behind it, a verification log (every check, the sources compared, the result), all links used or found useful, and the full source texts. The folder is not in git, because the articles are copyrighted.
 - Update this file when a decision is made.
