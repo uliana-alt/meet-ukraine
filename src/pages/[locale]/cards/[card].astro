@@ -1,5 +1,6 @@
 ---
 import { getRelativeLocaleUrl } from 'astro:i18n';
+import Art from '../../../components/art/Art.astro';
 import FactList from '../../../components/FactList.astro';
 import Photo from '../../../components/Photo.astro';
 import SourceList from '../../../components/SourceList.astro';
@@ -23,7 +24,7 @@ const { locale } = Astro.params;
 const { card } = Astro.props;
 const t = useTranslations(locale);
 const { title, description, status } = card.text.data;
-const { photo, sources } = card.shared.data;
+const { art, photo, sources } = card.shared.data;
 const facts = card.shared.data.facts.map(({ id }) => id);
 ---
 
@@ -35,8 +36,9 @@ const facts = card.shared.data.facts.map(({ id }) => id);
   available={card.available}
   draft={status === 'draft'}
 >
-  <article>
-    <Photo slug={photo.id} locale={locale} priority />
+  <article class="card-page">
+    {photo && <Photo slug={photo.id} locale={locale} priority />}
+    {art && <Art name={art} locale={locale} />}
     <div class="wrap">
       <p>{t('card.label')}</p>
       <h1>{title}</h1>

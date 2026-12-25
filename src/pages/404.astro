@@ -1,6 +1,7 @@
 ---
 // GitHub Pages serves this one page for every missing address, whatever the
 // language, so it speaks all of them.
+import { Font } from 'astro:assets';
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import { siteConfig } from '../../site.config';
 import {
@@ -10,6 +11,7 @@ import {
   useTranslations,
 } from '../i18n';
 import '../styles/global.css';
+import '../styles/sky.css';
 
 const title = useTranslations(defaultLocale)('notFound.title');
 ---
@@ -21,6 +23,8 @@ const title = useTranslations(defaultLocale)('notFound.title');
     <meta name="viewport" content="width=device-width" />
     <meta name="robots" content="noindex" />
     <title>{`${title} | ${siteConfig.name}`}</title>
+    <Font cssVariable="--font-kyiv-contrast" />
+    <Font cssVariable="--font-arsenal" />
   </head>
   <body>
     <main class="wrap">

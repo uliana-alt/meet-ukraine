@@ -37,7 +37,7 @@ export const collections = {
       order: z.int().nonnegative(),
       /** A language can only be live when it has all core chapters. */
       core: z.boolean(),
-      cover: reference('photos'),
+      cover: reference('photos').optional(),
       art: z.enum(artNames).optional(),
       /** One per `## Heading` in the text files, in the same order. */
       sections: z
@@ -64,7 +64,7 @@ export const collections = {
     schema: z.strictObject({
       /** The chapter this card follows. */
       after: reference('chapters'),
-      photo: reference('photos'),
+      photo: reference('photos').optional(),
       art: z.enum(artNames).optional(),
       facts: z.array(reference('facts')).default([]),
       sources: z.array(sourceSchema).default([]),

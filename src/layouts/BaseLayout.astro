@@ -2,7 +2,6 @@
 import { getAbsoluteLocaleUrl, getRelativeLocaleUrl } from 'astro:i18n';
 import { siteConfig } from '../../site.config';
 import { Font } from 'astro:assets';
-import DesignSwitch from '../components/DesignSwitch.astro';
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
 import {
   activeLocales,
@@ -12,8 +11,7 @@ import {
 } from '../i18n';
 import '../styles/global.css';
 import '../styles/art.css';
-import '../styles/designs/avant-garde.css';
-import '../styles/designs/sky.css';
+import '../styles/sky.css';
 
 interface Props {
   locale: string;
@@ -70,20 +68,8 @@ const fullTitle =
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    {siteConfig.includeDrafts && (
-      <>
-        <Font cssVariable="--font-kyiv-black" />
-        <Font cssVariable="--font-kyiv-sans" />
-        <Font cssVariable="--font-arsenal" />
-        <Font cssVariable="--font-kyiv-contrast" />
-        <script is:inline>
-          document.documentElement.dataset.design =
-            new URLSearchParams(location.search).get('design') ||
-            localStorage.getItem('design') ||
-            'b';
-        </script>
-      </>
-    )}
+    <Font cssVariable="--font-kyiv-contrast" />
+    <Font cssVariable="--font-arsenal" />
   </head>
   <body>
     <a class="skip-link" href="#content">
@@ -97,7 +83,6 @@ const fullTitle =
       {draft && <p class="wrap draft">{t('draft.notice')}</p>}
       <slot />
     </main>
-    {siteConfig.includeDrafts && <DesignSwitch locale={locale} />}
   </body>
 </html>
 

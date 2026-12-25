@@ -1,19 +1,15 @@
 order: 5
 core: true
-cover: air-cover
 art: mriya
 sections:
-  - photo: sikorsky
-    art: yard
+  - art: yard
   - art: flight
     facts: [sikorsky-grand, muromets-kyiv]
   - art: rescue
     facts: [sikorsky-vs300]
-  - photo: antonov-ruslan
-    art: an2
+  - art: an2
     facts: [antonov-kyiv, an2-built]
-  - photo: mriya-ground
-    art: scale
+  - art: scale
     facts:
       - mriya-first-flight
       - muromets-wingspan

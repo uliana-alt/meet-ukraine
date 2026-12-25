@@ -60,7 +60,7 @@ async function loadModel(): Promise<ContentModel> {
           name: `chapters/${id}`,
           core: data.core,
           photos: ids([
-            data.cover,
+            ...(data.cover ? [data.cover] : []),
             ...data.sections.flatMap(({ photo }) => photo ?? []),
           ]),
           facts: ids(data.sections.flatMap(({ facts }) => facts)),
@@ -76,7 +76,7 @@ async function loadModel(): Promise<ContentModel> {
           name: `cards/${id}`,
           core: false,
           after: data.after.id,
-          photos: [data.photo.id],
+          photos: data.photo ? [data.photo.id] : [],
           facts: ids(data.facts),
           texts: cardTexts[id] ?? {},
         },

@@ -76,9 +76,9 @@ Launch languages: English (`en`, default) and Ukrainian (`uk`, not `ua`). Many m
 
 ## Design
 
-The look is not decided yet. Directions (b) and (c) are built on the homepage and `air` for comparison (December 2026): drafts have a B/C switch. When one is chosen, delete the other's stylesheet in `src/styles/designs/`, `DesignSwitch.astro` and `planned.ts`. Do not use a ready-made theme; the site must not look like a blog.
+The owner chose the interactive scrolling story, “the sky” (December 2026): one long sky that changes colour as the reader climbs, with drawings that respond to scrolling. It lives in `src/styles/sky.css` and `src/components/art`. Do not use a ready-made theme; the site must not look like a blog.
 
-- Directions to compare: (a) premium illustrated book, led by typography, (b) bold Ukrainian avant-garde, (c) interactive scrolling story.
+- Text stays readable without JavaScript and without motion.
 - Core blocks: chapter opener, full-screen photo with caption and credit, text section, "It's actually Ukrainian" card, country comparison, chapter navigation.
 - Put colours, type, spacing and fonts in CSS custom properties so the look can change without rewriting components.
 - Fonts are per-language variables using `:lang()`. Prefer one family covering Latin and Ukrainian Cyrillic; headline fonts may differ by language. Test with: «Ґанок, їжак, єдність, Київ». Self-host fonts, and check that licences allow web use.
@@ -103,16 +103,13 @@ Each page has its own title, description and social preview image in its languag
 2. Build localization with `en` and `uk`, including the switcher.
 3. Define content schemas for chapters, fact cards, shared facts and photos.
 4. Build the homepage and the `air` chapter in both languages, with placeholder photos and text marked as draft.
-5. Show the three design directions on those two screens, then stop for a decision.
-
-Do not build the other chapters until a design direction is chosen.
+5. Design direction: done, see Design.
 
 **Done when:** the build passes, both languages work on phone and desktop, links work both with and without a `base` path, and Lighthouse scores 90 or more in every category on both screens.
 
 ## Open decisions (ask the owner)
 
 - Site name and domain. Candidates: `ukrainemadeit.com`, `meetukraine.com`. Keep the name in one config value.
-- Design direction and fonts.
 - Whether the repository later moves from the personal account to an NGO one. For now it is `uliana-alt/meet-ukraine`, private.
 - Final chapter order and titles.
 - Licences for the code and for the content.

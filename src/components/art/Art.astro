@@ -107,23 +107,12 @@ const notes = Array.from({ length: 16 }, (_, i) => ({
 
 {name === 'mriya' && (
   <svg class="art art-mriya" viewBox="-60 -60 120 120" aria-hidden="true">
-    <g class="geo">
-      <circle class="s1" cx="16" cy="-4" r="38" />
-      <path class="s2" d="M2 14L60 -12V-1L2 25Z" />
-      <path class="s3" d="M-46 -52h22v22h-22Z" />
-      <path class="s4" d="M30 34h26v7h-26ZM36 45h20v3h-20Z" />
-    </g>
     <path class="plane" d={planePath('mriya')} />
   </svg>
 )}
 
 {name === 'yard' && (
   <svg class="art art-yard" viewBox="0 0 120 120" aria-hidden="true">
-    <g class="geo">
-      <path class="s1" d="M60 8L118 112H2Z" />
-      <circle class="s3" cx="96" cy="26" r="16" />
-      <path class="s2" d="M0 104h120v6H0Z" />
-    </g>
     <g class="plane">
       <path d="M58.5 26h3v64h-3ZM36 90h48v5H36ZM38 90L58 62h4L82 90h-5L60 66L43 90Z" />
       <path
@@ -141,11 +130,6 @@ const notes = Array.from({ length: 16 }, (_, i) => ({
 
 {name === 'rescue' && (
   <svg class="art art-rescue" viewBox="0 0 160 140" aria-hidden="true">
-    <g class="geo">
-      <circle class="s1" cx="112" cy="40" r="32" />
-      <path class="s2" d="M0 112L160 92V140H0Z" />
-      <path class="s3" d="M0 124L160 108V140H0Z" />
-    </g>
     <g class="plane">
       <g class="hover">
         <path d="M48 34C48 24 58 20 70 20H86C92 20 94 26 100 29L142 32V36L100 41C92 46 84 48 72 48H62C52 48 48 42 48 34Z" />
@@ -161,7 +145,6 @@ const notes = Array.from({ length: 16 }, (_, i) => ({
 
 {name === 'an2' && (
   <svg class="art art-an2" viewBox="0 0 200 128" aria-hidden="true">
-    <rect class="s1 geo" width="200" height="128" />
     {Array.from({ length: 40 }, (_, i) => (
       <path
         class:list={['plane', i === 19 && 'one']}
@@ -180,9 +163,6 @@ const notes = Array.from({ length: 16 }, (_, i) => ({
     aria-label={t('flight.label')}
     data-scroll
   >
-    <g class="geo">
-      <circle class="s2" cx="153" cy="458" r="56" />
-    </g>
     <path class="river" d={`M${line(dnipro)}`} />
     <path class="route ghost" d={`M${line(route)}`} />
     <path class="route drawn" d={`M${line(route)}`} pathLength="1" />
@@ -219,9 +199,6 @@ const notes = Array.from({ length: 16 }, (_, i) => ({
 {name === 'scale' && (
   <figure class="art art-scale" data-scroll>
     <svg viewBox="-48 -46 96 92" aria-hidden="true">
-      <g class="geo">
-        <circle class="s1" r="44" />
-      </g>
       {[...scale].reverse().map(({ plane, start }) => (
         <path
           class:list={['plane', plane]}
@@ -245,7 +222,6 @@ const notes = Array.from({ length: 16 }, (_, i) => ({
 
 {name === 'notes' && (
   <svg class="art art-notes" viewBox="0 0 500 140" aria-hidden="true">
-    <rect class="s1 geo" width="500" height="140" />
     {notes.map(({ x, y }, i) => (
       <g class:list={['note', `n${i % 4}`]}>
         <circle cx={x} cy={y} r="11" />
@@ -295,7 +271,6 @@ const notes = Array.from({ length: 16 }, (_, i) => ({
     };
     addEventListener('scroll', request, { passive: true });
     addEventListener('resize', request);
-    document.addEventListener('designchange', request);
     still.addEventListener('change', request);
     update();
   }

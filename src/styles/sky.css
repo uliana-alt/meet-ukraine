@@ -1,5 +1,5 @@
-/* Direction C: a scrolling story that climbs from a yard in Kyiv into the sky. */
-:root[data-design='c'] {
+/* The site's look: a scrolling story that climbs from a yard in Kyiv into the sky. */
+:root {
   --night: #0d1f3f;
   --day: #2160b8;
   --haze: #d9e9f5;
@@ -14,11 +14,7 @@
   --edge: clamp(1.25rem, 5vw, 5rem);
 }
 
-[data-design='c'] {
-  & .placeholder {
-    display: none;
-  }
-
+:root {
   & header.site {
     padding-inline: var(--edge);
     background: var(--night);
@@ -102,10 +98,6 @@
     display: block;
     inline-size: 100%;
     margin: 0;
-  }
-
-  & .geo {
-    display: none;
   }
 
   & .art-mriya {
@@ -282,6 +274,11 @@
     line-height: 1;
   }
 
+  & h2 a {
+    text-decoration-thickness: 0.035em;
+    text-underline-offset: 0.12em;
+  }
+
   /* Homepage chapters */
   & .chapters {
     max-inline-size: none;
@@ -349,6 +346,23 @@
     max-inline-size: 60rem;
     margin-inline: auto;
     fill: var(--sun);
+  }
+
+  & .card-page {
+    padding-block: 12svh;
+    background: linear-gradient(var(--night) 70%, var(--day));
+    color: #fff;
+  }
+
+  & .card-page h1 {
+    margin-block: 0.3em 0.5em;
+    font-size: clamp(3rem, 10vw, 7rem);
+    line-height: 1;
+  }
+
+  & .card-page p {
+    font-size: 1.375rem;
+    line-height: 1.6;
   }
 
   & .sources {

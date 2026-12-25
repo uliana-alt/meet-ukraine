@@ -1,10 +1,5 @@
-/* Neutral placeholder values. The design direction is not chosen yet. */
 :root {
-  --color-background: #fff;
-  --color-text: #1a1a1a;
   --color-placeholder: #d9d9d9;
-  --font-body: system-ui, sans-serif;
-  --font-heading: var(--font-body);
   --space-s: 0.75rem;
   --space-m: 1.5rem;
   --space-l: 4rem;
@@ -76,9 +71,4 @@ blockquote p {
   overflow: hidden;
   clip-path: inset(50%);
   white-space: nowrap;
-}
-
-/* Drawings appear only when a design direction is active. */
-:root:not([data-design]) .art {
-  display: none;
 }

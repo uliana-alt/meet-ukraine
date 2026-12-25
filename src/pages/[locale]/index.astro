@@ -3,8 +3,7 @@ import { getRelativeLocaleUrl } from 'astro:i18n';
 import { siteConfig } from '../../../site.config';
 import Art from '../../components/art/Art.astro';
 import CardTeaser from '../../components/CardTeaser.astro';
-import Photo from '../../components/Photo.astro';
-import { getCards, getChapters, getPhoto } from '../../content';
+import { getCards, getChapters } from '../../content';
 import { plannedChapters } from '../../content/planned';
 import { localePaths, useTranslations } from '../../i18n';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -17,10 +16,6 @@ const chapters = await getChapters(locale);
 const cards = await getCards(locale);
 
 const planned = siteConfig.includeDrafts ? (plannedChapters[locale] ?? []) : [];
-
-const hero = 'home';
-const showHero =
-  siteConfig.includeDrafts || (await getPhoto(hero, locale)).kind === 'photo';
 ---
 
 <BaseLayout
@@ -30,8 +25,7 @@ const showHero =
   draft
 >
   <div class="opener home">
-    {showHero && <Photo slug={hero} locale={locale} priority />}
-    {siteConfig.includeDrafts && <Art name="mriya" locale={locale} />}
+    <Art name="mriya" locale={locale} />
     <div class="wrap">
       <h1>{siteConfig.name}</h1>
       <p>{t('home.intro')}</p>

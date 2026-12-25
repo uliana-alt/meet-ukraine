@@ -20,7 +20,7 @@ The site name, address and base path are set in `site.config.ts`. To build for a
 Every item is a folder, `src/content/<type>/<slug>/`, with one `shared.yaml` for all languages and one text file per language:
 
 - `chapters` and `cards`: `en.md`, `uk.md` with a title, description and `status: draft` or `ready`
-  A chapter's text has one `## Heading` for each section listed in its `shared.yaml`, which sets that section's facts and optional photo
+  A chapter's text has one `## Heading` for each section listed in its `shared.yaml`, which sets that section's facts and its optional photo or drawing (`src/components/art`)
 - `photos`: `en.yaml`, `uk.yaml` with alt text and an optional caption
 - `facts`: `en.yaml`, `uk.yaml` with a label. The value and its sources are in `shared.yaml`
 
