@@ -32,6 +32,7 @@ const html = splitSections(chapter.text.rendered?.html ?? '');
 const cards = (await getCards(locale)).filter(
   ({ shared }) => shared.data.after.id === chapter.slug,
 );
+const longestWord = Math.max(...title.split(' ').map((word) => word.length));
 ---
 
 <BaseLayout
@@ -47,7 +48,7 @@ const cards = (await getCards(locale)).filter(
       {cover && <Photo slug={cover.id} locale={locale} priority />}
       {art && <Art name={art} locale={locale} />}
       <div class="wrap">
-        <h1>{title}</h1>
+        <h1 style={`--letters: ${longestWord}`}>{title}</h1>
         <Fragment set:html={html.lead} />
       </div>
     </div>

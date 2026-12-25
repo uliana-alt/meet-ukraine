@@ -1,0 +1,8 @@
+claim: "The 1860 edition of Shevchenko's Kobzar, paid for by Platon Symyrenko, had a print run of 6,050 copies."
+value: { type: number, value: 6050 }
+verified: false
+sources:
+  - title: 'Щирий друг Шевченка: до 200-річчя з дня народження Платона Симиренка'
+    publisher: 'Рідна Черкащина'
+    url: https://ck.ridna.ua/2021/01/05/shchyryy-druh-shevchenka-do-200-richchia-z-dnia-narodzhennia-platona-symyrenka/
+    accessed: 2026-12-25

@@ -1,0 +1,8 @@
+claim: "Since 2022, 341,048 tonnes of food have been bought through the World Food Programme under Ukraine's food initiative."
+value: { type: number, value: 341048, unit: tonne }
+verified: false
+sources:
+  - title: 'Україна відправить понад 17 тис. тонн продовольства'
+    publisher: 'LB.ua'
+    url: https://lb.ua/economics/2026/11/17/781842_ukrayina_vidpravit_ponad_17_tis.html
+    accessed: 2026-12-25

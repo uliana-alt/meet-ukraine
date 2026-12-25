@@ -25,7 +25,8 @@ If two files disagree, `CLAUDE.md` wins.
 | `shchedryk` card            | Short draft in both languages. Needs the same, and no source document yet    |
 | `space` chapter             | Full draft in both languages. Needs the owner's edits and a fact check       |
 | `science` chapter           | Full draft in both languages. Needs the owner's edits and a fact check       |
-| Other five chapters         | Not started. Research notes exist for all except `art`, which has only ideas |
+| `land` chapter              | Full draft in both languages. Needs the owner's edits and a fact check       |
+| Other four chapters         | Not started. Research notes exist for all except `art`, which has only ideas |
 | Map, pronunciation glossary | Not started                                                                  |
 | Social preview images       | Not started                                                                  |
 | Public website              | Never deployed. The deploy workflow exists but has not been tested           |
@@ -59,9 +60,16 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [ ] Approve the Ukrainian wording of the Mechnikov and Waksman quotes, which are our translations
 - [ ] Ask a specialist about the part on Ivan Puluj
 
+**To publish the `land` chapter**
+
+- [ ] Read `land` in both languages (`src/content/chapters/land/`) and correct what sounds wrong or flat, above all the Ukrainian
+- [ ] Check the facts with `../meet-ukraine-sources/land.md`. Its first section lists what to check first. All 7 figures still say “Not checked yet”
+- [ ] Approve the English wording of two lines from Shevchenko's poem, which is our translation
+- [ ] Check the export figures again before publishing: the sunflower oil forecast changes every month
+
 **Decisions**
 
-- [ ] Which chapter comes next? Suggested: `land`
+- [ ] Which chapter comes next? Suggested: `democracy`
 - [ ] Site name and domain: `ukrainemadeit.com`, `meetukraine.com` or another
 - [ ] Final chapter order and titles
 - [ ] Licences for the code and for the content
@@ -81,7 +89,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 ## Next steps
 
 1. The owner's list above.
-2. Write the next chapter. `land` was suggested, not decided: ask the owner.
+2. Write the next chapter. `democracy` was suggested, not decided: ask the owner.
 
 Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner's approval to deploy.
 
@@ -101,10 +109,11 @@ Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner'
 ## Easy to get wrong
 
 - A chapter needs exactly one `## Heading` for each entry under `sections` in its `shared.yaml`, in every language. Otherwise the build stops.
-- The colours of the sky are set by a section's position in the chapter (`.part:nth-of-type` in `src/styles/sky.css`). The default was chosen for `air`. `space` and `science` have their own sets, such as `[data-chapter='space']`; do the same for other chapters.
+- The colours of the sky are set by a section's position in the chapter (`.part:nth-of-type` in `src/styles/sky.css`). The default was chosen for `air`. `space`, `science` and `land` have their own sets, such as `[data-chapter='space']`; do the same for other chapters.
 - In the `rockets` drawing the golden parts are the ones made in Dnipro. Heights come from facts, outlines from `src/components/art/rockets.ts`.
 - Kondratyuk did not give NASA its route to the Moon, although many websites say so. `space.md` in the source documents explains why the text is worded as it is.
 - Ivan Puluj did not discover X-rays before Röntgen, although many websites say so. He had the lamp, but did not know what it emitted. `science.md` in the source documents explains the wording.
+- Ukraine does not have a quarter of the world's chornozem, although our own notes and many websites say so. It has 6 to 9 percent. It was also no longer first in sunflower oil exports in 2025/26. `land.md` in the source documents explains both.
 - The first kidney transplant was in Kherson or in Kharkiv. Sources disagree, and the owner decided to name both cities.
 - The wingspans in the `scale` drawing come from facts, but the outlines are in `src/components/art/planes.ts`. Change both.
 - `src/content/planned.ts` lists working titles shown only in drafts. Remove a title when its chapter exists, and the file when all do.

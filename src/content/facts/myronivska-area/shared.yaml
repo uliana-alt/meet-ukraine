@@ -1,0 +1,8 @@
+claim: 'In some years Myronivska 808 was grown on more than 10 million hectares (100,000 square kilometres).'
+value: { type: number, value: 100000, unit: square-kilometer }
+verified: false
+sources:
+  - title: 'Конструктор пшеничного колоса'
+    publisher: 'Голос України'
+    url: http://www.golos.com.ua/article/283868
+    accessed: 2026-12-25

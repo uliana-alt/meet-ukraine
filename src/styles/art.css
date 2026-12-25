@@ -136,3 +136,27 @@
 .art-tubes .glow {
   opacity: clamp(0, calc((var(--p) - var(--at)) * 8), 1);
 }
+
+/* The roots grow down as the reader digs deeper */
+.art-soil .root {
+  stroke-dasharray: 1;
+  stroke-dashoffset: calc(1 - var(--p));
+}
+
+.art-soil :is(.root, .grass) {
+  fill: none;
+  stroke-linecap: round;
+}
+
+.art-lanterns :is(.glow, .flame) {
+  opacity: clamp(0, calc((var(--p) - var(--at)) * 8), 1);
+}
+
+.art-lanterns .glow {
+  fill-opacity: 0.22;
+}
+
+/* Three ears stand from the start, the rest of the field follows */
+.art-field g {
+  opacity: clamp(0, calc((var(--p) - var(--at)) * 6), 1);
+}

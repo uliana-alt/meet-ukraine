@@ -1,0 +1,8 @@
+claim: 'Ukraine exported 37.46 million tonnes of grain and pulses in the 2025/26 marketing year.'
+value: { type: number, value: 37460000, unit: tonne }
+verified: false
+sources:
+  - title: 'Зерновий експорт України: підсумок 2025/2026 маркетингового року'
+    publisher: 'Bin.ua'
+    url: https://bin.ua/news/economics/aic/348308-zernovij-eksport-ukrayini-majzhe-375-mln-tonn-u.html
+    accessed: 2026-12-25

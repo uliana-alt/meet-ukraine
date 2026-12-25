@@ -1,0 +1,103 @@
+order: 2
+core: true
+art: wheat
+sections:
+  - art: soil
+    facts: [black-soils]
+  - {}
+  - art: chumak
+    facts: [odesa-grain]
+  - art: lanterns
+    facts: [kobzar-1860]
+  - art: field
+    facts: [kharkof-wheat, myronivska-area]
+  - facts: [grain-export, food-aid]
+sources:
+  - title: 'From a Single Seed'
+    publisher: 'Agriculture and Agri-Food Canada'
+    url: http://www5.agr.gc.ca/resources/prod/doc/publications/marquis/wheat-ble_e.pdf
+    accessed: 2026-12-25
+  - title: 'The Early History of Wheat Improvement in the Great Plains'
+    publisher: 'Agronomy Journal'
+    url: https://geog.utm.utoronto.ca/desrochers/wp-content/uploads/2020/06/Paulsen2008.pdf
+    accessed: 2026-12-25
+  - title: 'Global status of black soils'
+    publisher: 'FAO'
+    url: https://openknowledge.fao.org/server/api/core/bitstreams/a363b8ca-6856-4e57-8907-fdac9b911b78/content
+    accessed: 2026-12-25
+  - title: 'Global Map of Black Soils'
+    publisher: 'FAO'
+    url: https://www.fao.org/fileadmin/user_upload/GSP/black_soils/GSP_BlackSoil_Map.pdf
+    accessed: 2026-12-25
+  - title: 'Chernozem'
+    publisher: 'Encyclopedia of Ukraine'
+    url: https://www.encyclopediaofukraine.com/pages%5CC%5CH%5CChernozem.htm
+    accessed: 2026-12-25
+  - title: 'Чорноземи, скільки їх у нас?'
+    publisher: 'Голос України'
+    url: https://www.golos.com.ua/article/174781
+    accessed: 2026-12-25
+  - title: 'Against Leptines'
+    publisher: 'Perseus Digital Library'
+    url: http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0072%3Aspeech%3D20%3Asection%3D32
+    accessed: 2026-12-25
+  - title: 'Забуті дороги. Історія чумацького промислу'
+    publisher: 'Локальна історія'
+    url: https://localhistory.org.ua/texts/statti/zabuti-dorogi-istoriia-chumatskogo-promislu/
+    accessed: 2026-12-25
+  - title: 'Чумацтво'
+    publisher: 'Енциклопедія історії України'
+    url: https://resource.history.org.ua/cgi-bin/eiu/history.exe?Z21ID=&I21DBN=DOP&P21DBN=EIU&S21STN=1&S21REF=10&S21FMT=eiu_all&C21COM=S&S21CNR=20&S21P01=0&S21P02=0&S21P03=TRN%3D&S21COLORTERMS=0&S21STR=Chumatstvo
+    accessed: 2026-12-25
+  - title: 'Одеський морський порт'
+    publisher: 'Енциклопедія Сучасної України'
+    url: https://esu.com.ua/article-75215
+    accessed: 2026-12-25
+  - title: 'The Innocents Abroad'
+    publisher: 'Project Gutenberg'
+    url: https://www.gutenberg.org/ebooks/3176
+    accessed: 2026-12-25
+  - title: 'Відвідання Т. Г. Шевченком цукрового заводу Яхненка і Симиренка'
+    publisher: 'Ізборник'
+    url: http://litopys.org.ua/shevchenko/spog68.htm
+    accessed: 2026-12-25
+  - title: 'Симиренки'
+    publisher: 'Енциклопедія Сучасної України'
+    url: https://esu.com.ua/article-888190
+    accessed: 2026-12-25
+  - title: 'Щирий друг Шевченка: до 200-річчя з дня народження Платона Симиренка'
+    publisher: 'Рідна Черкащина'
+    url: https://ck.ridna.ua/2021/01/05/shchyryy-druh-shevchenka-do-200-richchia-z-dnia-narodzhennia-platona-symyrenka/
+    accessed: 2026-12-25
+  - title: 'Ренет народної любові'
+    publisher: 'Україна молода'
+    url: https://umoloda.kyiv.ua/number/3695/188/154538/
+    accessed: 2026-12-25
+  - title: 'Turkey Red Wheat'
+    publisher: 'Kansas Historical Society'
+    url: https://www.kansashistory.gov/kansapedia/turkey-red-wheat/16789
+    accessed: 2026-12-25
+  - title: "Farmers' Bulletin No. 1280"
+    publisher: 'US Department of Agriculture'
+    url: https://en.wikisource.org/wiki/Farmers'_Bulletin._No.1280
+    accessed: 2026-12-25
+  - title: 'Конструктор пшеничного колоса'
+    publisher: 'Голос України'
+    url: http://www.golos.com.ua/article/283868
+    accessed: 2026-12-25
+  - title: 'Зерновий експорт України: підсумок 2025/2026 маркетингового року'
+    publisher: 'Bin.ua'
+    url: https://bin.ua/news/economics/aic/348308-zernovij-eksport-ukrayini-majzhe-375-mln-tonn-u.html
+    accessed: 2026-12-25
+  - title: 'Найбільші покупці українського зерна у 2025/26 маркетинговому році'
+    publisher: 'Latifundist.com'
+    url: https://latifundist.com/novosti/70635-nazvano-najbilshih-pokuptsiv-ukrayinskogo-zerna-u-2025-26-marketingovomu-rotsi
+    accessed: 2026-12-25
+  - title: 'Україна вперше за 20 років втратила лідерство в експорті соняшникової олії'
+    publisher: 'Дзеркало тижня'
+    url: https://zn.ua/ukr/ECONOMICS/ukrajina-vpershe-za-20-rokiv-vtratila-liderstvo-v-eksporti-sonjashnikovoji-oliji-usda.html
+    accessed: 2026-12-25
+  - title: 'Україна відправить понад 17 тис. тонн продовольства'
+    publisher: 'LB.ua'
+    url: https://lb.ua/economics/2026/11/17/781842_ukrayina_vidpravit_ponad_17_tis.html
+    accessed: 2026-12-25

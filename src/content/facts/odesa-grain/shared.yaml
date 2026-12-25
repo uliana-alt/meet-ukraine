@@ -1,0 +1,8 @@
+claim: 'From the 1880s to 1913 the port of Odesa handled an average of 2,153,000 tonnes of grain a year.'
+value: { type: number, value: 2153000, unit: tonne }
+verified: false
+sources:
+  - title: 'Одеський морський порт'
+    publisher: 'Енциклопедія Сучасної України'
+    url: https://esu.com.ua/article-75215
+    accessed: 2026-12-25

@@ -231,6 +231,53 @@ const guards = Array.from({ length: 34 }, (_, i) => {
     r: 6 + (i % 3),
   };
 });
+
+/** One ear of wheat, growing up from 0,0: pairs of grains, a tip and beards. */
+const ear = [
+  ...[0, 1, 2, 3, 4, 5].map((i) => {
+    const y = -9 - i * 5.5;
+    return `M0 ${y}C-6 ${y - 1} -7 ${y - 7} -4 ${y - 10}C-1 ${y - 8} 0 ${y - 4} 0 ${y}C6 ${y - 1} 7 ${y - 7} 4 ${y - 10}C1 ${y - 8} 0 ${y - 4} 0 ${y}Z`;
+  }),
+  'M0 -40C-3 -45 -2 -50 0 -53C2 -50 3 -45 0 -40Z',
+].join('');
+
+/** Grass roots, each a wavy line that grows down into the soil. */
+const roots = Array.from({ length: 24 }, (_, i) => {
+  const x = 12 + i * 12;
+  const depth = 110 + ((i * 67) % 150);
+  const lean = ((i * 29) % 21) - 10;
+  return `M${x} 90q${lean} ${depth * 0.25} 0 ${depth * 0.5}t${lean / 2} ${depth * 0.5}`;
+});
+/** Old burrows that animals dug through the soil and that later filled in. */
+const burrows = [
+  [58, 432, 15],
+  [128, 462, -20],
+  [206, 426, 10],
+  [262, 470, -12],
+  [86, 500, 5],
+] as const;
+
+/** Stars of the Milky Way, scattered along a slanting band. */
+const stars = Array.from({ length: 150 }, (_, i) => {
+  const along = ((i * 61) % 150) / 150;
+  const spread = (((i * 37) % 100) / 100 - 0.5) * (((i * 53) % 100) / 100);
+  return {
+    cx: Math.round(20 + along * 280 + spread * 150),
+    cy: Math.round(430 - along * 410 + spread * 150),
+    r: 0.8 + (i % 4) * 0.5,
+  };
+});
+
+/** Ears in the field: three at first, then row upon row. */
+const field = Array.from({ length: 60 }, (_, i) => {
+  const row = Math.floor(i / 15);
+  const nth = i % 15;
+  return {
+    x: 24 + nth * 54 + (row % 2) * 27,
+    y: 130 + row * 42,
+    at: row === 3 && nth > 5 && nth < 9 ? -1 : ((i * 23) % 60) / 70,
+  };
+});
 ---
 
 {name === 'mriya' && (
@@ -566,6 +613,129 @@ const guards = Array.from({ length: 34 }, (_, i) => {
       >
         <path d="M-7 12V-4A7 7 0 0 1 7 -4V12Z" />
         <path class="glow" d="M-7 12V-4A7 7 0 0 1 7 -4V12Z" />
+      </g>
+    ))}
+  </svg>
+)}
+
+{name === 'wheat' && (
+  <svg class="art art-opener" viewBox="-60 -60 120 120" aria-hidden="true">
+    <g class="plane">
+      {[-1, 0, 1].map((side) => (
+        <g transform={`translate(0 52) rotate(${side * 17})`}>
+          <path d="M-0.700 0H0.700V-60H-0.700Z" />
+          <path
+            d={ear}
+            transform={`translate(0 ${side === 0 ? -50 : -44}) scale(0.950)`}
+          />
+        </g>
+      ))}
+    </g>
+  </svg>
+)}
+
+{name === 'soil' && (
+  <svg
+    class="art art-soil"
+    viewBox="0 0 300 540"
+    aria-hidden="true"
+    data-scroll
+  >
+    <defs>
+      <linearGradient id="soil-depth" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" class="top" />
+        <stop offset="0.600" class="top" />
+        <stop offset="0.820" class="clay" />
+      </linearGradient>
+    </defs>
+    <rect y="90" width="300" height="450" fill="url(#soil-depth)" />
+    {burrows.map(([cx, cy, turn]) => (
+      <ellipse
+        class="burrow"
+        cx={cx}
+        cy={cy}
+        rx="19"
+        ry="9"
+        transform={`rotate(${turn} ${cx} ${cy})`}
+      />
+    ))}
+    {roots.map((d) => (
+      <path class="root" d={d} pathLength="1" />
+    ))}
+    {roots.map((_, i) => (
+      <path
+        class="grass"
+        d={`M${12 + i * 12} 91q${(i % 5) - 2} -${28 + ((i * 17) % 22)} ${((i * 13) % 19) - 4} -${44 + ((i * 17) % 30)}`}
+      />
+    ))}
+  </svg>
+)}
+
+{name === 'chumak' && (
+  <svg
+    class="art art-chumak"
+    viewBox="0 0 320 540"
+    aria-hidden="true"
+    data-scroll
+  >
+    {stars.map((star) => (
+      <circle class="star" {...star} />
+    ))}
+    <path class="ground" d="M0 508C80 462 240 462 320 508Z" />
+    <path
+      class="route drawn"
+      d="M60 485C120 471 195 471 255 484"
+      pathLength="1"
+    />
+    <g class="traveller">
+      <g class="cart">
+        <path d="M-46 -25L-40 -13H2L8 -25Q-19 -42 -46 -25ZM2 -14L34 -17V-15L2 -11Z" />
+        <path
+          fill-rule="evenodd"
+          d="M-31 -18a9 9 0 1 0 0.100 0ZM-31 -15.500a6.500 6.500 0 1 1 -0.100 0ZM-7 -18a9 9 0 1 0 0.100 0ZM-7 -15.500a6.500 6.500 0 1 1 -0.100 0Z"
+        />
+        <path d="M-32 -18h2v18h-2ZM-40 -10v2h18v-2ZM-8 -18h2v18h-2ZM-16 -10v2h18v-2Z" />
+        <path d="M18 -21Q28 -25 40 -23L46 -26Q48 -32 55 -33Q50 -30 50 -27L56 -22Q56 -18 52 -18L47 -19L43 -10L43 0H40L38 -9H25L23 0H20L20 -10Q16 -14 18 -21Z" />
+      </g>
+    </g>
+  </svg>
+)}
+
+{name === 'lanterns' && (
+  <svg
+    class="art art-lanterns"
+    viewBox="0 0 500 160"
+    aria-hidden="true"
+    data-scroll
+  >
+    {[0, 1, 2, 3, 4].map((i) => (
+      <g
+        transform={`translate(${50 + i * 100} 150)`}
+        style={`--at: ${0.15 + i * 0.13}`}
+      >
+        <circle class="glow" cy="-108" r="34" />
+        <path d="M-2 0V-90H2V0ZM-8 0V-5H8V0ZM-7 -92H7V-88H-7ZM-14 -126H14L6 -135H-6ZM-1 -140H1V-134H-1Z" />
+        <path class="glass" d="M-12 -124H12L7 -93H-7Z" />
+        <path
+          class="flame"
+          d="M0 -97C-6 -101 -4 -108 0 -116C4 -108 6 -101 0 -97Z"
+        />
+      </g>
+    ))}
+  </svg>
+)}
+
+{name === 'field' && (
+  <svg
+    class="art art-field"
+    viewBox="0 0 820 300"
+    aria-hidden="true"
+    data-scroll
+  >
+    {field.map(({ x, y, at }) => (
+      <g transform={`translate(${x} ${y})`} style={`--at: ${at}`}>
+        <path d={`M-0.900 -8H0.900V${300 - y}H-0.900Z`} />
+        <path d={ear} transform="translate(0 6) scale(1.250)" />
       </g>
     ))}
   </svg>

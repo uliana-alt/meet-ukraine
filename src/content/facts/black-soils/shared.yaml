@@ -1,0 +1,12 @@
+claim: 'Ukraine has about 34.2 million hectares (342,000 square kilometres) of black soils.'
+value: { type: number, value: 342000, unit: square-kilometer }
+verified: false
+sources:
+  - title: 'Global Map of Black Soils'
+    publisher: 'FAO'
+    url: https://www.fao.org/fileadmin/user_upload/GSP/black_soils/GSP_BlackSoil_Map.pdf
+    accessed: 2026-12-25
+  - title: 'Global status of black soils'
+    publisher: 'FAO'
+    url: https://openknowledge.fao.org/server/api/core/bitstreams/a363b8ca-6856-4e57-8907-fdac9b911b78/content
+    accessed: 2026-12-25

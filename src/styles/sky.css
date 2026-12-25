@@ -70,7 +70,11 @@
 
   & .opener h1 {
     margin: 0;
-    font-size: clamp(5rem, 20vw, 16rem);
+    /* A long title shrinks until its longest word fits */
+    font-size: min(
+      clamp(5rem, 20vw, 16rem),
+      calc((100vw - 2 * var(--edge)) / (var(--letters, 1) * 0.72))
+    );
     line-height: 0.9;
   }
 
@@ -260,6 +264,50 @@
     }
   }
 
+  /* The land chapter: a field, the sea, a night on the steppe and a village with gas lamps */
+  & [data-chapter='land'] .part {
+    padding-block-start: 34svh;
+    color: var(--ink);
+
+    &:nth-of-type(1) {
+      --sky: var(--wheat);
+    }
+
+    &:nth-of-type(2) {
+      --from: var(--wheat);
+      --sky: var(--day);
+
+      color: #fff;
+    }
+
+    &:nth-of-type(3) {
+      --from: var(--day);
+      --sky: var(--night);
+
+      color: #fff;
+    }
+
+    &:nth-of-type(4) {
+      --from: var(--night);
+      --sky: var(--night);
+
+      padding-block-start: 18svh;
+      color: #fff;
+    }
+
+    &:nth-of-type(5) {
+      --from: var(--night);
+      --sky: var(--haze);
+
+      padding-block-start: 40svh;
+    }
+
+    &:nth-of-type(6) {
+      --from: var(--haze);
+      --sky: var(--wheat);
+    }
+  }
+
   & .wrap {
     max-inline-size: 44rem;
   }
@@ -438,6 +486,74 @@
 
   & .art-tubes .glow {
     fill: var(--sun);
+  }
+
+  & .art-soil,
+  & .art-chumak {
+    max-block-size: 90svh;
+    margin-block-end: var(--space-l);
+  }
+
+  & .art-soil .top {
+    stop-color: #1f1713;
+  }
+
+  & .art-soil .clay {
+    stop-color: #c99a5b;
+  }
+
+  & .art-soil .burrow {
+    fill: #3a2a20;
+  }
+
+  & .art-soil .root {
+    stroke: #d9c39a;
+    stroke-width: 1.2;
+  }
+
+  & .art-soil .grass {
+    stroke: #55702c;
+    stroke-width: 2.5;
+  }
+
+  & .art-chumak .star {
+    fill: #fff;
+  }
+
+  & .art-chumak .ground {
+    fill: #071329;
+  }
+
+  & .art-chumak .route {
+    stroke: var(--sun);
+    stroke-width: 2;
+  }
+
+  & .art-chumak .cart {
+    fill: var(--wheat);
+  }
+
+  & .art-lanterns,
+  & .art-field {
+    max-inline-size: 60rem;
+    margin: 0 auto var(--space-l);
+    padding-inline: var(--edge);
+  }
+
+  & .art-lanterns {
+    fill: #7f9cc9;
+  }
+
+  & .art-lanterns .glass {
+    fill: #35527f;
+  }
+
+  & .art-lanterns :is(.glow, .flame) {
+    fill: var(--sun);
+  }
+
+  & .art-field {
+    fill: #a5650f;
   }
 
   & .art-rockets .others {

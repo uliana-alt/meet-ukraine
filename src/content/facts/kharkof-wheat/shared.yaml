@@ -1,0 +1,12 @@
+claim: 'Kharkof wheat was introduced to the United States from Starobilsk by Mark Carleton in 1900.'
+value: { type: date, value: 1900 }
+verified: false
+sources:
+  - title: "Farmers' Bulletin No. 1280"
+    publisher: 'US Department of Agriculture'
+    url: https://en.wikisource.org/wiki/Farmers'_Bulletin._No.1280
+    accessed: 2026-12-25
+  - title: 'The Early History of Wheat Improvement in the Great Plains'
+    publisher: 'Agronomy Journal'
+    url: https://geog.utm.utoronto.ca/desrochers/wp-content/uploads/2020/06/Paulsen2008.pdf
+    accessed: 2026-12-25
