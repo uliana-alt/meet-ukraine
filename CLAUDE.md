@@ -76,12 +76,14 @@ Launch languages: English (`en`, default) and Ukrainian (`uk`, not `ua`). Many m
 
 ## Design
 
-The look is not decided yet. Do not use a ready-made theme; the site must not look like a blog.
+The look is not decided yet. Directions (b) and (c) are built on the homepage and `air` for comparison (December 2026): drafts have a B/C switch. When one is chosen, delete the other's stylesheet in `src/styles/designs/`, `DesignSwitch.astro` and `planned.ts`. Do not use a ready-made theme; the site must not look like a blog.
 
 - Directions to compare: (a) premium illustrated book, led by typography, (b) bold Ukrainian avant-garde, (c) interactive scrolling story.
 - Core blocks: chapter opener, full-screen photo with caption and credit, text section, "It's actually Ukrainian" card, country comparison, chapter navigation.
 - Put colours, type, spacing and fonts in CSS custom properties so the look can change without rewriting components.
 - Fonts are per-language variables using `:lang()`. Prefer one family covering Latin and Ukrainian Cyrillic; headline fonts may differ by language. Test with: «Ґанок, їжак, єдність, Київ». Self-host fonts, and check that licences allow web use.
+- Use typefaces by Ukrainian designers. In use: Kyiv*Type (Dmytro Rastvortsev, free, files must stay unmodified) and Arsenal (Andrij Shevchenko, OFL). The owner rejected Fixel.
+- With no exclusive photos, illustrations are drawn in code (`src/components/art`), to scale and from sourced figures.
 - Never put text inside images.
 - Mobile first. Meet WCAG 2.2 AA: contrast, keyboard use, alt text in every language, `prefers-reduced-motion`.
 

@@ -77,3 +77,8 @@ blockquote p {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+/* Drawings appear only when a design direction is active. */
+:root:not([data-design]) .art {
+  display: none;
+}

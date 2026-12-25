@@ -1,0 +1,73 @@
+/* Behaviour the drawings share in every design. --p runs from 0 to 1 while scrolling. */
+.art {
+  --p: 1;
+}
+
+.route,
+.river {
+  fill: none;
+  stroke-linejoin: round;
+}
+
+.route.ghost {
+  stroke-dasharray: 2 7;
+  opacity: 0.6;
+}
+
+.route.drawn {
+  stroke-dasharray: 1;
+  stroke-dashoffset: calc(1 - var(--p));
+}
+
+.stop,
+.art-scale .plane {
+  opacity: clamp(0, calc((var(--p) - var(--at)) * 12 + 1), 1);
+}
+
+.stop text {
+  fill: currentcolor;
+  font-size: 17px;
+}
+
+.stop.city text:not(.note) {
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.art-scale {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.art-scale svg {
+  inline-size: 100%;
+  min-block-size: 0;
+  max-block-size: 44rem;
+  flex: 1;
+}
+
+.art-scale ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-m);
+  justify-content: center;
+  margin: 0;
+  padding: var(--space-m);
+  list-style: none;
+}
+
+.art-scale li {
+  max-inline-size: 13rem;
+}
+
+.art-scale li strong {
+  display: block;
+  font-size: 2rem;
+  line-height: 1.1;
+}
+
+.art-scale li span {
+  font-size: 0.9375rem;
+}

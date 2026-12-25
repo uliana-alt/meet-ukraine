@@ -1,9 +1,11 @@
 ---
 import { getRelativeLocaleUrl } from 'astro:i18n';
+import Art from '../../components/art/Art.astro';
 import CardTeaser from '../../components/CardTeaser.astro';
 import FactList from '../../components/FactList.astro';
 import Photo from '../../components/Photo.astro';
 import SourceList from '../../components/SourceList.astro';
+import { siteConfig } from '../../../site.config';
 import { getCards, getChapters, splitSections } from '../../content';
 import { localePaths, useTranslations } from '../../i18n';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -25,8 +27,10 @@ const { locale } = Astro.params;
 const { chapter, next } = Astro.props;
 const t = useTranslations(locale);
 const { title, description, status } = chapter.text.data;
-const { cover, sections, sources } = chapter.shared.data;
+const { art, cover, sections, sources } = chapter.shared.data;
 const html = splitSections(chapter.text.rendered?.html ?? '');
+// Drawings belong to the design directions, which are not decided yet.
+const showArt = siteConfig.includeDrafts;
 const cards = (await getCards(locale)).filter(
   ({ shared }) => shared.data.after.id === chapter.slug,
 );
@@ -40,22 +44,35 @@ const cards = (await getCards(locale)).filter(
   available={chapter.available}
   draft={status === 'draft'}
 >
-  <article>
-    <Photo slug={cover.id} locale={locale} priority />
-    <div class="wrap">
-      <h1>{title}</h1>
-      <Fragment set:html={html.lead} />
+  <article class="chapter">
+    <div class="opener">
+      <Photo slug={cover.id} locale={locale} priority />
+      {showArt && art && <Art name={art} locale={locale} />}
+      <div class="wrap">
+        <h1>{title}</h1>
+        <Fragment set:html={html.lead} />
+      </div>
     </div>
-    {sections.map(({ photo, facts }, index) => (
-      <section>
+    {sections.map(({ photo, art, facts }, index) => (
+      <section class="part" data-art={showArt ? art : undefined}>
         {photo && <Photo slug={photo.id} locale={locale} />}
+        {showArt && art && <Art name={art} locale={locale} />}
         <div class="wrap">
           <Fragment set:html={html.sections[index]} />
-          <FactList slugs={facts.map(({ id }) => id)} locale={locale} />
+          <FactList
+            slugs={facts
+              .map(({ id }) => id)
+              // The scale drawing already shows the wingspans.
+              .filter(
+                (id) =>
+                  !(showArt && art === 'scale' && id.endsWith('-wingspan')),
+              )}
+            locale={locale}
+          />
         </div>
       </section>
     ))}
-    <div class="wrap">
+    <div class="wrap sources">
       <SourceList
         sources={sources}
         facts={sections.flatMap(({ facts }) => facts.map(({ id }) => id))}
@@ -66,7 +83,7 @@ const cards = (await getCards(locale)).filter(
   {cards.map((card) => (
     <CardTeaser card={card} locale={locale} />
   ))}
-  <nav class="wrap" aria-label={t('chapter.label')}>
+  <nav class="wrap onward" aria-label={t('chapter.label')}>
     {next && (
       <p>
         <a href={getRelativeLocaleUrl(locale, next.slug)}>

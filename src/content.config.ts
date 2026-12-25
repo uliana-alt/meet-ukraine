@@ -6,6 +6,7 @@ import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import {
+  artNames,
   factSchema,
   factTextSchema,
   pageTextSchema,
@@ -37,11 +38,13 @@ export const collections = {
       /** A language can only be live when it has all core chapters. */
       core: z.boolean(),
       cover: reference('photos'),
+      art: z.enum(artNames).optional(),
       /** One per `## Heading` in the text files, in the same order. */
       sections: z
         .array(
           z.strictObject({
             photo: reference('photos').optional(),
+            art: z.enum(artNames).optional(),
             facts: z.array(reference('facts')).default([]),
           }),
         )
@@ -62,6 +65,7 @@ export const collections = {
       /** The chapter this card follows. */
       after: reference('chapters'),
       photo: reference('photos'),
+      art: z.enum(artNames).optional(),
       facts: z.array(reference('facts')).default([]),
       sources: z.array(sourceSchema).default([]),
     }),

@@ -2,6 +2,8 @@
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import type { Card } from '../content';
 import { useTranslations } from '../i18n';
+import { siteConfig } from '../../site.config';
+import Art from './art/Art.astro';
 import Photo from './Photo.astro';
 
 interface Props {
@@ -14,8 +16,11 @@ const t = useTranslations(locale);
 const { title, description } = card.text.data;
 ---
 
-<article>
+<article class="card">
   <Photo slug={card.shared.data.photo.id} locale={locale} />
+  {siteConfig.includeDrafts && card.shared.data.art && (
+    <Art name={card.shared.data.art} locale={locale} />
+  )}
   <div>
     <p>{t('card.label')}</p>
     <h2>

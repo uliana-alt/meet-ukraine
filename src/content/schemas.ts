@@ -14,6 +14,18 @@ const partialDate = z.preprocess(
   ]),
 );
 
+/** Drawings in `src/components/art`. */
+export const artNames = [
+  'mriya',
+  'yard',
+  'flight',
+  'rescue',
+  'an2',
+  'scale',
+  'notes',
+] as const;
+export type ArtName = (typeof artNames)[number];
+
 export const sourceSchema = z.strictObject({
   title: text,
   publisher: text,

@@ -1,0 +1,302 @@
+---
+import { getFact } from '../../content';
+import type { ArtName } from '../../content/schemas';
+import { useTranslations, type UiKey } from '../../i18n';
+import { formatFactValue } from '../../i18n/format';
+import { planePath, type PlaneName } from './planes';
+
+interface Props {
+  name: ArtName;
+  locale: string;
+}
+
+const { name, locale } = Astro.props;
+const t = useTranslations(locale);
+
+/** Longitude and latitude to drawing units. */
+const at = (lon: number, lat: number): [number, number] => [
+  150 + (lon - 30.4) * 40 * Math.cos((55 * Math.PI) / 180),
+  (60.4 - lat) * 46,
+];
+const line = (points: [number, number][]) =>
+  points
+    .map(([lon, lat]) =>
+      at(lon, lat)
+        .map((n) => n.toFixed(1))
+        .join(' '),
+    )
+    .join('L');
+
+const route: [number, number][] = [
+  [30.31, 59.99],
+  [30.2, 55.19],
+  [30.41, 54.51],
+  [30.29, 54.21],
+  [30.52, 50.45],
+];
+const dnipro: [number, number][] = [
+  [32.05, 54.78],
+  [31.0, 54.6],
+  [30.41, 54.51],
+  [30.29, 54.21],
+  [30.33, 53.9],
+  [30.25, 53.1],
+  [30.03, 52.9],
+  [30.39, 52.36],
+  [30.8, 51.94],
+  [30.55, 51.3],
+  [30.56, 50.45],
+  [31.4, 49.8],
+];
+const stops: {
+  point: [number, number];
+  key: UiKey;
+  note?: UiKey;
+  start: number;
+  left?: boolean;
+  city?: boolean;
+}[] = [
+  {
+    point: [30.31, 59.99],
+    key: 'flight.petersburg',
+    note: 'flight.takeoff',
+    start: 0,
+    city: true,
+  },
+  { point: [30.23, 56.5], key: 'flight.breakfast', start: 0.34 },
+  {
+    point: [30.2, 55.19],
+    key: 'flight.vitebsk',
+    start: 0.48,
+    left: true,
+    city: true,
+  },
+  { point: [30.41, 54.51], key: 'flight.orsha', start: 0.55, city: true },
+  { point: [30.29, 54.21], key: 'flight.field', start: 0.6, left: true },
+  { point: [30.42, 52.1], key: 'flight.clouds', start: 0.8 },
+  {
+    point: [30.52, 50.45],
+    key: 'flight.kyiv',
+    note: 'flight.domes',
+    start: 0.94,
+    city: true,
+  },
+];
+
+const scale: { plane: PlaneName; fact: string; start: number }[] = [
+  { plane: 'muromets', fact: 'muromets-wingspan', start: 0 },
+  { plane: 'ruslan', fact: 'ruslan-wingspan', start: 0.3 },
+  { plane: 'mriya', fact: 'mriya-wingspan', start: 0.6 },
+];
+const spans =
+  name === 'scale'
+    ? await Promise.all(
+        scale.map(async (item) => ({
+          ...item,
+          data: await getFact(item.fact, locale),
+        })),
+      )
+    : [];
+
+/** The four notes of “Shchedryk”, over and over. */
+const notes = Array.from({ length: 16 }, (_, i) => ({
+  x: 25 + i * 30,
+  y: [40, 62, 40, 106][i % 4] ?? 40,
+}));
+---
+
+{name === 'mriya' && (
+  <svg class="art art-mriya" viewBox="-60 -60 120 120" aria-hidden="true">
+    <g class="geo">
+      <circle class="s1" cx="16" cy="-4" r="38" />
+      <path class="s2" d="M2 14L60 -12V-1L2 25Z" />
+      <path class="s3" d="M-46 -52h22v22h-22Z" />
+      <path class="s4" d="M30 34h26v7h-26ZM36 45h20v3h-20Z" />
+    </g>
+    <path class="plane" d={planePath('mriya')} />
+  </svg>
+)}
+
+{name === 'yard' && (
+  <svg class="art art-yard" viewBox="0 0 120 120" aria-hidden="true">
+    <g class="geo">
+      <path class="s1" d="M60 8L118 112H2Z" />
+      <circle class="s3" cx="96" cy="26" r="16" />
+      <path class="s2" d="M0 104h120v6H0Z" />
+    </g>
+    <g class="plane">
+      <path d="M58.5 26h3v64h-3ZM36 90h48v5H36ZM38 90L58 62h4L82 90h-5L60 66L43 90Z" />
+      <path
+        class="rotor"
+        d="M16 26C30 21 46 24 60 28C74 32 90 35 104 30C90 38 74 38 60 32C46 27 30 26 16 26Z"
+      />
+      <path
+        class="rotor back"
+        d="M104 42C90 37 74 40 60 44C46 48 30 51 16 46C30 54 46 54 60 48C74 43 90 42 104 42Z"
+      />
+      <path d="M50 78h20v12h-20Z" />
+    </g>
+  </svg>
+)}
+
+{name === 'rescue' && (
+  <svg class="art art-rescue" viewBox="0 0 160 140" aria-hidden="true">
+    <g class="geo">
+      <circle class="s1" cx="112" cy="40" r="32" />
+      <path class="s2" d="M0 112L160 92V140H0Z" />
+      <path class="s3" d="M0 124L160 108V140H0Z" />
+    </g>
+    <g class="plane">
+      <g class="hover">
+        <path d="M48 34C48 24 58 20 70 20H86C92 20 94 26 100 29L142 32V36L100 41C92 46 84 48 72 48H62C52 48 48 42 48 34Z" />
+        <path d="M74 12h4v9h-4ZM22 10h108v3H22ZM138 20h3v26h-3ZM56 48h2v7h-2ZM86 46h2v9h-2ZM48 55h48v2H48Z" />
+        <path class="rope" d="M72 48h1.4v36H72Z" />
+        <circle cx="72.7" cy="86" r="3.2" />
+        <path d="M70 89h5.4l1 12h-7.4Z" />
+      </g>
+      <path d="M34 112h84l-7 12H42Z" />
+    </g>
+  </svg>
+)}
+
+{name === 'an2' && (
+  <svg class="art art-an2" viewBox="0 0 200 128" aria-hidden="true">
+    <rect class="s1 geo" width="200" height="128" />
+    {Array.from({ length: 40 }, (_, i) => (
+      <path
+        class:list={['plane', i === 19 && 'one']}
+        transform={`translate(${12.5 + (i % 8) * 25} ${13 + Math.floor(i / 8) * 25.4})`}
+        d={planePath('an2')}
+      />
+    ))}
+  </svg>
+)}
+
+{name === 'flight' && (
+  <svg
+    class="art art-flight"
+    viewBox="0 0 390 520"
+    role="img"
+    aria-label={t('flight.label')}
+    data-scroll
+  >
+    <g class="geo">
+      <circle class="s2" cx="153" cy="458" r="56" />
+    </g>
+    <path class="river" d={`M${line(dnipro)}`} />
+    <path class="route ghost" d={`M${line(route)}`} />
+    <path class="route drawn" d={`M${line(route)}`} pathLength="1" />
+    {stops.map(({ point, key, note, start, left, city }) => {
+      const [x, y] = at(...point);
+      return (
+        <g class:list={['stop', city && 'city']} style={`--at: ${start}`}>
+          <circle cx={x} cy={y} r={city ? 6 : 4} />
+          <text
+            x={x + (left ? -1 : 1) * (note ? 32 : 14)}
+            y={y + 5}
+            text-anchor={left ? 'end' : 'start'}
+          >
+            {t(key)}
+          </text>
+          {note && (
+            <text class="note" x={x + 32} y={y + 27}>
+              {t(note)}
+            </text>
+          )}
+        </g>
+      );
+    })}
+    <g class="traveller">
+      <path
+        class="plane"
+        transform="rotate(180) scale(1.7)"
+        d={planePath('muromets')}
+      />
+    </g>
+  </svg>
+)}
+
+{name === 'scale' && (
+  <figure class="art art-scale" data-scroll>
+    <svg viewBox="-48 -46 96 92" aria-hidden="true">
+      <g class="geo">
+        <circle class="s1" r="44" />
+      </g>
+      {[...scale].reverse().map(({ plane, start }) => (
+        <path
+          class:list={['plane', plane]}
+          style={`--at: ${start}`}
+          d={planePath(plane)}
+        />
+      ))}
+    </svg>
+    <figcaption>
+      <ul>
+        {spans.map(({ plane, start, data }) => (
+          <li class={plane} style={`--at: ${start}`}>
+            <strong>{formatFactValue(data.value, locale, t)}</strong>
+            <span>{data.text.label}</span>
+          </li>
+        ))}
+      </ul>
+    </figcaption>
+  </figure>
+)}
+
+{name === 'notes' && (
+  <svg class="art art-notes" viewBox="0 0 500 140" aria-hidden="true">
+    <rect class="s1 geo" width="500" height="140" />
+    {notes.map(({ x, y }, i) => (
+      <g class:list={['note', `n${i % 4}`]}>
+        <circle cx={x} cy={y} r="11" />
+        <path d={`M${x + 8} ${y}V${y - 32}h3V${y}Z`} />
+      </g>
+    ))}
+  </svg>
+)}
+
+<script>
+  const items = [
+    ...document.querySelectorAll<SVGElement | HTMLElement>('[data-scroll]'),
+  ];
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+
+  /** Sets --p from 0 to 1 as the reader moves through the part of the page a drawing belongs to. */
+  function update() {
+    for (const item of items) {
+      const sticky = getComputedStyle(item).position === 'sticky';
+      const box = (
+        sticky ? (item.closest('section') ?? item) : item
+      ).getBoundingClientRect();
+      const progress = sticky
+        ? -box.top / (box.height - innerHeight)
+        : (innerHeight * 0.8 - box.top) / box.height;
+      const p = still.matches ? 1 : Math.min(1, Math.max(0, progress));
+      item.style.setProperty('--p', p.toFixed(4));
+
+      const path = item.querySelector<SVGPathElement>('.drawn');
+      const traveller = item.querySelector('.traveller');
+      if (path && traveller) {
+        const { x, y } = path.getPointAtLength(p * path.getTotalLength());
+        traveller.setAttribute('transform', `translate(${x} ${y})`);
+      }
+    }
+  }
+
+  if (items.length > 0) {
+    let waiting = false;
+    const request = () => {
+      if (waiting) return;
+      waiting = true;
+      requestAnimationFrame(() => {
+        waiting = false;
+        update();
+      });
+    };
+    addEventListener('scroll', request, { passive: true });
+    addEventListener('resize', request);
+    document.addEventListener('designchange', request);
+    still.addEventListener('change', request);
+    update();
+  }
+</script>

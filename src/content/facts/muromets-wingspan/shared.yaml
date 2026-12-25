@@ -1,0 +1,8 @@
+claim: 'The Ilya Muromets had a wingspan of 102 feet (31.1 m).'
+value: { type: number, value: 31.1, unit: meter }
+verified: false
+sources:
+  - title: "Igor Sikorsky's Bold Pursuit to Build the World's First Multi-Engine Airplane"
+    publisher: 'Igor I. Sikorsky Historical Archives'
+    url: https://sikorskyarchives.com/igor-sikorskys-bold-pursuit-to-build-the-first-multi-engine-airplane/
+    accessed: 2026-12-25

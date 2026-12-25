@@ -14,7 +14,7 @@ const facts = await Promise.all(slugs.map((slug) => getFact(slug, locale)));
 ---
 
 {facts.length > 0 && (
-  <dl>
+  <dl class="facts">
     {facts.map((fact) => (
       <div>
         <dt>{fact.text.label}</dt>
