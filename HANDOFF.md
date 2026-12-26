@@ -150,10 +150,11 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [ ] Connect `meetukraine.com` to GitHub Pages at the domain registrar and in the repository settings
 - [ ] Add the site to Google Search Console and Bing Webmaster Tools, and send them the sitemap
 - [ ] Approve the first deployment
+- [ ] Read the launch plan (`../meet-ukraine-launch/launch-plan.md`) and choose a launch date. Suggested: a quiet opening in April 2027 and a public launch on 20 May
 
 **Always**
 
-- [ ] Keep a backup of `../meet-ukraine-sources/`. It exists only on the owner's computer
+- [ ] Keep a backup of `../meet-ukraine-sources/` and `../meet-ukraine-launch/`. They exist only on the owner's computer
 
 ## Next steps
 
@@ -166,6 +167,7 @@ Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner'
 ## Things that live outside this repository
 
 - **Source documents**, in a folder beside this one: `../meet-ukraine-sources/<slug>.md`. For each chapter: every claim with the passage behind it, a verification log, all links and the full source texts. They hold copyrighted articles, so they must never be committed. **Git does not carry them: ask the owner for the folder.**
+- **Launch plan**, in `../meet-ukraine-launch/`: a calendar, 20 posts, draft letters and search topics. Nothing in it has been posted or sent. A post may go out only when its page is `ready`.
 - **GitHub:** `uliana-alt/meet-ukraine`, private.
 
 ## Decisions and their reasons
