@@ -1,6 +1,7 @@
 ---
 title: Air
 description: A boy from Kyiv, a design bureau that built giants, and an aircraft that people came out just to see.
+intro: 'The first four-engined aeroplane, the helicopter that saves lives, and the largest aircraft in the world. Behind them stand Igor Sikorsky, who was born in Kyiv, and the design bureau Oleh Antonov led there. This is how they put the sky to work.'
 status: draft
 ---
 

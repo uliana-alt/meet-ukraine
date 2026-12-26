@@ -1,5 +1,7 @@
 {
   "a11y.skipToContent": "Skip to content",
+  "app.label": "Where to find the apps",
+  "app.website": "Website",
   "card.label": "It's actually Ukrainian",
   "card.more": "Read more",
   "chapter.all": "All chapters",
@@ -19,6 +21,7 @@
   "flight.takeoff": "30 June 1914, ~1 am",
   "flight.vitebsk": "Vitebsk",
   "hand.label": "Drawing of a hand in which the bones appear as you scroll",
+  "home.about": "You have seen the helicopter that began in a yard in Kyiv. You have hummed a tune that grew out of a Ukrainian folk song. You may write every day in an app co-founded by a boy from Fastiv. These are the stories of the people who made it all. Start with any one you like.",
   "home.description": "The people, ideas and machines that Ukraine has given the world.",
   "home.intro": "You know more about Ukraine than you think.",
   "language.label": "Language",

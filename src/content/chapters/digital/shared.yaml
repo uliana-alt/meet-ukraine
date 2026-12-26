@@ -5,12 +5,14 @@ sections:
   - art: pointer
   - art: well
     facts: [gitlab-first-commit]
-  - {}
+    apps: [gitlab]
+  - apps: [prozorro]
   - facts: [diia-users, diia-passport]
+    apps: [diia]
   - art: carousel
   - art: vows
     facts: [online-weddings]
-  - {}
+  - apps: [whatsapp, paypal, grammarly, gitlab]
 sources:
   - title: 'How Jan Koum Built WhatsApp'
     publisher: 'Forbes'

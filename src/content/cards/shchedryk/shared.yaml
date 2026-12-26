@@ -2,10 +2,10 @@ after: air
 art: notes
 facts: [shchedryk-premiere, shchedryk-carnegie]
 sources:
-  - title: '“Carol of the Bells” at Carnegie Hall'
-    publisher: 'Carnegie Hall'
-    url: https://carnegiehall.org/explore/articles/2022/11/29/carol-of-the-bells
-    accessed: 2026-12-25
+  - title: 'Celebrating 100 Years of “Carol of the Bells” at Carnegie Hall'
+    publisher: 'Ukrainian Institute'
+    url: https://ui.org.ua/en/sectors-en/carol-of-the-bells-at-carnegie-hall/
+    accessed: 2026-12-26
   - title: 'From a Ukrainian village to Home Alone: Carol of the Bells'
     publisher: 'The Kyiv Independent'
     url: https://kyivindependent.com/from-a-ukrainian-village-to-home-alone-carol-of-the-bells
@@ -14,7 +14,7 @@ sources:
     publisher: 'NPR / High Plains Public Radio'
     url: https://www.hppr.org/2022-12-02/100-years-ago-carol-of-the-bells-came-to-america-from-ukraine
     accessed: 2026-12-25
-  - title: "Carol of the Bells wasn't originally a Christmas song"
-    publisher: 'Rice University'
-    url: https://news.rice.edu/news/2004/carol-bells-wasnt-originally-christmas-song
-    accessed: 2026-12-25
+  - title: 'Carol of the Bells: lyrics and music'
+    publisher: 'BBC Music Magazine'
+    url: https://www.classical-music.com/features/articles/carol-of-the-bells-lyrics-and-music/
+    accessed: 2026-12-26

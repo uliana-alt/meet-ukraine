@@ -5,6 +5,7 @@
 import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { appNames } from './content/apps';
 import {
   artNames,
   factSchema,
@@ -46,6 +47,8 @@ export const collections = {
             photo: reference('photos').optional(),
             art: z.enum(artNames).optional(),
             facts: z.array(reference('facts')).default([]),
+            /** Links to the apps this section mentions. */
+            apps: z.array(z.enum(appNames)).default([]),
           }),
         )
         .min(1),

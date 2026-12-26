@@ -1,6 +1,7 @@
 ---
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import Art from '../../components/art/Art.astro';
+import AppLinks from '../../components/AppLinks.astro';
 import CardTeaser from '../../components/CardTeaser.astro';
 import FactList from '../../components/FactList.astro';
 import Photo from '../../components/Photo.astro';
@@ -26,7 +27,7 @@ export async function getStaticPaths() {
 const { locale } = Astro.params;
 const { chapter, next } = Astro.props;
 const t = useTranslations(locale);
-const { title, description, status } = chapter.text.data;
+const { title, description, intro, status } = chapter.text.data;
 const { art, cover, sections, sources } = chapter.shared.data;
 const html = splitSections(chapter.text.rendered?.html ?? '');
 const cards = (await getCards(locale)).filter(
@@ -49,10 +50,11 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
       {art && <Art name={art} locale={locale} />}
       <div class="wrap">
         <h1 style={`--letters: ${longestWord}`}>{title}</h1>
+        <p class="intro">{intro}</p>
         <Fragment set:html={html.lead} />
       </div>
     </div>
-    {sections.map(({ photo, art, facts }, index) => (
+    {sections.map(({ photo, art, facts, apps }, index) => (
       <section
         class="part"
         data-pinned={art && pinnedArt.includes(art) ? '' : undefined}
@@ -61,6 +63,7 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
         {art && <Art name={art} locale={locale} />}
         <div class="wrap">
           <Fragment set:html={html.sections[index]} />
+          <AppLinks names={apps} locale={locale} />
           <FactList
             slugs={facts
               .map(({ id }) => id)

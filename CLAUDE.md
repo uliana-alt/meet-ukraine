@@ -19,6 +19,8 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 - No chapters on hospitality, food, sport or Eurovision. Sports champions can appear as fact cards.
 - Chapters are concrete and focused. Do not group them into parts.
 - **The text is the main attraction.** We have no exclusive photos, so the writing must be outstanding: real scenes, people and surprising details, a clear rhythm, and emphasis where it counts. Photos support it.
+- Every page opens with an intro: two or three sentences under the title that say what it is about (`intro` in the text file, required).
+- When a chapter mentions a Ukrainian app, or one with a Ukrainian founder, link to its website, App Store and Google Play pages (`apps` in `shared.yaml`, addresses in `src/content/apps.ts`).
 - Chapters are full stories, not captions. Sections may have no photo.
 - Never use Russian: not in content, UI, locales, placeholders or sample text.
 - Use Ukrainian-based spellings: Kyiv, Chornozem, Mriya. Keep established English forms of personal names (Sikorsky). Exception: use "Korolov", and mention the familiar spelling "Korolyov" once so readers recognise him.
@@ -36,10 +38,13 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 | 5 | `air` | Sikorsky, Antonov, Mriya |
 | 6 | `digital` | Digital nation |
 | 7 | `art` | Avant-garde, Petrykivka. May later become fact cards instead of a chapter |
+| 8 | `kyiv` | The city itself. Asked for by the owner in December 2026 |
 
 The order above is provisional. Titles are working titles.
 
 Between chapters: "It's actually Ukrainian" cards, each showing that something famous is Ukrainian. Shchedryk (Carol of the Bells) is one of these, not a chapter.
+
+Homepage: a block of records, everything where Ukraine is the first, the largest, the deepest or the best (asked for by the owner in December 2026). Each one needs a source and must still be true today.
 
 Extras: a map and a pronunciation glossary (audio later).
 

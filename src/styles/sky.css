@@ -98,6 +98,22 @@
     margin-block-start: 1em;
   }
 
+  /* What the page is about, set apart from the story that follows */
+  & .opener .intro {
+    max-inline-size: 38rem;
+    font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+    line-height: 1.35;
+  }
+
+  & .opener .intro + p {
+    margin-block-start: 2.5em;
+  }
+
+  & .card-page .intro {
+    font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+    line-height: 1.35;
+  }
+
   & .art {
     display: block;
     inline-size: 100%;

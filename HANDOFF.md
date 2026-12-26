@@ -17,21 +17,21 @@ If two files disagree, `CLAUDE.md` wins.
 
 ## Where things stand
 
-| Part                        | State                                                                        |
-| --------------------------- | ---------------------------------------------------------------------------- |
-| Site, languages, checks     | Working, in English and Ukrainian                                            |
-| Design                      | Chosen: “the sky”                                                            |
-| `air` chapter               | Full draft in both languages. Needs the owner's edits and a fact check       |
-| `shchedryk` card            | Short draft in both languages. Needs the same, and no source document yet    |
-| `space` chapter             | Full draft in both languages. Needs the owner's edits and a fact check       |
-| `science` chapter           | Full draft in both languages. Needs the owner's edits and a fact check       |
-| `land` chapter              | Full draft in both languages. Needs the owner's edits and a fact check       |
-| `democracy` chapter         | Full draft in both languages. Needs the owner's edits and a fact check       |
-| `digital` chapter           | Full draft in both languages. Needs the owner's edits and a fact check       |
-| Other two chapters          | Not started. Research notes exist for all except `art`, which has only ideas |
-| Map, pronunciation glossary | Not started                                                                  |
-| Social preview images       | Not started                                                                  |
-| Public website              | Never deployed. The deploy workflow exists but has not been tested           |
+| Part                        | State                                                                       |
+| --------------------------- | --------------------------------------------------------------------------- |
+| Site, languages, checks     | Working, in English and Ukrainian                                           |
+| Design                      | Chosen: “the sky”                                                           |
+| `air` chapter               | Full draft in both languages. Needs the owner's edits and a fact check      |
+| `shchedryk` card            | Short draft in both languages. Needs the same, and no source document yet   |
+| `space` chapter             | Full draft in both languages. Needs the owner's edits and a fact check      |
+| `science` chapter           | Full draft in both languages. Needs the owner's edits and a fact check      |
+| `land` chapter              | Full draft in both languages. Needs the owner's edits and a fact check      |
+| `democracy` chapter         | Full draft in both languages. Needs the owner's edits and a fact check      |
+| `digital` chapter           | Full draft in both languages. Needs the owner's edits and a fact check      |
+| `overview`, `kyiv`, `art`   | Not started. `overview` has research notes and an outline, `art` only ideas |
+| Map, pronunciation glossary | Not started                                                                 |
+| Social preview images       | Not started                                                                 |
+| Public website              | Never deployed. The deploy workflow exists but has not been tested          |
 
 Nothing is `ready` yet, so the published build has only an almost empty homepage. That is intended.
 
@@ -44,7 +44,6 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [ ] Read `air` in both languages (`src/content/chapters/air/`) and correct what sounds wrong or flat, above all the Ukrainian
 - [ ] Read the `shchedryk` card in both languages
 - [ ] Check the facts of `air` with `../meet-ukraine-sources/air.md`. All 15 figures, including the card's two, still say “Not checked yet”
-- [ ] Open the pages that could not be read automatically. They are listed in Part 4 of that document. The most important is the US Navy page on the president's helicopter, because the chapter opens with it
 - [ ] Decide on “Liudmyla” as Mriya's almost-name: it has only one source. Find a second one, or cut it
 - [ ] Approve the Ukrainian wording of Sikorsky's quote about flowers, which is our translation
 
@@ -87,11 +86,10 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 **Pages to open by hand**
 
-- [ ] Open the 3 blocked pages that the site cites, and compare 3 more that were read only as a copy or summary: sections 1 and 2 of `../meet-ukraine-sources/OPEN-BY-HAND.md`. The rest of that list is less urgent
+- [ ] Compare the Forbes article about Jan Koum with the opening of `digital`: section 1 of `../meet-ukraine-sources/OPEN-BY-HAND.md`. The rest of that list is less urgent
 
 **Decisions**
 
-- [ ] Which chapter comes next? Suggested: `overview`
 - [ ] Site name and domain: `ukrainemadeit.com`, `meetukraine.com` or another
 - [ ] Final chapter order and titles
 - [ ] Licences for the code and for the content
@@ -111,7 +109,8 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 ## Next steps
 
 1. The owner's list above.
-2. Write the next chapter. `overview` was suggested, not decided: ask the owner.
+2. Homepage block of Ukraine's records: first, largest, deepest, best. Check that each is still true. For example, Arsenalna was the deepest metro station in the world only until 2022.
+3. Write the `overview` chapter, which the owner approved. Then `kyiv` and `art`.
 
 Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner's approval to deploy.
 

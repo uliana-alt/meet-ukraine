@@ -147,5 +147,7 @@ export const photoTextSchema = z.strictObject({
 export const pageTextSchema = z.strictObject({
   title: text,
   description: text,
+  /** Two or three sentences under the title: what the page is about. */
+  intro: text,
   status: z.enum(['draft', 'ready']),
 });

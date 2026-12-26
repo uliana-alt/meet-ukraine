@@ -1,0 +1,61 @@
+---
+import { apps, type AppName } from '../content/apps';
+import { useTranslations } from '../i18n';
+
+interface Props {
+  names: AppName[];
+  locale: string;
+}
+
+const { names, locale } = Astro.props;
+const t = useTranslations(locale);
+const items = names.map((id) => {
+  const { name, website, appStore, googlePlay } = apps[id];
+  return {
+    name: name[locale] ?? name.en,
+    links: [
+      { label: t('app.website'), url: website },
+      { label: 'App Store', url: appStore },
+      { label: 'Google Play', url: googlePlay },
+    ].filter(({ url }) => url),
+  };
+});
+---
+
+{items.length > 0 && (
+  <ul class="apps" role="list" aria-label={t('app.label')}>
+    {items.map(({ name, links }) => (
+      <li>
+        <strong>{name}</strong>
+        {links.map(({ label, url }) => (
+          <a href={url} aria-label={`${name}: ${label}`}>
+            {label}
+          </a>
+        ))}
+      </li>
+    ))}
+  </ul>
+)}
+
+<style>
+  ul {
+    display: grid;
+    gap: var(--space-s);
+    margin-block: var(--space-m) 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    align-items: baseline;
+  }
+
+  a {
+    /* A comfortable size to tap */
+    padding-block: 0.25rem;
+    color: inherit;
+  }
+</style>

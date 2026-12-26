@@ -23,7 +23,7 @@ export async function getStaticPaths() {
 const { locale } = Astro.params;
 const { card } = Astro.props;
 const t = useTranslations(locale);
-const { title, description, status } = card.text.data;
+const { title, description, intro, status } = card.text.data;
 const { art, photo, sources } = card.shared.data;
 const facts = card.shared.data.facts.map(({ id }) => id);
 ---
@@ -42,6 +42,7 @@ const facts = card.shared.data.facts.map(({ id }) => id);
     <div class="wrap">
       <p>{t('card.label')}</p>
       <h1>{title}</h1>
+      <p class="intro">{intro}</p>
       <Fragment set:html={card.text.rendered?.html} />
       <FactList slugs={facts} locale={locale} />
       <SourceList sources={sources} facts={facts} locale={locale} />

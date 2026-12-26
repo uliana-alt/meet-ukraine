@@ -4,7 +4,7 @@ What the texts rest on, and what is still needed. The exact source for each numb
 
 **How it works:** a fact is added with its source and `verified: false`. A person opens the source, checks the claim, and changes it to `true`. Unverified facts are never published.
 
-**Pages that refuse automatic reading:** marked in the source documents, and listed with what to look for in `../meet-ukraine-sources/OPEN-BY-HAND.md`. The site cites three pages whose text has not been read yet: US Navy (VH-92A), US Air Force Museum (R-4B) and Carnegie Hall. Three more were read only as an archived copy or a summary: Forbes (Jan Koum), Antonov (An-225) and Rice University. If a page refuses, do not read it through an archive: use another source, or add it to that list for the owner.
+**Pages that refuse automatic reading:** marked in the source documents, and listed with what to look for in `../meet-ukraine-sources/OPEN-BY-HAND.md`. All of them were tried again on 26 December 2026, and the US Navy, US Air Force Museum, Carnegie Hall and Rice University pages were replaced with open sources. If a page refuses, do not read it through an archive: use another source, or add it to that list for the owner.
 
 ## Used so far
 

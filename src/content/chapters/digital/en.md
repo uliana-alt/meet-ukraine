@@ -1,14 +1,15 @@
 ---
 title: Digital nation
-description: Twenty notebooks in a suitcase, a programmer with no running water, an eight-hryvnia pie on a government website, and a state that fits in your pocket.
+description: A suitcase full of notebooks, a programmer with no running water, an eight-hryvnia pie on a government website, and a state that fits in your pocket.
+intro: 'A passport in your phone, a wedding by video call, government spending that anyone can look up. Ukraine has made the state as handy as a good app. And it all began long before smartphones, in a forest outside Kyiv.'
 status: draft
 ---
 
-In February 2014 Jan Koum sold WhatsApp for nineteen billion dollars. He didn't sign the deal in the office. He drove a few blocks to a disused white building and held the papers up against its door.
+In February 2014 Jan Koum sold [WhatsApp](https://www.whatsapp.com/) for nineteen billion dollars. He didn't sign the deal in the office. Two blocks away stood a disused white building, and he put his signature to the papers right at its entrance.
 
 It had once been a social services office. Koum used to stand in line there for food stamps.
 
-He grew up in Fastiv, near Kyiv, in a house with no hot water. His parents said little on the telephone, because they were afraid the state was listening. When Koum left for America with his mother at sixteen, she stuffed their suitcases with pens and twenty notebooks, so as not to have to buy them there. Many years later, in one of those notebooks, he wrote down everything that was wrong with the first version of WhatsApp.
+He grew up in Fastiv, near Kyiv, in a house where the water and the lights kept going off. His parents said little on the telephone, because they were afraid the state was listening. When Koum left for America with his mother at sixteen, she stuffed a suitcase with pens and cheap notebooks, so as not to have to buy them there. Many years later, in one of those notebooks, he wrote down everything that was wrong with the first version of WhatsApp.
 
 When Jan Koum was a boy, the telephone listened to people. **Since then, his country has taught it to do what people tell it.**
 

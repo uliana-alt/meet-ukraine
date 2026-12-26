@@ -1,6 +1,7 @@
 ---
 title: Space
 description: A notebook from Poltava, a boy who delivered newspapers in Kyiv, a city that built rockets, and a song in orbit.
+intro: 'The first satellite, a route to the Moon sketched in a notebook in Poltava, rockets from Dnipro, and the first weld ever made in space. This chapter is about the Ukrainians who helped humanity leave the Earth, and about a song that was sung on the way round it.'
 status: draft
 ---
 

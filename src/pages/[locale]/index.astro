@@ -28,7 +28,8 @@ const planned = siteConfig.includeDrafts ? (plannedChapters[locale] ?? []) : [];
     <Art name="mriya" locale={locale} />
     <div class="wrap">
       <h1>{siteConfig.name}</h1>
-      <p>{t('home.intro')}</p>
+      <p class="intro">{t('home.intro')}</p>
+      <p>{t('home.about')}</p>
     </div>
   </div>
   {chapters.length > 0 && (

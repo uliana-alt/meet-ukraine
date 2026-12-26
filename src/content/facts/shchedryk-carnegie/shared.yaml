@@ -2,7 +2,7 @@ claim: 'The Ukrainian National Chorus gave the American premiere of Shchedryk at
 value: { type: date, value: 1922-10-05 }
 verified: false
 sources:
-  - title: '“Carol of the Bells” at Carnegie Hall'
-    publisher: 'Carnegie Hall'
-    url: https://carnegiehall.org/explore/articles/2022/11/29/carol-of-the-bells
-    accessed: 2026-12-25
+  - title: 'У США відзначать 100-річчя американської премʼєри «Щедрика»'
+    publisher: 'Kyiv Post'
+    url: https://www.kyivpost.com/uk/post/6070
+    accessed: 2026-12-26

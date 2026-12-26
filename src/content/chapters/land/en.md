@@ -1,6 +1,7 @@
 ---
 title: Chornozem
 description: Three ears of wheat that fed Canada, grain for Athens, a village with gas lamps, and the soil it all grew from.
+intro: 'For more than two thousand years, grain from the Ukrainian steppe has fed distant cities, from ancient Athens to modern Cairo. This chapter is about the black earth it grows in, the people who carried it, and the wheat that made a new home across the ocean.'
 status: draft
 ---
 

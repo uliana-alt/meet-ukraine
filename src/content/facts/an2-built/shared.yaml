@@ -2,10 +2,10 @@ claim: 'About 18,000 An-2 aircraft were built.'
 value: { type: number, value: 18000 }
 verified: false
 sources:
-  - title: 'Antonov'
-    publisher: 'Science Museum Group'
-    url: https://collection.sciencemuseumgroup.org.uk/people/ap32651
-    accessed: 2026-12-25
+  - title: '73 роки тому вперше здійнявся у небо Ан-2'
+    publisher: 'АрміяInform'
+    url: https://armyinform.com.ua/2020/08/31/73-roky-tomu-vpershe-zdijnyavsya-u-nebo-legendarnyj-an-2/
+    accessed: 2026-12-26
   - title: "Antonov's Heavy Hauler for Hire"
     publisher: 'HistoryNet'
     url: https://historynet.com/antonovs-heavy-hauler-hire/
