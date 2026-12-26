@@ -28,7 +28,7 @@ The experts explained to him that such a big machine would never take off, and t
 
 The next model, the Ilya Muromets, had heating, electric light and a toilet. In the summer of 1914 Sikorsky decided to fly it home, from Saint Petersburg to Kyiv.
 
-At seven in the morning the crew had breakfast in the cabin: fruit, sandwiches and hot coffee. Sikorsky later wrote that it was probably the first meal ever eaten on board an aeroplane. Later that day a fuel pipe burst, and flames twice the height of a man reached the wing. Two of the crew climbed outside and put out the fire with their own overcoats. They landed in a field, repaired the aeroplane and took off again at four in the morning, in rain so heavy that they could see nothing at all.
+At seven in the morning the crew had breakfast in the cabin: fruit, sandwiches and hot coffee. Sikorsky later wrote that it was probably the first meal ever eaten on board an aeroplane. Later that day a fuel pipe burst, and a flame twice as long as a man is tall reached the wing. Two of the crew climbed outside and put out the fire with their own overcoats. They landed in a field, repaired the aeroplane and took off again at four in the morning. Soon they were in cloud and rain, flying blind.
 
 Then they climbed above the clouds and found the sun. Sikorsky threw on his coat and went out to stand on the open upper deck. When the aeroplane dived back down through the white clouds, the first thing he saw was **the golden domes of the Lavra**, the great monastery of Kyiv.
 
@@ -64,7 +64,7 @@ So it was built, roughly eighteen thousand times. The An-2 did not need a runway
 > “An aircraft is, above all, for the person who works in the sky.”
 > Oleh Antonov
 
-After that, Kyiv began to think on a larger scale. In 1965 the An-22 became the biggest aeroplane in the world, and in 1982 it was overtaken by the An-124 Ruslan. The Ruslan's nose lifts up, its front wheels “kneel”, and the cargo drives straight in. **In 1994 a Ruslan carried a railway locomotive from Canada to Ireland.** In 2005 one took an ancient obelisk home from Italy to Ethiopia, although it did need three trips.
+After that, Kyiv began to think on a larger scale. In 1965 the An-22 became the biggest aeroplane in the world, the Americans overtook it three years later, and in 1982 the An-124 Ruslan brought the title back to Kyiv. The Ruslan's nose lifts up, its front wheels “kneel”, and the cargo drives straight in. **In 1994 a Ruslan carried a railway locomotive from Canada to Ireland.** In 2005 one took an ancient obelisk home from Italy to Ethiopia, although it did need three trips.
 
 Even so, there was one load that would not fit inside a Ruslan.
 

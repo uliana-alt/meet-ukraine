@@ -50,7 +50,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 - [ ] Read `air` in both languages (`src/content/chapters/air/`) and correct what sounds wrong or flat, above all the Ukrainian
 - [ ] Read the `shchedryk` card in both languages
-- [ ] Check the facts of `air` with `../meet-ukraine-sources/air.md`. All 15 figures, including the card's two, still say “Not checked yet”
+- [ ] Check the facts of `air` with the one-page `../meet-ukraine-sources/air-checklist.md`. The passages are in `air.md` beside it. All 15 figures, including the card's two, still say “Not checked yet”
 - [ ] Decide on “Liudmyla” as Mriya's almost-name: it has only one source. Find a second one, or cut it
 - [ ] Approve the Ukrainian wording of Sikorsky's quote about flowers, which is our translation
 
