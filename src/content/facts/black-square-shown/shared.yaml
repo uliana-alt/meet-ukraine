@@ -1,0 +1,8 @@
+claim: 'Black Square was first shown at the 0.10 exhibition in Petrograd in 1915.'
+value: { type: date, value: '1915' }
+verified: false
+sources:
+  - title: 'Kazimir Malevich Paintings, Bio, Ideas'
+    publisher: 'The Art Story'
+    url: https://www.theartstory.org/artist/malevich-kasimir/
+    accessed: 2026-12-26

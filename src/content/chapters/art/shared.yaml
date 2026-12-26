@@ -1,0 +1,79 @@
+order: 7
+core: false
+art: whitewash
+sections:
+  - facts: [petrykivka-unesco]
+  - art: cushion
+    facts: [verbivka-exhibition]
+  - art: patchwork
+    facts: [delaunay-blanket]
+  - art: hollow
+    facts: [archipentura-patent]
+  - art: banknote
+    facts: [first-karbovanets]
+  - art: piglets
+sources:
+  - title: '«Петриківська весна». Розповідь про таємниці петриківського розпису, який відзначений ЮНЕСКО'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/petrykivska-vesna/29892289.html
+    accessed: 2026-12-26
+  - title: 'У Дніпропетровську відкрилася виставка «Петриківські паростки»'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/1604430.html
+    accessed: 2026-12-26
+  - title: 'Не просто розпис, а вітамін, який дає натхнення'
+    publisher: '24 Канал'
+    url: https://24tv.ua/ne_prosto_rozpis_a_vitamin_yakiy_daye_nathnennya_n1169422
+    accessed: 2026-12-26
+  - title: 'Вкрадена культура. Українець Казимир Малевич, який заснував супрематизм'
+    publisher: 'Kyiv Post'
+    url: https://www.kyivpost.com/uk/post/11074
+    accessed: 2026-12-26
+  - title: 'From Folk Art to Abstraction: Ukrainian Embroidery as a Medium of Avant-Garde Experimentation'
+    publisher: 'Arts (MDPI)'
+    url: https://www.mdpi.com/2076-0752/11/6/110
+    accessed: 2026-12-26
+  - title: 'Ekster, Alexandra'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CK%5CEksterAlexandra.htm
+    accessed: 2026-12-26
+  - title: '[Couverture de berceau]'
+    publisher: 'Centre Pompidou'
+    url: https://www.centrepompidou.fr/fr/ressources/oeuvre/coX4Gb7
+    accessed: 2026-12-26
+  - title: 'Sonia Delaunay: The Colors of Abstraction'
+    publisher: 'Artforum'
+    url: https://www.artforum.com/events/sonia-delaunay-the-colors-of-abstraction-206917/
+    accessed: 2026-12-26
+  - title: 'Французька художниця і кольори її українського дитинства: в Одесу привезли документальну виставку'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/29845521.html
+    accessed: 2026-12-26
+  - title: 'Alexander Archipenko'
+    publisher: 'The Art Story'
+    url: https://www.theartstory.org/artist/archipenko-alexander
+    accessed: 2026-12-26
+  - title: 'Alexander Archipenko: Walking'
+    publisher: 'Sotheby’s'
+    url: https://sothebys.com/en/auctions/ecatalogue/2018/impressionist-modern-art-evening-sale-n09930/lot.3.html
+    accessed: 2026-12-26
+  - title: 'Alexandre Archipenko'
+    publisher: 'Van Abbemuseum'
+    url: https://ls.vanabbemuseum.nl/A/archipenko/text/archipenko.htm
+    accessed: 2026-12-26
+  - title: 'Художник українських грошей, герба та абетки'
+    publisher: 'ZAXID.NET'
+    url: https://zaxid.net/georgiy_narbut_tsikavi_fakti_biografiyi_grafika_yakiy_ozdoblyuvav_groshi_i_gerbi_n1646397
+    accessed: 2026-12-26
+  - title: 'Перші паперові гроші: 108 років тому УНР запустила карбованці з перевернутим реверсом'
+    publisher: 'Espreso.tv'
+    url: https://espreso.tv/istoriya-ukrayiny-u-narodi-ikh-nazivali-yaechneyu-yak-unr-rozrobila-vlasni-karbovantsi-108-rokiv-tomu-na-yaki-nini-polyuyut-numizmati
+    accessed: 2026-12-26
+  - title: 'Ким був та яку естетику творив автор українських грошей Георгій Нарбут'
+    publisher: 'Тексти.org.ua'
+    url: https://texty.org.ua/articles/102318/kym-buv-ta-yaku-estetyku-tvoryv-avtor-ukrayinskyh-hroshej-georhij-narbut/
+    accessed: 2026-12-26
+  - title: 'Марія Приймаченко. 1. Якби Ной умів малювати'
+    publisher: 'Укрінформ'
+    url: https://www.ukrinform.ua/rubric-culture/2610303-maria-prijmacenko-1-akbi-noj-umiv-maluvati.html
+    accessed: 2026-12-26

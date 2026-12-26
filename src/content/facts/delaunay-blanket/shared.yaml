@@ -1,0 +1,12 @@
+claim: 'Sonia Delaunay made the patchwork cradle blanket for her son Charles in 1911.'
+value: { type: date, value: '1911' }
+verified: false
+sources:
+  - title: '[Couverture de berceau]'
+    publisher: 'Centre Pompidou'
+    url: https://www.centrepompidou.fr/fr/ressources/oeuvre/coX4Gb7
+    accessed: 2026-12-26
+  - title: 'Sonia Delaunay: The Colors of Abstraction'
+    publisher: 'Artforum'
+    url: https://www.artforum.com/events/sonia-delaunay-the-colors-of-abstraction-206917/
+    accessed: 2026-12-26

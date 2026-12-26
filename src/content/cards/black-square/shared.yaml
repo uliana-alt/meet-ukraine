@@ -1,6 +1,6 @@
-after: kyiv
+after: art
 art: stitches
-facts: [verbivka-exhibition]
+facts: [black-square-shown]
 sources:
   - title: '145 років тому в Києві народився Казимир Малевич. У чому секрет «Чорного квадрата»'
     publisher: 'Радіо Свобода'
@@ -13,10 +13,6 @@ sources:
   - title: 'Вкрадена культура. Українець Казимир Малевич, який заснував супрематизм'
     publisher: 'Kyiv Post'
     url: https://www.kyivpost.com/uk/post/11074
-    accessed: 2026-12-26
-  - title: 'На Ukraine WOW представили подушку за ескізом Казимира Малевича 1915 року'
-    publisher: 'Kyiv Post'
-    url: https://www.kyivpost.com/uk/post/62311
     accessed: 2026-12-26
   - title: 'Kazimir Malevich Paintings, Bio, Ideas'
     publisher: 'The Art Story'

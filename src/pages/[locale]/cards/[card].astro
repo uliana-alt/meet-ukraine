@@ -27,6 +27,7 @@ const t = useTranslations(locale);
 const { title, description, intro, status } = card.text.data;
 const { apps, art, photo, sources } = card.shared.data;
 const facts = card.shared.data.facts.map(({ id }) => id);
+const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
 ---
 
 <BaseLayout
@@ -42,7 +43,7 @@ const facts = card.shared.data.facts.map(({ id }) => id);
     {art && <Art name={art} locale={locale} />}
     <div class="wrap">
       <p>{t('card.label')}</p>
-      <h1>{title}</h1>
+      <h1 style={`--letters: ${longestWord}`}>{title}</h1>
       <p class="intro">{intro}</p>
       <Fragment set:html={card.text.rendered?.html} />
       <AppLinks names={apps} locale={locale} />

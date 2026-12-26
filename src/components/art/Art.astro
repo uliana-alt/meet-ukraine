@@ -16,6 +16,30 @@ interface Props {
 
 const { name, locale } = Astro.props;
 
+/** Flowers on a whitewashed wall: a stem, comma-shaped petals and leaves, in the order they are painted. */
+const wallFlowers = [
+  { x: 110, y: 210, size: 0.8 },
+  { x: 230, y: 130, size: 1.15 },
+  { x: 370, y: 190, size: 0.95 },
+  { x: 510, y: 110, size: 1.3 },
+  { x: 660, y: 190, size: 0.95 },
+  { x: 790, y: 140, size: 1.1 },
+];
+
+/** Scraps of cloth: position, size, colour and the tilt they fall from. */
+const scraps = Array.from({ length: 30 }, (_, i) => {
+  const column = i % 6;
+  const row = Math.floor(i / 6);
+  return {
+    x: column * 62 + 14,
+    y: row * 62 + 14,
+    cut: (i * 7) % 4,
+    tone: (i * 5 + row * 2) % 6,
+    tilt: ((i * 37) % 50) - 25,
+    at: (((i * 11) % 30) / 38).toFixed(3),
+  };
+});
+
 /** The arch of a metro mosaic: rings of small tiles. */
 const tiles = [150, 168, 186, 204].flatMap((radius, ring) =>
   Array.from({ length: 26 + ring * 3 }, (_, i) => {
@@ -1480,6 +1504,195 @@ const field = Array.from({ length: 60 }, (_, i) => {
     ))}
     {[0, 1, 3, 4, 5, 7, 8, 10, 11, 12].map((i) => (
       <rect class="black" x={i * 30 + 21} width="18" height="80" rx="2" />
+    ))}
+  </svg>
+)}
+
+{name === 'whitewash' && (
+  <svg
+    class="art art-whitewash"
+    viewBox="0 0 900 380"
+    aria-hidden="true"
+    data-scroll
+  >
+    <path class="wall" d="M0 40H900V350H0Z" />
+    <path class="thatch" d="M-40 60L60 0H840L940 60Z" />
+    <path class="clay" d="M0 326H900V380H0Z" />
+    {wallFlowers.map(({ x, y, size }, i) => (
+      <g
+        class="flower"
+        style={`--at: ${(i / 8).toFixed(3)}`}
+        transform={`translate(${x} ${y})`}
+      >
+        <path class="stem" d={`M0 0Q${i % 2 ? -26 : 26} 90 0 ${328 - y}`} />
+        <g transform={`scale(${size})`}>
+          <path
+            class="leaf"
+            d="M4 74Q34 40 62 52Q44 82 4 74ZM4 100Q-26 66 -56 78Q-38 108 4 100Z"
+          />
+          {[0, 45, 90, 135, 180, 225, 270, 315].map((angle) => (
+            <path
+              class={`petal tone-${i % 3}`}
+              transform={`rotate(${angle})`}
+              d="M0 -10Q-22 -44 4 -54Q20 -36 0 -10Z"
+            />
+          ))}
+          <circle class="heart" r="13" />
+        </g>
+      </g>
+    ))}
+  </svg>
+)}
+
+{name === 'cushion' && (
+  <svg
+    class="art art-cushion"
+    viewBox="0 0 420 380"
+    aria-hidden="true"
+    data-scroll
+  >
+    <path
+      class="cloth"
+      d="M30 30Q210 58 390 30Q362 190 390 350Q210 322 30 350Q58 190 30 30Z"
+    />
+    <g class="shapes">
+      <path class="bar dark" d="M112 108L246 78L254 112L120 142Z" />
+      <path class="bar sun" d="M206 150L322 124L328 150L212 176Z" />
+      <path class="bar day" d="M110 178L176 163L198 262L132 277Z" />
+      <path class="bar clay" d="M226 204L300 187L306 214L232 231Z" />
+      <path class="bar dark" d="M222 262L330 238L333 250L225 274Z" />
+      <path class="bar sun" d="M286 88L312 82L318 108L292 114Z" />
+    </g>
+    <path
+      class="seam"
+      d="M44 45Q210 70 376 45Q350 190 376 335Q210 310 44 335Q70 190 44 45Z"
+    />
+  </svg>
+)}
+
+{name === 'patchwork' && (
+  <svg
+    class="art art-patchwork"
+    viewBox="0 0 400 338"
+    aria-hidden="true"
+    data-scroll
+  >
+    {scraps.map(({ x, y, cut, tone, tilt, at }) => (
+      <g transform={`translate(${x} ${y})`}>
+        <g class="scrap" style={`--at: ${at}; --tilt: ${tilt}deg`}>
+          <path class={`tone-${tone}`} d="M0 0H62V62H0Z" />
+          <path
+            class={`tone-${(tone + 2) % 6}`}
+            d={
+              [
+                'M0 0H62L0 62Z',
+                'M0 0H30V62H0Z',
+                'M62 0V62H0Z',
+                'M0 34H62V62H0Z',
+              ][cut]
+            }
+          />
+        </g>
+      </g>
+    ))}
+  </svg>
+)}
+
+{name === 'hollow' && (
+  <svg
+    class="art art-hollow"
+    viewBox="0 0 300 460"
+    aria-hidden="true"
+    data-scroll
+  >
+    <circle class="light" cx="150" cy="170" r="54" />
+    <path
+      class="bronze"
+      fill-rule="evenodd"
+      d="M150 20C196 20 214 54 200 88C246 110 250 176 214 222C236 280 250 344 268 420H206C200 360 184 310 158 276C140 324 112 372 92 420H32C62 350 88 290 92 226C52 180 56 112 102 88C86 54 104 20 150 20ZM150 42C126 42 122 66 134 82C142 92 158 92 166 82C178 66 174 42 150 42ZM150 112C108 116 104 180 150 220C196 180 192 116 150 112Z"
+    />
+    <path class="plinth" d="M14 420H286V446H14Z" />
+  </svg>
+)}
+
+{name === 'banknote' && (
+  <svg
+    class="art art-banknote"
+    viewBox="0 0 520 400"
+    aria-hidden="true"
+    data-scroll
+  >
+    <g class="note">
+      <path class="paper" d="M50 80H470V320H50Z" />
+      <path class="frame" d="M66 96H454V304H66Z" />
+      <path class="frame thin" d="M76 106H444V294H76Z" />
+      {[0, 1].map((side) => (
+        <g transform={`translate(${side ? 386 : 134} 200)`}>
+          {[0, 60, 120, 180, 240, 300].map((angle) => (
+            <path
+              class="ornament"
+              transform={`rotate(${angle})`}
+              d="M0 -10Q-20 -34 0 -52Q20 -34 0 -10Z"
+            />
+          ))}
+          <circle class="ornament" r="7" />
+        </g>
+      ))}
+      <path
+        class="trident"
+        d="M212 138V238H308V138Q284 156 284 188V210Q284 218 292 218H308M212 138Q236 156 236 188V210Q236 218 228 218H212M260 132Q246 160 251 188Q253 214 236 238M260 132Q274 160 269 188Q267 214 284 238M260 196V238M243 238Q246 256 260 270Q274 256 277 238"
+      />
+    </g>
+  </svg>
+)}
+
+{name === 'piglets' && (
+  <svg
+    class="art art-piglets"
+    viewBox="0 0 900 330"
+    aria-hidden="true"
+    data-scroll
+  >
+    <path class="stove" d="M40 300V130H90V20H190V130H270V300Z" />
+    <path class="mouth" d="M110 300V240Q155 190 200 240V300Z" />
+    {[
+      [72, 170],
+      [155, 165],
+      [238, 170],
+      [140, 80],
+    ].map(([x, y]) => (
+      <g transform={`translate(${x} ${y})`}>
+        {[0, 72, 144, 216, 288].map((angle) => (
+          <ellipse
+            class="bloom"
+            transform={`rotate(${angle})`}
+            cy="-12"
+            rx="7"
+            ry="11"
+          />
+        ))}
+        <circle class="heart" r="5" />
+      </g>
+    ))}
+    <path class="ground" d="M0 300H900V330H0Z" />
+    {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => (
+      <g
+        class="pig"
+        style={`--at: ${i ? (0.2 + i / 12).toFixed(3) : 0}`}
+        transform={
+          i
+            ? `translate(${476 + i * 46} 300) scale(0.32)`
+            : 'translate(390 300)'
+        }
+      >
+        <path class="leg" d="M-44 -34H-26V0H-44ZM26 -34H44V0H26Z" />
+        <ellipse class="body" cy="-58" rx="70" ry="42" />
+        <path class="body" d="M-84 -104L-52 -98L-66 -76Z" />
+        <circle class="body" cx="-66" cy="-70" r="28" />
+        <ellipse class="snout" cx="-92" cy="-64" rx="8" ry="11" />
+        <path class="tail" d="M68 -68q18 -4 14 -16t-14 -4t4 14" />
+        <circle class="eye" cx="-72" cy="-78" r="3.5" />
+      </g>
     ))}
   </svg>
 )}

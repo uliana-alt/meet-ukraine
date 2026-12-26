@@ -15,7 +15,7 @@ For the owner to choose from. Written on 26 December 2026 from [cards.md](cards.
 ## Good: made by someone born in Ukraine
 
 - [x] **Snapchat masks.** Made by Looksery, an American company with a team in Odesa.
-- [x] **Black Square.** Kazymyr Malevych was born in Kyiv. Could also belong to the `art` chapter.
+- [x] **Black Square.** Kazymyr Malevych was born in Kyiv. Shown after the `art` chapter, which tells the embroidery story, so the card does not repeat it.
 - [ ] **Peter and the Wolf.** Serhii Prokofiev was born in Sontsivka, in the Donetsk region.
 - [x] **Apocalypse Now.** It is based on a book by Joseph Conrad, who was born in Berdychiv.
 - [x] **Method acting.** Lee Strasberg was born in Budaniv, in the Ternopil region.
