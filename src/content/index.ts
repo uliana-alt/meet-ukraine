@@ -10,7 +10,8 @@ function splitId(id: string): [slug: string, code: string] {
   return [id.slice(0, slash), id.slice(slash + 1)];
 }
 
-type TextCollection = 'chapterTexts' | 'cardTexts' | 'photoTexts' | 'factTexts';
+type PageTexts = 'chapterTexts' | 'cardTexts' | 'guideTexts';
+type TextCollection = PageTexts | 'photoTexts' | 'factTexts';
 
 async function textStates(collection: TextCollection) {
   const states: Record<string, Page['texts']> = {};
@@ -26,24 +27,28 @@ async function textStates(collection: TextCollection) {
 }
 
 async function loadModel(): Promise<ContentModel> {
-  const [chapters, cards, photos, facts] = await Promise.all([
+  const [chapters, cards, guides, photos, facts] = await Promise.all([
     getCollection('chapters'),
     getCollection('cards'),
+    getCollection('guides'),
     getCollection('photos'),
     getCollection('facts'),
   ]);
-  const [chapterTexts, cardTexts, photoTexts, factTexts] = await Promise.all([
-    textStates('chapterTexts'),
-    textStates('cardTexts'),
-    textStates('photoTexts'),
-    textStates('factTexts'),
-  ]);
+  const [chapterTexts, cardTexts, guideTexts, photoTexts, factTexts] =
+    await Promise.all([
+      textStates('chapterTexts'),
+      textStates('cardTexts'),
+      textStates('guideTexts'),
+      textStates('photoTexts'),
+      textStates('factTexts'),
+    ]);
   const ids = (references: { id: string }[]) => references.map(({ id }) => id);
 
   // Text files whose folder has no shared.yaml would otherwise vanish silently.
   for (const [type, items, texts] of [
     ['chapters', chapters, chapterTexts],
     ['cards', cards, cardTexts],
+    ['guides', guides, guideTexts],
     ['photos', photos, photoTexts],
     ['facts', facts, factTexts],
   ] as const) {
@@ -80,6 +85,18 @@ async function loadModel(): Promise<ContentModel> {
           photos: data.photo ? [data.photo.id] : [],
           facts: ids(data.facts),
           texts: cardTexts[id] ?? {},
+        },
+      ]),
+    ),
+    guides: Object.fromEntries(
+      guides.map(({ id, data }) => [
+        id,
+        {
+          name: `guides/${id}`,
+          core: false,
+          photos: [],
+          facts: ids(data.facts),
+          texts: guideTexts[id] ?? {},
         },
       ]),
     ),
@@ -129,13 +146,13 @@ export function assertContent(): Promise<void> {
   return (checked ??= runCheck());
 }
 
-const isVisible = ({ data }: CollectionEntry<'chapterTexts' | 'cardTexts'>) =>
+const isVisible = ({ data }: CollectionEntry<PageTexts>) =>
   data.status === 'ready' || siteConfig.includeDrafts;
 
 /** Joins shared data with one language's text, for the pages visible in that language. */
 function inLanguage<
   Shared extends { id: string },
-  Text extends CollectionEntry<'chapterTexts' | 'cardTexts'>,
+  Text extends CollectionEntry<PageTexts>,
 >(items: Shared[], texts: Text[], locale: string) {
   return items.flatMap((shared) => {
     const versions = texts.filter(({ id }) => splitId(id)[0] === shared.id);
@@ -163,6 +180,17 @@ export async function getCards(locale: string) {
     getCollection('cardTexts', isVisible),
   ]);
   return inLanguage(items, texts, locale);
+}
+
+/** Guides to show in one language, in order. */
+export async function getGuides(locale: string) {
+  const [items, texts] = await Promise.all([
+    getCollection('guides'),
+    getCollection('guideTexts', isVisible),
+  ]);
+  return inLanguage(items, texts, locale).sort(
+    (a, b) => a.shared.data.order - b.shared.data.order,
+  );
 }
 
 export type Chapter = Awaited<ReturnType<typeof getChapters>>[number];

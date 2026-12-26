@@ -1,0 +1,15 @@
+order: 4
+facts: [kyiv-ap-style]
+sources:
+  - title: 'Kyiv not Kiev: US changes spelling of Ukrainian capital'
+    publisher: 'Kyiv Post'
+    url: https://www.kyivpost.com/world/kyiv-not-kiev-us-changes-spelling-of-ukrainian-capital.html
+    accessed: 2026-12-26
+  - title: 'Why we say “Kyiv” and not “Kiev”: The difficulty of translating place names'
+    publisher: 'MultiLingual'
+    url: https://multilingual.com/?p=145179
+    accessed: 2026-12-26
+  - title: 'Toponymic guidelines of Ukraine'
+    publisher: 'United Nations Group of Experts on Geographical Names'
+    url: https://unstats.un.org/unsd/geoinfo/UNGEGN/docs/Toponymic%20guidelines%20PDF/Ukraine/Verstka.pdf
+    accessed: 2026-12-26

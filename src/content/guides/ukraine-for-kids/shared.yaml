@@ -1,0 +1,19 @@
+order: 3
+facts:
+  - ukraine-area
+  - ukraine-population
+  - ukrainian-letters
+  - arsenalna-depth
+  - optymistychna-length
+  - mriya-takeoff-weight
+  - petrykivka-unesco
+  - streptomycin-found
+sources:
+  - title: 'Синьо-жовтий або жовто-блакитний: історія і суперечки про прапор України'
+    publisher: 'Факти ICTV'
+    url: https://fakty.com.ua/ua/ukraine/suspilstvo/20180823-syno-zhovtyj-abo-zhovto-blakytnyj-istoriya-i-superechky-pro-prapor-ukrayiny/
+    accessed: 2026-12-26
+  - title: 'A New Currency, Hryvnia, Was Established in Ukraine'
+    publisher: 'Mission of the President of Ukraine in Crimea'
+    url: https://ppu.gov.ua/en/?p=61913
+    accessed: 2026-12-26

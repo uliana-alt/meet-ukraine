@@ -48,6 +48,8 @@ Homepage: a block of records, everything where Ukraine is the first, the largest
 
 Cards carry a tag at the top, such as “Ukrainian engineering”. A tag must be true of the story: a person who left as a child is “Born in Ukraine”.
 
+Guides: short pages that answer what people type into search engines, such as “What is Ukraine known for?” (asked for by the owner in December 2026). They lead to the chapters and say plainly which popular claims are not true.
+
 Extras: a map and a pronunciation glossary (audio later).
 
 ## Tech stack

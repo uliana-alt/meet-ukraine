@@ -1,0 +1,8 @@
+claim: 'The modern Ukrainian alphabet has 33 letters.'
+value: { type: number, value: 33 }
+verified: false
+sources:
+  - title: 'Alphabet'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: https://www.encyclopediaofukraine.com/pages%5CA%5CL%5CAlphabet.htm
+    accessed: 2026-12-26

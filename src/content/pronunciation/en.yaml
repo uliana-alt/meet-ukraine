@@ -189,6 +189,11 @@ people:
       say: 'ser-HEE LEH-beh-dyev',
     }
   - {
+      word: 'Oleksandr Koshyts',
+      ukrainian: 'Олекса́ндр Ко́шиць',
+      say: 'oh-lek-SAHN-dr KOH-shits',
+    }
+  - {
       word: 'Mykola Leontovych',
       ukrainian: 'Мико́ла Леонто́вич',
       say: 'mih-KOH-lah leh-on-TOH-vich',
@@ -362,6 +367,8 @@ words:
   - { word: 'Diia', ukrainian: 'Ді́я', say: 'DEE-yah' }
   - { word: 'Halychanka', ukrainian: 'Галича́нка', say: 'hah-lih-CHAHN-kah' }
   - { word: 'hetman', ukrainian: 'ге́тьман', say: 'HET-mahn' }
+  - { word: 'Diakuiu', ukrainian: 'Дя́кую', say: 'DYAH-koo-yoo' }
+  - { word: 'hryvnia', ukrainian: 'гри́вня', say: 'HRIHV-nyah' }
   - { word: 'hryvnias', ukrainian: 'гри́вні', say: 'HRIHV-nyahz' }
   - {
       word: 'Ilya Muromets',
@@ -383,6 +390,7 @@ words:
     }
   - { word: 'Myronivska', ukrainian: 'Миро́нівська', say: 'mih-ROH-neev-skah' }
   - { word: 'otaman', ukrainian: 'ота́ман', say: 'oh-TAH-mahn' }
+  - { word: 'Pryvit', ukrainian: 'Приві́т', say: 'prih-VEET' }
   - { word: 'Prozorro', ukrainian: 'Прозо́рро', say: 'pro-ZOR-ro' }
   - { word: 'Ruslan', ukrainian: 'Русла́н', say: 'roos-LAHN' }
   - { word: 'Shchedryk', ukrainian: 'Ще́дрик', say: 'SHCHEH-drik' }

@@ -1,0 +1,54 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import SourceList from '../../../components/SourceList.astro';
+import { getGuides, getPronouncer } from '../../../content';
+import { localePaths, useTranslations } from '../../../i18n';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+export async function getStaticPaths() {
+  const pages = await Promise.all(
+    (await localePaths()).map(async ({ params: { locale } }) =>
+      (await getGuides(locale)).map((guide) => ({
+        params: { locale, guide: guide.slug },
+        props: { guide },
+      })),
+    ),
+  );
+  return pages.flat();
+}
+
+const { locale } = Astro.params;
+const { guide } = Astro.props;
+const t = useTranslations(locale);
+const { title, description, intro, search, status } = guide.text.data;
+const facts = guide.shared.data.facts.map(({ id }) => id);
+const say = await getPronouncer(locale);
+// In page order, because only the first appearance gets a pronunciation.
+const introHtml = say.inText(intro);
+const bodyHtml = say.inHtml(guide.text.rendered?.html ?? '');
+---
+
+<BaseLayout
+  locale={locale}
+  title={title}
+  description={description}
+  search={search}
+  story
+  path={`guides/${guide.slug}`}
+  available={guide.available}
+  draft={status === 'draft'}
+>
+  <article class="wrap guide-page">
+    <h1>{title}</h1>
+    <p class="intro" set:html={introHtml} />
+    <Fragment set:html={bodyHtml} />
+    <SourceList
+      sources={guide.shared.data.sources}
+      facts={facts}
+      locale={locale}
+    />
+    <p>
+      <a href={getRelativeLocaleUrl(locale)}>{t('chapter.all')}</a>
+    </p>
+  </article>
+</BaseLayout>

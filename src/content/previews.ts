@@ -4,7 +4,13 @@
  */
 import { existsSync, readFileSync } from 'node:fs';
 import { activeLocales, useTranslations } from '../i18n';
-import { getCards, getChapters, getPlaces, getPronunciation } from './index';
+import {
+  getCards,
+  getChapters,
+  getGuides,
+  getPlaces,
+  getPronunciation,
+} from './index';
 import type { ArtName } from './schemas';
 
 export interface PreviewPage {
@@ -63,6 +69,8 @@ export async function getPreviewPages(): Promise<PreviewPage[]> {
           label: t('card.label'),
           art: shared.data.art,
         });
+      for (const { slug, text } of await getGuides(locale))
+        add(`guides/${slug}`, { title: text.data.title });
       if ((await getPlaces(locale)).length > 0)
         add('map', { title: t('map.title'), map: true });
       if (await getPronunciation(locale))

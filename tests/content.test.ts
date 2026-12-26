@@ -29,6 +29,7 @@ const model = () => ({
     },
   },
   cards: {} as ContentModel['cards'],
+  guides: {} as ContentModel['guides'],
   photos: {
     plane: { placeholder: false, todo: false, texts: { en: done, uk: done } },
   },
@@ -160,5 +161,23 @@ test('values are written the way each language does', () => {
   assert.equal(
     write({ type: 'date', value: '1991-08-24' }, 'en'),
     'August 24, 1991',
+  );
+});
+
+test('a ready guide needs verified facts too', () => {
+  const content = model();
+  content.guides = {
+    'known-for': {
+      name: 'guides/known-for',
+      core: false,
+      photos: [],
+      facts: ['span'],
+      texts: { en: done, uk: done },
+    },
+  };
+  assert.deepEqual(errors(content), []);
+  content.facts.span.verified = false;
+  assert.ok(
+    errors(content).includes('guides/known-for: fact "span" is not verified'),
   );
 });

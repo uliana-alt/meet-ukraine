@@ -25,6 +25,7 @@ src/
   content/
     chapters/<slug>/    One folder per chapter: shared.yaml, en.md, uk.md
     cards/<slug>/       “It's actually Ukrainian” cards, the same way
+    guides/<slug>/      Answers to questions people search for, the same way
     facts/<slug>/       Numbers and dates, each with its sources
     pages/<slug>/       Pages about the site itself: privacy
     places/<slug>/      Places on the map, with the pages that mention them
@@ -83,6 +84,8 @@ Drafts appear in `npm run dev` and `npm run build:drafts`, never in the publishe
 10. When a person has checked the facts, set them to `verified: true` and the texts to `status: ready`.
 
 A card works the same way, in `src/content/cards/<slug>/`, with `after` naming the chapter it follows. It can also list `apps`. `tags` are shown at the top, such as “Ukrainian engineering”: choose from `cardTags` in `src/content/schemas.ts`, and add the words to `src/i18n/ui/` for a new one. Give it at least one fact: the build then refuses to publish the card until a person has checked it. The homepage lists all cards by title; the full block appears after the chapter.
+
+A guide, in `src/content/guides/<slug>/`, answers a question people type into search engines, such as “What is Ukraine known for?”. Its text links to the chapters and cards that tell the full story, with relative links (`../../air/`). List every fact it relies on in `facts`: they are not shown as figures, but the guide cannot be published until they are verified.
 
 ## Adding a drawing
 

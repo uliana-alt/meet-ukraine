@@ -17,28 +17,29 @@ If two files disagree, `CLAUDE.md` wins.
 
 ## Where things stand
 
-| Part                    | State                                                                     |
-| ----------------------- | ------------------------------------------------------------------------- |
-| Site, languages, checks | Working, in English and Ukrainian                                         |
-| Design                  | Chosen: “the sky”                                                         |
-| `air` chapter           | Full draft in both languages. Needs the owner's edits and a fact check    |
-| `shchedryk` card        | Short draft in both languages. Needs the same, and no source document yet |
-| 13 more cards           | Full drafts in both languages. Need the owner's edits and a fact check    |
-| `space` chapter         | Full draft in both languages. Needs the owner's edits and a fact check    |
-| `science` chapter       | Full draft in both languages. Needs the owner's edits and a fact check    |
-| `land` chapter          | Full draft in both languages. Needs the owner's edits and a fact check    |
-| `democracy` chapter     | Full draft in both languages. Needs the owner's edits and a fact check    |
-| `digital` chapter       | Full draft in both languages. Needs the owner's edits and a fact check    |
-| `overview` chapter      | Full draft in both languages. Needs the owner's edits and a fact check    |
-| Homepage records        | 11 records, none verified yet                                             |
-| `kyiv` chapter          | Full draft in both languages. Needs the owner's edits and a fact check    |
-| `art` chapter           | Full draft in both languages. Needs the owner's edits and a fact check    |
-| Map of the stories      | Built, 25 places. Draft texts                                             |
-| Pronunciations          | On every English page, with a list at `/en/pronunciation/`. Draft         |
-| Social preview images   | One for each page and language                                            |
-| SEO                     | Built. Hidden from search engines until launch                            |
-| Website statistics      | Cloudflare counts by itself once the domain is proxied. Needs a check     |
-| Public website          | Never deployed. The deploy workflow exists but has not been tested        |
+| Part                    | State                                                                  |
+| ----------------------- | ---------------------------------------------------------------------- |
+| Site, languages, checks | Working, in English and Ukrainian                                      |
+| Design                  | Chosen: “the sky”                                                      |
+| `air` chapter           | Full draft in both languages. Needs the owner's edits and a fact check |
+| `shchedryk` card        | Full draft in both languages. Needs the same                           |
+| 13 more cards           | Full drafts in both languages. Need the owner's edits and a fact check |
+| `space` chapter         | Full draft in both languages. Needs the owner's edits and a fact check |
+| `science` chapter       | Full draft in both languages. Needs the owner's edits and a fact check |
+| `land` chapter          | Full draft in both languages. Needs the owner's edits and a fact check |
+| `democracy` chapter     | Full draft in both languages. Needs the owner's edits and a fact check |
+| `digital` chapter       | Full draft in both languages. Needs the owner's edits and a fact check |
+| `overview` chapter      | Full draft in both languages. Needs the owner's edits and a fact check |
+| Homepage records        | 11 records, none verified yet                                          |
+| `kyiv` chapter          | Full draft in both languages. Needs the owner's edits and a fact check |
+| `art` chapter           | Full draft in both languages. Needs the owner's edits and a fact check |
+| 4 guides                | Answers to what people search for. Drafts in both languages            |
+| Map of the stories      | Built, 25 places. Draft texts                                          |
+| Pronunciations          | On every English page, with a list at `/en/pronunciation/`. Draft      |
+| Social preview images   | One for each page and language                                         |
+| SEO                     | Built. Hidden from search engines until launch                         |
+| Website statistics      | Cloudflare counts by itself once the domain is proxied. Needs a check  |
+| Public website          | Never deployed. The deploy workflow exists but has not been tested     |
 
 Only the privacy page is `ready`, so the published build has that and an almost empty homepage. That is intended.
 
@@ -49,8 +50,8 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 **To publish the `air` chapter and the card**
 
 - [ ] Read `air` in both languages (`src/content/chapters/air/`) and correct what sounds wrong or flat, above all the Ukrainian
-- [ ] Read the `shchedryk` card in both languages
-- [ ] Check the facts of `air` with the one-page `../meet-ukraine-sources/air-checklist.md`. The passages are in `air.md` beside it. All 15 figures, including the card's two, still say “Not checked yet”
+- [ ] Read the `shchedryk` card in both languages. It is now a full story with the words of the song. Its sources are in `../meet-ukraine-sources/guides.md`
+- [ ] Check the facts of `air` with the one-page `../meet-ukraine-sources/air-checklist.md`. The passages are in `air.md` beside it. All 15 figures, including the card's first two, still say “Not checked yet”
 - [ ] Decide on “Liudmyla” as Mriya's almost-name: it has only one source. Find a second one, or cut it
 - [ ] Approve the Ukrainian wording of Sikorsky's quote about flowers, which is our translation
 
@@ -117,6 +118,11 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [ ] Read `art` in both languages (`src/content/chapters/art/`) and correct what sounds wrong or flat
 - [ ] Check the facts with `../meet-ukraine-sources/art.md`. Its first section lists what to check first
 - [ ] Approve the Ukrainian wording of the Douglas, Archipenko, Hamilton and Delaunay quotes, which are our translations
+
+**To publish the four guides**
+
+- [ ] Read them in both languages (`src/content/guides/`): what Ukraine is known for, inventions, Ukraine for kids, Kyiv or Kiev
+- [ ] Check the facts with `../meet-ukraine-sources/guides.md`. A guide also needs the facts of the chapters it draws on, so guides come after those chapters. `kyiv-or-kiev` depends on one fact only and can go first
 
 **Homepage records**
 

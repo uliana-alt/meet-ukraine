@@ -22,6 +22,7 @@ export interface Page extends Texts {
 export interface ContentModel {
   chapters: Record<string, Page>;
   cards: Record<string, Page>;
+  guides: Record<string, Page>;
   photos: Record<string, Texts & { placeholder: boolean; todo: boolean }>;
   facts: Record<string, Texts & { verified: boolean; todo: boolean }>;
 }
@@ -36,7 +37,7 @@ export function hasTodo(...parts: unknown[]): boolean {
 }
 
 export function checkContent(
-  { chapters, cards, photos, facts }: ContentModel,
+  { chapters, cards, guides, photos, facts }: ContentModel,
   locales: Pick<Locale, 'code' | 'status'>[],
   master: string,
 ): Problem[] {
@@ -49,6 +50,7 @@ export function checkContent(
   for (const [type, items] of Object.entries({
     chapters,
     cards,
+    guides,
     photos,
     facts,
   })) {
@@ -60,7 +62,11 @@ export function checkContent(
     }
   }
 
-  for (const page of [...Object.values(chapters), ...Object.values(cards)]) {
+  for (const page of [
+    ...Object.values(chapters),
+    ...Object.values(cards),
+    ...Object.values(guides),
+  ]) {
     if (page.after !== undefined && !chapters[page.after])
       error(`${page.name}: unknown chapter "${page.after}"`);
     for (const slug of page.photos)

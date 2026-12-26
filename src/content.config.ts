@@ -86,6 +86,21 @@ export const collections = {
     schema: pageTextSchema,
   }),
 
+  /** Pages that answer a question people type into search engines. */
+  guides: defineCollection({
+    loader: shared('guides'),
+    schema: z.strictObject({
+      order: z.int().positive(),
+      /** Facts the text relies on. They are not shown, but must be verified. */
+      facts: z.array(reference('facts')).min(1),
+      sources: z.array(sourceSchema).default([]),
+    }),
+  }),
+  guideTexts: defineCollection({
+    loader: texts('guides', 'md'),
+    schema: pageTextSchema,
+  }),
+
   facts: defineCollection({ loader: shared('facts'), schema: factSchema }),
   factTexts: defineCollection({
     loader: texts('facts', 'yaml'),

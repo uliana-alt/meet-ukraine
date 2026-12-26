@@ -1,0 +1,8 @@
+claim: 'The first kerosene lamp, invented by the pharmacists Jan Zeh and Ignacy Łukasiewicz, was lit in Lviv in 1853.'
+value: { type: date, value: 1853 }
+verified: false
+sources:
+  - title: 'Vul. Mykoly Kopernyka, 1: former pharmacy building'
+    publisher: 'Lviv Interactive, Center for Urban History'
+    url: https://lia.lvivcenter.org/en/objects/kopernyka-1/
+    accessed: 2026-12-26

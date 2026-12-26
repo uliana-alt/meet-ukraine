@@ -1,0 +1,52 @@
+---
+title: 'Ukraine for kids'
+description: 'A cat who helps artists, a plane with thirty-two wheels, a very deep metro station, and some questions for the classroom.'
+search:
+  title: 'Ukraine for kids: fun facts and a quiz'
+  description: "Simple facts about Ukraine with sources, for children and teachers: the flag, the language, Europe's deepest metro station, the Mriya plane, and a quiz."
+intro: 'This page is for children, their parents and their teachers. It has short answers, a few surprises and a quiz. You can read it out loud.'
+status: draft
+---
+
+## The basics
+
+- **Where is it?** In the east of Europe, by the Black Sea
+- **How big is it?** Bigger than France. It is the largest country that lies entirely in Europe
+- **How many people live there?** About 40 million
+- **What is the capital?** Kyiv
+- **What is the language?** Ukrainian. Its alphabet has 33 letters
+- **What is the money called?** The hryvnia
+- **What does the flag look like?** Blue on top, yellow below. Many people see a sky above a field of wheat
+
+## Learn two words
+
+- **Pryvit** (<span lang="uk">«Привіт»</span>) means “Hi!”
+- **Diakuiu** (<span lang="uk">«Дякую»</span>) means “Thank you!”
+
+## Five surprises
+
+**A brush from a cat.** In the village of Petrykivka, artists paint flowers with a brush made of cat hair. Nobody ever holds the cat by force, and after its haircut it gets a treat. [More about art](../../art/).
+
+**A plane with thirty-two wheels.** The Mriya was the heaviest aircraft in history. Once it carried a whole exhibition into the sky above Kyiv: five hundred paintings. [More about aircraft](../../air/).
+
+**A station under a hill.** Arsenalna, in Kyiv, is more than a hundred metres down. The ride up on the escalators takes about five minutes. [Take a trip across the whole country](../../overview/).
+
+**A cave with no end.** In the cave called Optymistychna, people have found more than 260 kilometres of passages. Nobody has seen the end yet.
+
+**A chicken that helped doctors.** The microbe behind an important medicine turned up in the throat of a healthy chicken. The scientist Selman Waksman joked that the chicken deserved the credit. [More about science](../../science/).
+
+## Quiz
+
+1. Which is bigger, Ukraine or France?
+2. Who helps the artists of Petrykivka to make their brushes?
+3. How many wheels did the Mriya have?
+4. Which bird flies up to the house in the song “Shchedryk”?
+5. How many letters are there in the Ukrainian alphabet?
+
+**Answers:** 1. Ukraine. 2. A cat. 3. Thirty-two. 4. [A swallow](../../cards/shchedryk/). 5. Thirty-three.
+
+## Questions for the classroom
+
+- Lay [your country over Ukraine](../../overview/). Which one is bigger?
+- In 1710 a Ukrainian leader promised [not to take offence at criticism](../../democracy/). Would that be an easy promise to keep?
+- If your country fitted into a phone, what would you put in it first?

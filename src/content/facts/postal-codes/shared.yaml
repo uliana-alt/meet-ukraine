@@ -1,0 +1,8 @@
+claim: 'A standardised postal code system for the whole of Soviet Ukraine was introduced in Kharkiv in 1932.'
+value: { type: date, value: 1932 }
+verified: false
+sources:
+  - title: 'Kharkiv, Number One in the World. This Time, Based on Postal Codes'
+    publisher: 'Alluring Kharkiv'
+    url: https://moniacs.kh.ua/?p=39095
+    accessed: 2026-12-26
