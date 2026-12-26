@@ -1,6 +1,8 @@
 ---
 title: 'Black Square'
 description: 'The most famous square in the world was painted by a man from Kyiv. And it is not entirely black.'
+search:
+  title: "Malevych's Black Square: painted by a man from Kyiv"
 intro: 'Even people who dislike modern art know “Black Square”. Its author, Kazymyr Malevych, was born in Kyiv to a Polish family and grew up among Ukrainian villages, where peasant women were his first art teachers.'
 status: draft
 ---

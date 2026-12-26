@@ -1,6 +1,8 @@
 ---
 title: 'Golda Meir'
 description: 'The prime minister of Israel was born in Kyiv, near the Bessarabskyi Market. She ran her first campaign at the age of ten.'
+search:
+  title: 'Golda Meir was born in Kyiv'
 intro: 'The future prime minister of Israel was born in Kyiv in 1898, the daughter of a Jewish carpenter. She took up her first public cause at the age of ten, by then in America. It was about schoolbooks.'
 status: draft
 ---

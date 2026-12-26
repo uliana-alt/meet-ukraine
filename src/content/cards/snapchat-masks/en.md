@@ -1,6 +1,8 @@
 ---
 title: 'Snapchat masks'
 description: 'The dog ears and rainbow tongues in Snapchat run on technology created by a team in Odesa.'
+search:
+  title: 'Snapchat masks: the technology made in Odesa'
 intro: 'Open Snapchat, turn the camera on yourself, and your face changes right there on the screen. The technology behind these masks came from a company called Looksery, whose team started out in Odesa. The hardest part was explaining to people how to hold a phone.'
 status: draft
 ---

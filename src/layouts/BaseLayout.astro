@@ -18,6 +18,10 @@ interface Props {
   locale: string;
   title: string;
   description: string;
+  /** What search results and shared links say instead. */
+  search?: { title: string; description?: string | undefined } | undefined;
+  /** A chapter or a card, as opposed to a list or a guide. */
+  story?: boolean;
   /** Page path without the language prefix, e.g. `air`. Empty for the homepage. */
   path?: string;
   /** Codes of the languages this page exists in. Defaults to all of them. */
@@ -30,12 +34,15 @@ const {
   locale,
   title,
   description,
+  search,
+  story = false,
   path = '',
   available = activeLocales.map(({ code }) => code),
   draft = false,
 } = Astro.props;
 
 const t = useTranslations(locale);
+const favicon = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/favicon.svg`;
 const canonical = getAbsoluteLocaleUrl(locale, path);
 const preview = previewId(locale, path);
 const previewUrl =
@@ -44,8 +51,50 @@ const previewUrl =
     `${import.meta.env.BASE_URL.replace(/\/$/, '')}/previews/${preview}.jpg`,
     Astro.site,
   );
+const searchTitle = search?.title ?? title;
+const searchDescription = search?.description ?? description;
 const fullTitle =
-  title === siteConfig.name ? title : `${title} | ${siteConfig.name}`;
+  path === '' ? searchTitle : `${searchTitle} | ${siteConfig.name}`;
+const home = getAbsoluteLocaleUrl(locale);
+// Facebook wants a country as well: en_US, uk_UA.
+const { language, region } = new Intl.Locale(locale).maximize();
+/** Tells search engines what the page is. See schema.org. */
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${home}#website`,
+      name: siteConfig.name,
+      url: home,
+      inLanguage: locale,
+    },
+    ...(path
+      ? [
+          {
+            '@type': story ? 'Article' : 'WebPage',
+            [story ? 'headline' : 'name']: searchTitle,
+            description: searchDescription,
+            url: canonical,
+            inLanguage: locale,
+            isPartOf: { '@id': `${home}#website` },
+            ...(previewUrl && { image: previewUrl }),
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { name: siteConfig.name, item: home },
+              { name: title, item: canonical },
+            ].map((item, index) => ({
+              '@type': 'ListItem',
+              position: index + 1,
+              ...item,
+            })),
+          },
+        ]
+      : []),
+  ],
+};
 ---
 
 <!doctype html>
@@ -54,7 +103,8 @@ const fullTitle =
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
     <title>{fullTitle}</title>
-    <meta name="description" content={description} />
+    <meta name="description" content={searchDescription} />
+    <link rel="icon" href={favicon} type="image/svg+xml" />
     {!siteConfig.indexable && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonical} />
     {available.map((code) => (
@@ -71,10 +121,11 @@ const fullTitle =
         href={getAbsoluteLocaleUrl(defaultLocale, path)}
       />
     )}
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={story ? 'article' : 'website'} />
+    <meta property="og:locale" content={`${language}_${region}`} />
     <meta property="og:site_name" content={siteConfig.name} />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
+    <meta property="og:title" content={searchTitle} />
+    <meta property="og:description" content={searchDescription} />
     <meta property="og:url" content={canonical} />
     {previewUrl && (
       <Fragment>
@@ -85,6 +136,11 @@ const fullTitle =
         <meta name="twitter:card" content="summary_large_image" />
       </Fragment>
     )}
+    <script
+      is:inline
+      type="application/ld+json"
+      set:html={JSON.stringify(structuredData).replaceAll('<', '\\u003c')}
+    />
     <Font cssVariable="--font-kyiv-contrast" />
     <Font cssVariable="--font-arsenal" />
   </head>

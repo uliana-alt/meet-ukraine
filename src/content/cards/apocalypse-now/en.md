@@ -1,6 +1,8 @@
 ---
 title: 'Apocalypse Now'
 description: "Coppola's film about Vietnam grew out of a story by Joseph Conrad, a Pole born near Berdychiv, in Ukraine."
+search:
+  title: 'Apocalypse Now and Joseph Conrad, born in Ukraine'
 intro: "The famous film about the war in Vietnam grew out of a story about Africa. It was written in English by Joseph Conrad, a Polish nobleman's son born in or near Berdychiv, in Ukraine. And it all began with a finger on a map."
 status: draft
 ---

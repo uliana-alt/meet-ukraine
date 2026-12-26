@@ -1,9 +1,18 @@
 import type { APIRoute } from 'astro';
-import { getPreviewPages, readPreview } from '../../content/previews';
+import {
+  getPreviewPages,
+  outdatedPreviews,
+  readPreview,
+} from '../../content/previews';
 
 /** Serves the preview images of the visible pages only, so that drafts stay private. */
 export async function getStaticPaths() {
   const pages = await getPreviewPages();
+  const outdated = outdatedPreviews(pages);
+  if (outdated.length > 0 && process.env.PREVIEWS !== 'true')
+    console.warn(
+      `Run npm run previews. Missing or out of date: ${outdated.join(', ')}`,
+    );
   return pages.flatMap(({ id }) =>
     readPreview(id) ? [{ params: { file: id } }] : [],
   );

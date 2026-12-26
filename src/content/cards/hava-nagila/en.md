@@ -1,6 +1,8 @@
 ---
 title: 'Hava Nagila'
 description: 'The tune of the famous Jewish song came from Sadhora, now a district of Chernivtsi. At first it had no words.'
+search:
+  title: 'Hava Nagila: a melody from Sadhora, Ukraine'
 intro: 'It is played at Jewish weddings all over the world, and you can join in without knowing a single word. In the beginning there were none. There was only a melody, sung by Hasidic Jews in Sadhora, a small town in the region of Bukovyna.'
 status: draft
 ---

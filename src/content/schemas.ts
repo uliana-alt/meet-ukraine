@@ -209,6 +209,13 @@ export const photoTextSchema = z.strictObject({
 export const pageTextSchema = z.strictObject({
   title: text,
   description: text,
+  /**
+   * How search results and shared links name the page, where the short title
+   * says too little by itself. The description stands in for the usual one.
+   */
+  search: z
+    .strictObject({ title: text, description: text.optional() })
+    .optional(),
   /** Two or three sentences under the title: what the page is about. */
   intro: text,
   status: z.enum(['draft', 'ready']),

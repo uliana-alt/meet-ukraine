@@ -1,6 +1,9 @@
 ---
 title: Science
 description: A lamp that saw a broken bone, a rose thorn, a chicken and a nylon shirt. This is Ukrainian science, and you have met it already.
+search:
+  title: 'Ukrainian scientists: Mechnikov, Waksman, Puluj, Amosov'
+  description: 'The immune cells of Illia Mechnikov, the antibiotics of Selman Waksman, the lamp of Ivan Puluj and the heart surgery of Mykola Amosov.'
 intro: 'An X-ray of a broken bone, a cholera vaccine, a cure for tuberculosis, a transplanted kidney. Behind each of these is someone who was born in Ukraine or worked there. Come and meet them. Some tried out their discoveries on themselves.'
 status: draft
 ---

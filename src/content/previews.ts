@@ -18,6 +18,22 @@ export interface PreviewPage {
   map?: boolean;
 }
 
+const list = 'src/previews/pages.json';
+
+/** What an image shows. When this changes, the image is out of date. */
+export const contentOf = ({ title, label, art, map }: PreviewPage) =>
+  [title, label, art, map && 'map'].filter(Boolean).join(' | ');
+
+/** The pages whose image is missing or shows an older title or drawing. */
+export function outdatedPreviews(pages: PreviewPage[]) {
+  const made: Record<string, string> = existsSync(list)
+    ? JSON.parse(readFileSync(list, 'utf8'))
+    : {};
+  return pages
+    .filter((page) => !hasPreview(page.id) || made[page.id] !== contentOf(page))
+    .map(({ id }) => id);
+}
+
 const fileOf = (id: string) => `src/previews/${id}.jpg`;
 
 export const previewId = (locale: string, path: string) =>

@@ -1,6 +1,8 @@
 ---
 title: 'CAPTCHA'
 description: 'One of the first “are you a robot?” tests was made at PayPal by Max Levchin, from Kyiv, and David Gausebeck.'
+search:
+  title: 'Max Levchin from Kyiv and one of the first CAPTCHAs'
 intro: 'Everyone is annoyed by the crooked letters you have to read before a website lets you in. One of the first tests of this kind was made by two engineers at PayPal. One of them, Max Levchin, learned to program in Kyiv, with a pencil and paper.'
 status: draft
 ---

@@ -1,6 +1,9 @@
 ---
 title: Art
 description: A cow for a sack of pictures, needlework that beat a famous exhibition, a sculpture with a hole in it, money nicknamed “fried eggs”, and a piglet for a painted stove.
+search:
+  title: 'Ukrainian art: Petrykivka, Malevych, Prymachenko'
+  description: "From the painted walls of Petrykivka to Malevych, Sonia Delaunay, Archipenko and Mariia Prymachenko: the people and villages behind Ukraine's art."
 intro: 'This chapter is about art that began at home: by the stove, over a cradle, in a pocket. It grew up in Ukrainian villages and cities and travelled as far as Paris and New York. Along the way, people paid for it in some unusual ways.'
 status: draft
 ---

@@ -1,6 +1,9 @@
 ---
 title: Ukraine in the world
 description: A train across a whole country, a stone that everyone misread, a labyrinth with no end in sight, and a chance to try Ukraine on for size.
+search:
+  title: 'How big is Ukraine? The country compared with yours'
+  description: 'Cross Ukraine by train from the Carpathians to Kharkiv, and lay the country over others to see how large it really is.'
 intro: 'Where is Ukraine, how big is it, and what is it like? The best way to find out is by train. Come aboard: we are going all the way across, from the Carpathians to Kharkiv.'
 status: draft
 ---

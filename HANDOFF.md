@@ -17,25 +17,28 @@ If two files disagree, `CLAUDE.md` wins.
 
 ## Where things stand
 
-| Part                        | State                                                                     |
-| --------------------------- | ------------------------------------------------------------------------- |
-| Site, languages, checks     | Working, in English and Ukrainian                                         |
-| Design                      | Chosen: “the sky”                                                         |
-| `air` chapter               | Full draft in both languages. Needs the owner's edits and a fact check    |
-| `shchedryk` card            | Short draft in both languages. Needs the same, and no source document yet |
-| 13 more cards               | Full drafts in both languages. Need the owner's edits and a fact check    |
-| `space` chapter             | Full draft in both languages. Needs the owner's edits and a fact check    |
-| `science` chapter           | Full draft in both languages. Needs the owner's edits and a fact check    |
-| `land` chapter              | Full draft in both languages. Needs the owner's edits and a fact check    |
-| `democracy` chapter         | Full draft in both languages. Needs the owner's edits and a fact check    |
-| `digital` chapter           | Full draft in both languages. Needs the owner's edits and a fact check    |
-| `overview` chapter          | Full draft in both languages. Needs the owner's edits and a fact check    |
-| Homepage records            | 11 records, none verified yet                                             |
-| `kyiv` chapter              | Full draft in both languages. Needs the owner's edits and a fact check    |
-| `art` chapter               | Full draft in both languages. Needs the owner's edits and a fact check    |
-| Map, pronunciation glossary | Not started                                                               |
-| Social preview images       | Not started                                                               |
-| Public website              | Never deployed. The deploy workflow exists but has not been tested        |
+| Part                    | State                                                                     |
+| ----------------------- | ------------------------------------------------------------------------- |
+| Site, languages, checks | Working, in English and Ukrainian                                         |
+| Design                  | Chosen: “the sky”                                                         |
+| `air` chapter           | Full draft in both languages. Needs the owner's edits and a fact check    |
+| `shchedryk` card        | Short draft in both languages. Needs the same, and no source document yet |
+| 13 more cards           | Full drafts in both languages. Need the owner's edits and a fact check    |
+| `space` chapter         | Full draft in both languages. Needs the owner's edits and a fact check    |
+| `science` chapter       | Full draft in both languages. Needs the owner's edits and a fact check    |
+| `land` chapter          | Full draft in both languages. Needs the owner's edits and a fact check    |
+| `democracy` chapter     | Full draft in both languages. Needs the owner's edits and a fact check    |
+| `digital` chapter       | Full draft in both languages. Needs the owner's edits and a fact check    |
+| `overview` chapter      | Full draft in both languages. Needs the owner's edits and a fact check    |
+| Homepage records        | 11 records, none verified yet                                             |
+| `kyiv` chapter          | Full draft in both languages. Needs the owner's edits and a fact check    |
+| `art` chapter           | Full draft in both languages. Needs the owner's edits and a fact check    |
+| Map of the stories      | Built, 25 places. Draft texts                                             |
+| Pronunciations          | On every English page, with a list at `/en/pronunciation/`. Draft         |
+| Social preview images   | One for each page and language                                            |
+| SEO                     | Built. Hidden from search engines until launch                            |
+| Website statistics      | Not started. See Decisions                                                |
+| Public website          | Never deployed. The deploy workflow exists but has not been tested        |
 
 Nothing is `ready` yet, so the published build has only an almost empty homepage. That is intended.
 
@@ -119,12 +122,19 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 - [ ] Check the 11 records on the homepage (`src/content/records/`). None is published until its fact is marked as verified. Sunflower oil is given with its years, 2005/06 to 2024/25, because Ukraine lost first place in 2025/26. Left out on purpose: the An-2 as the most-built biplane (doubtful)
 
+**Map and pronunciations**
+
+- [ ] Read the map's sentences (`src/content/places/`) and the pronunciation list (`src/content/pronunciation/en.yaml`), then set them to `ready`
+- [ ] Say where the stress falls in these names. They have no pronunciation yet: Садгора, Світлана Кісілова (check the spelling), Мілостян, Шабуров, Монастиршин
+- [ ] Confirm the stresses listed as not found in a source in `../meet-ukraine-sources/pronunciation.md`
+
 **Decisions**
 
 - [ ] Which cards come after these? Choose from `research/card-ideas.md`
 - [ ] Which separate website, if any? Suggestions are in `research/site-ideas.md`. The `topic-website` skill (private repository `uliana-alt/topic-website`) makes a new site of this kind
 
-- [ ] Site name and domain: `ukrainemadeit.com`, `meetukraine.com` or another
+- [x] Domain: `meetukraine.com`
+- [ ] **Website statistics.** Suggested: GoatCounter, free for a site like this, open source, no cookies. Cloudflare Web Analytics is also free. Google Analytics would need a cookie consent banner for readers in the EU. The owner needs to open the account
 - [ ] Final chapter order and titles
 - [ ] Licences for the code and for the content
 - [ ] Oleksandr Smakula in the `science` chapter? He is left out for now, because sources say he worked for the Nazi regime
@@ -133,7 +143,9 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 **To go live**
 
-- [ ] Approve making the repository public, or pay for a GitHub plan that allows a private one
+- The repository stays private until the owner says otherwise. GitHub Pages needs it to be public, or a paid plan
+- [ ] Connect `meetukraine.com` to GitHub Pages at the domain registrar and in the repository settings
+- [ ] Add the site to Google Search Console and Bing Webmaster Tools, and send them the sitemap
 - [ ] Approve the first deployment
 
 **Always**
@@ -143,7 +155,8 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 ## Next steps
 
 1. The owner's list above.
-2. The map, the pronunciation glossary and the social preview images.
+2. Website statistics, once the owner has chosen a service.
+3. Recordings for the pronunciation list, which need a Ukrainian speaker.
 
 Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner's approval to deploy.
 

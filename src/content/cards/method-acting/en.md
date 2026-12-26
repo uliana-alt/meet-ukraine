@@ -1,6 +1,8 @@
 ---
 title: 'Method acting'
 description: 'Lee Strasberg, who taught Al Pacino and Marilyn Monroe, was born in Budaniv, a small town in western Ukraine.'
+search:
+  title: 'Method acting: Lee Strasberg was born in Ukraine'
 intro: 'The actor does not pretend to cry. He remembers a grief of his own. That is the method the stars of Hollywood set out to learn, and the man who shaped it, Lee Strasberg, was born in Budaniv, a small town in what is now western Ukraine.'
 status: draft
 ---

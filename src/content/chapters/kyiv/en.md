@@ -1,6 +1,9 @@
 ---
 title: Kyiv
 description: Mosaics hidden under paper, homework on a cathedral wall, frogs on a roof, a tram that replaced seventy horses, and a bridge without rivets.
+search:
+  title: 'Kyiv on foot: from the Golden Gate to the Dnipro'
+  description: 'A walk downhill through Kyiv: metro mosaics, Saint Sophia, the House with Chimaeras, the funicular, the Mohyla Academy and the Paton Bridge.'
 intro: 'Kyiv stands on a high riverbank, and it has always been short of level ground. This chapter is a walk downhill, from the Golden Gate to the Dnipro. On the way we will see what people come up with when their city is built on a slope.'
 status: draft
 ---

@@ -51,6 +51,7 @@ Extras: a map and a pronunciation glossary (audio later).
 ## Tech stack
 
 - Astro, static output, TypeScript strict. Check the current Astro docs before choosing APIs; do not rely on memory.
+- Domain: `meetukraine.com`, bought by the owner in December 2026. The site is called Meet Ukraine. Both live in `site.config.ts`.
 - Hosted on GitHub Pages, deployed with GitHub Actions using the official `withastro/action`.
 - Chapters in content collections, as Markdown or MDX.
 - Minimal client-side JavaScript. Use interactive islands only where they add something, such as the country comparison.
@@ -90,7 +91,8 @@ The owner chose the interactive scrolling story, “the sky” (December 2026): 
 - Fonts are per-language variables using `:lang()`. Prefer one family covering Latin and Ukrainian Cyrillic; headline fonts may differ by language. Test with: «Ґанок, їжак, єдність, Київ». Self-host fonts, and check that licences allow web use.
 - Use typefaces by Ukrainian designers. In use: Kyiv*Type (Dmytro Rastvortsev, free, files must stay unmodified) and Arsenal (Andrij Shevchenko, OFL). The owner rejected Fixel.
 - With no exclusive photos, illustrations are drawn in code (`src/components/art`), to scale and from sourced figures.
-- Never put text inside images.
+- The first time a Ukrainian name or word appears on a page, its pronunciation follows in brackets. It comes from `src/content/pronunciation/`, never typed into the text. Leave a word out if its stress is in doubt, and list any stress not yet found in a source in `../meet-ukraine-sources/pronunciation.md`.
+- Never put text inside images. The one exception is the social preview images, because each language has its own.
 - Mobile first. Meet WCAG 2.2 AA: contrast, keyboard use, alt text in every language, `prefers-reduced-motion`.
 
 ### Photos
@@ -101,7 +103,7 @@ The owner chose the interactive scrolling story, “the sky” (December 2026): 
 
 ### Sharing
 
-Each page has its own title, description and social preview image in its language. Each fact card has its own shareable URL.
+Each page has its own title, description and social preview image in its language. Search titles name the people and things a reader would look for, and never claim more than the page does. Each fact card has its own shareable URL.
 
 ## First milestone (built)
 
@@ -115,8 +117,8 @@ Each page has its own title, description and social preview image in its languag
 
 ## Open decisions (ask the owner)
 
-- Site name and domain. Candidates: `ukrainemadeit.com`, `meetukraine.com`. Keep the name in one config value.
-- Whether the repository later moves from the personal account to an NGO one. For now it is `uliana-alt/meet-ukraine`, private.
+- Website statistics. Suggested: GoatCounter, which is free, open source and works without cookies.
+- Whether the repository later moves from the personal account to an NGO one. For now it is `uliana-alt/meet-ukraine`, private. It stays private until the owner says explicitly that it should be public.
 - Final chapter order and titles.
 - Licences for the code and for the content.
 

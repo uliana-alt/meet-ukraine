@@ -1,6 +1,8 @@
 ---
 title: 'Fiddler on the Roof'
 description: 'Tevye the milkman, from the famous musical, delivered his milk to Boiarka, a town near Kyiv.'
+search:
+  title: 'Fiddler on the Roof: the real Tevye near Kyiv'
 intro: 'There is no point in looking for Anatevka, the village of the Broadway musical, on a map. It was made up. But you can take a suburban train from Kyiv to Boiarka, and that is where Sholem Aleichem met the man who became Tevye.'
 status: draft
 ---

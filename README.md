@@ -26,6 +26,8 @@ src/
     chapters/<slug>/    One folder per chapter: shared.yaml, en.md, uk.md
     cards/<slug>/       “It's actually Ukrainian” cards, the same way
     facts/<slug>/       Numbers and dates, each with its sources
+    places/<slug>/      Places on the map, with the pages that mention them
+    pronunciation/      How to say Ukrainian names, one file per language that needs it
     photos/<slug>/      Photos with author, source and licence (none yet)
     schemas.ts          What each file may contain
     check.ts            Publishing rules that stop the build
@@ -35,7 +37,10 @@ src/
   pages/                One file per kind of page
   layouts/              The frame around every page
   components/           Building blocks, and art/ for the drawings
+  previews/             Images for shared links, made by `npm run previews`
   styles/               global.css (basics), sky.css (the design), art.css (drawings)
+public/                 The site's icon
+scripts/                previews.ts makes the images for shared links
 integrations/           Reports missing UI translations during a build
 tests/                  Tests for the publishing rules and translation report
 research/               Raw notes for the chapters
@@ -70,8 +75,11 @@ Drafts appear in `npm run dev` and `npm run build:drafts`, never in the publishe
 3. Put each number and date that is shown as a figure in `src/content/facts/<slug>/`, with its source and `verified: false`.
 4. Keep the source document `../meet-ukraine-sources/<slug>.md` as you go, outside this repository.
 5. Give the chapter its colours in `src/styles/sky.css`.
-6. Update [HANDOFF.md](HANDOFF.md).
-7. When a person has checked the facts, set them to `verified: true` and the texts to `status: ready`.
+6. Add its new Ukrainian names and words to `src/content/pronunciation/en.yaml`, with the stress checked in a Ukrainian source. The pages then show the pronunciation at the first appearance by themselves.
+7. Add its places to `src/content/places/`, with coordinates from Wikidata.
+8. Add `search` with a title of up to 60 characters and a description of up to 160, and run `npm run previews`.
+9. Update [HANDOFF.md](HANDOFF.md).
+10. When a person has checked the facts, set them to `verified: true` and the texts to `status: ready`.
 
 A card works the same way, in `src/content/cards/<slug>/`, with `after` naming the chapter it follows. It can also list `apps`. Give it at least one fact: the build then refuses to publish the card until a person has checked it. The homepage lists all cards by title; the full block appears after the chapter.
 
@@ -82,12 +90,20 @@ A card works the same way, in `src/content/cards/<slug>/`, with `after` naming t
 3. To make it follow scrolling, add `data-scroll`. CSS then gets `--p`, from 0 to 1. To keep it in view beside the text on wide screens, add it to `pinnedArt` in `src/content/schemas.ts`.
 4. Use it with `art: <name>` in a chapter's or card's `shared.yaml`.
 
+## Search engines and shared links
+
+- `search` in a text file gives the title and description for search results and shared links. They say plainly what the page is about, with the names people search for. Without it, the usual title and description are used.
+- `src/layouts/BaseLayout.astro` adds the language links, the canonical address, the preview image and structured data (schema.org) to every page.
+- Preview images are JPGs in `src/previews/`. Run `npm run previews` after changing a title or an opening drawing. The build says when an image is missing or out of date. It needs Chrome (set `CHROME_PATH` if it is not found), builds the site with drafts and then removes `dist/`. Images of drafts are not published.
+- `indexable` in `site.config.ts` keeps the site out of search engines until launch.
+
 ## Adding a language
 
 1. Add it to `src/i18n/locales.ts` with status `draft`. Draft languages appear only in `npm run dev`.
 2. Translate `src/i18n/ui/en.json` into `src/i18n/ui/<code>.json`.
-3. Run `npm run build`. It lists everything that is still missing.
-4. Change the status to `live` once nothing is missing. Gaps in a live language stop the build.
+3. If its readers need help with Ukrainian names, add `src/content/pronunciation/<code>.yaml`, spelled by the rules of that language.
+4. Run `npm run build`. It lists everything that is still missing.
+5. Change the status to `live` once nothing is missing. Gaps in a live language stop the build.
 
 ## Conventions
 

@@ -1,6 +1,9 @@
 ---
 title: Digital nation
 description: A suitcase full of notebooks, a programmer with no running water, an eight-hryvnia pie on a government website, and a state that fits in your pocket.
+search:
+  title: "Digital Ukraine: Diia, Prozorro and Kyiv's first computer"
+  description: 'A country whose documents live in a phone: the Diia app, open government buying in Prozorro, the founder of WhatsApp and an early computer near Kyiv.'
 intro: 'A passport in your phone, a wedding by video call, government spending that anyone can look up. Ukraine has made the state as handy as a good app. And it all began long before smartphones, in a forest outside Kyiv.'
 status: draft
 ---

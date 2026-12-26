@@ -1,6 +1,8 @@
 ---
 title: 'WhatsApp'
 description: 'The messenger founded by Jan Koum, from Fastiv, and Brian Acton did without advertising for years. A note on a desk made sure of it.'
+search:
+  title: 'Jan Koum from Fastiv, the co-founder of WhatsApp'
 intro: "Jan Koum grew up in Fastiv, near Kyiv, and Brian Acton in America. Together they made a messenger that the whole world uses. Taped to Koum's desk was a note with three rules."
 status: draft
 ---

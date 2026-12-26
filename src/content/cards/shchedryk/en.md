@@ -1,6 +1,8 @@
 ---
 title: Carol of the Bells
 description: The melody that the whole world hears every December is a Ukrainian song called “Shchedryk”.
+search:
+  title: 'Carol of the Bells is a Ukrainian song: Shchedryk'
 intro: 'You have certainly heard this tune. It is in “Home Alone”, and it comes back every December. It was born in Ukraine.'
 status: draft
 ---

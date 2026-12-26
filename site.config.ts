@@ -3,10 +3,8 @@
  * The deploy workflow overrides `url` and `base` with the real GitHub Pages values.
  */
 export const siteConfig = {
-  // TODO: working name, not decided yet.
   name: 'Meet Ukraine',
-  // TODO: replace once the domain is decided.
-  url: process.env.SITE_URL || 'https://example.com',
+  url: process.env.SITE_URL || 'https://meetukraine.com',
   base: process.env.BASE_PATH || '/',
   // TODO: set to true at launch, so search engines can list the site.
   indexable: false,

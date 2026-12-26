@@ -24,7 +24,7 @@ export async function getStaticPaths() {
 const { locale } = Astro.params;
 const { card } = Astro.props;
 const t = useTranslations(locale);
-const { title, description, intro, status } = card.text.data;
+const { title, description, intro, search, status } = card.text.data;
 const { apps, art, photo, sources } = card.shared.data;
 const facts = card.shared.data.facts.map(({ id }) => id);
 const say = await getPronouncer(locale);
@@ -38,6 +38,8 @@ const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
   locale={locale}
   title={title}
   description={description}
+  search={search}
+  story
   path={`cards/${card.slug}`}
   available={card.available}
   draft={status === 'draft'}

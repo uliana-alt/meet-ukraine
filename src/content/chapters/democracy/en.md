@@ -1,6 +1,9 @@
 ---
 title: Democracy
 description: A handful of earth on a leader's head, a banknote in four languages, news told by hand, and a country that keeps reminding its rulers whom they serve.
+search:
+  title: 'Democracy in Ukraine: from the Cossacks to the Maidan'
+  description: "How Cossacks chose their leaders, what Pylyp Orlyk's treaty of 1710 promised, and how Ukrainians on the Maidan reminded their rulers whom they serve."
 intro: 'A treaty with a hetman that put limits on his power in writing. Students on cold granite. Millions of people in the squares. Here you will see how Ukrainians, generation after generation, have reminded those in power who chooses them, and got their way.'
 status: draft
 ---

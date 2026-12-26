@@ -6,7 +6,8 @@
 import { Font } from 'astro:assets';
 import { outline, size } from '../../components/map/ukraine';
 import Art from '../../components/art/Art.astro';
-import { getPreviewPages } from '../../content/previews';
+import { siteConfig } from '../../../site.config';
+import { contentOf, getPreviewPages } from '../../content/previews';
 import '../../styles/global.css';
 import '../../styles/art.css';
 import '../../styles/sky.css';
@@ -32,7 +33,11 @@ const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
     <Font cssVariable="--font-kyiv-contrast" />
     <Font cssVariable="--font-arsenal" />
   </head>
-  <body data-preview={id} class:list={{ pictured: art || map }}>
+  <body
+    data-preview={id}
+    data-content={contentOf(Astro.props)}
+    class:list={{ pictured: art || map }}
+  >
     {art && (
       <div class="picture">
         <Art name={art} locale={locale} />
@@ -50,7 +55,10 @@ const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
       </div>
     )}
     <div class="words">
-      {label && <p>{label}</p>}
+      <p>
+        {siteConfig.name}
+        {label && ` · ${label}`}
+      </p>
       <h1 style={`--letters: ${longestWord}; --length: ${title.length}`}>
         {title}
       </h1>

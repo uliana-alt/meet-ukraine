@@ -1,6 +1,8 @@
 ---
 title: 'The pointer in every computer'
 description: 'Your phone does not carry things around. It remembers where they are. In Kyiv, a computer was taught to do this in the 1950s.'
+search:
+  title: 'The pointer, Kateryna Yushchenko and a computer in Kyiv'
 intro: 'Drag a song from tenth place in a playlist to first. The song itself stays where it was: your phone only rewrites the note that says where to look next. Such a note is called a pointer, and in Kyiv they were working with them back in the 1950s.'
 status: draft
 ---

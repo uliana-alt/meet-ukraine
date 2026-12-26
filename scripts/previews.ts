@@ -76,6 +76,8 @@ interface Reply {
   result?: { value?: unknown };
 }
 
+const contents: Record<string, string> = {};
+
 async function photograph(page: string) {
   const tab = await fetch(`http://127.0.0.1:${debugPort}/json/new`, {
     method: 'PUT',
@@ -117,6 +119,10 @@ async function photograph(page: string) {
     });
     ready = result?.value === true;
   }
+  const { result: content } = await send('Runtime.evaluate', {
+    expression: 'document.body.dataset.content',
+  });
+  contents[page] = String(content?.value);
   const { data } = await send('Page.captureScreenshot', {
     format: 'jpeg',
     quality: 82,
@@ -136,6 +142,11 @@ try {
       for (let page = queue.pop(); page; page = queue.pop())
         await photograph(page);
     }),
+  );
+  // Remembers what each image shows, so that the build can tell when it is old.
+  writeFileSync(
+    'src/previews/pages.json',
+    `${JSON.stringify(contents, Object.keys(contents).sort(), 2)}\n`,
   );
   console.log(`${pages.length} preview images written to src/previews/`);
 } finally {

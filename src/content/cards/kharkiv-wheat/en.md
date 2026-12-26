@@ -1,6 +1,8 @@
 ---
 title: 'Kharkiv wheat in American bread'
 description: 'An American loaf holds its shape thanks to wheat from the steppes of Ukraine.'
+search:
+  title: "Kharkof wheat: how Ukraine's grain got into American bread"
 intro: 'An American loaf is tall and springy, and it does not spread. That takes wheat with a hard grain, and hard wheat came to America from the steppes of Ukraine. In Kansas, schoolchildren used to be told a story about it.'
 status: draft
 ---
