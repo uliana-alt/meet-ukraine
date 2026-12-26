@@ -122,7 +122,7 @@ Each page has its own title, description and social preview image in its languag
 
 ## Working style
 
-- Search in Ukrainian by default. Add English searches only for international matters, such as UN statistics.
+- Search in Ukrainian by default. Add English for international matters and where it covers the topic better, and any other language that suits the topic. Never Russian.
 - Propose a short plan before large changes, and make small commits.
 - Ask before adding a dependency, and explain why it is needed.
 - Finished, checked steps may be pushed to the private repository. Ask before making it public or deploying for the first time.

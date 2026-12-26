@@ -1,6 +1,6 @@
 # Handoff
 
-Start here if you are taking over the project. This page says where things stand and what is not obvious from the code. **Last updated: 25 December 2026.**
+Start here if you are taking over the project. This page says where things stand and what is not obvious from the code. **Last updated: 26 December 2026.**
 
 ## Read in this order
 
@@ -108,7 +108,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 **Decisions**
 
 - [ ] Which cards come next? Choose from `research/card-ideas.md`
-- [ ] Which separate website, if any? Suggestions are in `research/site-ideas.md`
+- [ ] Which separate website, if any? Suggestions are in `research/site-ideas.md`. The `topic-website` skill (private repository `uliana-alt/topic-website`) makes a new site of this kind
 
 - [ ] Site name and domain: `ukrainemadeit.com`, `meetukraine.com` or another
 - [ ] Final chapter order and titles
