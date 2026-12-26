@@ -9,12 +9,13 @@ export const siteConfig = {
   // TODO: set to true at launch, so search engines can list the site.
   indexable: false,
   /**
-   * Token of Cloudflare Web Analytics. It is not a secret: every page shows it.
-   * Visits are counted only on the published site. Needs `contact` and a `ready` privacy page.
+   * Leave empty while Cloudflare counts visits by itself, as it does for a domain
+   * proxied through it. A token as well would count every visit twice.
+   * Without the proxy, put the token of Cloudflare Web Analytics here.
    */
   analyticsToken: '',
   /** Public address for questions about privacy. */
-  contact: '',
+  contact: 'hello@meetukraine.com',
   /** Shows draft languages and draft texts. Never set this for the published site. */
   includeDrafts: process.env.INCLUDE_DRAFTS === 'true',
 };

@@ -100,7 +100,7 @@ A card works the same way, in `src/content/cards/<slug>/`, with `after` naming t
 
 ## Statistics
 
-Cloudflare Web Analytics counts visits on the published site only, never locally or in draft builds. Set `analyticsToken` and `contact` in `site.config.ts`. The build stops if there is a token but no contact, or if the privacy page (`src/content/pages/privacy/`) is not `ready` in every live language. If the service changes, change that page too.
+Cloudflare Web Analytics counts visits. The domain is at Cloudflare, which adds its script by itself when the domain is proxied through it, so `analyticsToken` in `site.config.ts` stays empty. Without the proxy, set the token there: the script then runs on the published site only. With a token, the build stops if there is no `contact` or if the privacy page (`src/content/pages/privacy/`) is not `ready` in every live language. If the service changes, change that page too.
 
 ## Adding a language
 

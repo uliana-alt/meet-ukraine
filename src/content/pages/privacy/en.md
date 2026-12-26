@@ -5,6 +5,10 @@ intro: 'This site was made to be read, not to watch its readers. It has no adver
 status: draft
 ---
 
+## Who we are
+
+Meet Ukraine is a volunteer project with no commercial aims. We want the world to know our country by what its people have achieved.
+
 ## What we count
 
 Our statistics come from Cloudflare Web Analytics. They show which pages were opened, which site led there, the country, browser, operating system and type of device they were read on, and how quickly they loaded.
@@ -15,7 +19,7 @@ We see only totals, never individual people. [Cloudflare says](https://www.cloud
 
 To show you a page, your browser has to contact a server, and the server sees your IP address. Every website works this way.
 
-This one is hosted on GitHub Pages, and [GitHub logs visitors' IP addresses](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) for security. When the statistics are sent, your browser also contacts Cloudflare. Both are American companies, so the data may be processed in the United States. We never see these addresses.
+This one is hosted on GitHub Pages, and [GitHub logs visitors' IP addresses](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) for security. Pages reach you through Cloudflare's network, so Cloudflare sees the address too. Both are American companies, so the data may be processed in the United States. We never see these addresses.
 
 Read more: [privacy at GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), [privacy at Cloudflare](https://www.cloudflare.com/privacypolicy/).
 
