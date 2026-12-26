@@ -40,7 +40,7 @@ If two files disagree, `CLAUDE.md` wins.
 | Website statistics      | Cloudflare counts by itself once the domain is proxied. Needs a check     |
 | Public website          | Never deployed. The deploy workflow exists but has not been tested        |
 
-Nothing is `ready` yet, so the published build has only an almost empty homepage. That is intended.
+Only the privacy page is `ready`, so the published build has that and an almost empty homepage. That is intended.
 
 ## Needed from the owner
 
@@ -137,7 +137,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [x] Website statistics: Cloudflare Web Analytics
 - [x] Contact for readers: `hello@meetukraine.com`
 - [ ] Make `hello@meetukraine.com` work: Cloudflare, Email Routing, forward it to a private inbox. On 26 December 2026 the domain had no mail records, so nothing sent there arrives
-- [ ] Read and approve the privacy page (`src/content/pages/privacy/`), then set it to `ready`. It calls the site a volunteer project and names nobody. EU rules ask for the name of whoever is responsible, so a name or an organisation would be safer
+- [x] Privacy page approved on 26 December 2026. It calls the site a volunteer project and names nobody. EU rules ask for the name of whoever is responsible, so add an organisation if one takes the site over
 - [ ] Final chapter order and titles
 - [ ] Licences for the code and for the content
 - [ ] Oleksandr Smakula in the `science` chapter? He is left out for now, because sources say he worked for the Nazi regime
@@ -158,7 +158,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 ## Next steps
 
 1. The owner's list above.
-2. At launch: connect the domain to GitHub Pages with the Cloudflare proxy off, wait for GitHub's certificate, then turn the proxy on with SSL set to Full. Check that visits are counted once, that visitors from the EU are not excluded (Web Analytics, Manage site), and that the privacy page is `ready`.
+2. At launch: connect the domain to GitHub Pages with the Cloudflare proxy off, wait for GitHub's certificate, then turn the proxy on with SSL set to Full. Check that visits are counted once, that visitors from the EU are not excluded (Web Analytics, Manage site).
 3. Recordings for the pronunciation list, which need a Ukrainian speaker.
 
 Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner's approval to deploy.

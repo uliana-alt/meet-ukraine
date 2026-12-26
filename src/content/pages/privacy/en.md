@@ -2,7 +2,7 @@
 title: Privacy
 description: 'What this site learns about its visitors, what it does not, and who helps it count.'
 intro: 'This site was made to be read, not to watch its readers. It has no advertising, no accounts and no cookies. We only count visits, so that we know which stories people enjoy.'
-status: draft
+status: ready
 ---
 
 ## Who we are
