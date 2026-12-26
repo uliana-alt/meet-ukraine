@@ -30,7 +30,8 @@ If two files disagree, `CLAUDE.md` wins.
 | `digital` chapter           | Full draft in both languages. Needs the owner's edits and a fact check    |
 | `overview` chapter          | Full draft in both languages. Needs the owner's edits and a fact check    |
 | Homepage records            | 11 records, none verified yet                                             |
-| `kyiv`, `art`               | Not started. `art` has only ideas                                         |
+| `kyiv` chapter              | Full draft in both languages. Needs the owner's edits and a fact check    |
+| `art`                       | Not started, only ideas                                                   |
 | Map, pronunciation glossary | Not started                                                               |
 | Social preview images       | Not started                                                               |
 | Public website              | Never deployed. The deploy workflow exists but has not been tested        |
@@ -95,6 +96,11 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [ ] Read `overview` in both languages (`src/content/chapters/overview/`) and correct what sounds wrong or flat
 - [ ] Check the facts with `../meet-ukraine-sources/overview.md`. Its first section lists what to check first
 
+**To publish the `kyiv` chapter**
+
+- [ ] Read `kyiv` in both languages (`src/content/chapters/kyiv/`) and correct what sounds wrong or flat
+- [ ] Check the facts with `../meet-ukraine-sources/kyiv.md`. Its first section lists what to check first
+
 **Homepage records**
 
 - [ ] Check the 11 records on the homepage (`src/content/records/`). None is published until its fact is marked as verified. Sunflower oil is given with its years, 2005/06 to 2024/25, because Ukraine lost first place in 2025/26. Left out on purpose: the An-2 as the most-built biplane (doubtful)
@@ -123,7 +129,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 ## Next steps
 
 1. The owner's list above.
-2. Write the `kyiv` chapter, then `art`.
+2. Write the `art` chapter, or decide to turn it into cards.
 
 Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner's approval to deploy.
 

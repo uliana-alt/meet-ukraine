@@ -341,3 +341,124 @@
   fill: var(--night);
   fill-opacity: 0.88;
 }
+
+/* The Kyiv chapter */
+.art-hill .land,
+.art-slope .land,
+.art-climb .land {
+  fill: var(--night);
+}
+
+.art-hill .domes {
+  fill: var(--wheat);
+}
+
+.art-hill .water,
+.art-weld .water {
+  fill: var(--day);
+}
+
+.art-hill .drawn {
+  fill: none;
+}
+
+.art-hill .ball {
+  fill: var(--sun);
+}
+
+.art-mosaic .tone-0,
+.art-mosaic .halo {
+  fill: var(--sun);
+}
+
+.art-mosaic .tone-1 {
+  fill: var(--day);
+}
+
+.art-mosaic .tone-2 {
+  fill: var(--wheat);
+}
+
+.art-mosaic .tone-3 {
+  fill: #8fbfe6;
+}
+
+.art-mosaic .eyes {
+  stroke: var(--night);
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.art-mosaic .crown,
+.art-mosaic .prince {
+  fill: var(--day);
+}
+
+.art-mosaic .face {
+  fill: var(--dawn);
+}
+
+.art-mosaic .paper {
+  fill: #e9e4d8;
+  translate: 0 calc(clamp(0, calc((var(--p) - 0.35) * 2.6), 1) * -262px);
+}
+
+.art-slope .house {
+  fill: #b9c2cc;
+}
+
+.art-slope .frogs {
+  fill: #7e8b98;
+}
+
+.art-slope .piles {
+  stroke: #7e8b98;
+  stroke-width: 9;
+}
+
+.art-slope .window {
+  fill: var(--sun);
+  opacity: clamp(0.15, calc((var(--p) - var(--at)) * 8), 1);
+}
+
+.art-climb .wire {
+  fill: none;
+  stroke: var(--night);
+  stroke-width: 2;
+}
+
+.art-climb .tram {
+  translate: calc(var(--p) * 600px + 40px) 0;
+}
+
+.art-climb .car {
+  fill: var(--day);
+}
+
+.art-climb .glass {
+  fill: var(--wheat);
+}
+
+.art-climb .pole {
+  stroke: var(--night);
+  stroke-width: 4;
+}
+
+.art-weld .piers,
+.art-weld .deck {
+  fill: #b9c2cc;
+}
+
+.art-weld .seam {
+  fill: none;
+  stroke: var(--sun);
+  stroke-width: 5;
+  stroke-dasharray: 1;
+  stroke-dashoffset: calc(1 - var(--p));
+}
+
+.art-weld .spark {
+  stroke: #fff;
+  stroke-width: 3;
+  translate: calc(var(--p) * 900px) 86px;
+}

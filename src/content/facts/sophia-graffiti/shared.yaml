@@ -1,0 +1,8 @@
+claim: 'About 7,000 inscriptions have been identified on the walls of Saint Sophia in Kyiv.'
+value: { type: number, value: 7000 }
+verified: false
+sources:
+  - title: 'Researchers document thousand-year-old graffiti in Kyiv'
+    publisher: 'University of Gothenburg'
+    url: https://www.gu.se/en/news/researchers-document-thousand-year-old-graffiti-in-kyiv
+    accessed: 2026-12-26

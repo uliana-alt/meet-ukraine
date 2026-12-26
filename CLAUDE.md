@@ -38,7 +38,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 | 5 | `air` | Sikorsky, Antonov, Mriya |
 | 6 | `digital` | Digital nation |
 | 7 | `art` | Avant-garde, Petrykivka. May later become fact cards instead of a chapter |
-| 8 | `kyiv` | The city itself. Asked for by the owner in December 2026 |
+| 8 | `kyiv` | A walk downhill from the Golden Gate to the Dnipro: metro mosaics, Saint Sophia, the House with Chimaeras, tram and funicular, Mohyla Academy, Paton Bridge |
 
 The order above is provisional. Titles are working titles.
 

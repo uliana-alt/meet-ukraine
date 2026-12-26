@@ -1,0 +1,8 @@
+claim: 'Zoloti Vorota metro station in Kyiv opened on 31 December 1989.'
+value: { type: date, value: 1989-12-31 }
+verified: false
+sources:
+  - title: 'Станція «Золоті ворота», розповідь архітектора Вадима Жежеріна'
+    publisher: 'LB.ua'
+    url: https://lb.ua/blog/photoblogs/231040_metro_net_zolotie.html
+    accessed: 2026-12-26

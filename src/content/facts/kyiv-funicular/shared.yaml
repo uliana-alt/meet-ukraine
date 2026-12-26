@@ -1,0 +1,12 @@
+claim: 'The Kyiv funicular opened on 20 May 1905.'
+value: { type: date, value: 1905-05-20 }
+verified: false
+sources:
+  - title: '110 років тому фунікулер у Києві відкрили генерали зі священниками'
+    publisher: 'Ukr.net'
+    url: https://www.ukr.net/news/details/kyiv/37146301.html
+    accessed: 2026-12-26
+  - title: 'Швейцарський «ліфт» на дніпровських схилах'
+    publisher: 'Обозреватель'
+    url: https://www.obozrevatel.com/ukr/zhizn-stolitsyi/shvejtsarskij-lift-na-dniprovskih-shilah-istoriya-ta-unikalni-foto-kiivskogo-funikulera.htm
+    accessed: 2026-12-26

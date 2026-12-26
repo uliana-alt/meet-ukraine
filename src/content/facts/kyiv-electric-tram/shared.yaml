@@ -1,0 +1,12 @@
+claim: 'The electric tram in Kyiv, the first in Ukraine, opened to passengers on 13 June 1892.'
+value: { type: date, value: 1892-06-13 }
+verified: false
+sources:
+  - title: 'Раніше за Петербург та Львів: як запустили електричний трамвай в Києві'
+    publisher: 'Телеграф'
+    url: https://news.telegraf.com.ua/ukr/kiev/2026-01-22/5931260-ranishe-za-peterburg-ta-lviv-yak-zapustili-elektrichniy-tramvay-v-kievi-ta-yak-vin-viglyadav-arkhivni-foto
+    accessed: 2026-12-26
+  - title: 'Перший київський трамвай'
+    publisher: 'uahistory.com'
+    url: https://uahistory.com/?p=12371
+    accessed: 2026-12-26

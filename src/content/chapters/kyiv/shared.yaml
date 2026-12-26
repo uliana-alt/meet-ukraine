@@ -1,0 +1,74 @@
+order: 8
+core: false
+art: hill
+sections:
+  - art: mosaic
+    facts: [zoloti-vorota-opening]
+  - facts: [sophia-graffiti]
+  - art: slope
+  - art: climb
+    facts: [kyiv-electric-tram, kyiv-funicular]
+  - {}
+  - art: weld
+    facts: [paton-bridge-opening]
+sources:
+  - title: 'Станція «Золоті ворота», розповідь архітектора Вадима Жежеріна'
+    publisher: 'LB.ua'
+    url: https://lb.ua/blog/photoblogs/231040_metro_net_zolotie.html
+    accessed: 2026-12-26
+  - title: 'У Києві презентували першу в Україні книжку про графіті Святої Софії'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/2005788.html
+    accessed: 2026-12-26
+  - title: 'Researchers document thousand-year-old graffiti in Kyiv'
+    publisher: 'University of Gothenburg'
+    url: https://www.gu.se/en/news/researchers-document-thousand-year-old-graffiti-in-kyiv
+    accessed: 2026-12-26
+  - title: 'Anne of Kiev'
+    publisher: 'Columbia University'
+    url: https://epistolae.ctl.columbia.edu/woman/116.html
+    accessed: 2026-12-26
+  - title: 'Королева Анна і Реймське Євангеліє єднають Україну зі світом'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/30415306.html
+    accessed: 2026-12-26
+  - title: 'Детектив модерну. Там, де немає химер'
+    publisher: 'УНІАН'
+    url: https://www.unian.ua/kyiv/590364-detektiv-modernu-tam-de-nemae-himer.html
+    accessed: 2026-12-26
+  - title: 'Раніше за Петербург та Львів: як запустили електричний трамвай в Києві'
+    publisher: 'Телеграф'
+    url: https://news.telegraf.com.ua/ukr/kiev/2026-01-22/5931260-ranishe-za-peterburg-ta-lviv-yak-zapustili-elektrichniy-tramvay-v-kievi-ta-yak-vin-viglyadav-arkhivni-foto
+    accessed: 2026-12-26
+  - title: 'Перший київський трамвай'
+    publisher: 'uahistory.com'
+    url: https://uahistory.com/?p=12371
+    accessed: 2026-12-26
+  - title: '110 років тому фунікулер у Києві відкрили генерали зі священниками'
+    publisher: 'Ukr.net'
+    url: https://www.ukr.net/news/details/kyiv/37146301.html
+    accessed: 2026-12-26
+  - title: 'Швейцарський «ліфт» на дніпровських схилах'
+    publisher: 'Обозреватель'
+    url: https://www.obozrevatel.com/ukr/zhizn-stolitsyi/shvejtsarskij-lift-na-dniprovskih-shilah-istoriya-ta-unikalni-foto-kiivskogo-funikulera.htm
+    accessed: 2026-12-26
+  - title: 'Halshka Hulevychivna'
+    publisher: 'Zagoriy Foundation'
+    url: https://media.zagoriy.foundation/en/speczproyekty/halshka-hulevychivna-founder-of-kyiv-mohyla-academy-and-patron-of-orthodox-culture/
+    accessed: 2026-12-26
+  - title: 'Києво-Могилянка продовжує свою місію'
+    publisher: 'Укрінформ'
+    url: https://www.ukrinform.ua/rubric-culture/4179078-kievomogilanka-prodovzue-svou-misiu.html
+    accessed: 2026-12-26
+  - title: 'Києво-Могилянська колегія'
+    publisher: 'Факти'
+    url: https://fakty.com.ua/ua/ukraine/19910824-kyyevo-mogylyanska-kolegiya/
+    accessed: 2026-12-26
+  - title: 'Yevhen Paton, the Great Ukrainian Pioneer of Arc Welding'
+    publisher: 'Kyiv Post'
+    url: https://www.kyivpost.com/amp/post/47868
+    accessed: 2026-12-26
+  - title: 'The Paton Welding Journal, 2013, No. 12'
+    publisher: 'E.O. Paton Electric Welding Institute'
+    url: https://patonpublishinghouse.com/tpwj/pdf/2013/pdfarticles/12/7.pdf
+    accessed: 2026-12-26

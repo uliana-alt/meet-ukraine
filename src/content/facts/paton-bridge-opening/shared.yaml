@@ -1,0 +1,8 @@
+claim: 'The all-welded Paton Bridge in Kyiv opened on 5 November 1953.'
+value: { type: date, value: 1953-11-05 }
+verified: false
+sources:
+  - title: 'Yevhen Paton, the Great Ukrainian Pioneer of Arc Welding'
+    publisher: 'Kyiv Post'
+    url: https://www.kyivpost.com/amp/post/47868
+    accessed: 2026-12-26
