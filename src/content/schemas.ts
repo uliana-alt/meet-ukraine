@@ -59,6 +59,12 @@ export const artNames = [
   'well',
   'carousel',
   'vows',
+  'whitewash',
+  'cushion',
+  'patchwork',
+  'hollow',
+  'banknote',
+  'piglets',
 ] as const;
 export type ArtName = (typeof artNames)[number];
 

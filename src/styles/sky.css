@@ -417,6 +417,76 @@
     max-block-size: 70svh;
   }
 
+  & .art-whitewash {
+    align-self: start;
+    margin-block-start: 58svh;
+  }
+
+  /* Keeps the text below the painted wall on wide screens */
+  & [data-chapter='art'] .opener h1 + p {
+    margin-block-start: max(78svh, calc(52svh + 44vw));
+  }
+
+  &
+    :is(
+      .art-cushion,
+      .art-patchwork,
+      .art-hollow,
+      .art-banknote,
+      .art-piglets
+    ) {
+    max-block-size: 60svh;
+  }
+
+  & .art-piglets {
+    margin-block-end: var(--space-l);
+  }
+
+  /* The Art chapter: a sunny yard, a studio in Paris, a dark gallery, a yellow banknote and a morning */
+  & [data-chapter='art'] .part {
+    padding-block-start: 20svh;
+    color: var(--ink);
+
+    &:nth-of-type(1) {
+      --sky: var(--dawn);
+    }
+
+    &:nth-of-type(2) {
+      --from: var(--dawn);
+      --sky: var(--day);
+
+      padding-block-start: 34svh;
+      color: #fff;
+    }
+
+    &:nth-of-type(3) {
+      --from: var(--day);
+      --sky: var(--haze);
+
+      padding-block-start: 34svh;
+    }
+
+    &:nth-of-type(4) {
+      --from: var(--haze);
+      --sky: var(--night);
+
+      padding-block-start: 44svh;
+      color: #fff;
+    }
+
+    &:nth-of-type(5) {
+      --from: var(--night);
+      --sky: var(--haze);
+
+      padding-block-start: 44svh;
+    }
+
+    &:nth-of-type(6) {
+      --from: var(--haze);
+      --sky: var(--dawn);
+    }
+  }
+
   /* The Kyiv chapter: underground, a morning on the hill, evening by the river */
   & [data-chapter='kyiv'] .part {
     padding-block-start: 24svh;
@@ -1117,23 +1187,6 @@
     max-inline-size: 32rem;
     margin-block: 0.5rem var(--space-l);
     font-size: 1.25rem;
-  }
-
-  & .chapters .planned {
-    display: flex;
-    gap: var(--space-m);
-    align-items: baseline;
-    justify-content: space-between;
-    padding-block: 0.5rem;
-  }
-
-  & .chapters .planned h2 {
-    font-size: clamp(1.6rem, 4vw, 2.75rem);
-  }
-
-  & .chapters .planned p {
-    margin: 0;
-    font-size: 0.9375rem;
   }
 
   /* Homepage records */

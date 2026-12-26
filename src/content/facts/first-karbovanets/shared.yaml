@@ -1,0 +1,8 @@
+claim: 'The first banknote of the Ukrainian People’s Republic, 100 karbovanets, came into circulation on 5 January 1918.'
+value: { type: date, value: 1918-01-05 }
+verified: false
+sources:
+  - title: 'Перші паперові гроші: 108 років тому УНР запустила карбованці з перевернутим реверсом'
+    publisher: 'Espreso.tv'
+    url: https://espreso.tv/istoriya-ukrayiny-u-narodi-ikh-nazivali-yaechneyu-yak-unr-rozrobila-vlasni-karbovantsi-108-rokiv-tomu-na-yaki-nini-polyuyut-numizmati
+    accessed: 2026-12-26

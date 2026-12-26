@@ -30,7 +30,6 @@ src/
     schemas.ts          What each file may contain
     check.ts            Publishing rules that stop the build
     index.ts            How pages read the content
-    planned.ts          Working titles shown in drafts
   content.config.ts     Tells Astro about the folders above
   i18n/                 Languages, UI text (ui/<code>.json), number formats
   pages/                One file per kind of page
@@ -71,7 +70,7 @@ Drafts appear in `npm run dev` and `npm run build:drafts`, never in the publishe
 3. Put each number and date that is shown as a figure in `src/content/facts/<slug>/`, with its source and `verified: false`.
 4. Keep the source document `../meet-ukraine-sources/<slug>.md` as you go, outside this repository.
 5. Give the chapter its colours in `src/styles/sky.css`.
-6. Remove its title from `src/content/planned.ts` and update [HANDOFF.md](HANDOFF.md).
+6. Update [HANDOFF.md](HANDOFF.md).
 7. When a person has checked the facts, set them to `verified: true` and the texts to `status: ready`.
 
 A card works the same way, in `src/content/cards/<slug>/`, with `after` naming the chapter it follows.

@@ -1,0 +1,8 @@
+claim: 'Embroideries from Verbivka after designs by Malevych and others were exhibited in Moscow in November 1915.'
+value: { type: date, value: '1915-11' }
+verified: false
+sources:
+  - title: 'From Folk Art to Abstraction: Ukrainian Embroidery as a Medium of Avant-Garde Experimentation'
+    publisher: 'Arts (MDPI)'
+    url: https://www.mdpi.com/2076-0752/11/6/110
+    accessed: 2026-12-26

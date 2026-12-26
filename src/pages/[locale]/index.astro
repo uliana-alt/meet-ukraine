@@ -5,7 +5,6 @@ import Art from '../../components/art/Art.astro';
 import CardTeaser from '../../components/CardTeaser.astro';
 import Records from '../../components/Records.astro';
 import { getCards, getChapters } from '../../content';
-import { plannedChapters } from '../../content/planned';
 import { localePaths, useTranslations } from '../../i18n';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
@@ -15,8 +14,6 @@ const { locale } = Astro.params;
 const t = useTranslations(locale);
 const chapters = await getChapters(locale);
 const cards = await getCards(locale);
-
-const planned = siteConfig.includeDrafts ? (plannedChapters[locale] ?? []) : [];
 ---
 
 <BaseLayout
@@ -42,12 +39,6 @@ const planned = siteConfig.includeDrafts ? (plannedChapters[locale] ?? []) : [];
               <a href={getRelativeLocaleUrl(locale, slug)}>{text.data.title}</a>
             </h2>
             <p>{text.data.description}</p>
-          </li>
-        ))}
-        {planned.map((title) => (
-          <li class="planned">
-            <h2>{title}</h2>
-            <p>{t('chapter.planned')}</p>
           </li>
         ))}
       </ol>

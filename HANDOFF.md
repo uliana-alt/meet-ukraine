@@ -31,7 +31,7 @@ If two files disagree, `CLAUDE.md` wins.
 | `overview` chapter          | Full draft in both languages. Needs the owner's edits and a fact check    |
 | Homepage records            | 11 records, none verified yet                                             |
 | `kyiv` chapter              | Full draft in both languages. Needs the owner's edits and a fact check    |
-| `art`                       | Not started, only ideas                                                   |
+| `art` chapter               | Full draft in both languages. Needs the owner's edits and a fact check    |
 | Map, pronunciation glossary | Not started                                                               |
 | Social preview images       | Not started                                                               |
 | Public website              | Never deployed. The deploy workflow exists but has not been tested        |
@@ -101,6 +101,12 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [ ] Read `kyiv` in both languages (`src/content/chapters/kyiv/`) and correct what sounds wrong or flat
 - [ ] Check the facts with `../meet-ukraine-sources/kyiv.md`. Its first section lists what to check first
 
+**To publish the `art` chapter**
+
+- [ ] Read `art` in both languages (`src/content/chapters/art/`) and correct what sounds wrong or flat
+- [ ] Check the facts with `../meet-ukraine-sources/art.md`. Its first section lists what to check first
+- [ ] Approve the Ukrainian wording of the Douglas, Archipenko, Hamilton and Delaunay quotes, which are our translations
+
 **Homepage records**
 
 - [ ] Check the 11 records on the homepage (`src/content/records/`). None is published until its fact is marked as verified. Sunflower oil is given with its years, 2005/06 to 2024/25, because Ukraine lost first place in 2025/26. Left out on purpose: the An-2 as the most-built biplane (doubtful)
@@ -129,7 +135,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 ## Next steps
 
 1. The owner's list above.
-2. Write the `art` chapter, or decide to turn it into cards.
+2. The map, the pronunciation glossary and the social preview images.
 
 Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner's approval to deploy.
 
@@ -160,7 +166,7 @@ Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner'
 - Diia is not the base of an Estonian state app today: Estonia tested one built on it and then stopped.
 - The first kidney transplant was in Kherson or in Kharkiv. Sources disagree, and the owner decided to name both cities.
 - The wingspans in the `scale` drawing come from facts, but the outlines are in `src/components/art/planes.ts`. Change both.
-- `src/content/planned.ts` lists working titles shown only in drafts. Remove a title when its chapter exists, and the file when all do.
+- Picasso's praise of Prymachenko is told in `art` as one painter's story, not as a fact, and her “gold medal” of 1937 is left out, although many websites state both. `art.md` in the source documents explains why.
 - Lighthouse gives about 66 for SEO because the site is hidden from search engines on purpose. All other scores should be 90 or more.
 - Building into a folder on another disk (`--outDir`) fails with `EXDEV`. Use the normal `dist/`.
 - Some sources block automatic reading. The source document lists them, to be opened by hand.

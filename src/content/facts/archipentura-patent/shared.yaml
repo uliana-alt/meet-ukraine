@@ -1,0 +1,8 @@
+claim: 'Alexander Archipenko patented his moving-picture machine, the Archipentura, in 1927.'
+value: { type: date, value: '1927' }
+verified: false
+sources:
+  - title: 'Alexandre Archipenko'
+    publisher: 'Van Abbemuseum'
+    url: https://ls.vanabbemuseum.nl/A/archipenko/text/archipenko.htm
+    accessed: 2026-12-26

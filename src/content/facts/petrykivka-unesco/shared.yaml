@@ -1,0 +1,8 @@
+claim: 'Petrykivka painting joined the UNESCO list of intangible cultural heritage in 2013.'
+value: { type: date, value: '2013' }
+verified: false
+sources:
+  - title: 'Не просто розпис, а вітамін, який дає натхнення'
+    publisher: '24 Канал'
+    url: https://24tv.ua/ne_prosto_rozpis_a_vitamin_yakiy_daye_nathnennya_n1169422
+    accessed: 2026-12-26
