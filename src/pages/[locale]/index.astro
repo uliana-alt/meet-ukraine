@@ -2,7 +2,6 @@
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import { siteConfig } from '../../../site.config';
 import Art from '../../components/art/Art.astro';
-import CardTeaser from '../../components/CardTeaser.astro';
 import Records from '../../components/Records.astro';
 import { getCards, getChapters } from '../../content';
 import { plannedChapters } from '../../content/planned';
@@ -54,9 +53,23 @@ const planned = siteConfig.includeDrafts ? (plannedChapters[locale] ?? []) : [];
     </nav>
   )}
   <Records locale={locale} />
-  {cards.map((card) => (
-    <CardTeaser card={card} locale={locale} />
-  ))}
+  {cards.length > 0 && (
+    <section class="cards" aria-labelledby="cards">
+      <h2 id="cards">{t('card.label')}</h2>
+      <ul role="list">
+        {cards.map(({ slug, text }) => (
+          <li>
+            <h3>
+              <a href={getRelativeLocaleUrl(locale, `cards/${slug}`)}>
+                {text.data.title}
+              </a>
+            </h3>
+            <p>{text.data.description}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
 </BaseLayout>
 
 <style>

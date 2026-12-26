@@ -1,4 +1,4 @@
-/** Where to find the apps and services the chapters mention. The same for all languages. */
+/** Where to find the apps and services the chapters and cards mention. The same for all languages. */
 interface App {
   /** By language, with English for the languages not listed. */
   name: { en: string; [locale: string]: string };
@@ -15,6 +15,7 @@ export const appNames = [
   'diia',
   'paypal',
   'grammarly',
+  'snapchat',
 ] as const;
 export type AppName = (typeof appNames)[number];
 
@@ -46,5 +47,12 @@ export const apps: Record<AppName, App> = {
     appStore: 'https://apps.apple.com/app/id1158877342',
     googlePlay:
       'https://play.google.com/store/apps/details?id=com.grammarly.android.keyboard',
+  },
+  snapchat: {
+    name: { en: 'Snapchat' },
+    website: 'https://www.snapchat.com/',
+    appStore: 'https://apps.apple.com/app/id447188370',
+    googlePlay:
+      'https://play.google.com/store/apps/details?id=com.snapchat.android',
   },
 };

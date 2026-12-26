@@ -1136,20 +1136,31 @@
     font-size: 0.9375rem;
   }
 
-  /* Homepage records */
-  & .records {
+  /* Homepage: records, and the list of cards */
+  & .records,
+  & .cards {
     padding: 14svh var(--edge);
+  }
+
+  & .records {
     background: linear-gradient(var(--haze), var(--wheat) 30%);
   }
 
-  & .records h2 {
+  & .cards {
+    background: var(--night);
+    color: #fff;
+  }
+
+  & .records h2,
+  & .cards h2 {
     max-inline-size: 60rem;
     margin: 0 auto var(--space-l);
     font-size: clamp(2.75rem, 8vw, 6rem);
     line-height: 1;
   }
 
-  & .records ul {
+  & .records ul,
+  & .cards ul {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
     gap: var(--space-l);
@@ -1165,17 +1176,20 @@
     line-height: 1.1;
   }
 
-  & .records h3 {
+  & .records h3,
+  & .cards h3 {
     margin-block: 0.35em 0.25em;
     font-size: 1.5rem;
     line-height: 1.2;
   }
 
-  & .records li p {
+  & .records li p,
+  & .cards li p {
     margin: 0;
   }
 
-  & .records li p:not(.figure) {
+  & .records li p:not(.figure),
+  & .cards li p {
     font-size: 1.125rem;
   }
 
@@ -1198,6 +1212,123 @@
   & .card h2 {
     font-size: clamp(2.75rem, 8vw, 6rem);
     line-height: 1;
+  }
+
+  & .card .art:not(.art-notes),
+  & .card-page .art:not(.art-notes) {
+    inline-size: min(84vw, 34rem);
+    max-block-size: 50svh;
+    margin: 0 auto var(--space-m);
+  }
+
+  & .card .art-field,
+  & .card-page .art-field {
+    padding: 0;
+    fill: var(--sun);
+  }
+
+  & .art-books .book {
+    fill: #dbe8f8;
+  }
+
+  & .art-books .book:nth-child(3n) {
+    fill: var(--sun);
+  }
+
+  & .art-books path {
+    stroke: var(--night);
+    stroke-width: 2;
+  }
+
+  & .art-books .shelf {
+    fill: #3f74c4;
+  }
+
+  & .art-spread {
+    fill: #dbe8f8;
+  }
+
+  & .art-spread .helium {
+    fill: var(--sun);
+  }
+
+  & .art-river .map {
+    fill: #dbe8f8;
+  }
+
+  & .art-river .fold {
+    stroke: #a9c0de;
+    stroke-width: 2;
+  }
+
+  & .art-river .drawn {
+    fill: none;
+    stroke: #1f5fbf;
+    stroke-width: 7;
+    stroke-linecap: round;
+  }
+
+  & .art-river .end {
+    fill: var(--night);
+  }
+
+  & .art-checkbox rect {
+    fill: #dbe8f8;
+  }
+
+  & .art-checkbox .drawn {
+    fill: none;
+    stroke: #1f5fbf;
+    stroke-width: 13;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  & .art-selfie .body {
+    fill: #3f74c4;
+  }
+
+  & .art-selfie .arm {
+    fill: none;
+    stroke: #7fa6e0;
+    stroke-width: 15;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  & .art-selfie .fingers {
+    stroke-width: 6;
+  }
+
+  & .art-selfie .phone {
+    fill: var(--sun);
+  }
+
+  & .art-stitches .cloth {
+    fill: #f6f1e4;
+  }
+
+  & .art-stitches path {
+    fill: none;
+    stroke: #14171c;
+    stroke-width: 2.8;
+    stroke-linecap: round;
+  }
+
+  & .art-keys .white {
+    fill: #f3f7fc;
+  }
+
+  & .art-keys .played {
+    fill: color-mix(
+      in srgb,
+      var(--sun) calc(clamp(0, (var(--p) - var(--at)) * 8, 1) * 100%),
+      #f3f7fc
+    );
+  }
+
+  & .art-keys .black {
+    fill: #14171c;
   }
 
   & .art-notes {

@@ -462,3 +462,22 @@
   stroke-width: 3;
   translate: calc(var(--p) * 900px) 86px;
 }
+
+/* Drawings on the cards */
+.art-books .book,
+.art-stitches path {
+  opacity: clamp(0, calc((var(--p) - var(--at, 0)) * 8 + 0.2), 1);
+}
+
+.art-spread circle {
+  scale: calc(0.3 + 0.7 * var(--p));
+}
+
+.art-river .end {
+  opacity: clamp(0, calc((var(--p) - 0.9) * 12), 1);
+}
+
+.art-selfie .raised {
+  transform-origin: 198px 150px;
+  rotate: calc((1 - var(--p)) * 60deg);
+}

@@ -71,6 +71,8 @@ export const collections = {
       photo: reference('photos').optional(),
       art: z.enum(artNames).optional(),
       facts: z.array(reference('facts')).default([]),
+      /** Links to the apps the card mentions. */
+      apps: z.array(z.enum(appNames)).default([]),
       sources: z.array(sourceSchema).default([]),
     }),
   }),

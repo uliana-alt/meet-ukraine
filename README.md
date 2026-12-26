@@ -74,7 +74,7 @@ Drafts appear in `npm run dev` and `npm run build:drafts`, never in the publishe
 6. Remove its title from `src/content/planned.ts` and update [HANDOFF.md](HANDOFF.md).
 7. When a person has checked the facts, set them to `verified: true` and the texts to `status: ready`.
 
-A card works the same way, in `src/content/cards/<slug>/`, with `after` naming the chapter it follows.
+A card works the same way, in `src/content/cards/<slug>/`, with `after` naming the chapter it follows. It can also list `apps`. Give it at least one fact: the build then refuses to publish the card until a person has checked it. The homepage lists all cards by title; the full block appears after the chapter.
 
 ## Adding a drawing
 
