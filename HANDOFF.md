@@ -23,6 +23,7 @@ If two files disagree, `CLAUDE.md` wins.
 | Design                      | Chosen: “the sky”                                                         |
 | `air` chapter               | Full draft in both languages. Needs the owner's edits and a fact check    |
 | `shchedryk` card            | Short draft in both languages. Needs the same, and no source document yet |
+| 13 more cards               | Full drafts in both languages. Need the owner's edits and a fact check    |
 | `space` chapter             | Full draft in both languages. Needs the owner's edits and a fact check    |
 | `science` chapter           | Full draft in both languages. Needs the owner's edits and a fact check    |
 | `land` chapter              | Full draft in both languages. Needs the owner's edits and a fact check    |
@@ -101,13 +102,20 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [ ] Read `kyiv` in both languages (`src/content/chapters/kyiv/`) and correct what sounds wrong or flat
 - [ ] Check the facts with `../meet-ukraine-sources/kyiv.md`. Its first section lists what to check first
 
+**To publish the 13 new cards**
+
+- [ ] Read them in both languages (`src/content/cards/`) and correct what sounds wrong or flat, above all the Ukrainian. Each can be published on its own
+- [ ] Check the facts with `../meet-ukraine-sources/cards.md`. Its first section lists what to check first. All 13 figures still say “Not checked yet”
+- [ ] `snapchat-masks`: how should we describe Viktor Shaburov? Forbes Ukraine calls him a Russian entrepreneur, Kyiv Post an entrepreneur from Odesa. The card says only “an entrepreneur”
+- [ ] Approve the Ukrainian wording of the translated quotes in `whatsapp`, `fiddler-on-the-roof`, `big-bang`, `apocalypse-now`, `snapchat-masks` and `horowitz-piano`
+
 **Homepage records**
 
 - [ ] Check the 11 records on the homepage (`src/content/records/`). None is published until its fact is marked as verified. Sunflower oil is given with its years, 2005/06 to 2024/25, because Ukraine lost first place in 2025/26. Left out on purpose: the An-2 as the most-built biplane (doubtful)
 
 **Decisions**
 
-- [ ] Which cards come next? Choose from `research/card-ideas.md`
+- [ ] Which cards come after these? Choose from `research/card-ideas.md`
 - [ ] Which separate website, if any? Suggestions are in `research/site-ideas.md`. The `topic-website` skill (private repository `uliana-alt/topic-website`) makes a new site of this kind
 
 - [ ] Site name and domain: `ukrainemadeit.com`, `meetukraine.com` or another
@@ -161,6 +169,8 @@ Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner'
 - The first kidney transplant was in Kherson or in Kharkiv. Sources disagree, and the owner decided to name both cities.
 - The wingspans in the `scale` drawing come from facts, but the outlines are in `src/components/art/planes.ts`. Change both.
 - `src/content/planned.ts` lists working titles shown only in drafts. Remove a title when its chapter exists, and the file when all do.
+- The homepage lists cards by title only. The large card block appears after the chapter named in `after`, two at most.
+- After a change to a content schema, start the local site once with `npx astro dev --force`. Otherwise pages can fail on old cached content.
 - Lighthouse gives about 66 for SEO because the site is hidden from search engines on purpose. All other scores should be 90 or more.
 - Building into a folder on another disk (`--outDir`) fails with `EXDEV`. Use the normal `dist/`.
 - Some sources block automatic reading. The source document lists them, to be opened by hand.

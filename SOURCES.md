@@ -8,6 +8,8 @@ What the texts rest on, and what is still needed. The exact source for each numb
 
 ## Used so far
 
+The sources of the 13 cards written on 26 December 2026 are in each card's `shared.yaml`, with notes in `../meet-ukraine-sources/cards.md`.
+
 | Source                                                                                                                                                                                                          | Used for                                           | Strength                                                             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------------------------- |
 | [Guinness World Records: largest aircraft](https://www.guinnessworldrecords.com/world-records/largest-aircraft-by-weight-present-day)                                                                           | Mriya's weight, wingspan and first flight          | Strong                                                               |
