@@ -6,7 +6,12 @@ import CardTeaser from '../../components/CardTeaser.astro';
 import FactList from '../../components/FactList.astro';
 import Photo from '../../components/Photo.astro';
 import SourceList from '../../components/SourceList.astro';
-import { getCards, getChapters, splitSections } from '../../content';
+import {
+  getCards,
+  getChapters,
+  getPronouncer,
+  splitSections,
+} from '../../content';
 import { pinnedArt } from '../../content/schemas';
 import { localePaths, useTranslations } from '../../i18n';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -33,6 +38,11 @@ const html = splitSections(chapter.text.rendered?.html ?? '');
 const cards = (await getCards(locale)).filter(
   ({ shared }) => shared.data.after.id === chapter.slug,
 );
+const say = await getPronouncer(locale);
+// In page order, because only the first appearance gets a pronunciation.
+const introHtml = say.inText(intro);
+const leadHtml = say.inHtml(html.lead);
+const sectionsHtml = html.sections.map(say.inHtml);
 const longestWord = Math.max(...title.split(' ').map((word) => word.length));
 ---
 
@@ -50,8 +60,8 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
       {art && <Art name={art} locale={locale} />}
       <div class="wrap">
         <h1 style={`--letters: ${longestWord}`}>{title}</h1>
-        <p class="intro">{intro}</p>
-        <Fragment set:html={html.lead} />
+        <p class="intro" set:html={introHtml} />
+        <Fragment set:html={leadHtml} />
       </div>
     </div>
     {sections.map(({ photo, art, facts, apps }, index) => (
@@ -62,7 +72,7 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
         {photo && <Photo slug={photo.id} locale={locale} />}
         {art && <Art name={art} locale={locale} />}
         <div class="wrap">
-          <Fragment set:html={html.sections[index]} />
+          <Fragment set:html={sectionsHtml[index]} />
           <AppLinks names={apps} locale={locale} />
           <FactList
             slugs={facts

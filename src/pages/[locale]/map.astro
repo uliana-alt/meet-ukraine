@@ -1,0 +1,81 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { outline, project, size } from '../../components/map/ukraine';
+import { getPlaces, getPronouncer } from '../../content';
+import { localePaths, useTranslations } from '../../i18n';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+/** Exists only where at least one story is published. */
+export async function getStaticPaths() {
+  const pages = await Promise.all(
+    (await localePaths()).map(async ({ params }) => {
+      const places = await getPlaces(params.locale);
+      return places.length > 0 ? [{ params, props: { places } }] : [];
+    }),
+  );
+  const available = pages.flat().map(({ params }) => params.locale);
+  return pages
+    .flat()
+    .map(({ params, props }) => ({ params, props: { ...props, available } }));
+}
+
+const { locale } = Astro.params;
+const { places, available } = Astro.props;
+const t = useTranslations(locale);
+const say = await getPronouncer(locale);
+const introHtml = say.inText(t('map.intro'));
+const items = places.map((place) => {
+  const { x, y } = project(place.latitude, place.longitude);
+  return {
+    ...place,
+    position: `--x: ${((x / size.width) * 100).toFixed(2)}%; --y: ${((y / size.height) * 100).toFixed(2)}%`,
+    textHtml: say.inText(place.text),
+  };
+});
+---
+
+<BaseLayout
+  locale={locale}
+  title={t('map.title')}
+  description={t('map.description')}
+  path="map"
+  available={available}
+  draft={places.some(({ status }) => status === 'draft')}
+>
+  <article class="guide-page">
+    <div class="wrap">
+      <h1>{t('map.title')}</h1>
+      <p class="intro" set:html={introHtml} />
+    </div>
+    <nav class="map" aria-label={t('map.label')}>
+      <svg viewBox={`0 0 ${size.width} ${size.height}`} aria-hidden="true">
+        <path d={outline} />
+      </svg>
+      <ul role="list">
+        {items.map(({ slug, name, label, position }) => (
+          <li class={label} style={position}>
+            <a href={`#${slug}`}>{name}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+    <ul class="wrap places" role="list">
+      {items.map(({ slug, name, textHtml, pages }) => (
+        <li id={slug}>
+          <h2>{name}</h2>
+          <p set:html={textHtml} />
+          <ul role="list">
+            {pages.map(({ path, title }) => (
+              <li>
+                <a href={getRelativeLocaleUrl(locale, path)}>{title}</a>
+              </li>
+            ))}
+          </ul>
+        </li>
+      ))}
+    </ul>
+    <p class="wrap">
+      <a href={getRelativeLocaleUrl(locale)}>{t('chapter.all')}</a>
+    </p>
+  </article>
+</BaseLayout>

@@ -140,6 +140,42 @@ export const factTextSchema = z.strictObject({ label: text });
 
 export const recordTextSchema = z.strictObject({ title: text, detail: text });
 
+export const placeSchema = z.strictObject({
+  /** Within Ukraine, in degrees. */
+  latitude: z.number().min(44).max(53),
+  longitude: z.number().min(22).max(41),
+  /** Where the name stands beside its dot on the map. */
+  label: z.enum(['above', 'below', 'before', 'after']),
+});
+
+/** `text` says what happened there, in one sentence. */
+export const placeTextSchema = z.strictObject({
+  name: text,
+  text,
+  status: z.enum(['draft', 'ready']),
+});
+
+const pronunciations = z.array(
+  z
+    .strictObject({
+      word: text,
+      /** The Ukrainian, with its stress marked. */
+      ukrainian: text,
+      say: text,
+    })
+    .refine(
+      ({ word, say }) => word.split(/[ -]/).length === say.split(' ').length,
+      'word and say need the same number of parts',
+    ),
+);
+
+export const pronunciationSchema = z.strictObject({
+  status: z.enum(['draft', 'ready']),
+  places: pronunciations,
+  people: pronunciations,
+  words: pronunciations,
+});
+
 /** `image` is Astro's image helper, passed in by the content config. */
 export const photoSchema = <Image extends z.ZodType>(image: Image) =>
   z.discriminatedUnion('kind', [

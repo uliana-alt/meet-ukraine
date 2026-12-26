@@ -1,0 +1,58 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { getPronunciation } from '../../content';
+import { localePaths, useTranslations } from '../../i18n';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+/** Only for languages that have a list in `src/content/pronunciation/`. */
+export async function getStaticPaths() {
+  const pages = await Promise.all(
+    (await localePaths()).map(async ({ params }) => {
+      const list = await getPronunciation(params.locale);
+      return list ? [{ params, props: { list } }] : [];
+    }),
+  );
+  const available = pages.flat().map(({ params }) => params.locale);
+  return pages
+    .flat()
+    .map(({ params, props }) => ({ params, props: { ...props, available } }));
+}
+
+const { locale } = Astro.params;
+const { list, available } = Astro.props;
+const t = useTranslations(locale);
+const groups = ['places', 'people', 'words'] as const;
+---
+
+<BaseLayout
+  locale={locale}
+  title={t('pronunciation.title')}
+  description={t('pronunciation.description')}
+  path="pronunciation"
+  available={available}
+  draft={list.status === 'draft'}
+>
+  <article class="wrap guide-page">
+    <h1>{t('pronunciation.title')}</h1>
+    <p class="intro">{t('pronunciation.intro')}</p>
+    <p>{t('pronunciation.guide')}</p>
+    {groups.map((group) => (
+      <section>
+        <h2>{t(`pronunciation.${group}`)}</h2>
+        <dl class="sounds">
+          {list[group].map(({ word, ukrainian, say }) => (
+            <div>
+              <dt>
+                {word} <span lang="uk">{ukrainian}</span>
+              </dt>
+              <dd>{say}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    ))}
+    <p>
+      <a href={getRelativeLocaleUrl(locale)}>{t('chapter.all')}</a>
+    </p>
+  </article>
+</BaseLayout>

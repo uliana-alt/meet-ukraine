@@ -1,0 +1,389 @@
+# How to say Ukrainian names and words, for readers of English.
+# The capitals show the stress. Each part of `word` needs a part of `say`.
+# The first time a word appears on a page, its pronunciation is added after it.
+status: draft
+places:
+  - { word: 'Arsenalna', ukrainian: 'Арсена́льна', say: 'ar-seh-NAHL-nah' }
+  - { word: 'Baseina', ukrainian: 'Басе́йна', say: 'bah-SAY-nah' }
+  - { word: 'Berdychiv', ukrainian: 'Берди́чів', say: 'ber-DIH-cheev' }
+  - {
+      word: 'Bessarabskyi',
+      ukrainian: 'Бесара́бський',
+      say: 'beh-sah-RAHB-skee',
+    }
+  - { word: 'Boiarka', ukrainian: 'Бо́ярка', say: 'BO-yar-kah' }
+  - { word: 'Bolotnia', ukrainian: 'Боло́тня', say: 'bo-LOT-nyah' }
+  - { word: 'Budaniv', ukrainian: 'Буда́нів', say: 'boo-DAH-neev' }
+  - { word: 'Bukovyna', ukrainian: 'Букови́на', say: 'boo-ko-VIH-nah' }
+  - { word: 'Cherkasy', ukrainian: 'Черка́си', say: 'cher-KAH-sih' }
+  - { word: 'Chernihiv', ukrainian: 'Черні́гів', say: 'cher-NEE-heev' }
+  - { word: 'Chernivtsi', ukrainian: 'Чернівці́', say: 'cher-neev-TSEE' }
+  - { word: 'Derzhprom', ukrainian: 'Держпро́м', say: 'derzh-PROM' }
+  - { word: 'Dnipro', ukrainian: 'Дніпро́', say: 'dnee-PROH' }
+  - { word: 'Fastiv', ukrainian: 'Фа́стів', say: 'FAHS-teev' }
+  - { word: 'Feodosia', ukrainian: 'Феодо́сія', say: 'feh-oh-DOH-see-yah' }
+  - { word: 'Feofaniia', ukrainian: 'Феофа́нія', say: 'feh-oh-FAH-nee-yah' }
+  - { word: 'Horodyshche', ukrainian: 'Городи́ще', say: 'ho-ro-DIH-shcheh' }
+  - { word: 'Hrymailiv', ukrainian: 'Грима́йлів', say: 'hrih-MY-leev' }
+  - { word: 'Kharkiv', ukrainian: 'Ха́рків', say: 'KHAR-keev' }
+  - { word: 'Kherson', ukrainian: 'Херсо́н', say: 'kher-SON' }
+  - { word: 'Khreshchatyk', ukrainian: 'Хреща́тик', say: 'khreh-SHCHAH-tik' }
+  - { word: 'Kontraktova', ukrainian: 'Контракто́ва', say: 'kon-trahk-TOH-vah' }
+  - { word: 'Korolivka', ukrainian: 'Королі́вка', say: 'ko-ro-LEEV-kah' }
+  - { word: 'Kyiv', ukrainian: 'Ки́їв', say: 'KIH-yeev' }
+  - { word: 'Lviv', ukrainian: 'Львів', say: 'LVEEV' }
+  - {
+      word: 'Maidan Nezalezhnosti',
+      ukrainian: 'Майда́н Незале́жності',
+      say: 'my-DAHN neh-zah-LEHZH-nos-tee',
+    }
+  - { word: 'Mliiv', ukrainian: 'Млі́їв', say: 'MLEE-yeev' }
+  - { word: 'Myronivka', ukrainian: 'Миро́нівка', say: 'mih-ROH-neev-kah' }
+  - { word: 'Nizhyn', ukrainian: 'Ні́жин', say: 'NEE-zhin' }
+  - {
+      word: 'Nova Pryluka',
+      ukrainian: 'Нова́ Прилу́ка',
+      say: 'noh-VAH prih-LOO-kah',
+    }
+  - { word: 'Odesa', ukrainian: 'Оде́са', say: 'oh-DEH-sah' }
+  - {
+      word: 'Optymistychna',
+      ukrainian: 'Оптимісти́чна',
+      say: 'op-tih-mees-TIHCH-nah',
+    }
+  - { word: 'Pereiaslav', ukrainian: 'Перея́слав', say: 'peh-reh-YAH-slahv' }
+  - { word: 'Petrykivka', ukrainian: 'Петрикі́вка', say: 'peh-trih-KEEV-kah' }
+  - { word: 'Podil', ukrainian: 'Поді́л', say: 'poh-DEEL' }
+  - { word: 'Podillia', ukrainian: 'Поді́лля', say: 'poh-DEEL-lyah' }
+  - { word: 'Poltava', ukrainian: 'Полта́ва', say: 'pol-TAH-vah' }
+  - { word: 'Poshtova', ukrainian: 'Пошто́ва', say: 'posh-TOH-vah' }
+  - { word: 'Rakhiv', ukrainian: 'Ра́хів', say: 'RAH-kheev' }
+  - { word: 'Sevastopol', ukrainian: 'Севасто́поль', say: 'seh-vah-STOH-pol' }
+  - { word: 'Sich', ukrainian: 'Січ', say: 'SEECH' }
+  - { word: 'Solomianka', ukrainian: 'Соло́мʼянка', say: 'so-LOH-myahn-kah' }
+  - {
+      word: 'Stara Nekrasivka',
+      ukrainian: 'Стара́ Некра́сівка',
+      say: 'stah-RAH neh-KRAH-seev-kah',
+    }
+  - { word: 'Starobilsk', ukrainian: 'Старобі́льськ', say: 'stah-ro-BEELSK' }
+  - { word: 'Sumy', ukrainian: 'Су́ми', say: 'SOO-mih' }
+  - { word: 'Terekhove', ukrainian: 'Терехове́', say: 'teh-reh-kho-VEH' }
+  - { word: 'Ternopil', ukrainian: 'Терно́піль', say: 'ter-NOH-peel' }
+  - { word: 'Uzyn', ukrainian: 'Узи́н', say: 'oo-ZIHN' }
+  - { word: 'Verbivka', ukrainian: 'Вербі́вка', say: 'ver-BEEV-kah' }
+  - { word: 'Zabiria', ukrainian: 'Забі́рʼя', say: 'zah-BEER-yah' }
+  - { word: 'Zhuravka', ukrainian: 'Жура́вка', say: 'zhoo-RAHV-kah' }
+  - { word: 'Zhytomyr', ukrainian: 'Жито́мир', say: 'zhih-TOH-mir' }
+  - {
+      word: 'Zoloti Vorota',
+      ukrainian: 'Золоті́ воро́та',
+      say: 'zo-lo-TEE vo-ROH-tah',
+    }
+people:
+  - {
+      word: 'Mykola Amosov',
+      ukrainian: 'Мико́ла Амо́сов',
+      say: 'mih-KOH-lah ah-MOH-sov',
+    }
+  - {
+      word: 'Oleh Antonov',
+      ukrainian: 'Оле́г Анто́нов',
+      say: 'oh-LEH an-TOH-nov',
+    }
+  - {
+      word: 'Oleksandr Arkhypenko',
+      ukrainian: 'Олекса́ндр Архи́пенко',
+      say: 'o-lek-SAHNDR ar-KHIH-pen-ko',
+    }
+  - {
+      word: 'Nadiia Bilokin',
+      ukrainian: 'Наді́я Білокі́нь',
+      say: 'nah-DEE-yah bee-lo-KEEN',
+    }
+  - {
+      word: 'Nataliia Davydova',
+      ukrainian: 'Ната́лія Дави́дова',
+      say: 'nah-TAH-lee-yah dah-VIH-do-vah',
+    }
+  - {
+      word: 'Nataliia Dmytruk',
+      ukrainian: 'Ната́лія Дмитру́к',
+      say: 'nah-TAH-lee-yah dmih-TROOK',
+    }
+  - {
+      word: 'Oleksandra Ekster',
+      ukrainian: 'Олекса́ндра Е́кстер',
+      say: 'o-lek-SAHN-drah EKS-ter',
+    }
+  - {
+      word: 'Tetiana Filevska',
+      ukrainian: 'Тетя́на Філе́вська',
+      say: 'teh-TYAH-nah fee-LEV-skah',
+    }
+  - {
+      word: 'Mykola Hlushchenko',
+      ukrainian: 'Мико́ла Глу́щенко',
+      say: 'mih-KOH-lah HLOO-shchen-ko',
+    }
+  - {
+      word: 'Valentyn Hlushko',
+      ukrainian: 'Валенти́н Глушко́',
+      say: 'vah-len-TIHN hloosh-KOH',
+    }
+  - { word: 'Oles Honchar', ukrainian: 'Оле́сь Гонча́р', say: 'o-LES hon-CHAR' }
+  - {
+      word: 'Vladyslav Horodetskyi',
+      ukrainian: 'Владисла́в Городе́цький',
+      say: 'vlah-dih-SLAHV ho-ro-DETS-kee',
+    }
+  - {
+      word: 'Halshka Hulevychivna',
+      ukrainian: 'Га́льшка Гулеви́чівна',
+      say: 'HAHL-shkah hoo-leh-VIH-cheev-nah',
+    }
+  - {
+      word: 'Leonid Kadeniuk',
+      ukrainian: 'Леоні́д Каденю́к',
+      say: 'leh-o-NEED kah-deh-NYOOK',
+    }
+  - {
+      word: 'Volodymyr Khavkin',
+      ukrainian: 'Володи́мир Ха́вкін',
+      say: 'vo-lo-DIH-mir KHAHV-keen',
+    }
+  - {
+      word: 'Yurii Kondratyuk',
+      ukrainian: 'Ю́рій Кондратю́к',
+      say: 'YOO-ree kon-drah-TYOOK',
+    }
+  - {
+      word: 'Viacheslav Korniienko',
+      ukrainian: 'Вʼячесла́в Корніє́нко',
+      say: 'vyah-cheh-SLAHV kor-nee-YEN-ko',
+    }
+  - {
+      word: 'Volodymyr Koroliuk',
+      ukrainian: 'Володи́мир Королю́к',
+      say: 'vo-lo-DIH-mir ko-ro-LYOOK',
+    }
+  - {
+      word: 'Serhii Korolov',
+      ukrainian: 'Сергі́й Корольо́в',
+      say: 'ser-HEE ko-ro-LYOV',
+    }
+  - { word: 'Jan Koum', ukrainian: 'Ян Кум', say: 'yahn KOOM' }
+  - {
+      word: 'Leonid Kravchuk',
+      ukrainian: 'Леоні́д Кравчу́к',
+      say: 'leh-o-NEED krahv-CHOOK',
+    }
+  - {
+      word: 'Panteleimon Kulish',
+      ukrainian: 'Пантелеймо́н Кулі́ш',
+      say: 'pahn-teh-lay-MOHN koo-LEESH',
+    }
+  - {
+      word: 'Serhii Lebediev',
+      ukrainian: 'Сергі́й Ле́бедєв',
+      say: 'ser-HEE LEH-beh-dyev',
+    }
+  - {
+      word: 'Mykola Leontovych',
+      ukrainian: 'Мико́ла Леонто́вич',
+      say: 'mih-KOH-lah leh-on-TOH-vich',
+    }
+  - {
+      word: 'Roman Lozynskyi',
+      ukrainian: 'Рома́н Лози́нський',
+      say: 'ro-MAHN lo-ZIHN-skee',
+    }
+  - {
+      word: 'Kazymyr Malevych',
+      ukrainian: 'Казими́р Мале́вич',
+      say: 'kah-zih-MIHR mah-LEH-vich',
+    }
+  - {
+      word: 'Ivan Mazepa',
+      ukrainian: 'Іва́н Мазе́па',
+      say: 'ee-VAHN mah-ZEH-pah',
+    }
+  - {
+      word: 'Illia Mechnikov',
+      ukrainian: 'Ілля́ Ме́чников',
+      say: 'eel-LYAH MECH-nih-kov',
+    }
+  - {
+      word: 'Heorhii Narbut',
+      ukrainian: 'Гео́ргій На́рбут',
+      say: 'heh-OR-hee NAR-boot',
+    }
+  - {
+      word: 'Mustafa Nayyem',
+      ukrainian: 'Мустафа́ Найє́м',
+      say: 'moos-tah-FAH ny-YEM',
+    }
+  - {
+      word: 'Ivan Nechui-Levytskyi',
+      ukrainian: 'Іва́н Нечу́й-Леви́цький',
+      say: 'ee-VAHN neh-CHOO-ee leh-VIHTS-kee',
+    }
+  - {
+      word: 'Viktor Nestulia',
+      ukrainian: 'Ві́ктор Несту́ля',
+      say: 'VEEK-tor neh-STOO-lyah',
+    }
+  - { word: 'Pylyp Orlyk', ukrainian: 'Пили́п О́рлик', say: 'pih-LIHP OR-lik' }
+  - { word: 'Yevhen Paton', ukrainian: 'Євге́н Пато́н', say: 'yev-HEN pah-TON' }
+  - {
+      word: 'Pavlo Popovych',
+      ukrainian: 'Павло́ Попо́вич',
+      say: 'pahv-LOH po-POH-vich',
+    }
+  - {
+      word: 'Petro Poroshenko',
+      ukrainian: 'Петро́ Пороше́нко',
+      say: 'pet-ROH po-ro-SHEN-ko',
+    }
+  - {
+      word: 'Mariia Prymachenko',
+      ukrainian: 'Марі́я Примаче́нко',
+      say: 'mah-REE-yah prih-mah-CHEN-ko',
+    }
+  - {
+      word: 'Vadym Prystaiko',
+      ukrainian: 'Вади́м Приста́йко',
+      say: 'vah-DIHM prih-STY-ko',
+    }
+  - { word: 'Ivan Puluj', ukrainian: 'Іва́н Пулю́й', say: 'ee-VAHN poo-LYOO-ee' }
+  - {
+      word: 'Vasyl Remeslo',
+      ukrainian: 'Васи́ль Ремесло́',
+      say: 'vah-SIHL reh-mes-LOH',
+    }
+  - {
+      word: 'Anzhelika Rudnytska',
+      ukrainian: 'Анжелі́ка Рудни́цька',
+      say: 'ahn-zheh-LEE-kah rood-NIHTS-kah',
+    }
+  - {
+      word: 'Nataliia Rybak',
+      ukrainian: 'Ната́лія Риба́к',
+      say: 'nah-TAH-lee-yah rih-BAHK',
+    }
+  - {
+      word: 'Oleksandr Sharhei',
+      ukrainian: 'Олекса́ндр Шарге́й',
+      say: 'o-lek-SAHNDR shar-HAY',
+    }
+  - {
+      word: 'Taras Shevchenko',
+      ukrainian: 'Тара́с Шевче́нко',
+      say: 'tah-RAHS shev-CHEN-ko',
+    }
+  - {
+      word: 'Igor Sikorsky',
+      ukrainian: 'І́гор Сіко́рський',
+      say: 'EE-hor see-KOR-skee',
+    }
+  - {
+      word: 'Hryhorii Skovoroda',
+      ukrainian: 'Григо́рій Сковорода́',
+      say: 'hrih-HOH-ree sko-vo-ro-DAH',
+    }
+  - {
+      word: 'Bohdan Stupka',
+      ukrainian: 'Богда́н Сту́пка',
+      say: 'boh-DAHN STOOP-kah',
+    }
+  - { word: 'Ivan Sydor', ukrainian: 'Іва́н Си́дор', say: 'ee-VAHN SIH-dor' }
+  - {
+      word: 'Platon Symyrenko',
+      ukrainian: 'Плато́н Симире́нко',
+      say: 'plah-TON sih-mih-REN-ko',
+    }
+  - {
+      word: 'Heorhii Voronyi',
+      ukrainian: 'Гео́ргій Ворони́й',
+      say: 'heh-OR-hee vo-ro-NIY',
+    }
+  - {
+      word: 'Yurii Voronyi',
+      ukrainian: 'Ю́рій Ворони́й',
+      say: 'YOO-ree vo-ro-NIY',
+    }
+  - {
+      word: 'Kindrat Yakhnenko',
+      ukrainian: 'Кіндра́т Яхне́нко',
+      say: 'keen-DRAHT yakh-NEN-ko',
+    }
+  - { word: 'Yaroslav', ukrainian: 'Яросла́в', say: 'yah-ro-SLAHV' }
+  - {
+      word: 'Kateryna Yushchenko',
+      ukrainian: 'Катери́на Ю́щенко',
+      say: 'kah-teh-RIH-nah YOO-shchen-ko',
+    }
+  - {
+      word: 'Viktor Yushchenko',
+      ukrainian: 'Ві́ктор Ю́щенко',
+      say: 'VEEK-tor YOO-shchen-ko',
+    }
+  - {
+      word: 'Dmytro Zaporozhets',
+      ukrainian: 'Дмитро́ Запоро́жець',
+      say: 'dmih-TROH zah-po-ROH-zhets',
+    }
+  - {
+      word: 'Volodymyr Zelenskyy',
+      ukrainian: 'Володи́мир Зеле́нський',
+      say: 'vo-lo-DIH-mir zeh-LEN-skee',
+    }
+  - {
+      word: 'Mykola Zharykov',
+      ukrainian: 'Мико́ла Жа́риков',
+      say: 'mih-KOH-lah ZHAH-rih-kov',
+    }
+  - {
+      word: 'Vadym Zhezherin',
+      ukrainian: 'Вади́м Жеже́рін',
+      say: 'vah-DIHM zheh-ZHEH-reen',
+    }
+  - {
+      word: 'Borys Zhezherin',
+      ukrainian: 'Бори́с Жеже́рін',
+      say: 'bo-RIHS zheh-ZHEH-reen',
+    }
+  - { word: 'Viktor Roh', ukrainian: 'Ві́ктор Рог', say: 'VEEK-tor ROH' }
+words:
+  - { word: 'borshch', ukrainian: 'борщ', say: 'BORSHCH' }
+  - { word: 'chornozem', ukrainian: 'чорно́зем', say: 'chor-NO-zem' }
+  - { word: 'chumak', ukrainian: 'чума́к', say: 'choo-MAHK' }
+  - { word: 'chumaks', ukrainian: 'чумаки́', say: 'choo-MAHKS' }
+  - { word: 'Diia', ukrainian: 'Ді́я', say: 'DEE-yah' }
+  - { word: 'Halychanka', ukrainian: 'Галича́нка', say: 'hah-lih-CHAHN-kah' }
+  - { word: 'hetman', ukrainian: 'ге́тьман', say: 'HET-mahn' }
+  - { word: 'hryvnias', ukrainian: 'гри́вні', say: 'HRIHV-nyahz' }
+  - {
+      word: 'Ilya Muromets',
+      ukrainian: 'Ілля́ Му́ромець',
+      say: 'eel-LYAH MOO-ro-mets',
+    }
+  - { word: 'karbovanets', ukrainian: 'карбо́ванець', say: 'kar-BOH-vah-nets' }
+  - { word: 'karbovantsi', ukrainian: 'карбо́ванці', say: 'kar-BOH-vahn-tsee' }
+  - { word: 'Kobzar', ukrainian: 'Кобза́р', say: 'kob-ZAR' }
+  - { word: 'kotiachka', ukrainian: 'котя́чка', say: 'ko-TYAHCH-kah' }
+  - { word: 'Lavra', ukrainian: 'Ла́вра', say: 'LAHV-rah' }
+  - { word: 'Liudmyla', ukrainian: 'Людми́ла', say: 'lyood-MIH-lah' }
+  - { word: 'Mohyla', ukrainian: 'Моги́ла', say: 'mo-HIH-lah' }
+  - { word: 'Mriya', ukrainian: 'Мрі́я', say: 'MREE-yah' }
+  - {
+      word: 'Mykhailivskyi',
+      ukrainian: 'Миха́йлівський',
+      say: 'mih-KHY-leev-skee',
+    }
+  - { word: 'Myronivska', ukrainian: 'Миро́нівська', say: 'mih-ROH-neev-skah' }
+  - { word: 'otaman', ukrainian: 'ота́ман', say: 'oh-TAH-mahn' }
+  - { word: 'Prozorro', ukrainian: 'Прозо́рро', say: 'pro-ZOR-ro' }
+  - { word: 'Ruslan', ukrainian: 'Русла́н', say: 'roos-LAHN' }
+  - { word: 'Shchedryk', ukrainian: 'Ще́дрик', say: 'SHCHEH-drik' }
+  - { word: 'Symyrenka', ukrainian: 'Симире́нка', say: 'sih-mih-REN-kah' }

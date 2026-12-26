@@ -2,6 +2,7 @@ import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
 import { siteConfig } from '../../site.config';
 import { defaultLocale, locales } from '../i18n/locales';
 import { checkContent, hasTodo, type ContentModel, type Page } from './check';
+import { createPronouncer } from './pronounce';
 
 /** `air/en` to `['air', 'en']`. */
 function splitId(id: string): [slug: string, code: string] {
@@ -196,4 +197,55 @@ export async function getFact(slug: string, locale: string) {
 export function splitSections(html: string) {
   const [lead = '', ...sections] = html.split(/(?=<h2[ >])/);
   return { lead, sections };
+}
+
+/** The list of pronunciations for readers of one language, if there is one to show. */
+export async function getPronunciation(locale: string) {
+  const list = await getEntry('pronunciation', locale);
+  if (!list || (list.data.status === 'draft' && !siteConfig.includeDrafts))
+    return undefined;
+  return list.data;
+}
+
+/** Adds pronunciations to one page. Make a new one for each page. */
+export async function getPronouncer(locale: string) {
+  const list = await getPronunciation(locale);
+  return createPronouncer(
+    list ? [...list.people, ...list.places, ...list.words] : [],
+  );
+}
+
+/** Places on the map, each with the visible pages that mention it. */
+export async function getPlaces(locale: string) {
+  const [chapters, cards, places] = await Promise.all([
+    getChapters(locale),
+    getCards(locale),
+    getCollection('places'),
+  ]);
+  const found = await Promise.all(
+    places.map(async ({ id, data }) => {
+      const text =
+        (await getEntry('placeTexts', `${id}/${locale}`)) ??
+        (await getEntry('placeTexts', `${id}/${defaultLocale}`));
+      if (!text) throw new Error(`places: "${id}" has no text`);
+      const pages = [
+        ...chapters
+          .filter(({ slug }) => data.chapters.some(({ id }) => id === slug))
+          .map(({ slug, text }) => ({ path: slug, title: text.data.title })),
+        ...cards
+          .filter(({ slug }) => data.cards.some(({ id }) => id === slug))
+          .map(({ slug, text }) => ({
+            path: `cards/${slug}`,
+            title: text.data.title,
+          })),
+      ];
+      return { slug: id, ...data, ...text.data, pages };
+    }),
+  );
+  return found
+    .filter(
+      ({ pages, status }) =>
+        pages.length > 0 && (status === 'ready' || siteConfig.includeDrafts),
+    )
+    .sort((a, b) => a.name.localeCompare(b.name, locale));
 }

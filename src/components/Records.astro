@@ -2,15 +2,17 @@
 import { getCollection, getEntry } from 'astro:content';
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import { siteConfig } from '../../site.config';
-import { getChapters, getFact } from '../content';
+import { getChapters, getFact, type getPronouncer } from '../content';
 import { defaultLocale, useTranslations } from '../i18n';
 import { formatFactValue } from '../i18n/format';
 
 interface Props {
   locale: string;
+  /** Adds pronunciations; shared with the rest of the page. */
+  say: Awaited<ReturnType<typeof getPronouncer>>;
 }
 
-const { locale } = Astro.props;
+const { locale, say } = Astro.props;
 const t = useTranslations(locale);
 const chapters = (await getChapters(locale)).map(({ slug }) => slug);
 const all = await Promise.all(
@@ -46,7 +48,7 @@ const records = all.filter(
               text?.data.title
             )}
           </h3>
-          <p>{text?.data.detail}</p>
+          <p set:html={say.inText(text?.data.detail ?? '')} />
           {!fact.verified && <small>{t('fact.unverified')}</small>}
         </li>
       ))}

@@ -1,0 +1,120 @@
+---
+/**
+ * The pages that `npm run previews` photographs for links shared on social media.
+ * They exist only while that script runs, never in the published site.
+ */
+import { Font } from 'astro:assets';
+import { outline, size } from '../../components/map/ukraine';
+import Art from '../../components/art/Art.astro';
+import { getPreviewPages } from '../../content/previews';
+import '../../styles/global.css';
+import '../../styles/art.css';
+import '../../styles/sky.css';
+
+export async function getStaticPaths() {
+  if (process.env.PREVIEWS !== 'true') return [];
+  return (await getPreviewPages()).map((page) => ({
+    params: { page: page.id },
+    props: page,
+  }));
+}
+
+const { id, locale, title, label, art, map } = Astro.props;
+const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <title>{title}</title>
+    <Font cssVariable="--font-kyiv-contrast" />
+    <Font cssVariable="--font-arsenal" />
+  </head>
+  <body data-preview={id} class:list={{ pictured: art || map }}>
+    {art && (
+      <div class="picture">
+        <Art name={art} locale={locale} />
+      </div>
+    )}
+    {map && (
+      <div class="picture">
+        <svg
+          class="art"
+          viewBox={`0 0 ${size.width} ${size.height}`}
+          fill="#f6d77a"
+        >
+          <path d={outline} />
+        </svg>
+      </div>
+    )}
+    <div class="words">
+      {label && <p>{label}</p>}
+      <h1 style={`--letters: ${longestWord}; --length: ${title.length}`}>
+        {title}
+      </h1>
+    </div>
+  </body>
+</html>
+
+<style is:global>
+  body[data-preview] {
+    display: grid;
+    align-items: center;
+    inline-size: 1200px;
+    block-size: 630px;
+    margin: 0;
+    overflow: hidden;
+    background: linear-gradient(#0d1f3f, #2160b8);
+    color: #fff;
+  }
+
+  body[data-preview].pictured {
+    grid-template-rows: 340px 1fr;
+  }
+
+  [data-preview] .picture {
+    display: grid;
+    place-items: center;
+    block-size: 340px;
+    overflow: hidden;
+  }
+
+  [data-preview] .picture .art.art {
+    position: static;
+    inline-size: auto;
+    max-inline-size: 1040px;
+    justify-self: center;
+    block-size: 280px;
+    max-block-size: 280px;
+    margin: 0;
+    animation: none;
+    --p: 1 !important;
+  }
+
+  [data-preview] .words {
+    padding: 0 72px 24px;
+  }
+
+  [data-preview] p {
+    margin: 0 0 14px;
+    color: #ffb52e;
+    font-size: 34px;
+    line-height: 1.1;
+  }
+
+  [data-preview] h1 {
+    margin: 0;
+    font-size: min(104px, calc(1056px / (var(--letters) * 0.72)));
+    line-height: 1;
+  }
+
+  [data-preview].pictured h1 {
+    font-size: min(
+      104px,
+      calc(1056px / (var(--letters) * 0.72)),
+      calc(1500px / (var(--length) * 0.62))
+    );
+  }
+</style>

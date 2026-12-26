@@ -3,7 +3,13 @@ import { getRelativeLocaleUrl } from 'astro:i18n';
 import { siteConfig } from '../../../site.config';
 import Art from '../../components/art/Art.astro';
 import Records from '../../components/Records.astro';
-import { getCards, getChapters } from '../../content';
+import {
+  getCards,
+  getChapters,
+  getPlaces,
+  getPronouncer,
+  getPronunciation,
+} from '../../content';
 import { localePaths, useTranslations } from '../../i18n';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
@@ -13,6 +19,20 @@ const { locale } = Astro.params;
 const t = useTranslations(locale);
 const chapters = await getChapters(locale);
 const cards = await getCards(locale);
+const say = await getPronouncer(locale);
+// In page order, because only the first appearance gets a pronunciation.
+const aboutHtml = say.inText(t('home.about'));
+const chapterHtml = chapters.map(({ text }) =>
+  say.inText(text.data.description),
+);
+const guides = [
+  ...((await getPlaces(locale)).length > 0
+    ? [{ path: 'map', key: 'map' } as const]
+    : []),
+  ...((await getPronunciation(locale))
+    ? [{ path: 'pronunciation', key: 'pronunciation' } as const]
+    : []),
+];
 ---
 
 <BaseLayout
@@ -26,24 +46,36 @@ const cards = await getCards(locale);
     <div class="wrap">
       <h1>{siteConfig.name}</h1>
       <p class="intro">{t('home.intro')}</p>
-      <p>{t('home.about')}</p>
+      <p set:html={aboutHtml} />
     </div>
   </div>
   {chapters.length > 0 && (
     <nav class="wrap chapters" aria-label={t('chapter.label')}>
       <ol role="list">
-        {chapters.map(({ slug, text }) => (
+        {chapters.map(({ slug, text }, index) => (
           <li>
             <h2>
               <a href={getRelativeLocaleUrl(locale, slug)}>{text.data.title}</a>
             </h2>
-            <p>{text.data.description}</p>
+            <p set:html={chapterHtml[index]} />
           </li>
         ))}
       </ol>
     </nav>
   )}
-  <Records locale={locale} />
+  {guides.length > 0 && (
+    <nav class="wrap guides" aria-label={t('guides.label')}>
+      <ul role="list">
+        {guides.map(({ path, key }) => (
+          <li>
+            <a href={getRelativeLocaleUrl(locale, path)}>{t(`${key}.title`)}</a>
+            <p>{t(`${key}.description`)}</p>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )}
+  <Records locale={locale} say={say} />
   {cards.length > 0 && (
     <section class="cards" aria-labelledby="cards">
       <h2 id="cards">{t('card.label')}</h2>
@@ -55,7 +87,7 @@ const cards = await getCards(locale);
                 {text.data.title}
               </a>
             </h3>
-            <p>{text.data.description}</p>
+            <p set:html={say.inText(text.data.description)} />
           </li>
         ))}
       </ul>

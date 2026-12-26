@@ -13,6 +13,9 @@ import {
   pageTextSchema,
   photoSchema,
   photoTextSchema,
+  placeSchema,
+  placeTextSchema,
+  pronunciationSchema,
   recordTextSchema,
   sourceSchema,
 } from './content/schemas';
@@ -101,6 +104,25 @@ export const collections = {
   recordTexts: defineCollection({
     loader: texts('records', 'yaml'),
     schema: recordTextSchema,
+  }),
+
+  /** Places on the map, with the pages that tell their stories. */
+  places: defineCollection({
+    loader: shared('places'),
+    schema: placeSchema.extend({
+      chapters: z.array(reference('chapters')),
+      cards: z.array(reference('cards')),
+    }),
+  }),
+  placeTexts: defineCollection({
+    loader: texts('places', 'yaml'),
+    schema: placeTextSchema,
+  }),
+
+  /** How to say Ukrainian names, one file for each language that needs it. */
+  pronunciation: defineCollection({
+    loader: glob({ base: './src/content/pronunciation', pattern: '*.yaml' }),
+    schema: pronunciationSchema,
   }),
 
   photos: defineCollection({

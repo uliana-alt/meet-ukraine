@@ -1189,6 +1189,183 @@
     font-size: 1.25rem;
   }
 
+  /* How to say a Ukrainian word, the first time it appears */
+  & .say {
+    font-size: 0.78em;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    opacity: 0.85;
+  }
+
+  & .guides ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: var(--space-m) var(--space-l);
+    max-inline-size: 60rem;
+    margin: 0 auto var(--space-l);
+    padding: 0;
+    list-style: none;
+  }
+
+  & .guides.wrap {
+    max-inline-size: none;
+    padding-inline: var(--edge);
+  }
+
+  & .guides a {
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+  }
+
+  & .guides p {
+    margin: 0.35rem 0 0;
+    font-size: 1.125rem;
+  }
+
+  /* The map and the list of pronunciations */
+  & .guide-page {
+    padding-block: 10svh;
+
+    & h1 {
+      margin-block: 0 0.4em;
+      font-size: clamp(2.75rem, 9vw, 6rem);
+      line-height: 1;
+    }
+
+    & .intro {
+      font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+      line-height: 1.35;
+    }
+  }
+
+  & .sounds {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: var(--space-m);
+
+    & dt span {
+      font-weight: 400;
+      opacity: 0.8;
+    }
+
+    & dt {
+      font-weight: 700;
+    }
+
+    & dd {
+      margin: 0;
+      font-size: 1.25rem;
+    }
+  }
+
+  & .map {
+    position: relative;
+    max-inline-size: 72rem;
+    margin: var(--space-l) auto;
+
+    & svg {
+      display: block;
+      inline-size: 100%;
+      fill: var(--wheat);
+      stroke: var(--ink);
+      stroke-width: 2;
+    }
+
+    & ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    /* The map does not turn around in right-to-left languages */
+    & li {
+      position: absolute;
+      left: var(--x);
+      top: var(--y);
+    }
+
+    /* Narrow screens show only the dots. Every place is in the list below. */
+    & li::before {
+      position: absolute;
+      inline-size: 0.7rem;
+      block-size: 0.7rem;
+      border-radius: 50%;
+      background: var(--day);
+      translate: -50% -50%;
+      content: '';
+    }
+
+    & a {
+      display: none;
+      position: absolute;
+      padding: 0.3rem 0;
+      color: var(--ink);
+      font-size: 1.0625rem;
+      line-height: 1.1;
+      text-decoration: none;
+      white-space: nowrap;
+
+      &:is(:hover, :focus-visible) {
+        text-decoration: underline;
+      }
+    }
+
+    @media (width >= 60rem) {
+      & a {
+        display: block;
+      }
+
+      & .above a {
+        bottom: 0.3rem;
+        translate: -50%;
+      }
+
+      & .below a {
+        top: 0.3rem;
+        translate: -50%;
+      }
+
+      & .before a {
+        right: 0.75rem;
+        translate: 0 -50%;
+      }
+
+      & .after a {
+        left: 0.75rem;
+        translate: 0 -50%;
+      }
+    }
+  }
+
+  & .places {
+    display: grid;
+    gap: var(--space-l);
+    list-style: none;
+
+    & > li:target h2 {
+      text-decoration: underline;
+      text-decoration-color: var(--sun);
+      text-decoration-thickness: 0.15em;
+    }
+
+    & h2 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    & p {
+      margin-block: 0.3rem;
+    }
+
+    & ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem 1.25rem;
+      padding: 0;
+      list-style: none;
+    }
+  }
+
   /* Homepage: records, and the list of cards */
   & .records,
   & .cards {
