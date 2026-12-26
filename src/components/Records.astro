@@ -1,0 +1,55 @@
+---
+import { getCollection, getEntry } from 'astro:content';
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { siteConfig } from '../../site.config';
+import { getChapters, getFact } from '../content';
+import { defaultLocale, useTranslations } from '../i18n';
+import { formatFactValue } from '../i18n/format';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+const chapters = (await getChapters(locale)).map(({ slug }) => slug);
+const all = await Promise.all(
+  (await getCollection('records'))
+    .sort((a, b) => a.data.order - b.data.order)
+    .map(async ({ id, data }) => ({
+      ...data,
+      fact: await getFact(data.fact.id, locale),
+      text:
+        (await getEntry('recordTexts', `${id}/${locale}`)) ??
+        (await getEntry('recordTexts', `${id}/${defaultLocale}`)),
+    })),
+);
+// Like every figure, a record is published only after a person has checked it.
+const records = all.filter(
+  ({ fact }) => fact.verified || siteConfig.includeDrafts,
+);
+---
+
+{records.length > 0 && (
+  <section class="records" aria-labelledby="records">
+    <h2 id="records">{t('records.title')}</h2>
+    <ul role="list">
+      {records.map(({ fact, chapter, text }) => (
+        <li>
+          <p class="figure">{formatFactValue(fact.value, locale, t)}</p>
+          <h3>
+            {chapter && chapters.includes(chapter.id) ? (
+              <a href={getRelativeLocaleUrl(locale, chapter.id)}>
+                {text?.data.title}
+              </a>
+            ) : (
+              text?.data.title
+            )}
+          </h3>
+          <p>{text?.data.detail}</p>
+          {!fact.verified && <small>{t('fact.unverified')}</small>}
+        </li>
+      ))}
+    </ul>
+  </section>
+)}

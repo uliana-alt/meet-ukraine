@@ -1,0 +1,12 @@
+claim: 'Arsenalna in Kyiv is 105.5 metres deep, the deepest metro station in Europe, and was the deepest in the world until 2022.'
+value: { type: number, value: 105.5, unit: meter }
+verified: false
+sources:
+  - title: '116 metres underground: the world’s deepest metro stations'
+    publisher: 'Business Today'
+    url: https://www.businesstoday.in/latest/trends/photo/116-metres-underground-these-are-the-worlds-deepest-metro-stations-hiding-below-cities-546039-2026-08-02
+    accessed: 2026-12-26
+  - title: 'Найглибша станція метро в Києві: Арсенальна на 105,5 метра'
+    publisher: 'Nfront'
+    url: https://nfront.org.ua/?p=27697
+    accessed: 2026-12-26

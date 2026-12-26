@@ -3,6 +3,7 @@ import { getRelativeLocaleUrl } from 'astro:i18n';
 import { siteConfig } from '../../../site.config';
 import Art from '../../components/art/Art.astro';
 import CardTeaser from '../../components/CardTeaser.astro';
+import Records from '../../components/Records.astro';
 import { getCards, getChapters } from '../../content';
 import { plannedChapters } from '../../content/planned';
 import { localePaths, useTranslations } from '../../i18n';
@@ -52,6 +53,7 @@ const planned = siteConfig.includeDrafts ? (plannedChapters[locale] ?? []) : [];
       </ol>
     </nav>
   )}
+  <Records locale={locale} />
   {cards.map((card) => (
     <CardTeaser card={card} locale={locale} />
   ))}

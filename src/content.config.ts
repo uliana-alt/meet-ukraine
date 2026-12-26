@@ -13,6 +13,7 @@ import {
   pageTextSchema,
   photoSchema,
   photoTextSchema,
+  recordTextSchema,
   sourceSchema,
 } from './content/schemas';
 
@@ -82,6 +83,22 @@ export const collections = {
   factTexts: defineCollection({
     loader: texts('facts', 'yaml'),
     schema: factTextSchema,
+  }),
+
+  /** Homepage block: what Ukraine is first, largest or deepest in. */
+  records: defineCollection({
+    loader: shared('records'),
+    schema: z.strictObject({
+      order: z.int().positive(),
+      /** Gives the record its figure, its sources and its check. */
+      fact: reference('facts'),
+      /** The chapter that tells the story. */
+      chapter: reference('chapters').optional(),
+    }),
+  }),
+  recordTexts: defineCollection({
+    loader: texts('records', 'yaml'),
+    schema: recordTextSchema,
   }),
 
   photos: defineCollection({

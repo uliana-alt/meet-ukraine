@@ -51,6 +51,7 @@ Every item is a folder, `src/content/<type>/<slug>/`, with one `shared.yaml` for
   A chapter's text has one `## Heading` for each section listed in its `shared.yaml`, which sets that section's facts and its optional photo or drawing (`src/components/art`)
   A section can also list `apps`, which shows links to their website and stores. Addresses are in `src/content/apps.ts`
 - `photos`: `en.yaml`, `uk.yaml` with alt text and an optional caption
+- `records`: the homepage block of firsts and superlatives. `en.yaml`, `uk.yaml` with a title and a detail. The figure, sources and check come from the `fact` named in `shared.yaml`
 - `facts`: `en.yaml`, `uk.yaml` with a label. The value and its sources are in `shared.yaml`
 
 The fields are defined in `src/content/schemas.ts` and `src/content.config.ts`.

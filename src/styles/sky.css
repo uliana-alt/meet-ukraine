@@ -1010,6 +1010,49 @@
     font-size: 0.9375rem;
   }
 
+  /* Homepage records */
+  & .records {
+    padding: 14svh var(--edge);
+    background: linear-gradient(var(--haze), var(--wheat) 30%);
+  }
+
+  & .records h2 {
+    max-inline-size: 60rem;
+    margin: 0 auto var(--space-l);
+    font-size: clamp(2.75rem, 8vw, 6rem);
+    line-height: 1;
+  }
+
+  & .records ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+    gap: var(--space-l);
+    max-inline-size: 60rem;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+  }
+
+  & .records .figure {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    line-height: 1.1;
+  }
+
+  & .records h3 {
+    margin-block: 0.35em 0.25em;
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+
+  & .records li p {
+    margin: 0;
+  }
+
+  & .records li p:not(.figure) {
+    font-size: 1.125rem;
+  }
+
   /* Card */
   & .card {
     max-inline-size: none;

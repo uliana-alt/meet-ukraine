@@ -114,6 +114,8 @@ export const factSchema = z
 
 export const factTextSchema = z.strictObject({ label: text });
 
+export const recordTextSchema = z.strictObject({ title: text, detail: text });
+
 /** `image` is Astro's image helper, passed in by the content config. */
 export const photoSchema = <Image extends z.ZodType>(image: Image) =>
   z.discriminatedUnion('kind', [
