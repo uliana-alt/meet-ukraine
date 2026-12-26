@@ -8,6 +8,7 @@ import { z } from 'astro/zod';
 import { appNames } from './content/apps';
 import {
   artNames,
+  cardTags,
   factSchema,
   factTextSchema,
   pageTextSchema,
@@ -71,6 +72,7 @@ export const collections = {
     schema: z.strictObject({
       /** The chapter this card follows. */
       after: reference('chapters'),
+      tags: z.array(z.enum(cardTags)).min(1),
       photo: reference('photos').optional(),
       art: z.enum(artNames).optional(),
       facts: z.array(reference('facts')).default([]),

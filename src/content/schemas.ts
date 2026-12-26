@@ -140,6 +140,18 @@ export const factTextSchema = z.strictObject({ label: text });
 
 export const recordTextSchema = z.strictObject({ title: text, detail: text });
 
+/** Shown at the top of a card. The words are in `i18n/ui`, as `tag.<name>`. */
+export const cardTags = [
+  'engineering',
+  'founders',
+  'science',
+  'music',
+  'art',
+  'farming',
+  /** People, tunes and stories that began here and grew up elsewhere. */
+  'born',
+] as const;
+
 export const placeSchema = z.strictObject({
   /** Within Ukraine, in degrees. */
   latitude: z.number().min(44).max(53),

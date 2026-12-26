@@ -46,6 +46,8 @@ Between chapters: "It's actually Ukrainian" cards, each showing that something f
 
 Homepage: a block of records, everything where Ukraine is the first, the largest, the deepest or the best (asked for by the owner in December 2026). Each one needs a source and must still be true today.
 
+Cards carry a tag at the top, such as “Ukrainian engineering”. A tag must be true of the story: a person who left as a child is “Born in Ukraine”.
+
 Extras: a map and a pronunciation glossary (audio later).
 
 ## Tech stack

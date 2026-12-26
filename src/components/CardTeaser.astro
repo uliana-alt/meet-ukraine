@@ -2,6 +2,7 @@
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import type { Card } from '../content';
 import { useTranslations } from '../i18n';
+import CardTags from './CardTags.astro';
 import Art from './art/Art.astro';
 import Photo from './Photo.astro';
 
@@ -16,6 +17,7 @@ const { title, description } = card.text.data;
 ---
 
 <article class="card">
+  <CardTags tags={card.shared.data.tags} locale={locale} />
   {card.shared.data.photo && (
     <Photo slug={card.shared.data.photo.id} locale={locale} />
   )}

@@ -2,6 +2,7 @@
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import AppLinks from '../../../components/AppLinks.astro';
 import Art from '../../../components/art/Art.astro';
+import CardTags from '../../../components/CardTags.astro';
 import FactList from '../../../components/FactList.astro';
 import Photo from '../../../components/Photo.astro';
 import SourceList from '../../../components/SourceList.astro';
@@ -45,6 +46,9 @@ const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
   draft={status === 'draft'}
 >
   <article class="card-page">
+    <div class="wrap">
+      <CardTags tags={card.shared.data.tags} locale={locale} />
+    </div>
     {photo && <Photo slug={photo.id} locale={locale} priority />}
     {art && <Art name={art} locale={locale} />}
     <div class="wrap">

@@ -1,0 +1,18 @@
+---
+import type { Card } from '../content';
+import { useTranslations } from '../i18n';
+
+interface Props {
+  tags: Card['shared']['data']['tags'];
+  locale: string;
+}
+
+const { tags, locale } = Astro.props;
+const t = useTranslations(locale);
+---
+
+<ul class="tags" role="list" aria-label={t('tag.label')}>
+  {tags.map((tag) => (
+    <li>{t(`tag.${tag}`)}</li>
+  ))}
+</ul>
