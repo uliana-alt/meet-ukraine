@@ -64,6 +64,7 @@ blockquote p {
   padding-inline: var(--space-m);
 }
 
+.visually-hidden,
 .skip-link:not(:focus) {
   position: absolute;
   inline-size: 1px;

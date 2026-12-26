@@ -95,6 +95,7 @@ The owner chose the interactive scrolling story, “the sky” (December 2026): 
 - Use typefaces by Ukrainian designers. In use: Kyiv*Type (Dmytro Rastvortsev, free, files must stay unmodified) and Arsenal (Andrij Shevchenko, OFL). The owner rejected Fixel.
 - With no exclusive photos, illustrations are drawn in code (`src/components/art`), to scale and from sourced figures.
 - The first time a Ukrainian name or word appears on a page, its pronunciation follows in brackets. It comes from `src/content/pronunciation/`, never typed into the text. Leave a word out if its stress is in doubt, and list any stress not yet found in a source in `../meet-ukraine-sources/pronunciation.md`.
+- Links to other sites open in a new tab.
 - Never put text inside images. The one exception is the social preview images, because each language has its own.
 - Mobile first. Meet WCAG 2.2 AA: contrast, keyboard use, alt text in every language, `prefers-reduced-motion`.
 
