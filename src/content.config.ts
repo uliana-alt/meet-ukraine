@@ -121,6 +121,12 @@ export const collections = {
     schema: placeTextSchema,
   }),
 
+  /** Pages about the site itself, such as `privacy`. */
+  pages: defineCollection({
+    loader: texts('pages', 'md'),
+    schema: pageTextSchema,
+  }),
+
   /** How to say Ukrainian names, one file for each language that needs it. */
   pronunciation: defineCollection({
     loader: glob({ base: './src/content/pronunciation', pattern: '*.yaml' }),

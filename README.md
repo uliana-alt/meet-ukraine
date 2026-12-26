@@ -26,6 +26,7 @@ src/
     chapters/<slug>/    One folder per chapter: shared.yaml, en.md, uk.md
     cards/<slug>/       “It's actually Ukrainian” cards, the same way
     facts/<slug>/       Numbers and dates, each with its sources
+    pages/<slug>/       Pages about the site itself: privacy
     places/<slug>/      Places on the map, with the pages that mention them
     pronunciation/      How to say Ukrainian names, one file per language that needs it
     photos/<slug>/      Photos with author, source and licence (none yet)
@@ -96,6 +97,10 @@ A card works the same way, in `src/content/cards/<slug>/`, with `after` naming t
 - `src/layouts/BaseLayout.astro` adds the language links, the canonical address, the preview image and structured data (schema.org) to every page.
 - Preview images are JPGs in `src/previews/`. Run `npm run previews` after changing a title or an opening drawing. The build says when an image is missing or out of date. It needs Chrome (set `CHROME_PATH` if it is not found), builds the site with drafts and then removes `dist/`. Images of drafts are not published.
 - `indexable` in `site.config.ts` keeps the site out of search engines until launch.
+
+## Statistics
+
+Cloudflare Web Analytics counts visits on the published site only, never locally or in draft builds. Set `analyticsToken` and `contact` in `site.config.ts`. The build stops if there is a token but no contact, or if the privacy page (`src/content/pages/privacy/`) is not `ready` in every live language. If the service changes, change that page too.
 
 ## Adding a language
 

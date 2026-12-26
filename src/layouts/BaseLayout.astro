@@ -2,6 +2,7 @@
 import { getAbsoluteLocaleUrl, getRelativeLocaleUrl } from 'astro:i18n';
 import { siteConfig } from '../../site.config';
 import { Font } from 'astro:assets';
+import { getPrivacy } from '../content';
 import { hasPreview, previewId } from '../content/previews';
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
 import {
@@ -44,6 +45,11 @@ const {
 const t = useTranslations(locale);
 const favicon = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/favicon.svg`;
 const canonical = getAbsoluteLocaleUrl(locale, path);
+const privacy = await getPrivacy(locale);
+const countsVisits =
+  siteConfig.analyticsToken &&
+  import.meta.env.PROD &&
+  !siteConfig.includeDrafts;
 const preview = previewId(locale, path);
 const previewUrl =
   hasPreview(preview) &&
@@ -156,6 +162,21 @@ const structuredData = {
       {draft && <p class="wrap draft">{t('draft.notice')}</p>}
       <slot />
     </main>
+    {privacy && (
+      <footer class="site">
+        <a href={getRelativeLocaleUrl(locale, 'privacy')}>
+          {privacy.data.title}
+        </a>
+      </footer>
+    )}
+    {countsVisits && (
+      <script
+        is:inline
+        defer
+        src="https://static.cloudflareinsights.com/beacon.min.js"
+        data-cf-beacon={JSON.stringify({ token: siteConfig.analyticsToken })}
+      />
+    )}
   </body>
 </html>
 

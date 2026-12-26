@@ -37,7 +37,7 @@ If two files disagree, `CLAUDE.md` wins.
 | Pronunciations          | On every English page, with a list at `/en/pronunciation/`. Draft         |
 | Social preview images   | One for each page and language                                            |
 | SEO                     | Built. Hidden from search engines until launch                            |
-| Website statistics      | Not started. See Decisions                                                |
+| Website statistics      | Prepared for Cloudflare. Needs a token, a contact and the privacy page    |
 | Public website          | Never deployed. The deploy workflow exists but has not been tested        |
 
 Nothing is `ready` yet, so the published build has only an almost empty homepage. That is intended.
@@ -134,7 +134,10 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [ ] Which separate website, if any? Suggestions are in `research/site-ideas.md`. The `topic-website` skill (private repository `uliana-alt/topic-website`) makes a new site of this kind
 
 - [x] Domain: `meetukraine.com`
-- [ ] **Website statistics.** Suggested: GoatCounter, free for a site like this, open source, no cookies. Cloudflare Web Analytics is also free. Google Analytics would need a cookie consent banner for readers in the EU. The owner needs to open the account
+- [x] Website statistics: Cloudflare Web Analytics
+- [ ] Add `meetukraine.com` under Web Analytics in a Cloudflare account, and pass on the token from its snippet
+- [ ] Choose a public email address for questions about privacy. It will be visible to everyone
+- [ ] Read and approve the privacy page (`src/content/pages/privacy/`), then set it to `ready`. If an organisation runs the site, name it there
 - [ ] Final chapter order and titles
 - [ ] Licences for the code and for the content
 - [ ] Oleksandr Smakula in the `science` chapter? He is left out for now, because sources say he worked for the Nazi regime
@@ -155,7 +158,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 ## Next steps
 
 1. The owner's list above.
-2. Website statistics, once the owner has chosen a service.
+2. Website statistics: put the token and the contact in `site.config.ts` when the owner sends them.
 3. Recordings for the pronunciation list, which need a Ukrainian speaker.
 
 Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner's approval to deploy.

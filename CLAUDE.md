@@ -54,6 +54,7 @@ Extras: a map and a pronunciation glossary (audio later).
 
 - Astro, static output, TypeScript strict. Check the current Astro docs before choosing APIs; do not rely on memory.
 - Domain: `meetukraine.com`, bought by the owner in December 2026. The site is called Meet Ukraine. Both live in `site.config.ts`.
+- Website statistics: Cloudflare Web Analytics (chosen by the owner in December 2026). It uses no cookies, so there is no banner, but the site has a privacy page. Never add a service that sets cookies or tracks people without asking.
 - Hosted on GitHub Pages, deployed with GitHub Actions using the official `withastro/action`.
 - Chapters in content collections, as Markdown or MDX.
 - Minimal client-side JavaScript. Use interactive islands only where they add something, such as the country comparison.
@@ -119,7 +120,6 @@ Each page has its own title, description and social preview image in its languag
 
 ## Open decisions (ask the owner)
 
-- Website statistics. Suggested: GoatCounter, which is free, open source and works without cookies.
 - Whether the repository later moves from the personal account to an NGO one. For now it is `uliana-alt/meet-ukraine`, private. It stays private until the owner says explicitly that it should be public.
 - Final chapter order and titles.
 - Licences for the code and for the content.

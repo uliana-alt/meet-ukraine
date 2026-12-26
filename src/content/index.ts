@@ -249,3 +249,18 @@ export async function getPlaces(locale: string) {
     )
     .sort((a, b) => a.name.localeCompare(b.name, locale));
 }
+
+/** The privacy page. Counting visits is allowed only once readers can see it. */
+export async function getPrivacy(locale: string) {
+  const text = await getEntry('pages', `privacy/${locale}`);
+  const ready = text?.data.status === 'ready';
+  if (
+    siteConfig.analyticsToken &&
+    !siteConfig.includeDrafts &&
+    !(ready && siteConfig.contact)
+  )
+    throw new Error(
+      `Statistics need a privacy page that is ready in "${locale}", and a contact in site.config.ts`,
+    );
+  return ready || siteConfig.includeDrafts ? text : undefined;
+}

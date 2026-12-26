@@ -23,6 +23,16 @@
     font-size: 1.0625rem;
   }
 
+  & footer.site {
+    padding: var(--space-m) var(--edge);
+    background: var(--night);
+    color: #fff;
+
+    & a {
+      color: inherit;
+    }
+  }
+
   & p.draft {
     max-inline-size: none;
     margin: 0;
