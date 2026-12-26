@@ -29,7 +29,7 @@ If two files disagree, `CLAUDE.md` wins.
 | `democracy` chapter         | Full draft in both languages. Needs the owner's edits and a fact check    |
 | `digital` chapter           | Full draft in both languages. Needs the owner's edits and a fact check    |
 | `overview` chapter          | Full draft in both languages. Needs the owner's edits and a fact check    |
-| Homepage records            | 10 records, none verified yet                                             |
+| Homepage records            | 11 records, none verified yet                                             |
 | `kyiv`, `art`               | Not started. `art` has only ideas                                         |
 | Map, pronunciation glossary | Not started                                                               |
 | Social preview images       | Not started                                                               |
@@ -97,7 +97,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 **Homepage records**
 
-- [ ] Check the 10 records on the homepage (`src/content/records/`). None is published until its fact is marked as verified. Left out on purpose: sunflower oil (Ukraine lost first place in the 2025/26 season) and the An-2 as the most-built biplane (doubtful)
+- [ ] Check the 11 records on the homepage (`src/content/records/`). None is published until its fact is marked as verified. Sunflower oil is given with its years, 2005/06 to 2024/25, because Ukraine lost first place in 2025/26. Left out on purpose: the An-2 as the most-built biplane (doubtful)
 
 **Decisions**
 
