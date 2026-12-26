@@ -1,0 +1,8 @@
+claim: 'Embroidery from Verbivka to Suprematist designs was shown in Moscow in November 1915.'
+value: { type: date, value: 1915-11 }
+verified: false
+sources:
+  - title: 'На Ukraine WOW представили подушку за ескізом Казимира Малевича 1915 року'
+    publisher: 'Kyiv Post'
+    url: https://www.kyivpost.com/uk/post/62311
+    accessed: 2026-12-26

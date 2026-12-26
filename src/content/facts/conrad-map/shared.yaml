@@ -1,0 +1,8 @@
+claim: 'Joseph Conrad was about nine, in 1868, when he put his finger on the map of Africa.'
+value: { type: date, value: 1868 }
+verified: false
+sources:
+  - title: 'A Personal Record, by Joseph Conrad'
+    publisher: 'Project Gutenberg'
+    url: https://www.gutenberg.org/cache/epub/687/pg687-images.html
+    accessed: 2026-12-26

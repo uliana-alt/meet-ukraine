@@ -1,0 +1,21 @@
+after: digital
+art: checkbox
+facts: [captcha-paypal]
+apps: [paypal]
+sources:
+  - title: 'Шлях Макса Левчина. Як співзасновник PayPal вчився, запускав стартапи та досягав успіху'
+    publisher: 'Forbes Ukraine'
+    url: https://forbes.ua/lifestyle/shlyakh-maksa-levchina-do-palo-alto-emigratsiya-navchannya-ta-pershi-provalni-startapi-milyardera-v-urivku-z-knigi-zasnovniki-istoriya-stvorennya-paypal-01072023-14400
+    accessed: 2026-12-26
+  - title: 'Співзасновник PayPal українського походження став мільярдером списку Forbes'
+    publisher: 'Mind.ua'
+    url: https://mind.ua/news/20220822-spivzasnovnik-paypal-ukrayinskogo-pohodzhennya-stav-milyarderom-spisku-forbes
+    accessed: 2026-12-26
+  - title: 'PayPal: A Merger of Enemies That Reshaped Silicon Valley'
+    publisher: 'Sequoia Capital'
+    url: https://sequoiacap.com/podcast/crucible-moments-paypal
+    accessed: 2026-12-26
+  - title: 'A History of Human Interaction Proofs'
+    publisher: 'High Signal Security'
+    url: https://ramimac.me/history-of-captcha
+    accessed: 2026-12-26

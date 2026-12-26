@@ -1,0 +1,8 @@
+claim: 'About half of the genes of modern American hard red winter wheat trace to the varieties Turkey and Kharkof.'
+value: { type: number, value: 50, unit: percent }
+verified: false
+sources:
+  - title: 'The Agronomic Legacy of Mark A. Carleton'
+    publisher: 'American Society of Agronomy'
+    url: https://www.agronomy.org/files/jnrlse/issues/2001/e01-20p.pdf
+    accessed: 2026-12-26

@@ -1,0 +1,8 @@
+claim: 'Vladimir Horowitz was born in Kyiv on 1 October 1903 (new style).'
+value: { type: date, value: 1903-10-01 }
+verified: false
+sources:
+  - title: 'Київська симфонія Володимира Горовиця'
+    publisher: 'ZN.UA'
+    url: https://zn.ua/ukr/ART/kiyivska_simfoniya_volodimira_gorovitsya.html
+    accessed: 2026-12-26

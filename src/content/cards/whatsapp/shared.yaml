@@ -1,0 +1,24 @@
+after: democracy
+facts: [whatsapp-engineers]
+apps: [whatsapp]
+sources:
+  - title: 'WhatsApp Milestone: Four Numbers That Explain Why Facebook Acquired WhatsApp'
+    publisher: 'Sequoia Capital'
+    url: https://sequoiacap.com/article/four-numbers-that-explain
+    accessed: 2026-12-26
+  - title: "Why we don't sell ads"
+    publisher: 'WhatsApp Blog'
+    url: https://blog.whatsapp.com/why-we-don-t-sell-ads
+    accessed: 2026-12-26
+  - title: 'Facebook turned down WhatsApp co-founder for job'
+    publisher: 'The Irish Times'
+    url: https://www.irishtimes.com/business/technology/facebook-turned-down-whatsapp-co-founder-for-job-1.1700017
+    accessed: 2026-12-26
+  - title: 'Jan Koum'
+    publisher: 'Computer History Museum'
+    url: https://computerhistory.org/?p=5320
+    accessed: 2026-12-26
+  - title: 'WhatsApp introduces ads, fulfilling a plan its cofounders hated so much they left over it'
+    publisher: 'Fortune'
+    url: https://fortune.com/2025/06/16/whatsapp-ads-cofounders-jan-koum-brian-acton/
+    accessed: 2026-12-26

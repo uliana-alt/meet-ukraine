@@ -1,0 +1,8 @@
+claim: 'Sholem Aleichem published his first story about Tevye the milkman, in Yiddish, in 1894.'
+value: { type: date, value: 1894 }
+verified: false
+sources:
+  - title: 'American Icons: “Fiddler on the Roof”'
+    publisher: 'The World from PRX'
+    url: https://theworld.org/stories/2018/03/24/american-icons-fiddler-roof-2
+    accessed: 2026-12-26

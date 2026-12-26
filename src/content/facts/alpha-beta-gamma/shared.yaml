@@ -1,0 +1,8 @@
+claim: 'The Alpher, Bethe, Gamow paper on the origin of the elements was published on 1 April 1948.'
+value: { type: date, value: 1948-04-01 }
+verified: false
+sources:
+  - title: 'April 1, 1948: The Origin of Chemical Elements'
+    publisher: 'American Physical Society'
+    url: https://www.aps.org/apsnews/2008/04/origin-chemical-elements
+    accessed: 2026-12-26

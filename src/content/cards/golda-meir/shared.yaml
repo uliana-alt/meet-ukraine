@@ -1,0 +1,20 @@
+after: democracy
+art: books
+facts: [golda-meir-books]
+sources:
+  - title: '10 фактів із життя Голди Меїр. Як киянка стала залізною леді Ізраїлю'
+    publisher: 'Телеграф'
+    url: https://news.telegraf.com.ua/ukr/lifestyle/2024-01-24/5829934-zhila-u-zlidnyakh-i-vtikala-vid-batkiv-10-faktiv-iz-zhittya-goldi-meir
+    accessed: 2026-12-26
+  - title: 'The Making of a Prime Minister, from “Lioness” by Francine Klagsbrun'
+    publisher: 'The Steinhardt Foundation for Jewish Life'
+    url: https://steinhardtfoundation.org/contact/autumn_2017/autumn_2017-klagsbrun.htm
+    accessed: 2026-12-26
+  - title: "Golda Meir's Milwaukee Childhood"
+    publisher: 'Shepherd Express'
+    url: https://shepherdexpress.com/culture/happening-now/golda-meir-s-milwaukee-childhood/
+    accessed: 2026-12-26
+  - title: 'Meir (Myerson, née Mabovitch), Golda'
+    publisher: 'Encyclopedia.com'
+    url: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/meir-myerson-nee-mabovitch-golda
+    accessed: 2026-12-26

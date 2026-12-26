@@ -1,0 +1,16 @@
+---
+title: 'Golda Meir'
+description: 'The prime minister of Israel was born in Kyiv, near the Bessarabskyi Market. She ran her first campaign at the age of ten.'
+intro: 'The future prime minister of Israel was born in Kyiv in 1898, the daughter of a Jewish carpenter. She took up her first public cause at the age of ten, by then in America. It was about schoolbooks.'
+status: draft
+---
+
+Golda Mabovitch was born on Baseina Street, near the Bessarabskyi Market. Her father had his workshop on the ground floor of an old house in the courtyard. The family was poor, and for Jews the Russian Empire was a dangerous place as well. In 1906 Golda, her mother and her sisters joined him in the American city of Milwaukee.
+
+School there was free, but the books were not. In December 1908 Golda and her friend Regina gathered a group of girls and founded a club with a very grand name: the American Young Sisters' Society. The fee was three cents a week.
+
+They sent invitations to the whole district and managed to get hold of a hall. Golda went up on stage, gave a speech “from my head”, as she put it, and then recited two poems in Yiddish. The audience gave generously. The girls bought fifteen schoolbooks and handed them to the children who needed them most. The city newspaper wrote about it.
+
+Sixty years later, in 1969, the same Golda became prime minister of Israel.
+
+The house in the Kyiv courtyard is gone, but Baseina Street has a plaque in her memory. **And the school in Milwaukee where the books ran short is now named after her.**

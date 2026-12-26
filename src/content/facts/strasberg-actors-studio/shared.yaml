@@ -1,0 +1,8 @@
+claim: 'Lee Strasberg became artistic director of the Actors Studio in New York in 1951.'
+value: { type: date, value: 1951 }
+verified: false
+sources:
+  - title: 'History'
+    publisher: 'Lee Strasberg Theatre & Film Institute'
+    url: https://strasberg.edu/about/history/
+    accessed: 2026-12-26

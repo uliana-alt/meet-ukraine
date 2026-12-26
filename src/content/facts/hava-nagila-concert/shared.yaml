@@ -1,0 +1,8 @@
+claim: 'The choir in Jerusalem first sang Hava Nagila with words at a concert in 1918.'
+value: { type: date, value: 1918 }
+verified: false
+sources:
+  - title: "Hava Nagila's Long, Strange Trip"
+    publisher: 'My Jewish Learning'
+    url: https://www.myjewishlearning.com/article/hava-nagilas-long-strange-trip/
+    accessed: 2026-12-26

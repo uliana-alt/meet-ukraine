@@ -1,0 +1,8 @@
+claim: 'Volodymyr Koroliuk and Kateryna Yushchenko created address programming in Kyiv in 1955.'
+value: { type: date, value: 1955 }
+verified: false
+sources:
+  - title: 'Внесок К. Л. Ющенко в реалізацію проєктів перших у СРСР обчислювальних машин «МЕОМ» та «Київ»'
+    publisher: 'Історія науки і біографістика'
+    url: https://inb.dnsgb.com.ua/2024-2/02.pdf
+    accessed: 2026-12-26

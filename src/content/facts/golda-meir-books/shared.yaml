@@ -1,0 +1,8 @@
+claim: 'In 1909 the American Young Sisters’ Society, organised by Golda Mabovitch, bought fifteen schoolbooks for poor children.'
+value: { type: number, value: 15 }
+verified: false
+sources:
+  - title: 'The Making of a Prime Minister, from “Lioness” by Francine Klagsbrun'
+    publisher: 'The Steinhardt Foundation for Jewish Life'
+    url: https://steinhardtfoundation.org/contact/autumn_2017/autumn_2017-klagsbrun.htm
+    accessed: 2026-12-26

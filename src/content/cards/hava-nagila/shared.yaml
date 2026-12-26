@@ -1,0 +1,11 @@
+after: overview
+facts: [hava-nagila-concert]
+sources:
+  - title: 'Тут народилася «Хава наґіла»'
+    publisher: 'Укрінформ'
+    url: https://www.ukrinform.ua/rubric-regions/2865253-tut-narodilasa-hava-nagila.html
+    accessed: 2026-12-26
+  - title: "Hava Nagila's Long, Strange Trip"
+    publisher: 'My Jewish Learning'
+    url: https://www.myjewishlearning.com/article/hava-nagilas-long-strange-trip/
+    accessed: 2026-12-26

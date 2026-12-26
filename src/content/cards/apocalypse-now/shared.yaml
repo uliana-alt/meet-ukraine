@@ -1,0 +1,24 @@
+after: air
+art: river
+facts: [conrad-map]
+sources:
+  - title: 'A Personal Record, by Joseph Conrad'
+    publisher: 'Project Gutenberg'
+    url: https://www.gutenberg.org/cache/epub/687/pg687-images.html
+    accessed: 2026-12-26
+  - title: 'Heart of Darkness, by Joseph Conrad'
+    publisher: 'Project Gutenberg'
+    url: https://www.gutenberg.org/cache/epub/219/pg219-images.html
+    accessed: 2026-12-26
+  - title: 'Apocalypse Now (1979)'
+    publisher: 'Turner Classic Movies'
+    url: https://www.tcm.com/articles/afi-top-100/188688/apocalypse-now-1979
+    accessed: 2026-12-26
+  - title: '(Не)уславлені українці, які змінили хід історії: Джозеф Конрад'
+    publisher: 'Kyiv Post'
+    url: https://www.kyivpost.com/uk/post/21463
+    accessed: 2026-12-26
+  - title: 'Англійський класик родом із Бердичева'
+    publisher: 'ZN.UA'
+    url: https://zn.ua/ukr/ART/angliyskiy_klasik_rodom_iz_berdicheva.html
+    accessed: 2026-12-26

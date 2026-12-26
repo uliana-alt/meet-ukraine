@@ -1,0 +1,8 @@
+claim: 'PayPal deployed the Gausebeck-Levchin test, one of the first practical CAPTCHAs, in 2001.'
+value: { type: date, value: 2001 }
+verified: false
+sources:
+  - title: 'A History of Human Interaction Proofs'
+    publisher: 'High Signal Security'
+    url: https://ramimac.me/history-of-captcha
+    accessed: 2026-12-26
