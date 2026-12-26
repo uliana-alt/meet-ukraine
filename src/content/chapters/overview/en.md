@@ -1,0 +1,70 @@
+---
+title: Ukraine in the world
+description: A train across a whole country, a stone that everyone misread, a labyrinth with no end in sight, and a chance to try Ukraine on for size.
+intro: 'Where is Ukraine, how big is it, and what is it like? The best way to find out is by train. Come aboard: we are going all the way across, from the Carpathians to Kharkiv.'
+status: draft
+---
+
+In the afternoon, in the mountain town of Rakhiv, a train called Unity (<span lang="uk">«Єдність»</span>) pulls out of the station. By evening it will be in Lviv. It passes through Kyiv at night, while most of the passengers are asleep. In the morning there is Poltava outside the window, and then Kharkiv, the end of the line.
+
+That is 1,325 kilometres without a single border. In a straight line, it is about as far from Paris to Warsaw, and the whole of Germany lies in between.
+
+Here, **it is all one country**.
+
+## The stone that everyone misread
+
+Before we board, let's take a walk. By the roadside near Rakhiv stands a white and blue obelisk with a Latin inscription from 1887. The local guidebook used to explain that on this very spot, scientists had worked out the exact centre of Europe. A brass button shone at its foot. Rub it, visitors were told, and your wish will come true.
+
+The trouble is, the inscription says nothing of the kind.
+
+Geographers from Austria-Hungary set up seven of these markers around the empire, to measure heights from. They took sea level at Trieste, on the Adriatic, and carried it inland step by step. There isn't a word on the stone about the centre of Europe.
+
+No need to be disappointed. The centre of Europe has more than one address: Slovakia has a stone of its own, and Lithuania has a centre of its own. The one near Rakhiv keeps something rarer. **High in the mountains, it holds a record of the level of the sea.**
+
+## Try it on for size
+
+How big is Ukraine? A number won't tell you much. Take a country you know and lay it on top.
+
+France, without its overseas territories, is smaller. The United Kingdom would fit in twice, with room to spare. Texas is slightly bigger, but then Texas isn't a country.
+
+**Of all the countries that lie entirely in Europe, Ukraine is the largest.**
+
+## A ruler for the planet
+
+Newton believed that the Earth is not quite a ball: it is slightly flattened at the poles. That had to be proved, which meant measuring the planet.
+
+In 1816 an astronomer, Friedrich Struve, and an army surveyor, Carl Tenner, set to work. From one high point to the next, triangle by triangle, their teams drew a single long line across Europe. It took two hundred and fifty-eight triangles and almost forty years.
+
+The line begins at Hammerfest in Norway, on the shore of the Arctic Ocean, and crosses ten of today's countries. For more than a century afterwards, its figures were used to calculate the shape of the Earth. In 2005 UNESCO added it to the World Heritage List, the first monument of science and technology to be included.
+
+It ends near the Danube delta, in the Ukrainian village of Stara Nekrasivka. The address is simple: Poshtova Street, which means Post Street. **There stands one end of the ruler that measured the planet.**
+
+## A hundred metres on their stomachs
+
+In May 1966 two cavers from Lviv dug their way in beside a spring, near the village of Korolivka in the Ternopil region. After that they had to crawl. One metre, ten, a hundred.
+
+Then the passage forked. And forked again. And again.
+
+Within six months there were ten kilometres of passages on the map. Today there are more than two hundred and sixty, and **nobody has seen the end yet**. It is the longest gypsum cave in the world. The ceiling is usually about as high as your chest, and gypsum crystals grow along the walls. The cave is called Optymistychna: the Optimistic.
+
+In Odesa, people made the labyrinth themselves. In the nineteenth century the city was growing so fast that the stone for it was cut straight out of the ground below. As Odesa rose, tunnels spread beneath it and around it. More than fifteen hundred kilometres of them have been mapped.
+
+**That is longer than our whole journey from Rakhiv to Kharkiv.**
+
+## Five minutes down
+
+In Kyiv, get off the metro at Arsenalna. Or try to. You step onto an escalator. It is a long one, but it does come to an end, and that is when you see the second. The ride up takes about five minutes.
+
+The station is 105.5 metres down. Until 2022 there was none deeper anywhere in the world, and in Europe there still isn't.
+
+Why dig so deep? Because above the station rises the steep bank of the Dnipro. **It isn't that the metro is so low. It's that Kyiv is so high.**
+
+Put the building we are about to visit into this shaft and it would vanish completely, with forty metres to spare above the roof.
+
+## End of the line
+
+And here it is. Kharkiv, Freedom Square, the Derzhprom building: nine towers of glass and concrete, sixty-three metres high, built in the 1920s. Bridges link the towers far above the ground, so people cross from one to the next without coming down. And it was placed so that the setting sun would shine right through it.
+
+Look back. You left mountains where a stone remembers the level of the sea. You passed a labyrinth with no end in sight. You slept through a capital on its high bank. And in all that time, nobody once asked for your passport at a border.
+
+Now you know where Ukraine is, and how big. **Next come its people, and what they have built, discovered and sent into the sky.**

@@ -1,0 +1,8 @@
+claim: 'The United Nations expected the population of Ukraine to reach 39.7 million in 2026.'
+value: { type: number, value: 39700000 }
+verified: false
+sources:
+  - title: 'Ukraine’s population could drop to 15.3 million by end of century, UN says'
+    publisher: 'The Kyiv Independent'
+    url: https://kyivindependent.com/ukraines-population-could-drop-to-15-3-million-people-by-2100-un-says
+    accessed: 2026-12-26

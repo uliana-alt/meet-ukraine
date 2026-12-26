@@ -232,3 +232,112 @@
   transform-origin: 320px 146px;
   scale: clamp(0, calc((var(--p) - 0.6) * 4), 1);
 }
+
+/* The overview chapter */
+.art-journey .country {
+  fill: var(--day);
+}
+
+.art-journey .rail {
+  fill: none;
+  stroke: var(--wheat);
+  stroke-width: 9;
+  stroke-dasharray: 1;
+  stroke-dashoffset: calc(1 - var(--p));
+  stroke-linejoin: round;
+}
+
+.art-journey .halt {
+  fill: #fff;
+}
+
+.art-overlay {
+  border: 0;
+}
+
+.art-overlay legend {
+  font-size: 1.25rem;
+}
+
+.art-overlay > svg {
+  grid-column: 1 / -1;
+  inline-size: 100%;
+}
+
+.art-overlay .country {
+  fill: var(--wheat);
+}
+
+.art-overlay label {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 0.5rem;
+  align-items: center;
+  min-block-size: 2.75rem;
+  cursor: pointer;
+}
+
+.art-overlay small {
+  grid-column: 2;
+}
+
+/* Each outline sits over the map, and shows while its country is chosen. */
+.art-overlay label svg {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: var(--edge);
+  inline-size: calc(100% - 2 * var(--edge));
+  opacity: 0;
+  pointer-events: none;
+}
+
+.art-overlay label:has(:checked) svg {
+  opacity: 1;
+}
+
+.art-overlay .other {
+  fill: rgb(255 255 255 / 0.45);
+  stroke: currentcolor;
+  stroke-width: 5;
+}
+
+.art-triangles .link,
+.art-maze .link {
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 3;
+  opacity: clamp(0, calc((var(--p) - var(--at)) * 8 + 0.2), 1);
+}
+
+.art-maze .link {
+  stroke: var(--wheat);
+  stroke-width: 9;
+  stroke-linecap: round;
+}
+
+.art-descent .ground {
+  fill: rgb(255 255 255 / 0.12);
+}
+
+.art-descent .shaft {
+  fill: var(--night);
+}
+
+.art-descent .building {
+  fill: var(--wheat);
+}
+
+.art-descent .rider {
+  fill: #fff;
+  translate: 0 calc(var(--p) * 105.5px);
+}
+
+.art-towers .sun {
+  fill: var(--wheat);
+  translate: 0 calc(var(--p) * 22px - 8px);
+}
+
+.art-towers .building {
+  fill: var(--night);
+  fill-opacity: 0.88;
+}

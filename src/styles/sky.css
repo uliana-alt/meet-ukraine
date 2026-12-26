@@ -376,6 +376,75 @@
     }
   }
 
+  & .art-journey {
+    align-self: start;
+    margin-block-start: 60svh;
+  }
+
+  @media (width >= 60rem) {
+    & .art-journey {
+      justify-self: end;
+      inline-size: 54%;
+      margin-block-start: 70svh;
+    }
+  }
+
+  & .art-overlay {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+    gap: var(--space-s);
+    max-inline-size: 48rem;
+    margin-inline: auto;
+    padding: 0 var(--edge) var(--space-l);
+  }
+
+  & :is(.art-maze, .art-descent, .art-towers) {
+    max-block-size: 80svh;
+  }
+
+  /* The overview chapter: mountains by day, a night of tunnels, a morning in Kharkiv */
+  & [data-chapter='overview'] .part {
+    padding-block-start: 20svh;
+    color: var(--ink);
+
+    &:nth-of-type(1) {
+      --sky: var(--haze);
+    }
+
+    &:nth-of-type(2) {
+      --from: var(--haze);
+      --sky: var(--haze);
+    }
+
+    &:nth-of-type(3) {
+      --from: var(--haze);
+      --sky: var(--dawn);
+    }
+
+    &:nth-of-type(4) {
+      --from: var(--dawn);
+      --sky: var(--night);
+
+      padding-block-start: 34svh;
+      color: #fff;
+    }
+
+    &:nth-of-type(5) {
+      --from: var(--night);
+      --sky: var(--day);
+
+      color: #fff;
+    }
+
+    &:nth-of-type(6) {
+      --from: var(--day);
+      --sky: var(--dawn);
+
+      padding-block-start: 44svh;
+    }
+  }
+
   /* The digital chapter: a dark screen, a morning at the well, an ordinary day, a night flight, a wedding */
   & [data-chapter='digital'] .part {
     color: var(--ink);

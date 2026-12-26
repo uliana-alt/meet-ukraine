@@ -1,0 +1,62 @@
+order: 0
+core: true
+art: journey
+sections:
+  - {}
+  - art: overlay
+    facts: [ukraine-area, ukraine-population]
+  - art: triangles
+    facts: [struve-arc-length]
+  - art: maze
+    facts: [optymistychna-length, odesa-catacombs]
+  - art: descent
+    facts: [arsenalna-depth]
+  - art: towers
+    facts: [train-rakhiv-kharkiv]
+sources:
+  - title: '«Укрзалізниця» додала на літо нові рейси та змінила розклад'
+    publisher: 'Економічна правда'
+    url: https://epravda.com.ua/biznes/ukrzaliznicya-dodala-na-lito-novi-reysi-ta-zminila-rozklad-822499/
+    accessed: 2026-12-26
+  - title: 'Journey to the Center of Europe Involves Many a Wrong Turn, 14 July 2004'
+    publisher: 'The Wall Street Journal'
+  - title: 'Surface area (sq. km)'
+    publisher: 'World Bank'
+    url: https://data.worldbank.org/indicator/AG.SRF.TOTL.K2
+    accessed: 2026-12-26
+  - title: 'Superficie cadastrale'
+    publisher: 'Observatoire des territoires'
+    url: https://www.observatoire-des-territoires.gouv.fr/superficie-cadastrale-0
+    accessed: 2026-12-26
+  - title: 'State Area Measurements and Internal Point Coordinates'
+    publisher: 'United States Census Bureau'
+    url: https://www.census.gov/geographies/reference-files/2010/geo/state-area.html
+    accessed: 2026-12-26
+  - title: 'Геодезична дуга Струве'
+    publisher: 'Держгеокадастр'
+    url: https://land.gov.ua/wp-content/uploads/2020/02/Інформація-Геодезична-дуга-Струве.pdf
+    accessed: 2026-12-26
+  - title: 'Геодезична дуга Струве'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/947038.html
+    accessed: 2026-12-26
+  - title: 'Optymistychna'
+    publisher: 'Show Caves of the World'
+    url: https://showcaves.com/english/ua/caves/Optymistychna.html
+    accessed: 2026-12-26
+  - title: 'Одеські катакомби'
+    publisher: 'Енциклопедія Сучасної України'
+    url: https://www.esu.com.ua/pdf/file/75231.pdf
+    accessed: 2026-12-26
+  - title: 'Станція метро «Арсенальна»'
+    publisher: 'Discover.ua'
+    url: https://discover.ua/locations/arsenalna-metro-station
+    accessed: 2026-12-26
+  - title: 'Як Держпром став символом Харкова'
+    publisher: 'Телеграф'
+    url: https://news.telegraf.com.ua/ukr/obshhestvo/2025-12-26/5929082-tam-zhili-obezyany-i-zastrelilsya-predsedatel-ussr-kak-gosprom-stal-simvolom-kharkova-foto
+    accessed: 2026-12-26
+  - title: 'Осінній Харків у фото: погляд з Держпрому'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/photo-kharkiv-derzhprom/31530445.html
+    accessed: 2026-12-26

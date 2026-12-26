@@ -1,0 +1,12 @@
+claim: 'The Struve Geodetic Arc runs for 2,820 km from Hammerfest in Norway to Stara Nekrasivka in Ukraine.'
+value: { type: number, value: 2820, unit: kilometer }
+verified: false
+sources:
+  - title: 'Геодезична дуга Струве'
+    publisher: 'Держгеокадастр'
+    url: https://land.gov.ua/wp-content/uploads/2020/02/Інформація-Геодезична-дуга-Струве.pdf
+    accessed: 2026-12-26
+  - title: 'Геодезична дуга Струве'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/947038.html
+    accessed: 2026-12-26

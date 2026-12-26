@@ -17,21 +17,23 @@ If two files disagree, `CLAUDE.md` wins.
 
 ## Where things stand
 
-| Part                        | State                                                                       |
-| --------------------------- | --------------------------------------------------------------------------- |
-| Site, languages, checks     | Working, in English and Ukrainian                                           |
-| Design                      | Chosen: “the sky”                                                           |
-| `air` chapter               | Full draft in both languages. Needs the owner's edits and a fact check      |
-| `shchedryk` card            | Short draft in both languages. Needs the same, and no source document yet   |
-| `space` chapter             | Full draft in both languages. Needs the owner's edits and a fact check      |
-| `science` chapter           | Full draft in both languages. Needs the owner's edits and a fact check      |
-| `land` chapter              | Full draft in both languages. Needs the owner's edits and a fact check      |
-| `democracy` chapter         | Full draft in both languages. Needs the owner's edits and a fact check      |
-| `digital` chapter           | Full draft in both languages. Needs the owner's edits and a fact check      |
-| `overview`, `kyiv`, `art`   | Not started. `overview` has research notes and an outline, `art` only ideas |
-| Map, pronunciation glossary | Not started                                                                 |
-| Social preview images       | Not started                                                                 |
-| Public website              | Never deployed. The deploy workflow exists but has not been tested          |
+| Part                        | State                                                                     |
+| --------------------------- | ------------------------------------------------------------------------- |
+| Site, languages, checks     | Working, in English and Ukrainian                                         |
+| Design                      | Chosen: “the sky”                                                         |
+| `air` chapter               | Full draft in both languages. Needs the owner's edits and a fact check    |
+| `shchedryk` card            | Short draft in both languages. Needs the same, and no source document yet |
+| `space` chapter             | Full draft in both languages. Needs the owner's edits and a fact check    |
+| `science` chapter           | Full draft in both languages. Needs the owner's edits and a fact check    |
+| `land` chapter              | Full draft in both languages. Needs the owner's edits and a fact check    |
+| `democracy` chapter         | Full draft in both languages. Needs the owner's edits and a fact check    |
+| `digital` chapter           | Full draft in both languages. Needs the owner's edits and a fact check    |
+| `overview` chapter          | Full draft in both languages. Needs the owner's edits and a fact check    |
+| Homepage records            | 10 records, none verified yet                                             |
+| `kyiv`, `art`               | Not started. `art` has only ideas                                         |
+| Map, pronunciation glossary | Not started                                                               |
+| Social preview images       | Not started                                                               |
+| Public website              | Never deployed. The deploy workflow exists but has not been tested        |
 
 Nothing is `ready` yet, so the published build has only an almost empty homepage. That is intended.
 
@@ -88,6 +90,11 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 - [ ] Compare the Forbes article about Jan Koum with the opening of `digital`: section 1 of `../meet-ukraine-sources/OPEN-BY-HAND.md`. The rest of that list is less urgent
 
+**To publish the `overview` chapter**
+
+- [ ] Read `overview` in both languages (`src/content/chapters/overview/`) and correct what sounds wrong or flat
+- [ ] Check the facts with `../meet-ukraine-sources/overview.md`. Its first section lists what to check first
+
 **Homepage records**
 
 - [ ] Check the 10 records on the homepage (`src/content/records/`). None is published until its fact is marked as verified. Left out on purpose: sunflower oil (Ukraine lost first place in the 2025/26 season) and the An-2 as the most-built biplane (doubtful)
@@ -101,7 +108,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [ ] Final chapter order and titles
 - [ ] Licences for the code and for the content
 - [ ] Oleksandr Smakula in the `science` chapter? He is left out for now, because sources say he worked for the Nazi regime
-- [ ] Which population figure for `overview`? Suggested: the UN figure, with its date
+- [ ] Is the population figure in `overview` right for you? It uses the UN estimate for 2026, 39.7 million, and says so
 - [ ] When the repository becomes public, should `research/` stay? Suggested: remove it, including from the history
 
 **To go live**
@@ -116,7 +123,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 ## Next steps
 
 1. The owner's list above.
-2. Write the `overview` chapter, which the owner approved. Then `kyiv` and `art`.
+2. Write the `kyiv` chapter, then `art`.
 
 Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner's approval to deploy.
 
