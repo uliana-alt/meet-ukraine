@@ -136,7 +136,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [x] Domain: `meetukraine.com`
 - [x] Website statistics: Cloudflare Web Analytics
 - [x] Contact for readers: `hello@meetukraine.com`
-- [ ] Make `hello@meetukraine.com` work: Cloudflare, Email Routing, forward it to a private inbox. On 26 December 2026 the domain had no mail records, so nothing sent there arrives
+- [x] Email forwarding for `hello@meetukraine.com` set up in Cloudflare. The mail records were checked on 26 December 2026
 - [x] Privacy page approved on 26 December 2026. It calls the site a volunteer project and names nobody. EU rules ask for the name of whoever is responsible, so add an organisation if one takes the site over
 - [ ] Final chapter order and titles
 - [ ] Licences for the code and for the content
