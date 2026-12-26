@@ -12,6 +12,8 @@ Notes for the chapters and cards, in Ukrainian, from the book research of Novemb
 | [air](air.md)                   | `air`, partly used already                      |
 | [digital](digital.md)           | `digital`                                       |
 | [cards](cards.md)               | “It's actually Ukrainian” cards                 |
+| [card-ideas](card-ideas.md)     | Cards for the owner to choose from              |
+| [site-ideas](site-ideas.md)     | Separate websites for the owner to choose from  |
 | [unused-ideas](unused-ideas.md) | Reserve, including art and photo essays         |
 
 ## Where the notes differ from the brief

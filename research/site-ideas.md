@@ -1,0 +1,20 @@
+# Ideas for separate websites
+
+For the owner to choose from. Written on 26 December 2026. Each idea has enough material for a site of its own. “Ready” means what this project has already collected in `../meet-ukraine-sources/`. The rest is a judgement from general knowledge, to be checked before starting.
+
+| #   | Idea                              | What it would be                                                                                                | Why there is enough material                                                          | Ready  |
+| --- | --------------------------------- | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------ |
+| 1   | **Mriya and Antonov**             | One aircraft, told from the first drawing to its flights around the world, and the family of aircraft behind it | Records, crews, cargoes, museums, aviation fans in many countries                     | Much   |
+| 2   | **Ukrainian space**               | Korolov, Kondratyuk, Dnipro's rockets, welding in orbit, Kadeniuk                                               | Archives of NASA and Ukrainian museums, many missions with parts from Ukraine         | Much   |
+| 3   | **Chornozem**                     | The story of the soil and of the wheat that left it for Canada and Kansas                                       | Botany, trade, migration, letters and maps. Links to farming communities abroad       | Much   |
+| 4   | **Ukrainian scientists**          | A growing library of short lives: one person, one discovery                                                     | Dozens of people beyond the five in our chapter                                       | Some   |
+| 5   | **Actually Ukrainian**            | Only the cards: one surprising thing a day, easy to share                                                       | About twenty ideas already, and readers can suggest more                              | Some   |
+| 6   | **Kyiv**                          | A city guide led by stories, street by street                                                                   | Fifteen centuries of history, architecture, the metro, literature                     | Little |
+| 7   | **The metro of Kyiv and Kharkiv** | A line map where every station opens a story                                                                    | Two networks, mosaics, architects, records. Clear limits                              | Little |
+| 8   | **Ukrainian avant-garde**         | Malevych, Exter, Archipenko, Delaunay and others                                                                | Large museum collections. Rights to images need checking                              | Little |
+| 9   | **Pysanka**                       | An interactive dictionary of symbols, and a tool to design your own                                             | Thousands of recorded patterns, a museum in Kolomyia, a living craft                  | Little |
+| 10  | **Shchedryk**                     | One song: the village, the choir's world tour, Carnegie Hall, Home Alone                                        | Reviews and archives of the 1919–1924 tour, recordings, a yearly audience in December | Some   |
+| 11  | **Ukrainian type and lettering**  | Alphabets, letters such as Ґ and Ї, and typefaces by Ukrainian designers                                        | Many designers today, a century of book art                                           | Little |
+| 12  | **Diia for the world**            | How a country put itself in a phone, for officials and designers abroad                                         | Laws, figures, services, other countries' experience. Dates quickly                   | Some   |
+
+**Suggested first:** Shchedryk (small, beautiful, and has its own season), then Mriya (the most material and the widest audience). The strongest long-term project is Actually Ukrainian, because it can grow for years.

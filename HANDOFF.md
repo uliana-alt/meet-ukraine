@@ -88,7 +88,14 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 - [ ] Compare the Forbes article about Jan Koum with the opening of `digital`: section 1 of `../meet-ukraine-sources/OPEN-BY-HAND.md`. The rest of that list is less urgent
 
+**Homepage records**
+
+- [ ] Check the 10 records on the homepage (`src/content/records/`). None is published until its fact is marked as verified. Left out on purpose: sunflower oil (Ukraine lost first place in the 2025/26 season) and the An-2 as the most-built biplane (doubtful)
+
 **Decisions**
+
+- [ ] Which cards come next? Choose from `research/card-ideas.md`
+- [ ] Which separate website, if any? Suggestions are in `research/site-ideas.md`
 
 - [ ] Site name and domain: `ukrainemadeit.com`, `meetukraine.com` or another
 - [ ] Final chapter order and titles
@@ -109,8 +116,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 ## Next steps
 
 1. The owner's list above.
-2. Homepage block of Ukraine's records: first, largest, deepest, best. Check that each is still true. For example, Arsenalna was the deepest metro station in the world only until 2022.
-3. Write the `overview` chapter, which the owner approved. Then `kyiv` and `art`.
+2. Write the `overview` chapter, which the owner approved. Then `kyiv` and `art`.
 
 Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner's approval to deploy.
 
