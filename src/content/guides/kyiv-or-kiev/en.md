@@ -28,10 +28,10 @@ The Kyiv Post had been spelling it that way since 1997.
 
 The Associated Press thought of that. The city is now Kyiv, but in its stylebook the dish [is still chicken Kiev](https://archive.kyivpost.com/ukraine-politics/kiev-no-more-ap-stylebook-changes-spelling-of-ukrainian-capital-to-kyiv.html).
 
-## The same goes for other names
+## Other names, the Ukrainian way
 
-- **Kharkiv**, not Kharkov
-- **Lviv**, not Lvov
+- **Kharkiv**
+- **Lviv**
 - **Odesa**, with one s
 - **Ukraine**, without “the”
 
