@@ -85,6 +85,10 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [ ] Is the part about February 2022 right for the site? It tells how the state's data was carried out in three suitcases. Suggested: keep it, because it shows Ukraine prepared and in control
 - [ ] Update the figures before publishing: Diia users, the UN ranking, online weddings
 
+**Pages to open by hand**
+
+- [ ] Open the 3 blocked pages that the site cites, and compare 3 more that were read only as a copy or summary: sections 1 and 2 of `../meet-ukraine-sources/OPEN-BY-HAND.md`. The rest of that list is less urgent
+
 **Decisions**
 
 - [ ] Which chapter comes next? Suggested: `overview`
