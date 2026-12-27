@@ -28,7 +28,11 @@ The experts explained to him that such a big machine would never take off, and t
 
 The next model, the Ilya Muromets, had heating, electric light and a toilet. In the summer of 1914 Sikorsky decided to fly it home, from Saint Petersburg to Kyiv.
 
-At seven in the morning the crew had breakfast in the cabin: fruit, sandwiches and hot coffee. Sikorsky later wrote that it was probably the first meal ever eaten on board an aeroplane. Later that day a fuel pipe burst, and a flame twice as long as a man is tall reached the wing. Two of the crew climbed outside and put out the fire with their own overcoats. They landed in a field, repaired the aeroplane and took off again at four in the morning. Soon they were in cloud and rain, flying blind.
+At seven in the morning the crew had breakfast in the cabin: fruit, sandwiches and hot coffee. Sikorsky later wrote that it was probably the first meal ever eaten on board an aeroplane.
+
+There was no radio on board, but there were two telegrams, one for his family and one for the factory. Over Vitebsk Sikorsky dropped them to the ground in a metal casing, along with some money and a request to send them on. Both arrived.
+
+Later that day a fuel pipe burst, and a flame twice as long as a man is tall reached the wing. Two of the crew climbed outside and put out the fire with their own overcoats. They landed in a field, repaired the aeroplane and took off again at four in the morning. Soon they were in cloud and rain, flying blind.
 
 Then they climbed above the clouds and found the sun. Sikorsky threw on his coat and went out to stand on the open upper deck. When the aeroplane dived back down through the white clouds, the first thing he saw was **the golden domes of the Lavra**, the great monastery of Kyiv.
 
@@ -42,7 +46,7 @@ By winter the money had run out. Then, one Sunday, a limousine pulled up at the 
 
 The aeroplane flew, and the company earned its first real profit by using it to deliver two grand pianos. In 1929 Sikorsky repaid Rachmaninoff, with interest.
 
-By that time Sikorsky's flying boats were already flying for Pan American, at first over the Caribbean and later across the oceans.
+By that time Sikorsky's flying boats were already flying for Pan American, at first over the Caribbean and later across the oceans. One of them was conceived over lunch, in mid-air. In November 1931, on board an S-40, the famous pilot Charles Lindbergh handed the controls to a colleague and sat down in the cabin next to Sikorsky. Lindbergh wanted a completely new aeroplane, with clean lines and no external struts. Sikorsky replied that this was two steps ahead, and that he preferred to take one at a time. They did their sketching on the menu. Out of that menu came the S-42, which Pan American used to scout its routes across the oceans.
 
 Only then did he go back to what he had begun in his parents' yard. On 14 September 1939, wearing the hat he was never seen without, he sat down at the controls of the VS-300 and rose just clear of the grass. He tried nineteen different arrangements of the rotors before he was satisfied. The helicopter that grew out of this machine was the first in the world to be produced in large numbers.
 
@@ -64,7 +68,9 @@ So it was built, roughly eighteen thousand times. The An-2 did not need a runway
 > “An aircraft is, above all, for the person who works in the sky.”
 > Oleh Antonov
 
-After that, Kyiv began to think on a larger scale. In 1965 the An-22 became the biggest aeroplane in the world, the Americans overtook it three years later, and in 1982 the An-124 Ruslan brought the title back to Kyiv. The Ruslan's nose lifts up, its front wheels “kneel”, and the cargo drives straight in. **In 1994 a Ruslan carried a railway locomotive from Canada to Ireland.** In 2005 one took an ancient obelisk home from Italy to Ethiopia, although it did need three trips.
+After that, Kyiv began to think on a larger scale. In 1965 the An-22 became the biggest aeroplane in the world. None of the existing tail designs suited it. Antonov recalled that one night, when he had just painted a picture called The Storm, he suddenly saw a new one, woke up and sketched it with a few strokes of a felt-tip pen. An ugly aircraft, he said, does not fly at all.
+
+The Americans overtook the An-22 three years later, and in 1982 the An-124 Ruslan brought the title back to Kyiv. The Ruslan's nose lifts up, its front wheels “kneel”, and the cargo drives straight in. **In 1994 a Ruslan carried a railway locomotive from Canada to Ireland.** In 2005 one took an ancient obelisk home from Italy to Ethiopia, although it did need three trips.
 
 Even so, there was one load that would not fit inside a Ruslan.
 
@@ -78,11 +84,23 @@ It very nearly went down in history as “Liudmyla”, to make a pair with “Ru
 
 On 21 December 1988, a grey and snowy day in Kyiv, Mriya ran along the runway for almost a kilometre and disappeared into the clouds. Three months later it set **110 world records in a single flight**. In June it arrived at the Paris Air Show with the Buran space shuttle on its back, and from then on nobody looked at anything else.
 
+To picture its size, park it beside the airliners you have seen at airports, and beside the American Stratolaunch Roc, which has the widest wings in the world.
+
+| Aircraft         | Wingspan, m | Length, m | Maximum takeoff weight, t | Engines |
+| :--------------- | ----------: | --------: | ------------------------: | ------: |
+| **An-225 Mriya** |        88.4 |      84.0 |                       640 |       6 |
+| Stratolaunch Roc |       117.3 |      72.5 |                       590 |       6 |
+| Boeing 747-8     |        68.4 |      76.3 |                       448 |       4 |
+| Boeing 777-300ER |        64.8 |      73.9 |                       352 |       2 |
+| Boeing 737-800   |        35.8 |      39.5 |                        79 |       2 |
+
+Fully loaded, Mriya weighed about as much as eight Boeing 737-800s. It could carry around 250 tonnes, almost twice as much as the cargo version of the Boeing 747-8. Roc first flew thirty years after Mriya, on engines taken from two retired Boeing 747s. It carries its load, vehicles built for hypersonic flight, under the wing and lets go of it in mid-air.
+
 Then the shuttle programme was closed, and the largest aircraft in the world had almost nothing left to carry. Its engines were taken off and used on Ruslans, and for seven years Mriya stood idle.
 
 But Kyiv was not going to let an aircraft like that go to waste. In May 2001 Mriya took off again, rebuilt for work that no other aeroplane could do. It carried generators and wind turbine blades. It delivered aid to Haiti and Japan after earthquakes. Once, it even lifted a whole art exhibition ten kilometres above Kyiv: **five hundred paintings by Ukrainian artists**.
 
-Wherever it landed, people came to look. In 2016, in the Australian city of Perth, about fifteen thousand of them stood along the airport fence to watch **a cargo plane deliver a generator**. That evening an Australian broadcaster called the aircraft Russian, and later corrected itself: the world's biggest plane is from Ukraine.
+Wherever it landed, people came to look. In 2016, in the Australian city of Perth, about fifteen thousand of them stood along the airport fence to watch **a cargo plane deliver a generator**. As Mriya taxied past them, the airport said, you could hear the click of camera shutters over the roar of its six engines.
 
 Mriya was destroyed in 2022, but destroying the largest aircraft in the world is not enough to take the dream away from Ukrainians.
 
