@@ -48,4 +48,4 @@ In 1991 more than ninety per cent of those who voted chose independence, with a 
 - The deepest metro station in Europe, Arsenalna in Kyiv. The Statue of Liberty would fit inside, pedestal and all
 - The longest gypsum cave in the world, Optymistychna
 
-All three are stops on [a train journey across the whole country](../../overview/).
+For its age, its size and its cities, see [Ukraine in the world](../../overview/).

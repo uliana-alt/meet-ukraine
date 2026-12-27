@@ -234,42 +234,32 @@
 }
 
 /* The overview chapter */
-.art-journey .country {
+.art-europe .others {
+  fill: rgb(255 255 255 / 0.16);
+  stroke: var(--night);
+  stroke-width: 5;
+}
+
+.art-europe .country {
   fill: var(--wheat);
 }
 
-.art-journey .rail {
-  fill: none;
-  stroke: var(--day);
-  stroke-width: 9;
-  stroke-dasharray: 1;
-  stroke-linejoin: round;
-}
-
-.art-journey .halt {
+.art-europe circle {
   fill: #fff;
-  stroke: var(--day);
-  stroke-width: 6;
 }
 
-.art-journey text {
-  fill: var(--ink);
+.art-europe text {
+  fill: #fff;
   font-family: var(--font-body);
-  font-size: 48px;
+  font-size: 105px;
+}
+
+.art-europe .home :is(circle, text) {
+  fill: var(--ink);
+}
+
+.art-europe .home text {
   font-weight: 700;
-}
-
-/* The train makes its journey once, when the page opens */
-@media (prefers-reduced-motion: no-preference) {
-  .art-journey .rail {
-    animation: ride 5s ease-in-out both;
-  }
-}
-
-@keyframes ride {
-  from {
-    stroke-dashoffset: 1;
-  }
 }
 
 .art-overlay {
@@ -320,47 +310,6 @@
   fill: rgb(255 255 255 / 0.45);
   stroke: currentcolor;
   stroke-width: 5;
-}
-
-.art-triangles .link,
-.art-maze .link {
-  fill: none;
-  stroke: currentcolor;
-  stroke-width: 3;
-  opacity: clamp(0, calc((var(--p) - var(--at)) * 8 + 0.2), 1);
-}
-
-.art-maze .link {
-  stroke: var(--wheat);
-  stroke-width: 9;
-  stroke-linecap: round;
-}
-
-.art-descent .ground {
-  fill: rgb(255 255 255 / 0.12);
-}
-
-.art-descent .shaft {
-  fill: var(--night);
-}
-
-.art-descent .building {
-  fill: var(--wheat);
-}
-
-.art-descent .rider {
-  fill: #fff;
-  translate: 0 calc(var(--p) * 105.5px);
-}
-
-.art-towers .sun {
-  fill: var(--wheat);
-  translate: 0 calc(var(--p) * 22px - 8px);
-}
-
-.art-towers .building {
-  fill: var(--night);
-  fill-opacity: 0.88;
 }
 
 /* The Kyiv chapter */

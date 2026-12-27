@@ -1,10 +1,11 @@
 ---
 import { getFact } from '../../content';
+import CityMap from '../map/CityMap.astro';
 import type { ArtName } from '../../content/schemas';
 import { useTranslations, type UiKey } from '../../i18n';
 import { formatFactValue } from '../../i18n/format';
+import { europe } from './europe';
 import { bellTower, cathedral, church, glints, trees } from './lavra';
-import { maze } from './maze';
 import { areas, outlines } from './outlines';
 import { planePath, type PlaneName } from './planes';
 import { rocketPaths, type RocketName } from './rockets';
@@ -54,41 +55,16 @@ const tiles = [150, 168, 186, 204].flatMap((radius, ring) =>
   }),
 );
 
-/** Derzhprom in Kharkiv, simplified: nine towers joined by bridges. The highest is to scale, 1 unit to 1 metre. */
-const derzhprom = [30, 38, 46, 52, 63, 52, 46, 38, 30]
-  .map((height, i) => {
-    const x = i * 15 - 64.5;
-    const bridge = i < 8 ? `M${x + 9} -20v-4h6v4Z` : '';
-    return `M${x} 0v${-height}h9V0Z${bridge}`;
-  })
-  .join('');
-
 const compared = ['FR', 'DE', 'GB', 'IT', 'PL', 'texas'] as const;
 const region = new Intl.DisplayNames([locale], { type: 'region' });
 
-/** Rakhiv, Ivano-Frankivsk, Lviv, Kyiv, Poltava, Kharkiv, on the scale of the outlines. */
-const railway: [number, number][] = [
-  [-510, 16],
-  [-464, -78],
-  [-504, -184],
-  [-41, -227],
-  [250, -138],
-  [367, -189],
-];
-
-/** The stations the story names, each label placed inside the country and clear of the line. */
-const stations: {
-  stop: number;
-  key: UiKey;
-  dx: number;
-  dy: number;
-  anchor: 'start' | 'middle' | 'end';
-}[] = [
-  { stop: 0, key: 'journey.rakhiv', dx: 32, dy: 10, anchor: 'start' },
-  { stop: 2, key: 'journey.lviv', dx: 34, dy: 58, anchor: 'start' },
-  { stop: 3, key: 'journey.kyiv', dx: 0, dy: -32, anchor: 'middle' },
-  { stop: 4, key: 'journey.poltava', dx: -8, dy: 58, anchor: 'end' },
-  { stop: 5, key: 'journey.kharkiv', dx: -20, dy: 66, anchor: 'start' },
+/** Capitals that help the reader find Ukraine, on the scale of the map of Europe. */
+const capitals: { key: UiKey; x: number; y: number }[] = [
+  { key: 'europe.london', x: -1106, y: -288 },
+  { key: 'europe.paris', x: -992, y: 37 },
+  { key: 'europe.berlin', x: -176, y: -283 },
+  { key: 'europe.rome', x: -291, y: 893 },
+  { key: 'europe.kyiv', x: 1021, y: -150 },
 ];
 
 /** The Sich council seen from above: circles of people round the one they choose. */
@@ -1142,28 +1118,30 @@ const field = Array.from({ length: 60 }, (_, i) => {
   }
 </script>
 
-{name === 'journey' && (
-  <svg class="art art-journey" viewBox="-680 -460 1360 920" aria-hidden="true">
-    <path class="country" d={outlines.UA} />
-    <path
-      class="rail drawn"
-      pathLength="1"
-      d={`M${railway.map((point) => point.join(' ')).join('L')}`}
-    />
-    {railway.map(([x, y], i) => (
-      <circle class="halt" cx={x} cy={y} r={i % 5 ? 11 : 17} />
-    ))}
-    {stations.map(({ stop, key, dx, dy, anchor }) => (
-      <text
-        x={(railway[stop]?.[0] ?? 0) + dx}
-        y={(railway[stop]?.[1] ?? 0) + dy}
-        text-anchor={anchor}
-      >
-        {t(key)}
-      </text>
+{name === 'europe' && (
+  <svg
+    class="art art-europe"
+    viewBox="-1500 -1000 3250 2350"
+    aria-hidden="true"
+  >
+    <path class="others" d={europe.others} />
+    <path class="country" d={europe.ukraine} />
+    {capitals.map(({ key, x, y }) => (
+      <g class:list={{ home: key === 'europe.kyiv' }}>
+        <circle cx={x} cy={y} r="22" />
+        <text
+          x={x}
+          y={key === 'europe.kyiv' ? y + 130 : y - 48}
+          text-anchor="middle"
+        >
+          {t(key)}
+        </text>
+      </g>
     ))}
   </svg>
 )}
+
+{name === 'cities' && <CityMap locale={locale} />}
 
 {name === 'overlay' && (
   <fieldset class="art art-overlay">
@@ -1188,67 +1166,6 @@ const field = Array.from({ length: 60 }, (_, i) => {
       </label>
     ))}
   </fieldset>
-)}
-
-{name === 'triangles' && (
-  <svg
-    class="art art-triangles"
-    viewBox="0 0 820 200"
-    aria-hidden="true"
-    data-scroll
-  >
-    {Array.from({ length: 14 }, (_, i) => {
-      const x = 20 + i * 52;
-      const [a, b] = i % 2 ? [40, 160] : [160, 40];
-      return (
-        <path
-          class="link"
-          style={`--at: ${(i / 16).toFixed(3)}`}
-          d={`M${x} ${a + ((i * 7) % 11)}L${x + 52} ${b + (((i + 1) * 7) % 11)}L${x + 104} ${a + (((i + 2) * 7) % 11)}Z`}
-        />
-      );
-    })}
-  </svg>
-)}
-
-{name === 'maze' && (
-  <svg
-    class="art art-maze"
-    viewBox="0 0 780 400"
-    aria-hidden="true"
-    data-scroll
-  >
-    <path class="link" style="--at: 0" d="M-600 200H45" />
-    {maze.map((d, i) => (
-      <path class="link" style={`--at: ${(i / 14).toFixed(3)}`} d={d} />
-    ))}
-  </svg>
-)}
-
-{name === 'descent' && (
-  <svg
-    class="art art-descent"
-    viewBox="-80 -14 160 134"
-    aria-hidden="true"
-    data-scroll
-  >
-    <path class="ground" d="M-80 0H80V120H-80Z" />
-    <path class="shaft" d="M-66 0H66V105.5H-66Z" />
-    <path class="building" d={derzhprom} transform="translate(0 105.5)" />
-    <circle class="rider" cx="72" cy="0" r="2.4" />
-  </svg>
-)}
-
-{name === 'towers' && (
-  <svg
-    class="art art-towers"
-    viewBox="-80 -80 160 82"
-    aria-hidden="true"
-    data-scroll
-  >
-    <circle class="sun" cx="0" cy="-44" r="26" />
-    <path class="building" d={derzhprom} />
-  </svg>
 )}
 
 {name === 'hill' && (

@@ -391,7 +391,7 @@
   }
 
   /* Title, intro and map share the first screen, and the story follows at once */
-  & .opener:has(.art-journey) {
+  & .opener:has(.art-europe) {
     grid-template-columns:
       minmax(var(--edge), 1fr) minmax(0, var(--column))
       minmax(var(--edge), 1fr);
@@ -426,7 +426,7 @@
   }
 
   @media (width >= 60rem) {
-    & .opener:has(.art-journey) {
+    & .opener:has(.art-europe) {
       grid-template-columns:
         minmax(var(--edge), 1fr) minmax(0, calc(var(--column) * 0.42))
         minmax(0, calc(var(--column) * 0.58)) minmax(var(--edge), 1fr);
@@ -464,8 +464,10 @@
     padding: 0 var(--edge) var(--space-l);
   }
 
-  & :is(.art-maze, .art-descent, .art-towers) {
-    max-block-size: 80svh;
+  & .art-cities {
+    inline-size: min(var(--column), 100% - 2 * var(--edge));
+    margin-inline: auto;
+    padding-block-end: var(--space-l);
   }
 
   & .art-hill {
@@ -595,7 +597,7 @@
     }
   }
 
-  /* The overview chapter: mountains by day, a night of tunnels, a morning in Kharkiv */
+  /* The overview chapter: a day over the map, a night of history, a morning */
   & [data-chapter='overview'] .part {
     padding-block-start: 10svh;
     color: var(--ink);
@@ -610,15 +612,20 @@
     &:nth-of-type(2) {
       --from: var(--haze);
       --sky: var(--haze);
+
+      padding-block-start: 4svh;
     }
 
     &:nth-of-type(3) {
       --from: var(--haze);
-      --sky: var(--dawn);
+      --sky: var(--day);
+
+      padding-block-start: 17svh;
+      color: #fff;
     }
 
     &:nth-of-type(4) {
-      --from: var(--dawn);
+      --from: var(--day);
       --sky: var(--night);
 
       padding-block-start: 17svh;
@@ -627,16 +634,9 @@
 
     &:nth-of-type(5) {
       --from: var(--night);
-      --sky: var(--day);
-
-      color: #fff;
-    }
-
-    &:nth-of-type(6) {
-      --from: var(--day);
       --sky: var(--dawn);
 
-      padding-block-start: 22svh;
+      padding-block-start: 20svh;
     }
   }
 
@@ -749,6 +749,12 @@
   & .part th {
     font-size: 0.85em;
     font-weight: 400;
+  }
+
+  & .part li {
+    margin-block-end: 0.8em;
+    font-size: 1.375rem;
+    line-height: 1.5;
   }
 
   & .part blockquote {

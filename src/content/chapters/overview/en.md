@@ -1,79 +1,59 @@
 ---
 title: Ukraine in the world
-description: A train across a whole country, a stone that remembers the sea, a labyrinth with no end in sight, and a chance to try Ukraine on for size.
+description: Where Ukraine is, how big it is, how many people live there, which cities are the largest and how old they are.
 search:
-  title: 'How big is Ukraine compared with your country?'
-  description: 'Is Ukraine bigger than France, the UK or Texas? Lay it over other countries, then cross the largest country entirely in Europe by train.'
-intro: 'Where is Ukraine, how big is it, and what is it like? The best way to find out is by train. Come aboard: we are going all the way across, from the Carpathians to Kharkiv.'
+  title: 'Where is Ukraine? Size, population, cities and age'
+  description: 'Where Ukraine is on the map, whether it is bigger than France or Texas, how many people live there, its largest cities and how old it is. With interactive maps.'
+intro: 'Picture a country bigger than France. It has mountains in the west, the sea in the south, and black-earth steppe in between. Its capital is older than Berlin or Moscow. This is Ukraine.'
 status: draft
 ---
 
-In the afternoon, in the mountain town of Rakhiv, a train called Unity (<span lang="uk">«Єдність»</span>) pulls out of the station. By evening it will be in Lviv. It passes through Kyiv at night, while most of the passengers are asleep. In the morning there is Poltava outside the window, and then Kharkiv, the end of the line.
+It is in Europe, on the northern shore of the Black Sea. In a straight line, Kyiv is 1,200 kilometres (750 miles) from Berlin, about as far as Berlin is from Rome. Its neighbours to the west are Poland, Slovakia, Hungary, Romania and Moldova.
 
-That is 1,325 kilometres without a single border. In a straight line, it is about as far from Paris to Warsaw, and the whole of Germany lies in between.
+## Ukraine in numbers
 
-Here, **it is all one country**.
+|                      |   Ukraine | France | Germany | Poland |
+| -------------------- | --------: | -----: | ------: | -----: |
+| Area, thousand km²   |       604 |    552 |     358 |    314 |
+| Population, millions |        39 |     69 |      84 |     36 |
+| Capital              |      Kyiv |  Paris |  Berlin | Warsaw |
+| Language             | Ukrainian | French |  German | Polish |
+| Money                |   hryvnia |   euro |    euro |  złoty |
 
-## The stone that remembers the sea
+Ukraine has slightly more people than Poland, and almost twice as much land. That leaves plenty of room: **a field here can run all the way to the horizon**.
 
-Before we board, let's take a walk. By the roadside near Rakhiv stands a white and blue obelisk with a Latin inscription from 1887. There are mountains all around it. What it tells you about is the sea.
+## Bigger than France
 
-Geographers from Austria-Hungary set up seven of these markers around the empire, to measure heights from. They took sea level at Trieste, on the Adriatic, and carried it inland step by step, all the way to the Carpathians. **High in the mountains, this stone holds a record of the level of the sea.**
+**Of all the countries that lie entirely in Europe, Ukraine is the largest.** From west to east it stretches 1,316 kilometres (818 miles), almost as far as from Paris to Warsaw. See for yourself: take a country you know and lay it on top.
 
-The stone promised its visitors luck, too. A brass button used to shine at its foot.
+## The five largest cities
 
-> _Rub it and make a wish,_ visitors were told, _and it will come true._
+They stand in different corners of the country, and each has its own age and its own character. Choose a city on the map.
 
-In these same mountains grows a forest that is in no hurry either. Uholka-Shyrokyi Luh is considered the largest primeval beech forest in Europe. In 2010 scientists from Ukraine and Switzerland spent two months living there in camps and measuring the trees. A young beech can stand in the shade for more than a hundred years, until an old neighbour falls and lets in the light.
+## How old is Ukraine?
 
-The oldest beech whose rings could be counted reliably was at least 464 years old. When it sprouted, Shakespeare had not yet been born. Its trunk was only 63 centimetres thick.
+Ukraine has been independent since 1991. **But the first state with its capital in Kyiv arose more than 1,100 years ago.** Historians call it Kyivan Rus. At its height it reached from the Carpathians to the Volga, and from the Black Sea to the Baltic.
 
-## Try it on for size
+A chronicler wrote down the word “Ukraine” in 1187, more than half a century before Berlin first appeared in a document. Compare Kyiv with cities you know:
 
-How big is Ukraine? A number won't tell you much. Take a country you know and lay it on top.
+|                                         |               |
+| --------------------------------------- | ------------: |
+| Paris becomes a Roman town              |   about 50 BC |
+| **Kyiv becomes the capital of a state** | **about 880** |
+| Moscow is first mentioned               |          1147 |
+| Berlin is first mentioned               |          1244 |
+| New York is founded                     |          1625 |
 
-France, without its overseas territories, is smaller. The United Kingdom would fit in twice, with room to spare. Texas is slightly bigger, but then Texas isn't a country.
+## What Ukrainians can do
 
-**Of all the countries that lie entirely in Europe, Ukraine is the largest.**
+- **Feed the world.** There is more black soil here than there is land in Italy. For twenty seasons in a row, no country exported more sunflower oil. [Chornozem](../land/)
+- **Fly.** Igor Sikorsky, the maker of helicopters, was born in Kyiv, and Kyiv is where the Mriya was created, the heaviest aircraft in history. [Air](../air/)
+- **Reach space.** The programme that launched the first satellite was led by Serhii Korolov, from Zhytomyr. [Space](../space/)
+- **Save lives.** Selman Waksman, from Nova Pryluka, won the Nobel Prize for a cure for tuberculosis. [Science](../science/)
+- **See the world their own way.** Kazymyr Malevych, who painted the “Black Square”, was born in Kyiv and learned to paint from village women. [Art](../art/)
+- **Make a state easy to use.** Ukraine was the first country in the world to make the passport in your phone equal to the paper one. [Digital nation](../digital/)
+- **Stand up for freedom.** More than once, Ukrainians have gone out to the Maidan, Kyiv's main square, to remind those in power whom they serve. [Democracy](../democracy/)
 
-## A ruler for the planet
+And a couple of records besides: Kyiv has the deepest metro station in Europe, Arsenalna, and the Ternopil region has the longest gypsum cave in the world, Optymistychna.
 
-Newton believed that the Earth is not quite a ball: it is slightly flattened at the poles. That had to be proved, which meant measuring the planet.
-
-In 1816 an astronomer, Friedrich Struve, and an army surveyor, Carl Tenner, set to work. From one high point to the next, triangle by triangle, their teams drew a single long line across Europe. It took two hundred and fifty-eight triangles and almost forty years.
-
-The line begins at Hammerfest in Norway, on the shore of the Arctic Ocean, and crosses ten of today's countries. For more than a century afterwards, its figures were used to calculate the shape of the Earth. In 2005 UNESCO added it to the World Heritage List, the first monument of science and technology to be included.
-
-It ends near the Danube delta, in the Ukrainian village of Stara Nekrasivka. The address is simple: Poshtova Street, which means Post Street. **There stands one end of the ruler that measured the planet.**
-
-Downstream, where the Danube meets the sea, Ukraine is still growing. This is the youngest part of the delta, only about three hundred years old. New islands and spits appear, and every year the edge of the land moves further out to sea: by thirty centimetres in some places, by thirty metres in others.
-
-## A hundred metres on their stomachs
-
-In May 1966 two cavers from Lviv dug their way in beside a spring, near the village of Korolivka in the Ternopil region. After that they had to crawl. One metre, ten, a hundred.
-
-Then the passage forked. And forked again. And again.
-
-Within six months there were ten kilometres of passages on the map. Today there are more than two hundred and sixty, and **nobody has seen the end yet**. Straightened out, they would reach almost from Paris to Brussels. It is the longest gypsum cave in the world. The ceiling is usually about as high as your chest, and gypsum crystals grow along the walls. The cave is called Optymistychna: the Optimistic.
-
-In Odesa, people made the labyrinth themselves. In the nineteenth century the city was growing so fast that the stone for it was cut straight out of the ground below. As Odesa rose, tunnels spread beneath it and around it. More than fifteen hundred kilometres of them have been mapped, **longer than our whole journey from Rakhiv to Kharkiv**. The famous old quarries under Paris run to about three hundred.
-
-## Five minutes down
-
-In Kyiv, get off the metro at Arsenalna. Or try to. You step onto an escalator. It is a long one, but it does come to an end, and that is when you see the second. The ride up takes about five minutes.
-
-The station is 105.5 metres down. Until 2022 there was none deeper anywhere in the world, and in Europe there still isn't.
-
-Why dig so deep? Because above the station rises the steep bank of the Dnipro. **It isn't that the metro is so low. It's that Kyiv is so high.**
-
-Put the building we are about to visit into this shaft and it would vanish completely, with forty metres to spare above the roof. The Statue of Liberty would disappear too, pedestal, torch and all.
-
-## End of the line
-
-And here it is. Kharkiv, Freedom Square, the Derzhprom building: nine towers of glass and concrete, sixty-three metres high, built in the 1920s. Bridges link the towers far above the ground, so people cross from one to the next without coming down. And it was placed so that the setting sun would shine right through it.
-
-When the foundations of this skyscraper were being dug, the builders came across mammoth bones. They were taken to the Museum of Nature nearby.
-
-Look back. You left mountains where a stone remembers the level of the sea. You passed a labyrinth with no end in sight. You slept through a capital on its high bank. And in all that time, nobody once asked for your passport at a border.
-
-Now you know where Ukraine is, and how big. **Next come its people, and what they have built, discovered and sent into the sky.**
+**Large, ancient and capable.** If you remember only three words about Ukraine, let it be these.

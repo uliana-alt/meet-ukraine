@@ -21,12 +21,9 @@ export const artNames = [
   'slope',
   'climb',
   'weld',
-  'journey',
+  'europe',
+  'cities',
   'overlay',
-  'triangles',
-  'maze',
-  'descent',
-  'towers',
   'mriya',
   'yard',
   'flight',
@@ -75,6 +72,9 @@ export const artNames = [
   'lavra',
 ] as const;
 export type ArtName = (typeof artNames)[number];
+
+/** Drawings the reader works with. They follow the text that explains them. */
+export const handsOnArt: ArtName[] = ['overlay', 'cities'];
 
 /** On wide screens these drawings stay in place while the text moves past them. */
 export const pinnedArt: ArtName[] = [
@@ -168,12 +168,17 @@ export const placeSchema = z.strictObject({
   longitude: z.number().min(22).max(41),
   /** Where the name stands beside its dot on the map. */
   label: z.enum(['above', 'below', 'before', 'after']),
+  /** Only for the largest cities, which the overview shows on a map of their own. */
+  population: z.int().positive().optional(),
 });
 
 /** `text` says what happened there, in one sentence. */
 export const placeTextSchema = z.strictObject({
   name: text,
   text,
+  /** For the largest cities: how old the city is, and what to know about it. */
+  age: text.optional(),
+  about: text.optional(),
   status: z.enum(['draft', 'ready']),
 });
 

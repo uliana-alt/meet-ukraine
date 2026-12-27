@@ -12,7 +12,7 @@ import {
   getPronouncer,
   splitSections,
 } from '../../content';
-import { pinnedArt } from '../../content/schemas';
+import { handsOnArt, pinnedArt } from '../../content/schemas';
 import { localePaths, useTranslations } from '../../i18n';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
@@ -72,7 +72,7 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
         data-pinned={art && pinnedArt.includes(art) ? '' : undefined}
       >
         {photo && <Photo slug={photo.id} locale={locale} />}
-        {art && <Art name={art} locale={locale} />}
+        {art && !handsOnArt.includes(art) && <Art name={art} locale={locale} />}
         <div class="wrap">
           <Fragment set:html={sectionsHtml[index]} />
           <AppLinks names={apps} locale={locale} />
@@ -88,6 +88,7 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
             locale={locale}
           />
         </div>
+        {art && handsOnArt.includes(art) && <Art name={art} locale={locale} />}
       </section>
     ))}
     <div class="wrap sources">

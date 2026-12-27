@@ -1,8 +1,0 @@
-claim: 'The train from Rakhiv to Kharkiv covers 1,325 km, the longest route of a flagship train in Ukraine.'
-value: { type: number, value: 1325, unit: kilometer }
-verified: false
-sources:
-  - title: '«Укрзалізниця» додала на літо нові рейси та змінила розклад'
-    publisher: 'Економічна правда'
-    url: https://epravda.com.ua/biznes/ukrzaliznicya-dodala-na-lito-novi-reysi-ta-zminila-rozklad-822499/
-    accessed: 2026-12-26

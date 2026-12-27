@@ -1,8 +1,0 @@
-claim: 'More than 1,500 km of the tunnels under and around Odesa have been described and mapped.'
-value: { type: number, value: 1500, unit: kilometer }
-verified: false
-sources:
-  - title: 'Одеські катакомби'
-    publisher: 'Енциклопедія Сучасної України'
-    url: https://www.esu.com.ua/pdf/file/75231.pdf
-    accessed: 2026-12-26
