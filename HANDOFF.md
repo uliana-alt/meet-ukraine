@@ -30,6 +30,7 @@ If two files disagree, `CLAUDE.md` wins.
 | `democracy` chapter     | Full draft in both languages. Needs the owner's edits and a fact check |
 | `digital` chapter       | Full draft in both languages. Needs the owner's edits and a fact check |
 | `overview` chapter      | Full draft in both languages. Needs the owner's edits and a fact check |
+| `engineering` chapter   | Empty draft page. To be written later, when the owner says so          |
 | Homepage records        | 11 records, none verified yet                                          |
 | `kyiv` chapter          | Full draft in both languages. Needs the owner's edits and a fact check |
 | `art` chapter           | Full draft in both languages. Needs the owner's edits and a fact check |
