@@ -5,6 +5,7 @@ This file is the source of truth. For the current state see `HANDOFF.md`, and fo
 
 ## Goal
 
+**Show what is great in Ukraine, and how great Ukrainians are and can be** (owner, December 2026). Test every sentence against this. Wording must not make Ukraine small, even when a source does: the brothers founded a city, they did not “build a small town”.
 The reader should fall in love with Ukraine and feel respect and admiration for it.
 The site must build one coherent picture of the country, connected to what readers already know about other countries. It must not feel like a pile of unrelated facts.
 
