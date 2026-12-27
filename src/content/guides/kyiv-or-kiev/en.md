@@ -22,7 +22,7 @@ In 1991 Ukraine declared its independence and began to speak to the world for it
 
 ## Why it matters
 
-Think of a friend whose name you have been getting wrong. Once they tell you how it goes, you say it their way from then on. It costs you nothing, and it means a lot to them.
+Think of a friend whose name you have been getting wrong. Once they tell you how it goes, you say it their way from then on. It matters enormously, because **to respect a name is to respect the person**.
 
 A city is no different. Kyiv is what its own people call it, in their own language. When you write Kyiv, you take the name straight from Ukrainian and not by way of Russian. You show that you see Ukraine as it is: **a country with its own language, its own history and its own voice**. The Christian Science Monitor, an American newspaper, put it simply when it switched to Kyiv in 2009: “We like to call people what they want to be called.”
 
