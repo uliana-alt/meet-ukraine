@@ -4,6 +4,7 @@ art: europe
 sections:
   - {}
   - art: overlay
+  - art: exports
   - art: cities
   - art: ages
   - {}
@@ -91,6 +92,30 @@ sources:
   - title: 'Станція метро «Арсенальна»'
     publisher: 'Discover.ua'
     url: https://discover.ua/locations/arsenalna-metro-station
+    accessed: 2026-12-27
+  - title: 'Prospects of the Istanbul Agreements for Unblocking Exports of Ukrainian Grain'
+    publisher: 'Analytical portal'
+    url: https://analytics.intsecurity.org/en/grain-deal-ukraine/
+    accessed: 2026-12-27
+  - title: 'Ukraine’s Strategic Role and Challenges in the Global Food Market'
+    publisher: 'Economics of Systems Development'
+    url: https://esd-journal.sumy.ua/index.php/journal/article/download/101/94
+    accessed: 2026-12-27
+  - title: 'Supporting Exports of Ukrainian Food'
+    publisher: 'World Food Programme'
+    url: https://docs.wfp.org/api/documents/WFP-0000166350/download
+    accessed: 2026-12-27
+  - title: 'Україна годує 400 мільйонів осіб, заявив міністр аграрної політики'
+    publisher: 'Главред'
+    url: https://glavred.net/ukraine/ministr-pohvastalsya-chto-ukraina-kormit-400-mln-chelovek-10342001.html
+    accessed: 2026-12-27
+  - title: 'Україна вперше за 20 сезонів втратила світове лідерство в експорті соняшникової олії'
+    publisher: 'UkrAgroConsult'
+    url: https://ukragroconsult.com/news/ukrayina-vpershe-za-20-sezoniv-vtratyla-svitove-liderstvo-v-eksporti-sonyashnykovoyi-oliyi/
+    accessed: 2026-12-27
+  - title: 'Зерновий експорт України: підсумок 2025/2026 маркетингового року'
+    publisher: 'Bin.ua'
+    url: https://bin.ua/news/economics/aic/348308-zernovij-eksport-ukrayini-majzhe-375-mln-tonn-u.html
     accessed: 2026-12-27
 read:
   en:

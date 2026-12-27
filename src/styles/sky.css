@@ -464,6 +464,11 @@
     padding: 0 var(--edge) var(--space-l);
   }
 
+  & .art-exports {
+    inline-size: min(var(--column), 100% - 2 * var(--edge));
+    margin: var(--space-l) auto;
+  }
+
   & .art-ages {
     inline-size: min(var(--column), 100% - 2 * var(--edge));
     margin: var(--space-l) auto;
@@ -623,13 +628,20 @@
 
     &:nth-of-type(3) {
       --from: var(--haze);
+      --sky: var(--wheat);
+
+      padding-block-start: 15svh;
+    }
+
+    &:nth-of-type(4) {
+      --from: var(--wheat);
       --sky: var(--day);
 
       padding-block-start: 17svh;
       color: #fff;
     }
 
-    &:nth-of-type(4) {
+    &:nth-of-type(5) {
       --from: var(--day);
       --sky: var(--night);
 
@@ -637,7 +649,7 @@
       color: #fff;
     }
 
-    &:nth-of-type(5) {
+    &:nth-of-type(6) {
       --from: var(--night);
       --sky: var(--dawn);
 

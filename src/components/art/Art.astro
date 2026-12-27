@@ -67,18 +67,37 @@ const capitals: { key: UiKey; x: number; y: number }[] = [
   { key: 'europe.kyiv', x: 1021, y: -150 },
 ];
 
-/** Dates in the life of Ukraine, and of cities readers know, drawn to scale. */
-const ages: { year: number; key: UiKey; ours?: boolean; about?: boolean }[] = [
+/** Ukraine's share of world exports in 2021/22, in percent, and its place among exporters. */
+const exports: { key: UiKey; share: number; place: number }[] = [
+  { key: 'exports.meal', share: 54, place: 1 },
+  { key: 'exports.oil', share: 46, place: 1 },
+  { key: 'exports.rapeseed', share: 20, place: 3 },
+  { key: 'exports.barley', share: 17, place: 3 },
+  { key: 'exports.corn', share: 12, place: 4 },
+  { key: 'exports.wheat', share: 9, place: 5 },
+];
+const percent = new Intl.NumberFormat(locale, { style: 'percent' });
+
+/** How old cities are, drawn to scale. `far` moves a name away from a close neighbour. */
+const ages: {
+  year: number;
+  key: UiKey;
+  ours?: boolean;
+  about?: boolean;
+  far?: boolean;
+}[] = [
   { year: -50, key: 'ages.paris', about: true },
-  { year: 880, key: 'ages.capital', ours: true, about: true },
-  { year: 1147, key: 'ages.moscow' },
-  { year: 1187, key: 'ages.name', ours: true },
+  { year: 880, key: 'ages.kyiv', ours: true, about: true },
+  { year: 1147, key: 'ages.moscow', far: true },
   { year: 1244, key: 'ages.berlin' },
+  { year: 1256, key: 'ages.lviv', ours: true },
+  { year: 1415, key: 'ages.odesa', ours: true, far: true },
+  { year: 1524, key: 'ages.dnipro', ours: true },
   { year: 1625, key: 'ages.newYork' },
-  { year: 1991, key: 'ages.independence', ours: true },
+  { year: 1654, key: 'ages.kharkiv', ours: true, far: true },
 ];
 /** Where a year stands on the line, as a share of it. */
-const yearAt = (year: number) => ((year + 100) / 2130).toFixed(4);
+const yearAt = (year: number) => ((year + 200) / 2230).toFixed(4);
 
 /** The Sich council seen from above: circles of people round the one they choose. */
 const council = [62, 82, 102, 122, 142].flatMap((radius, ring) => {
@@ -1154,32 +1173,49 @@ const field = Array.from({ length: 60 }, (_, i) => {
   </svg>
 )}
 
+{name === 'exports' && (
+  <figure class="art art-exports" data-scroll>
+    <figcaption>{t('exports.title')}</figcaption>
+    <ul role="list">
+      {exports.map(({ key, share, place }) => (
+        <li class:list={{ first: place === 1 }} style={`--share: ${share}%`}>
+          <span>{t(key)}</span>
+          <strong>{percent.format(share / 100)}</strong>
+          <small>{t('exports.place').replace('{value}', String(place))}</small>
+          <i aria-hidden="true" />
+        </li>
+      ))}
+    </ul>
+  </figure>
+)}
+
 {name === 'cities' && <CityMap locale={locale} />}
 
 {name === 'ages' && (
-  <ol
-    class="art art-ages"
-    role="list"
-    style={`--since: ${yearAt(880)}`}
-    data-scroll
-  >
-    {ages.map(({ year, key, ours, about }) => (
-      <li
-        class:list={[key.replace('ages.', ''), { ours }]}
-        style={`--at: ${yearAt(year)}`}
-      >
-        <strong>
-          {(year < 0
-            ? t('ages.bc')
-            : about
-              ? t('ages.about')
-              : '{year}'
-          ).replace('{year}', String(Math.abs(year)))}
-        </strong>
-        <span>{t(key)}</span>
-      </li>
-    ))}
-  </ol>
+  <figure class="art art-ages" data-scroll>
+    <ol role="list" style={`--since: ${yearAt(880)}`}>
+      {ages.map(({ year, key, ours, about, far }) => (
+        <li
+          class:list={{ ours, far, bc: year < 0 }}
+          style={`--at: ${yearAt(year)}`}
+        >
+          <strong>{t(key)}</strong>
+          <span>
+            {(year < 0
+              ? t('ages.bc')
+              : about
+                ? t('ages.about')
+                : '{year}'
+            ).replace('{year}', String(Math.abs(year)))}
+          </span>
+        </li>
+      ))}
+    </ol>
+    <p class="era" aria-hidden="true" style={`--at: ${yearAt(1)}`}>
+      {t('ages.era')}
+    </p>
+    <figcaption>{t('ages.note')}</figcaption>
+  </figure>
 )}
 
 {name === 'overlay' && (

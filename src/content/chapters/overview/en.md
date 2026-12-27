@@ -26,6 +26,14 @@ Ukraine has slightly more people than Poland, and almost twice as much land. Tha
 
 **Of all the countries that lie entirely in Europe, Ukraine is the largest.** From west to east it stretches 1,316 kilometres (818 miles), almost as far as from Paris to Warsaw. See for yourself: take a country you know and lay it on top.
 
+## The breadbasket of Europe and the world
+
+This land is fertile, too: Ukraine has more black soil than there is land in Italy. Grain from these steppes was already feeding ancient Athens. That is why Ukraine is called the breadbasket of Europe.
+
+But it feeds more than Europe. In the early 2000s, Ukrainian food was enough for 40 million people abroad. By 2021 it was enough for 400 million, more than live in the United States. **Every Ukrainian was feeding about nine people in other countries.**
+
+For twenty seasons in a row, no country exported more sunflower oil. And Ukraine is still feeding the world: in the 2025/26 season it exported more than 37 million tonnes of grain and pulses. [Where this land comes from, and who works it](../land/)
+
 ## The five largest cities
 
 They stand in different corners of the country, and each has its own age and its own character. Choose a city on the map.
@@ -34,11 +42,10 @@ They stand in different corners of the country, and each has its own age and its
 
 Ukraine has been independent since 1991. **But the first state with its capital in Kyiv arose more than 1,100 years ago.** Historians call it Kyivan Rus. At its height it reached from the Carpathians to the Volga, and from the Black Sea to the Baltic.
 
-A chronicler wrote down the word “Ukraine” in 1187, more than half a century before Berlin first appeared in a document. Compare Ukraine with cities you know.
+A chronicler wrote down the word “Ukraine” in 1187, more than half a century before Berlin first appeared in a document. Its cities are old, too. Compare them with ones you know.
 
 ## What Ukrainians can do
 
-- **Feed the world.** There is more black soil here than there is land in Italy. For twenty seasons in a row, no country exported more sunflower oil. [Chornozem](../land/)
 - **Fly.** Igor Sikorsky, the maker of helicopters, was born in Kyiv, and Kyiv is where the Mriya was created, the heaviest aircraft in history. [Air](../air/)
 - **Reach space.** The programme that launched the first satellite was led by Serhii Korolov, from Zhytomyr. [Space](../space/)
 - **Save lives.** Selman Waksman, from Nova Pryluka, won the Nobel Prize for a cure for tuberculosis. [Science](../science/)
