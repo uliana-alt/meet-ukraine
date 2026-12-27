@@ -120,3 +120,15 @@ sources:
     publisher: 'France.fr'
     url: https://france.fr/en/article/10-dates-history-notre-dame
     accessed: 2026-12-27
+read:
+  en:
+    - 'https://www.gu.se/en/news/researchers-document-thousand-year-old-graffiti-in-kyiv'
+    - 'https://www.kyivpost.com/amp/post/47868'
+    - 'https://media.zagoriy.foundation/en/speczproyekty/halshka-hulevychivna-founder-of-kyiv-mohyla-academy-and-patron-of-orthodox-culture/'
+    - 'https://huxley.media/en/vladyslav-horodetskyi-the-final-resting-place-of-the-outstanding-architect/'
+  uk:
+    - 'https://lb.ua/blog/photoblogs/231040_metro_net_zolotie.html'
+    - 'https://www.radiosvoboda.org/a/2005788.html'
+    - 'https://www.unian.ua/kyiv/590364-detektiv-modernu-tam-de-nemae-himer.html'
+    - 'https://www.ukrinform.ua/rubric-culture/3163046-vladislav-gorodeckij-forteca-de-zivut-bdzoli.html'
+    - 'https://www.ukrinform.ua/rubric-culture/4179078-kievomogilanka-prodovzue-svou-misiu.html'

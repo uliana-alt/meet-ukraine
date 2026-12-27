@@ -1278,6 +1278,71 @@
       line-height: 1.35;
     }
 
+    & blockquote {
+      margin: 2rem 0;
+      padding: 0.25rem 0 0.25rem clamp(1.25rem, 4vw, 2.25rem);
+      border-inline-start: 0.4rem solid var(--sun);
+    }
+
+    & blockquote p {
+      margin: 0;
+      font-family: var(--font-heading);
+      font-size: clamp(1.6rem, 3.2vw, 2.25rem);
+      line-height: 1.25;
+    }
+
+    /* Who said it */
+    & blockquote p + p {
+      margin-block-start: 0.6rem;
+      font-family: var(--font-body);
+      font-size: 1.125rem;
+    }
+
+    /* Cards that lead to a hashtag. They load nothing from the networks. */
+    & > .networks {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+      gap: 0.75rem;
+      max-inline-size: var(--text);
+      margin-block: 1.25rem 2rem;
+      padding: 0;
+      font-size: 1.125rem;
+      line-height: 1.35;
+      list-style: none;
+    }
+
+    & .networks a {
+      display: grid;
+      gap: 0.2rem;
+      block-size: 100%;
+      padding: 1rem;
+      border-block-start: 0.4rem solid var(--network, var(--ink));
+      border-radius: 0.6rem;
+      background: #fff;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    & .networks a:is(:hover, :focus-visible) span {
+      text-decoration: underline;
+    }
+
+    & .networks .instagram {
+      --network: #c13584;
+    }
+
+    & .networks .facebook {
+      --network: #1877f2;
+    }
+
+    & .networks .youtube {
+      --network: #f00;
+    }
+
+    & .networks .bluesky {
+      --network: #1185fe;
+    }
+
     /* A short story set apart from the text */
     & aside {
       max-inline-size: var(--text);

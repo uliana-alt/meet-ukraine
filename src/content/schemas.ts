@@ -100,6 +100,15 @@ export const sourceSchema = z.strictObject({
   accessed: partialDate.optional(),
 });
 
+/**
+ * The most interesting sources of a page by language, by address and in order.
+ * Languages without a list of their own get the English one.
+ */
+export const readSchema = z
+  .record(z.string(), z.array(z.url()).min(1).max(5))
+  .refine((read) => 'en' in read, 'needs a list for `en`')
+  .optional();
+
 export const units = [
   'meter',
   'kilometer',

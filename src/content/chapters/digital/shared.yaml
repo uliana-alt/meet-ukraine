@@ -114,3 +114,16 @@ sources:
     publisher: 'Укрінформ'
     url: https://www.ukrinform.ua/rubric-technology/3839537-kod-dii-vidkrivaut-dla-rozrobnikiv-z-insih-krain.html
     accessed: 2026-12-27
+read:
+  en:
+    - 'https://www.open-contracting.org/2016/07/28/prozorro-volunteer-project-led-nation-wide-procurement-reform-ukraine/'
+    - 'https://www.hks.harvard.edu/centers/cid/voices/ukraines-digital-transformation-innovation-resilience'
+    - 'https://www.irishtimes.com/technology/big-tech/2022/12/08/three-digital-boxes-that-saved-ukraines-government-data'
+    - 'https://aeon.co/essays/how-the-soviets-invented-the-internet-and-why-it-didnt-work'
+    - 'https://about.gitlab.com/company/history/'
+  uk:
+    - 'https://epravda.com.ua/columns/2017/02/27/622038/'
+    - 'https://dou.ua/lenta/interviews/about-kateryna-yushchenko/'
+    - 'https://texty.org.ua/fragments/74041/Sumy_namagalysa_kupyty_cherez_prozorro_mavpu_VIDeO-74041/'
+    - 'https://lb.ua/society/2024/06/24/620537_pershoyu_paroyu_shcho_odruzhilasya_onlayn.html'
+    - 'https://www.radiosvoboda.org/a/ukrainian-cybernetics-glushkov/28703734.html'

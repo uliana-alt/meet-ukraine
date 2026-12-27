@@ -35,3 +35,12 @@ sources:
     publisher: 'Monoskop'
     url: https://monoskop.org/Unovis
     accessed: 2026-12-27
+read:
+  en:
+    - 'https://www.tate.org.uk/art/artists/kazimir-malevich-1561/five-ways-look-malevichs-black-square'
+    - 'https://www.theartstory.org/artist/malevich-kasimir/'
+    - 'https://monoskop.org/Unovis'
+  uk:
+    - 'https://www.radiosvoboda.org/a/rokiv-kazymyr-malevych-sekret-chornoho-kvadrata/32832278.html'
+    - 'https://www.radiosvoboda.org/a/kazymyr-malevych-ukrayina-mystetstvo-vplyv/32922266.html'
+    - 'https://www.kyivpost.com/uk/post/11074'

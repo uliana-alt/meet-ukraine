@@ -31,3 +31,13 @@ sources:
     publisher: 'Web of Stories'
     url: https://www.webofstories.com/play/51671
     accessed: 2026-12-27
+read:
+  en:
+    - 'https://www.aps.org/apsnews/2008/04/origin-chemical-elements'
+    - 'https://history.aip.org/exhibits/cosmology/ideas/gamow-joke.htm'
+    - 'https://airandspace.si.edu/collection-objects/bottle-cointreau-ylem/nasm_A20010321000'
+    - 'https://www.webofstories.com/play/51671'
+  uk:
+    - 'https://www.ukrinform.ua/rubric-culture/3083057-georgij-gamov-1-koli-uava-vazlivisa-za-osvitlenna.html'
+    - 'https://universemagazine.com/georgij-gamov-z-odesy-batko-teoriyi-velykogo-vybuhu/'
+    - 'https://www.webofstories.com/play/51671'

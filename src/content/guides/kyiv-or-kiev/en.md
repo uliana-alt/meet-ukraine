@@ -24,7 +24,11 @@ In 1991 Ukraine declared its independence and began to speak to the world for it
 
 Think of a friend whose name you have been getting wrong. Once they tell you how it goes, you say it their way from then on. It matters enormously, because **to respect a name is to respect the person**.
 
-A city is no different. Kyiv is what its own people call it, in their own language. When you write Kyiv, you take the name straight from Ukrainian and not by way of Russian. You show that you see Ukraine as it is: **a country with its own language, its own history and its own voice**. The Christian Science Monitor, an American newspaper, put it simply when it switched to Kyiv in 2009: “We like to call people what they want to be called.”
+A city is no different. Kyiv is what its own people call it, in their own language. When you write Kyiv, you take the name straight from Ukrainian and not by way of Russian. You show that you see Ukraine as it is: **a country with its own language, its own history and its own voice**. The Christian Science Monitor, an American newspaper, put it simply when it switched to Kyiv in 2009:
+
+> “We like to call people what they want to be called.”
+>
+> The Christian Science Monitor, 2009
 
 You have probably done this before. The island known as Ceylon under the British Empire chose a name of its own in 1972: Sri Lanka. Peter Dickinson of the Atlantic Council, an American think tank, calls changes like this a far more meaningful comparison for Kyiv than Moscow or Rome. **Ukraine's choice deserves the same respect.**
 
@@ -48,7 +52,15 @@ And they were heard. Airports began to change the spelling. In June 2019 the Uni
 
 The Kyiv Post had been spelling it that way since 1997.
 
-You can read posts with the hashtag on [X](https://x.com/hashtag/KyivNotKiev), [Instagram](https://www.instagram.com/explore/tags/kyivnotkiev/), [Facebook](https://www.facebook.com/hashtag/kyivnotkiev), [YouTube](https://www.youtube.com/hashtag/kyivnotkiev) and [Bluesky](https://bsky.app/hashtag/KyivNotKiev). Or add one of your own.
+See what people post, and add your own:
+
+<ul class="networks">
+<li class="x"><a href="https://x.com/hashtag/KyivNotKiev"><strong>X</strong> <span>#KyivNotKiev</span> <small>Posts</small></a></li>
+<li class="instagram"><a href="https://www.instagram.com/explore/tags/kyivnotkiev/"><strong>Instagram</strong> <span>#KyivNotKiev</span> <small>Photos and videos</small></a></li>
+<li class="facebook"><a href="https://www.facebook.com/hashtag/kyivnotkiev"><strong>Facebook</strong> <span>#KyivNotKiev</span> <small>Posts</small></a></li>
+<li class="youtube"><a href="https://www.youtube.com/hashtag/kyivnotkiev"><strong>YouTube</strong> <span>#KyivNotKiev</span> <small>Videos</small></a></li>
+<li class="bluesky"><a href="https://bsky.app/hashtag/KyivNotKiev"><strong>Bluesky</strong> <span>#KyivNotKiev</span> <small>Posts</small></a></li>
+</ul>
 
 ## The chicken is Kyiv too
 
@@ -70,10 +82,11 @@ Ukrainians made up their own minds. **Twenty-three days later Ukraine declared i
 
 The same rule works for every Ukrainian city: take the name from Ukrainian.
 
-- **Kharkiv**, not Kharkov
-- **Lviv**, not Lvov
-- **Odesa**, not Odessa: just one s
-- **Chornobyl**, not Chernobyl
-- **Ukraine**, not “the Ukraine”
+- **Kyiv**, not <span class="old">Kiev</span>
+- **Kharkiv**, not <span class="old">Kharkov</span>
+- **Lviv**, not <span class="old">Lvov</span>
+- **Odesa**, not <span class="old">Odessa</span>: just one s
+- **Chornobyl**, not <span class="old">Chernobyl</span>
+- **Ukraine**, not <span class="old">the Ukraine</span>
 
 Now that you can say it, [take a walk through Kyiv](../../kyiv/).

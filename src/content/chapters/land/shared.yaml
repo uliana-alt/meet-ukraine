@@ -125,3 +125,16 @@ sources:
     publisher: 'World Bank'
     url: https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=PT
     accessed: 2026-12-27
+read:
+  en:
+    - 'http://www5.agr.gc.ca/resources/prod/doc/publications/marquis/wheat-ble_e.pdf'
+    - 'https://ukrainer.net/askania-nova/'
+    - 'https://www.kansashistory.gov/kansapedia/turkey-red-wheat/16789'
+    - 'https://www.gutenberg.org/ebooks/3176'
+    - 'https://www.farms.com/reflections-on-farm-and-food-history/lives-lived-archive/sir-charles-e-saunders'
+  uk:
+    - 'https://localhistory.org.ua/texts/statti/zabuti-dorogi-istoriia-chumatskogo-promislu/'
+    - 'https://umoloda.kyiv.ua/number/3695/188/154538/'
+    - 'http://litopys.org.ua/shevchenko/spog68.htm'
+    - 'https://ck.ridna.ua/2021/01/05/shchyryy-druh-shevchenka-do-200-richchia-z-dnia-narodzhennia-platona-symyrenka/'
+    - 'http://www.golos.com.ua/article/283868'

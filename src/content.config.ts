@@ -18,6 +18,7 @@ import {
   placeTextSchema,
   pronunciationSchema,
   recordTextSchema,
+  readSchema,
   sourceSchema,
 } from './content/schemas';
 
@@ -59,6 +60,7 @@ export const collections = {
         .min(1),
       /** Sources for claims made in the text itself. */
       sources: z.array(sourceSchema).default([]),
+      read: readSchema,
     }),
   }),
   chapterTexts: defineCollection({
@@ -79,6 +81,7 @@ export const collections = {
       /** Links to the apps the card mentions. */
       apps: z.array(z.enum(appNames)).default([]),
       sources: z.array(sourceSchema).default([]),
+      read: readSchema,
     }),
   }),
   cardTexts: defineCollection({
@@ -96,6 +99,7 @@ export const collections = {
       /** A drawing between the intro and the text. */
       art: z.enum(artNames).optional(),
       sources: z.array(sourceSchema).default([]),
+      read: readSchema,
     }),
   }),
   guideTexts: defineCollection({

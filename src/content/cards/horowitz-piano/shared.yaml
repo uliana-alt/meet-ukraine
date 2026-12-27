@@ -43,3 +43,13 @@ sources:
     publisher: 'ArtDaily'
     url: https://artdaily.com/news/145545/Franz-Mohr--piano-tuner-to-the-stars--is-dead-at-94
     accessed: 2026-12-27
+read:
+  en:
+    - 'https://www.steinway.com/artists/vladimir-horowitz'
+    - 'https://www.yourclassical.org/story/2024/09/17/legendary-pianist-vladimir-horowitz-surprising-minnesota-connections'
+    - 'https://interlude.hk/fine-tuning-vladimir-horowitz-franz-mohr/'
+    - 'https://www.kcur.org/arts-life/2013-07-08/vladimir-horowitzs-steinway-available-for-all-to-play'
+  uk:
+    - 'https://zn.ua/ukr/ART/kiyivska_simfoniya_volodimira_gorovitsya.html'
+    - 'https://www.radiosvoboda.org/a/1338181.html'
+    - 'https://interlude.hk/fine-tuning-vladimir-horowitz-franz-mohr/'

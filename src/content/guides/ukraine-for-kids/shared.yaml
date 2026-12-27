@@ -57,3 +57,14 @@ sources:
     publisher: 'World Bank'
     url: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CA
     accessed: 2026-12-27
+read:
+  en:
+    - 'https://www.universiteitleiden.nl/en/news/2025/11/ice-age-architecture-how-mammoth-bones-reveal-human-ingenuity'
+    - 'https://www.encyclopediaofukraine.com/pages%5CM%5CE%5CMezhyricharcheologicalsite.htm'
+    - 'https://showcaves.com/english/ua/caves/Optymistychna.html'
+    - 'https://museum-portal.com/en/museums/24_the-microminiatures-museum-of-mykola-syadristy'
+  uk:
+    - 'https://fakty.com.ua/ua/ukraine/suspilstvo/20180823-syno-zhovtyj-abo-zhovto-blakytnyj-istoriya-i-superechky-pro-prapor-ukrayiny/'
+    - 'https://24tv.ua/roboti_ukrayintsya_yaki_daleko_perevershili_pidkovuvannya_blohi_n649972'
+    - 'https://www.radiosvoboda.org/a/27116781.html'
+    - 'https://news.telegraf.com.ua/ukr/ukraina/2025-06-13/5911909-podorozh-nibi-na-inshu-planetu-de-v-ukraini-znayti-naydovshu-pecheru-svitu-z-labirintami-y-ozerami'

@@ -6,14 +6,6 @@ sources:
     publisher: 'Kyiv Post'
     url: https://www.kyivpost.com/world/kyiv-not-kiev-us-changes-spelling-of-ukrainian-capital.html
     accessed: 2026-12-26
-  - title: 'Why we say “Kyiv” and not “Kiev”: The difficulty of translating place names'
-    publisher: 'MultiLingual'
-    url: https://multilingual.com/?p=145179
-    accessed: 2026-12-26
-  - title: 'Toponymic guidelines of Ukraine'
-    publisher: 'United Nations Group of Experts on Geographical Names'
-    url: https://unstats.un.org/unsd/geoinfo/UNGEGN/docs/Toponymic%20guidelines%20PDF/Ukraine/Verstka.pdf
-    accessed: 2026-12-26
   - title: 'Літопис руський. Повість минулих літ. Початкова недатована частина'
     publisher: 'Ізборник'
     url: http://litopys.org.ua/litop/lit01.htm
@@ -25,10 +17,6 @@ sources:
   - title: 'Kønugarðr, the Name given to Kiev in the Icelandic Sagas'
     publisher: 'Arkiv för nordisk filologi'
     url: https://journals.lub.lu.se/anf/article/download/11733/10413/26898
-    accessed: 2026-12-27
-  - title: 'Torg kennt við Kænugarð/Kýiv'
-    publisher: 'Reykjavíkurborg'
-    url: https://reykjavik.is/frettir/2022/torg-kennt-vid-kaenugardkyiv
     accessed: 2026-12-27
   - title: 'Kief'
     publisher: 'NDGenWeb McHenry County, North Dakota'
@@ -65,10 +53,6 @@ sources:
   - title: 'The battle for ‘Kyiv’'
     publisher: 'Grammarphobia'
     url: https://grammarphobia.com/blog/2022/02/kyiv-kiev.html
-    accessed: 2026-12-27
-  - title: 'Kyiv vs Kiev: why the right names matter in Ukraine'
-    publisher: 'RTÉ Brainstorm'
-    url: https://www.rte.ie/brainstorm/2022/0302/1283845-kyiv-ukraine-language-placenames-linguistics
     accessed: 2026-12-27
   - title: 'Міжнародна асоціація повітряного транспорту перейшла на написання Kyiv'
     publisher: 'ZAXID.NET'
@@ -110,3 +94,16 @@ sources:
     publisher: 'Office of the Historian, U.S. Department of State'
     url: https://history.state.gov/countries/ukraine
     accessed: 2026-12-27
+read:
+  en:
+    - 'https://kyivindependent.com/kyiv-not-kiev-how-ukrainians-reclaimed-their-capital-and-their-future'
+    - 'https://www.atlanticcouncil.org/?p=191067'
+    - 'https://theworld.org/stories/2019/06/14/spellcheck-beware-ukraine-s-capital-kyivnotkiev'
+    - 'https://rferl.org/a/fall_of_ussr_the_view_from_the_other_white_house/24412419.html'
+    - 'https://www.presidency.ucsb.edu/documents/remarks-the-supreme-soviet-the-republic-the-ukraine-kiev-soviet-union'
+  uk:
+    - 'https://kyivindependent.com/kyiv-not-kiev-how-ukrainians-reclaimed-their-capital-and-their-future'
+    - 'https://www.atlanticcouncil.org/?p=191067'
+    - 'https://theworld.org/stories/2019/06/14/spellcheck-beware-ukraine-s-capital-kyivnotkiev'
+    - 'https://www.radiosvoboda.org/a/29637559.html'
+    - 'http://litopys.org.ua/litop/lit01.htm'

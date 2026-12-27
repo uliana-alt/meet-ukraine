@@ -69,8 +69,11 @@ export async function getPreviewPages(): Promise<PreviewPage[]> {
           label: t('card.label'),
           art: shared.data.art,
         });
-      for (const { slug, text } of await getGuides(locale))
-        add(`guides/${slug}`, { title: text.data.title });
+      for (const { slug, text, shared } of await getGuides(locale))
+        add(`guides/${slug}`, {
+          title: text.data.title,
+          art: shared.data.art,
+        });
       if ((await getPlaces(locale)).length > 0)
         add('map', { title: t('map.title'), map: true });
       if (await getPronunciation(locale))

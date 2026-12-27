@@ -26,7 +26,7 @@ const { locale } = Astro.params;
 const { card } = Astro.props;
 const t = useTranslations(locale);
 const { title, description, intro, search, status } = card.text.data;
-const { apps, art, photo, sources } = card.shared.data;
+const { apps, art, photo, read, sources } = card.shared.data;
 const facts = card.shared.data.facts.map(({ id }) => id);
 const say = await getPronouncer(locale);
 // In page order, because only the first appearance gets a pronunciation.
@@ -58,7 +58,7 @@ const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
       <Fragment set:html={bodyHtml} />
       <AppLinks names={apps} locale={locale} />
       <FactList slugs={facts} locale={locale} />
-      <SourceList sources={sources} facts={facts} locale={locale} />
+      <SourceList sources={sources} facts={facts} read={read} locale={locale} />
     </div>
   </article>
   <nav class="wrap" aria-label={t('chapter.label')}>

@@ -58,6 +58,7 @@ Every item is a folder, `src/content/<type>/<slug>/`, with one `shared.yaml` for
   A section can also list `apps`, which shows links to their website and stores. Addresses are in `src/content/apps.ts`
 - `photos`: `en.yaml`, `uk.yaml` with alt text and an optional caption
 - `records`: the homepage block of firsts and superlatives. `en.yaml`, `uk.yaml` with a title and a detail. The figure, sources and check come from the `fact` named in `shared.yaml`
+- `sources` of a chapter, card or guide lists everything the text relies on. `read` below it names up to five worth reading, by language: these are shown under “Find out more”, and the rest is folded. A page with more than five sources needs it
 - `facts`: `en.yaml`, `uk.yaml` with a label. The value and its sources are in `shared.yaml`
 
 The fields are defined in `src/content/schemas.ts` and `src/content.config.ts`.
@@ -85,7 +86,7 @@ Drafts appear in `npm run dev` and `npm run build:drafts`, never in the publishe
 
 A card works the same way, in `src/content/cards/<slug>/`, with `after` naming the chapter it follows. It can also list `apps`. `tags` are shown at the top, such as “Ukrainian engineering”: choose from `cardTags` in `src/content/schemas.ts`, and add the words to `src/i18n/ui/` for a new one. Give it at least one fact: the build then refuses to publish the card until a person has checked it. The homepage lists all cards by title; the full block appears after the chapter.
 
-A guide, in `src/content/guides/<slug>/`, answers a question people type into search engines, such as “What is Ukraine known for?”. Its text links to the chapters and cards that tell the full story, with relative links (`../../air/`). List every fact it relies on in `facts`: they are not shown as figures, but the guide cannot be published until they are verified. `art` in its `shared.yaml` puts a drawing under the intro. For a short story set apart, write it between `<aside>` and `</aside>`, with an empty line after the first and before the second.
+A guide, in `src/content/guides/<slug>/`, answers a question people type into search engines, such as “What is Ukraine known for?”. Its text links to the chapters and cards that tell the full story, with relative links (`../../air/`). List every fact it relies on in `facts`: they are not shown as figures, but the guide cannot be published until they are verified. `art` in its `shared.yaml` puts a drawing under the intro. For a short story set apart, write it between `<aside>` and `</aside>`, with an empty line after the first and before the second. A quotation is a `>` block, with its author in a second paragraph. Links to social networks are plain cards (`<ul class="networks">`): never embed posts, because the networks' scripts set cookies.
 
 ## Adding a drawing
 

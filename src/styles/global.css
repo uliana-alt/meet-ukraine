@@ -78,3 +78,22 @@ blockquote p {
 .unbroken {
   white-space: nowrap;
 }
+
+/* Letters that differ from the old spelling: right on yellow, wrong on red */
+mark {
+  padding-inline: 0.1em;
+  border-radius: 0.2em;
+  background: #ffc02e;
+  color: #10203a;
+}
+
+.old mark {
+  background: #b3261e;
+  color: #fff;
+}
+
+/* The full list of sources stays folded */
+.sources summary {
+  cursor: pointer;
+  margin-block: 1rem;
+}

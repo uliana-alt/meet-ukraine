@@ -3,6 +3,7 @@ import { getRelativeLocaleUrl } from 'astro:i18n';
 import Art from '../../../components/art/Art.astro';
 import SourceList from '../../../components/SourceList.astro';
 import { getGuides, getPronouncer } from '../../../content';
+import { markDifferences } from '../../../content/differences';
 import { localePaths, useTranslations } from '../../../i18n';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 
@@ -26,7 +27,7 @@ const facts = guide.shared.data.facts.map(({ id }) => id);
 const say = await getPronouncer(locale);
 // In page order, because only the first appearance gets a pronunciation.
 const introHtml = say.inText(intro);
-const bodyHtml = say.inHtml(guide.text.rendered?.html ?? '');
+const bodyHtml = markDifferences(say.inHtml(guide.text.rendered?.html ?? ''));
 ---
 
 <BaseLayout
@@ -49,6 +50,7 @@ const bodyHtml = say.inHtml(guide.text.rendered?.html ?? '');
     <SourceList
       sources={guide.shared.data.sources}
       facts={facts}
+      read={guide.shared.data.read}
       locale={locale}
     />
     <p>

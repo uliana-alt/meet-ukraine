@@ -32,3 +32,12 @@ sources:
     publisher: 'AIN'
     url: https://en.ain.ua/2021/08/20/snap-creates-lenses-for-independence-day-of-ukraine
     accessed: 2026-12-27
+read:
+  en:
+    - 'https://ain.ua/en/2021/07/07/interview-with-lidiya-bogdanovich/'
+    - 'https://archive.kyivpost.com/article/content/technology/snapchats-150-million-acquisition-of-looksery-stands-as-ukrainian-record-403470.html'
+    - 'https://en.ain.ua/2021/08/20/snap-creates-lenses-for-independence-day-of-ukraine'
+  uk:
+    - 'https://forbes.ua/innovations/matematik-milyoner-yuriy-monastirshin-prodav-sviy-startap-kompanii-snap-za-150-mln-a-teper-ide-u-vilne-plavannya-yakiy-u-nogo-plan-17122021-2999'
+    - 'https://dev.ua/news/sharovary-vinok-i-hopak-v-snap-rozrobyly-linzy-do-dnia-nezalezhnosti-ukrainy'
+    - 'https://ain.ua/en/2021/07/07/interview-with-lidiya-bogdanovich/'

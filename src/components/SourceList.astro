@@ -2,15 +2,18 @@
 import { getFact } from '../content';
 import type { Source } from '../content/schemas';
 import { useTranslations } from '../i18n';
+import { defaultLocale } from '../i18n/locales';
 
 interface Props {
   sources: Source[];
   /** Facts shown on the page. Their sources are added to the list. */
   facts: string[];
+  /** Addresses of the sources worth reading, by language. */
+  read?: Record<string, string[]>;
   locale: string;
 }
 
-const { sources, facts, locale } = Astro.props;
+const { sources, facts, read, locale } = Astro.props;
 const t = useTranslations(locale);
 const factSources = await Promise.all(
   facts.map(async (slug) => (await getFact(slug, locale)).sources),
@@ -21,17 +24,46 @@ const unique = new Map(
     source,
   ]),
 );
+// A short list needs no choice: all of it is shown.
+const chosen = read
+  ? (read[locale] ?? read[defaultLocale] ?? [])
+  : [...unique.keys()];
+if (chosen.length > 5)
+  throw new Error(
+    `This page has ${unique.size} sources. Choose up to five for \`read\` in its shared.yaml, for example ${chosen[0]}`,
+  );
+const shown = chosen.map((url) => {
+  const source = unique.get(url);
+  if (!source)
+    throw new Error(`\`read\` has an address that is no source: ${url}`);
+  return source;
+});
+const others = [...unique.values()].filter((source) => !shown.includes(source));
 ---
 
-{unique.size > 0 && (
-  <section>
+{shown.length > 0 && (
+  <section class="sources">
     <h2>{t('sources.label')}</h2>
     <ul>
-      {[...unique.values()].map(({ title, publisher, url }) => (
+      {shown.map(({ title, publisher, url }) => (
         <li>
           {url ? <a href={url}>{title}</a> : title}, {publisher}
         </li>
       ))}
     </ul>
+    {others.length > 0 && (
+      <details>
+        <summary>
+          {t('sources.others').replace('{count}', String(others.length))}
+        </summary>
+        <ul>
+          {others.map(({ title, publisher, url }) => (
+            <li>
+              {url ? <a href={url}>{title}</a> : title}, {publisher}
+            </li>
+          ))}
+        </ul>
+      </details>
+    )}
   </section>
 )}

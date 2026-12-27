@@ -36,7 +36,7 @@ const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
   <body
     data-preview={id}
     data-content={contentOf(Astro.props)}
-    class:list={{ pictured: art || map }}
+    class:list={{ pictured: art || map, full: art === 'lavra' }}
   >
     {art && (
       <div class="picture">
@@ -99,6 +99,46 @@ const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
     margin: 0;
     animation: none;
     --p: 1 !important;
+  }
+
+  /* A drawing with words of its own fills the picture */
+  body[data-preview].full {
+    display: block;
+    position: relative;
+  }
+
+  .full .picture {
+    display: block;
+    block-size: 630px;
+  }
+
+  [data-preview].full .picture .art.art {
+    inline-size: 1200px;
+    max-inline-size: none;
+    block-size: 630px;
+    max-block-size: none;
+  }
+
+  [data-preview].full .picture svg {
+    block-size: 630px;
+    aspect-ratio: auto;
+  }
+
+  [data-preview].full .picture p {
+    inset-block-end: 30px;
+    margin: 0;
+    color: #fff;
+    font-size: 140px;
+  }
+
+  [data-preview].full .words {
+    position: absolute;
+    inset: 40px auto auto 48px;
+    padding: 0;
+  }
+
+  [data-preview].full h1 {
+    display: none;
   }
 
   [data-preview] .words {

@@ -18,7 +18,11 @@ status: draft
 
 Як пояснити це іноземцеві? Почніть з імені. Уявіть друга, чиє імʼя ви довго вимовляли неправильно. Він підказав, як треба, і відтоді ви кажете так, як він просить. Бо це надзвичайно важливо: **поважати імʼя означає поважати людину**.
 
-З містом так само. Києвом його називають ті, хто в ньому живе, своєю мовою. Хто пише Kyiv, той бере назву просто з української, а не через російську. І показує, що бачить Україну такою, як вона є: **країною з власною мовою, власною історією і власним голосом**. Американська газета The Christian Science Monitor, коли 2009 року перейшла на Kyiv, пояснила це просто: «Ми любимо називати людей так, як вони самі хочуть».
+З містом так само. Києвом його називають ті, хто в ньому живе, своєю мовою. Хто пише Kyiv, той бере назву просто з української, а не через російську. І показує, що бачить Україну такою, як вона є: **країною з власною мовою, власною історією і власним голосом**. Американська газета The Christian Science Monitor, коли 2009 року перейшла на Kyiv, пояснила це просто:
+
+> «Ми любимо називати людей так, як вони самі хочуть».
+>
+> The Christian Science Monitor, 2009
 
 Світ таке вже робив. Острів, який за часів Британської імперії знали як Цейлон, 1972 року обрав власне імʼя: Шрі-Ланка. Саме з такими змінами, а не з Москвою чи Римом, радить порівнювати Київ Пітер Дікінсон з американського аналітичного центру Atlantic Council. **Вибір України вартий такої самої поваги.**
 
@@ -42,7 +46,15 @@ Kyiv — одне коротке слово. А для українця воно
 
 Газета Kyiv Post писала Kyiv іще з 1997 року.
 
-Дописи з цим гаслом можна почитати в [X](https://x.com/hashtag/KyivNotKiev), [Instagram](https://www.instagram.com/explore/tags/kyivnotkiev/), [Facebook](https://www.facebook.com/hashtag/kyivnotkiev), [YouTube](https://www.youtube.com/hashtag/kyivnotkiev) і [Bluesky](https://bsky.app/hashtag/KyivNotKiev). Або додати свій.
+Подивіться, що пишуть люди, і додайте своє:
+
+<ul class="networks">
+<li class="x"><a href="https://x.com/hashtag/KyivNotKiev"><strong>X</strong> <span>#KyivNotKiev</span> <small>Дописи</small></a></li>
+<li class="instagram"><a href="https://www.instagram.com/explore/tags/kyivnotkiev/"><strong>Instagram</strong> <span>#KyivNotKiev</span> <small>Фото й відео</small></a></li>
+<li class="facebook"><a href="https://www.facebook.com/hashtag/kyivnotkiev"><strong>Facebook</strong> <span>#KyivNotKiev</span> <small>Дописи</small></a></li>
+<li class="youtube"><a href="https://www.youtube.com/hashtag/kyivnotkiev"><strong>YouTube</strong> <span>#KyivNotKiev</span> <small>Відео</small></a></li>
+<li class="bluesky"><a href="https://bsky.app/hashtag/KyivNotKiev"><strong>Bluesky</strong> <span>#KyivNotKiev</span> <small>Дописи</small></a></li>
+</ul>
 
 ## Котлета теж Kyiv
 
@@ -68,10 +80,11 @@ Kyiv — одне коротке слово. А для українця воно
 
 Те саме правило діє для всіх українських міст: назву беремо з української мови.
 
-- **Kharkiv**, а не Kharkov
-- **Lviv**, а не Lvov
-- **Odesa**, а не Odessa: з одним s
-- **Chornobyl**, а не Chernobyl
-- **Ukraine**, а не the Ukraine
+- **Kyiv**, а не <span class="old">Kiev</span>
+- **Kharkiv**, а не <span class="old">Kharkov</span>
+- **Lviv**, а не <span class="old">Lvov</span>
+- **Odesa**, а не <span class="old">Odessa</span>: з одним s
+- **Chornobyl**, а не <span class="old">Chernobyl</span>
+- **Ukraine**, а не <span class="old">the Ukraine</span>
 
 [Прогуляйтеся Києвом](../../kyiv/), і назва запамʼятається сама.
