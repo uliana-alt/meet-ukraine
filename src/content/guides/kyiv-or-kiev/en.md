@@ -16,7 +16,9 @@ There is [a list of other Ukrainian names and how to say them](../../pronunciati
 
 ## Why there are two spellings
 
-“Kiev” comes from the Russian name of the city, and “Kyiv” from the Ukrainian one (<span lang="uk">«Київ»</span>). English got used to the first over the centuries. Then an independent country appeared on the map, with its own name for its own capital.
+In Ukrainian the city is <span lang="uk">«Київ»</span>. But for a long time the world did not hear about it from Ukrainians. The country was ruled first from Saint Petersburg and then from Moscow, so the city went onto English maps under its Russian name: Kiev.
+
+In 1991 Ukraine declared its independence and began to speak to the world for itself, in its own language. A country introduces itself by name, and so does its capital. That is where **Kyiv** comes from: it is the Ukrainian name, written in Latin letters.
 
 ## Why it matters
 
