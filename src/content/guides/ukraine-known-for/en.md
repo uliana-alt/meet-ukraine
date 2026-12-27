@@ -45,7 +45,7 @@ In 1991 more than ninety per cent of those who voted chose independence, with a 
 ## And a few records
 
 - The largest country that lies entirely in Europe
-- The deepest metro station in Europe, Arsenalna in Kyiv
+- The deepest metro station in Europe, Arsenalna in Kyiv. The Statue of Liberty would fit inside, pedestal and all
 - The longest gypsum cave in the world, Optymistychna
 
 All three are stops on [a train journey across the whole country](../../overview/).

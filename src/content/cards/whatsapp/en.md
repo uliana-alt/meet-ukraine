@@ -15,6 +15,6 @@ The adventure began that same year. He and Koum founded WhatsApp and decided to 
 
 Koum had grown up in a place where conversations were listened to. **So he built one where nothing interrupts them.**
 
-By February 2014 WhatsApp had 450 million users and only 32 engineers. That was when Facebook bought it, the same Facebook that had not wanted to hire Acton.
+By February 2014 WhatsApp had 450 million users, more than the United States had people, and only 32 engineers. That was when Facebook bought it, the same Facebook that had not wanted to hire Acton.
 
 By the age of eighteen Koum had taught himself computer networking. He bought the manuals at a used bookstore and, once he had read them, took them back. Then he learned FreeBSD, an operating system that anyone can have for nothing. It helped him get the job at Yahoo, he said. In 2014 he gave the FreeBSD Foundation a million dollars. It had never received a bigger donation.

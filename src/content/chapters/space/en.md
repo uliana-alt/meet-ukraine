@@ -44,7 +44,7 @@ He had to pay for his studies. “I wake up early, at about five,” he wrote to
 
 In the same city of Odesa, in those same years, another teenager was studying the violin at the conservatoire and exchanging letters with a famous rocket theorist. At about sixteen he published an article called “The Earth's Conquest of the Moon”. His name was Valentyn Hlushko. **One of these two boys would go on to build rockets, and the other would build the engines for them.**
 
-Korolov, whose name you may have seen spelled Korolyov, survived Stalin's labour camps and returned to his drawing board. He became the head of the Soviet space programme. On 4 October 1957 it put a shiny metal ball, no bigger than a beach ball, into orbit, and the space age began. In April 1961 it sent the first human being into space.
+Korolov, whose name you may have seen spelled Korolyov, survived Stalin's labour camps and returned to his drawing board. He became the head of the Soviet space programme. On 4 October 1957 it put a shiny metal ball, no bigger than a beach ball, into orbit, and the space age began. The first American satellite followed almost four months later. In April 1961 the programme Korolov led sent the first human being into space.
 
 The whole world wanted to know who was behind this, but it was a secret. The newspapers simply wrote “the Chief Designer”. **People learned his name in January 1966, from the announcement of his death.**
 
@@ -54,7 +54,7 @@ Today you can pay him a visit. The single-storey house in Zhytomyr where he was 
 
 In the 1940s work began on a car factory in Dnipro. In 1951 the factory was given a different job.
 
-It made missiles, and later it made rockets that launch satellites. Eventually, the missiles themselves became launch rockets. The rocket named Dnipro was simply a missile that had been taken off combat duty and given peaceful work. In November 2013 one of them put **32 satellites into orbit in a single launch**, which was a record at the time.
+It made missiles, and later it made rockets that launch satellites. Eventually, the missiles themselves became launch rockets. The rocket named Dnipro was simply a missile that had been taken off combat duty and given peaceful work. In November 2013 one of them put **32 satellites into orbit in a single launch**, which was a record at the time. The one it broke, 29 satellites, had been set by an American rocket only the day before.
 
 When the Buran space shuttle flew in November 1988, it was lifted by Energia, a rocket with four boosters around it. Those boosters were made in Dnipro. Five weeks later, an aircraft created to carry the shuttle took off in Kyiv. It was called Mriya, and we tell its story separately.
 
@@ -68,7 +68,7 @@ On 20 November 1998 the first part of the International Space Station went into 
 
 To build a home in space, you need its parts to find each other. In October 1967 two spacecraft managed this for the first time with no people on board. They searched for each other, moved closer and docked, all by themselves. The equipment that guided them was made in Kyiv.
 
-Then the parts have to be joined together. Kyiv is home to the Paton Institute, where they know just about everything there is to know about welding. In the 1960s its people were asked a question that nobody had ever had to ask before: can you weld metal in a place where nothing weighs anything? They tried it first aboard an aircraft, where weightlessness lasts half a minute at most. Then, in October 1969, their apparatus, called Vulkan, **carried out the first welding in space**. In 1984 two cosmonauts left their station with a hand tool from the same institute, and they cut, soldered and welded metal out in open space.
+Then the parts have to be joined together. Kyiv is home to the Paton Institute, where they know just about everything there is to know about welding. In the 1960s its people were asked a question that nobody had ever had to ask before: can you weld metal in a place where nothing weighs anything? They tried it first aboard an aircraft, where weightlessness lasts half a minute at most. Then, in October 1969, their apparatus, called Vulkan, **carried out the first welding in space**, four years before the Americans. In 1984 two cosmonauts left their station with a hand tool from the same institute, and they cut, soldered and welded metal out in open space.
 
 In the same October that Vulkan was at work, two astronomers from Kyiv University, Klym Churiumov and Svitlana Herasymenko, were back in Kyiv, going through the photographic plates from an expedition. One plate had come out spoiled, and while they were still away Herasymenko had wanted to throw it out. Luckily, she thought better of it, because on that plate was a comet nobody knew about. It now carries both their surnames, and you may have seen it spelled Churyumov–Gerasimenko. In November 2014 a European probe touched down on it, the first landing on a comet in history. When Herasymenko saw it close up, she said that it reminded her of a lady's boot.
 

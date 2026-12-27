@@ -26,7 +26,7 @@ Kateryna Bilokur, from Bohdanivka, a village in what is now the Kyiv region, pai
 
 The letter arrived. That same year Bilokur's paintings were shown at an exhibition in Poltava, and later the museum of folk decorative art in Kyiv gave them a large hall of their own.
 
-In 2013 UNESCO added Petrykivka painting to its list of humanity's intangible cultural heritage. The cats are still working.
+In 2013, along with washoku, the traditional cuisine of Japan, UNESCO added Petrykivka painting to its list of humanity's intangible cultural heritage. The cats are still working.
 
 ## The cushion that got there first
 
@@ -48,7 +48,7 @@ The client paid nothing. He had only just been born.
 
 When it was finished, Sonia took a second look. The scraps had fallen into place as if a Cubist had arranged them. She and her husband, Robert, began trying the same thing on other objects and on canvas. Once the blanket had done its duty in the cradle, it was mounted and framed. In 1962 Delaunay boasted that galleries were showing it as **“one of the first abstract paintings”**. Today it belongs to the Centre Pompidou.
 
-Sonia took on cars as well. In 1967, when she was over eighty, she was invited to design the colours for a Matra sports car, which was to be sold in aid of medical research. She gave some thought to road safety. She didn't want other drivers to stare and have an accident, she explained. She also chose the colours so that they would blend into blue once the car was moving.
+Sonia took on cars as well. In 1967, when she was over eighty, she was invited to design the colours for a Matra sports car, which was to be sold in aid of medical research. She gave some thought to road safety. She didn't want other drivers to stare and have an accident, she explained. She also chose the colours so that they would blend into blue once the car was moving. The famous painted BMWs, known as Art Cars, began eight years later.
 
 Late in life she dictated her memoirs. Her passion for pure colour had a simple explanation, she said. These were the colours of her childhood, of Ukraine, of village weddings where red and green dresses with ribbons flew about in the dance.
 
@@ -58,9 +58,9 @@ Oleksandr Arkhypenko, known to museums as Alexander Archipenko, grew up in Kyiv 
 
 A sculptor, as everyone knows, either adds clay or cuts away stone. In 1912 Archipenko made a woman walking, and where her head and body should have been, he put nothing at all. You can see the wall through her. You can still see the woman.
 
-This was the first time in modern sculpture, wrote the art historian George Heard Hamilton, that a hole meant not emptiness but the very opposite. Archipenko himself said that sculpture may begin **“where space is encircled by the material”**.
+This was the first time in modern sculpture, wrote the art historian George Heard Hamilton, that a hole meant not emptiness but the very opposite. Archipenko himself said that sculpture may begin **“where space is encircled by the material”**. In Britain the hole made Barbara Hepworth famous. She first pierced her sculptures in the early 1930s, two decades later.
 
-He was his father's son, too. In America he built a motor-driven machine that displayed changing pictures, named it the Archipentura, and patented it in 1927.
+Archipenko was his father's son, too. In America he built a motor-driven machine that displayed changing pictures, named it the Archipentura, and patented it in 1927.
 
 ## Fried eggs with a trident
 

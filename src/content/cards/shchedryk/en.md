@@ -28,7 +28,7 @@ On 5 October 1922, a rainy Thursday, the choir walked on stage at Carnegie Hall 
 
 Among the choir's listeners was Peter Wilhousky, a choir director of Ukrainian descent. He asked the singers for the music, because he wanted his pupils to learn the song. But young Americans were not going to sing in Ukrainian.
 
-So in 1936 he wrote English words. He took out the swallow, he explained later in a letter, and wrote about the cheerful ringing of bells that he heard in the music. That was how “Carol of the Bells” was born.
+So in 1936 he wrote English words. He took out the swallow, he explained later in a letter, and wrote about the cheerful ringing of bells that he heard in the music. That was how “Carol of the Bells” was born, five years before “White Christmas”.
 
 Both songs are alive today. With one, the world waits for Christmas. In the other, someone has been calling the master of the house outside for more than a hundred years. **Listen a little more closely this December. Under the bells, a swallow is singing.**
 

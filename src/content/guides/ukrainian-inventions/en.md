@@ -10,13 +10,13 @@ status: draft
 
 ## Made in Ukraine
 
-**The kerosene lamp.** Lviv, 1853. Two pharmacists, Jan Zeh and Ignacy Łukasiewicz, lit the first lamp of its kind in the pharmacy. Lviv belonged to the Austrian Empire at the time, and Poland remembers Łukasiewicz with pride as well.
+**The kerosene lamp.** Lviv, 1853. Two pharmacists, Jan Zeh and Ignacy Łukasiewicz, lit the first lamp of its kind in the pharmacy, twenty-six years before Edison's light bulb. Lviv belonged to the Austrian Empire at the time, and Poland remembers Łukasiewicz with pride as well.
 
-**Postal codes for a whole country.** Kharkiv, 1932. A single system covered all of what was then Soviet Ukraine, about 25,000 places. Local historians consider it the first of its kind in the world.
+**Postal codes for a whole country.** Kharkiv, 1932. A single system covered all of what was then Soviet Ukraine, about 25,000 places. Local historians consider it the first of its kind in the world. The United States introduced ZIP codes in 1963.
 
-**The kidney transplant.** On 3 April 1933 Yurii Voronyi became the first surgeon to give one person the kidney of another. It happened in Kherson or in Kharkiv. [His father has probably helped you too](../../science/).
+**The kidney transplant.** On 3 April 1933 Yurii Voronyi became the first surgeon to give one person the kidney of another. It happened in Kherson or in Kharkiv, twenty-one years before the famous transplant in Boston. [His father has probably helped you too](../../science/).
 
-**The pointer in programming.** Kyiv, 1955. In the Address Language of Kateryna Yushchenko and Volodymyr Koroliuk, one memory cell could refer to another. [Your phone does the same](../../cards/pointer/).
+**The pointer in programming.** Kyiv, 1955, two years before Fortran. In the Address Language of Kateryna Yushchenko and Volodymyr Koroliuk, one memory cell could refer to another. [Your phone does the same](../../cards/pointer/).
 
 **Welding in space.** Kyiv, 1969. A machine called Vulkan, from the Paton Institute, [welded metal where nothing weighs anything](../../space/).
 

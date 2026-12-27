@@ -39,6 +39,22 @@ sources:
     publisher: 'DOU'
     url: https://dou.ua/lenta/interviews/lubomyr-romankiw-on-science-and-ukraine/
     accessed: 2026-12-27
+  - title: 'The Incandescent Light Bulb (1879)'
+    publisher: 'U.S. Census Bureau'
+    url: https://www.census.gov/newsroom/stories/incandescent-light-bulb.html
+    accessed: 2026-12-27
+  - title: '“Zip-a-Dee-Doo-Dah” – the ZIP Code is 50'
+    publisher: 'Library of Congress'
+    url: https://blogs.loc.gov/inside_adams/2013/06/zip-a-dee-doo-dah-the-zip-code-is-50/
+    accessed: 2026-12-27
+  - title: 'A transplant makes history'
+    publisher: 'Harvard Gazette'
+    url: https://news.harvard.edu/gazette/story/2011/09/a-transplant-makes-history/
+    accessed: 2026-12-27
+  - title: 'Fortran'
+    publisher: 'IBM'
+    url: https://www.ibm.com/history/fortran
+    accessed: 2026-12-27
 read:
   en:
     - 'https://www.invent.org/inductees/lubomyr-romankiw'

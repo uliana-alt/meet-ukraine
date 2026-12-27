@@ -18,7 +18,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 - Never frame chapters as "dreams". Ukrainians didn't dream, they made it real.
 - Write about what Ukraine has. Do not bust myths: if a popular claim is not true, leave it out without mentioning it, and tell the true, wonderful thing instead (owner, December 2026).
 - **Ukrainians are the ones who act.** When something changed for the better, say who in Ukraine did it, not that the world came round. The world did not “change its mind” about Kyiv: Ukrainians spoke up and were heard (owner, December 2026). Before calling something a leftover or an exception, check whether it is still so: the dish is chicken Kyiv now.
-- **Compare with what readers already know, everywhere.** An age, size, depth, distance or date means little on its own. If a page says how old Kyiv is, it also says how old New York, Paris, Berlin and Moscow are. Compare like with like (first written mention with first written mention), give every compared figure its own source, and let the numbers speak without mocking anyone (owner, December 2026).
+- **Compare with what readers already know, everywhere.** An age, size, depth, distance or date means little on its own. If a page says how old Kyiv is, it also says how old New York, Paris, Berlin and Moscow are. Compare like with like (first written mention with first written mention), give every compared figure its own source, weave the comparison into the sentence so that the next “she” or “it” still points to the right person, and let the numbers speak without mocking anyone (owner, December 2026).
 - No downbeat topics such as Chornobyl. Mriya's destruction in 2022 gets one line, no more.
 - No chapters on hospitality, food, sport or Eurovision. Sports champions can appear as fact cards.
 - Chapters are concrete and focused. Do not group them into parts.
@@ -102,6 +102,8 @@ The owner chose the interactive scrolling story, “the sky” (December 2026): 
 - Use typefaces by Ukrainian designers. In use: Kyiv*Type (Dmytro Rastvortsev, free, files must stay unmodified) and Arsenal (Andrij Shevchenko, OFL). The owner rejected Fixel.
 - With no exclusive photos, illustrations are drawn in code (`src/components/art`), to scale and from sourced figures.
 - The first time a Ukrainian name or word appears on a page, its pronunciation follows in brackets. It comes from `src/content/pronunciation/`, never typed into the text. Leave a word out if its stress is in doubt, and list any stress not yet found in a source in `../meet-ukraine-sources/pronunciation.md`.
+- Text uses the width of the page, gaps are moderate, and titles do not shout. Tables are welcome for comparing figures (owner, December 2026).
+- A page shows up to five sources worth reading under “Find out more”, chosen for each language (`read`), and folds the rest (owner, December 2026).
 - Links to other sites open in a new tab.
 - Never put text inside images. The one exception is the social preview images, because each language has its own.
 - Mobile first. Meet WCAG 2.2 AA: contrast, keyboard use, alt text in every language, `prefers-reduced-motion`.

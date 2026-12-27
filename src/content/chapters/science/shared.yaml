@@ -90,6 +90,14 @@ sources:
     publisher: 'IJCAI'
     url: https://ijcai.org/proceedings/1975/115
     accessed: 2026-12-27
+  - title: 'What Happened on February 14th'
+    publisher: 'Computer History Museum'
+    url: https://www.computerhistory.org/tdih/february/14/
+    accessed: 2026-12-27
+  - title: 'Shakey'
+    publisher: 'Computer History Museum'
+    url: https://www.computerhistory.org/revolution/artificial-intelligence-robotics/13/289
+    accessed: 2026-12-27
 read:
   en:
     - 'https://archive.dartmouthalumnimagazine.com/article/1994/4/1/medical-x-rays'

@@ -42,6 +42,10 @@ sources:
     publisher: 'ZAXID.NET'
     url: https://zaxid.net/duhovi_instrumenti_gutsulshhini_n1448031
     accessed: 2026-12-27
+  - title: 'Statue Statistics'
+    publisher: 'National Park Service'
+    url: https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm
+    accessed: 2026-12-27
 read:
   en:
     - 'https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134'

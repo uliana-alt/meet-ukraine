@@ -81,7 +81,7 @@ In September 1916, in Odesa, an eye doctor named Volodymyr Filatov had to rebuil
 
 But what he wanted most was to give people back their sight. The cornea, the clear window of the eye, sometimes turns cloudy and has to be replaced. But where could so many new ones come from? Filatov proved that the cornea of someone who has died will do, as long as the eye is kept cold, at three or four degrees Celsius. In 1949 he performed his thousandth transplant with his own hands. The story goes that people addressed their letters to him simply “The institute where they make eyes”.
 
-In 1950, in the woods of Feofaniia outside Kyiv, in what had once been the guest house of a monastery, Serhii Lebediev's engineers switched on a machine that could calculate. It had six thousand vacuum tubes, and they all lit up at once. The room turned into the tropics. **The ceiling had to be taken apart** to let the heat out.
+In 1950, in the woods of Feofaniia outside Kyiv, in what had once been the guest house of a monastery, Serhii Lebediev's engineers switched on a machine that could calculate. It had six thousand vacuum tubes, a third as many as America's ENIAC, and they all lit up at once. The room turned into the tropics. **The ceiling had to be taken apart** to let the heat out.
 
 Two mathematicians gave the machine a problem that each of them had already solved on his own. Their answers matched, but the machine's was different. Lebediev sat down and spent a whole day working through everything by hand. The next day he came in smiling. The machine was right and the people were wrong, both of them, in exactly the same place.
 
@@ -91,7 +91,7 @@ In Kyiv itself, meanwhile, the surgeon Mykola Amosov was short of one small thin
 
 Within six months the fabric stiffened, and the patients had to be operated on again. So he kept looking. In 1965 he created a valve on which blood clots did not form, **the first of its kind in the world**.
 
-Amosov ran a second team as well as his clinic, a department that built models of how the mind works. There, in the first half of the 1970s, they made a robot called TAIR, a three-wheeled cart controlled by a network of a hundred artificial “neurons”. It was tested in the park beside the clinic. The cart was given a place to go, and on the way it had to steer around trees, benches and passers-by on its own.
+Amosov ran a second team as well as his clinic, a department that built models of how the mind works. There, in the first half of the 1970s, they made a robot called TAIR, a three-wheeled cart controlled by a network of a hundred artificial “neurons”. It was tested in the park beside the clinic. The cart was given a place to go, and on the way it had to steer around trees, benches and passers-by on its own. At about the same time in California, Shakey, the first mobile robot to reason about its own actions, was finding its way around indoors.
 
 ## Next time
 

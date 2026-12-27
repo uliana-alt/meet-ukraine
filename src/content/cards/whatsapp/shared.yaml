@@ -39,6 +39,10 @@ sources:
     publisher: 'OCS-Mag'
     url: https://www.ocsmag.com/whatsapp-ceo-donates-usd-1000000-to-freebsd/
     accessed: 2026-12-27
+  - title: 'Population, total: United States'
+    publisher: 'World Bank'
+    url: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=US
+    accessed: 2026-12-27
 read:
   en:
     - 'https://www.forbes.com/sites/parmyolson/2014/02/19/exclusive-inside-story-how-jan-koum-built-whatsapp-into-facebooks-new-19-billion-baby/'

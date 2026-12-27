@@ -135,6 +135,18 @@ sources:
     publisher: 'Universe Space Tech'
     url: https://universemagazine.com/klym-ivanovych-churyumov-lyudyna-ta-kometa/
     accessed: 2026-12-27
+  - title: 'Explorer 1'
+    publisher: 'NASA'
+    url: https://www.nasa.gov/mission/explorer-1/
+    accessed: 2026-12-27
+  - title: 'Silo-Launched Dnepr Rocket Delivers 32 Satellites to Space'
+    publisher: 'Space.com'
+    url: https://www.space.com/23738-dnepr-rocket-launches-32-satellites.html
+    accessed: 2026-12-27
+  - title: 'Laser Beam Welding for in-Space Joining Demonstrated Under Vacuum on the Ground and By Parabolic Flight Experiments'
+    publisher: 'NASA'
+    url: https://ntrs.nasa.gov/citations/20240007238
+    accessed: 2026-12-27
 read:
   en:
     - 'https://www.nasa.gov/wp-content/uploads/2023/04/sp-4504-enchanted-rendezvous.pdf'

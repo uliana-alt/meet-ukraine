@@ -8,7 +8,7 @@ intro: 'A passport in your phone, a wedding by video call, government spending t
 status: draft
 ---
 
-In February 2014 Jan Koum sold [WhatsApp](https://www.whatsapp.com/) for nineteen billion dollars. He didn't sign the deal in the office. Two blocks away stood a disused white building, and he put his signature to the papers right at its entrance.
+In February 2014 Jan Koum sold [WhatsApp](https://www.whatsapp.com/) for nineteen billion dollars. Instagram, two years earlier, had gone for one. Koum didn't sign the deal in the office. Two blocks away stood a disused white building, and he put his signature to the papers right at its entrance.
 
 It had once been a social services office. Koum used to stand in line there for food stamps.
 
@@ -24,7 +24,7 @@ Yushchenko was used to managing with little. When she moved to Kyiv, she lived f
 
 When you are short of space, you have to be clever. Instead of the number itself, a cell can hold **the address where the number is kept**. It is like a note on the door: “The key is with the neighbour.” Or you can go one step further and store the address of another address: “Ask the neighbour where the key is.”
 
-In 1955, together with Volodymyr Koroliuk, Yushchenko built this idea into the Address Language, one of the world's first high-level programming languages. It ran on a computer called Kyiv. According to Yushchenko's son, that machine was taught to recognise letters, both printed and handwritten.
+In 1955, two years before Fortran came out in America, Yushchenko and Volodymyr Koroliuk built this idea into the Address Language, one of the world's first high-level programming languages. It ran on a computer called Kyiv. According to Yushchenko's son, that machine was taught to recognise letters, both printed and handwritten.
 
 Before the winter of 1961 it had helped to make steel as well. In a steelworks in what is now Kamianske, instruments took readings from a converter, the huge vessel in which iron becomes steel. A teleprinter sent them to Kyiv, more than three hundred kilometres away. The computer did the sums and told the operator exactly when to tip the vessel.
 
@@ -60,7 +60,7 @@ On 23 August 2021 the passport in Diia became equal in law to the paper one. **U
 
 After that, much of what people used to queue for moved into the phone. A baby is born: one application brings the birth certificate, the tax number and the benefits. You are selling your car: you send the buyer a QR code, and the buyer signs and picks the number plates. A fine takes a minute to pay, though that makes it no more enjoyable.
 
-In 2026 Diia has **more than twenty-four million users**. That same year the United Nations compared online public services in 194 countries. Ukraine came sixth in the world and second in Europe.
+In 2026 Diia has **more than twenty-four million users**. That is more people than live in the Netherlands, which has eighteen million. That same year the United Nations compared online public services in 194 countries. Ukraine came sixth in the world and second in Europe.
 
 The recipe has been shared. In March 2024 the Ministry of Digital Transformation opened up the code of Diia, so that other countries could build apps of their own on it. For test runs it was populated with imaginary citizens, complete with imaginary data. Cybertonia would have approved.
 

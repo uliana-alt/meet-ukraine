@@ -114,6 +114,18 @@ sources:
     publisher: 'Укрінформ'
     url: https://www.ukrinform.ua/rubric-technology/3839537-kod-dii-vidkrivaut-dla-rozrobnikiv-z-insih-krain.html
     accessed: 2026-12-27
+  - title: 'Facebook to Acquire Instagram'
+    publisher: 'Meta'
+    url: https://about.fb.com/news/2012/04/facebook-to-acquire-instagram/
+    accessed: 2026-12-27
+  - title: 'Fortran'
+    publisher: 'IBM'
+    url: https://www.ibm.com/history/fortran
+    accessed: 2026-12-27
+  - title: 'Population, total: Netherlands'
+    publisher: 'World Bank'
+    url: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NL
+    accessed: 2026-12-27
 read:
   en:
     - 'https://www.open-contracting.org/2016/07/28/prozorro-volunteer-project-led-nation-wide-procurement-reform-ukraine/'

@@ -97,6 +97,18 @@ sources:
     publisher: 'Scientific Journal Virtus'
     url: https://repository.sspu.edu.ua/bitstreams/d671de40-6af9-4a39-b9da-03c288ccf38b/download
     accessed: 2026-12-27
+  - title: 'Washoku Designated UNESCO Intangible Cultural Heritage'
+    publisher: 'Nippon.com'
+    url: https://www.nippon.com/en/articles/-/19631
+    accessed: 2026-12-27
+  - title: 'BMW Art Cars at the 24 Hours of Le Mans – BMW 3.0 CSL by Calder: the pioneer'
+    publisher: '24 Heures du Mans'
+    url: https://www.24h-lemans.com/en/news/bmw-art-cars-at-the-24-hours-of-le-mans-bmw-3-0-csl-by-calder-the-pioneer-60204
+    accessed: 2026-12-27
+  - title: 'Pierced Hemisphere I'
+    publisher: 'The Hepworth Wakefield'
+    url: https://hepworthwakefield.org/our-art-artists/collections/highlights/pierced_hemisphere_i/
+    accessed: 2026-12-27
 read:
   en:
     - 'https://www.mdpi.com/2076-0752/11/6/110'
