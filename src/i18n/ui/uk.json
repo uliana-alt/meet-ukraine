@@ -67,6 +67,11 @@
   "unit.squareKilometer": "{value} км²",
   "unit.tonne": "{value} т",
   "voronoi.label": "Мапа міста, поділена на ділянки: кожна показує, котра лікарня найближча",
+  "journey.rakhiv": "Рахів",
+  "journey.lviv": "Львів",
+  "journey.kyiv": "Київ",
+  "journey.poltava": "Полтава",
+  "journey.kharkiv": "Харків",
   "lavra.new": "Kyiv",
   "lavra.not": "not",
   "lavra.old": "Kiev"

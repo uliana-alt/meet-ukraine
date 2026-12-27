@@ -76,6 +76,21 @@ const railway: [number, number][] = [
   [367, -189],
 ];
 
+/** The stations the story names, each label placed inside the country and clear of the line. */
+const stations: {
+  stop: number;
+  key: UiKey;
+  dx: number;
+  dy: number;
+  anchor: 'start' | 'middle' | 'end';
+}[] = [
+  { stop: 0, key: 'journey.rakhiv', dx: 32, dy: 10, anchor: 'start' },
+  { stop: 2, key: 'journey.lviv', dx: 34, dy: 58, anchor: 'start' },
+  { stop: 3, key: 'journey.kyiv', dx: 0, dy: -32, anchor: 'middle' },
+  { stop: 4, key: 'journey.poltava', dx: -8, dy: 58, anchor: 'end' },
+  { stop: 5, key: 'journey.kharkiv', dx: -20, dy: 66, anchor: 'start' },
+];
+
 /** The Sich council seen from above: circles of people round the one they choose. */
 const council = [62, 82, 102, 122, 142].flatMap((radius, ring) => {
   const count = Math.round(radius / 2.9);
@@ -1128,12 +1143,7 @@ const field = Array.from({ length: 60 }, (_, i) => {
 </script>
 
 {name === 'journey' && (
-  <svg
-    class="art art-journey"
-    viewBox="-680 -460 1360 920"
-    aria-hidden="true"
-    data-scroll
-  >
+  <svg class="art art-journey" viewBox="-680 -460 1360 920" aria-hidden="true">
     <path class="country" d={outlines.UA} />
     <path
       class="rail drawn"
@@ -1142,6 +1152,15 @@ const field = Array.from({ length: 60 }, (_, i) => {
     />
     {railway.map(([x, y], i) => (
       <circle class="halt" cx={x} cy={y} r={i % 5 ? 11 : 17} />
+    ))}
+    {stations.map(({ stop, key, dx, dy, anchor }) => (
+      <text
+        x={(railway[stop]?.[0] ?? 0) + dx}
+        y={(railway[stop]?.[1] ?? 0) + dy}
+        text-anchor={anchor}
+      >
+        {t(key)}
+      </text>
     ))}
   </svg>
 )}

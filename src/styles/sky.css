@@ -390,16 +390,67 @@
     }
   }
 
-  & .art-journey {
-    align-self: start;
-    margin-block-start: 60svh;
+  /* Title, intro and map share the first screen, and the story follows at once */
+  & .opener:has(.art-journey) {
+    grid-template-columns:
+      minmax(var(--edge), 1fr) minmax(0, var(--column))
+      minmax(var(--edge), 1fr);
+    align-items: start;
+    min-block-size: 0;
+    padding-block: clamp(2rem, 7svh, 5rem);
+    background: linear-gradient(var(--night), var(--day));
+
+    & .wrap {
+      display: contents;
+    }
+
+    & :is(h1, p, .art) {
+      grid-area: auto / 2;
+    }
+
+    & p {
+      order: 2;
+      margin-block-start: 1em;
+      color: #fff;
+    }
+
+    & .intro {
+      order: 0;
+      margin-block-start: 0.9em;
+    }
+
+    & .art {
+      order: 1;
+      margin-block-start: 1.5rem;
+    }
   }
 
   @media (width >= 60rem) {
-    & .art-journey {
-      justify-self: end;
-      inline-size: 54%;
-      margin-block-start: 70svh;
+    & .opener:has(.art-journey) {
+      grid-template-columns:
+        minmax(var(--edge), 1fr) minmax(0, calc(var(--column) * 0.42))
+        minmax(0, calc(var(--column) * 0.58)) minmax(var(--edge), 1fr);
+      grid-template-rows: auto 1fr;
+
+      & h1 {
+        grid-area: 1 / 2;
+        align-self: end;
+        font-size: min(6.5rem, calc(36vw / (var(--letters, 1) * 0.72)));
+      }
+
+      & .intro {
+        grid-area: 2 / 2;
+      }
+
+      & .art {
+        grid-area: 1 / 3 / 3 / 4;
+        margin-block: 0 3rem;
+        padding-inline-start: 2rem;
+      }
+
+      & p:not(.intro) {
+        grid-column: 2 / 4;
+      }
     }
   }
 
@@ -550,7 +601,10 @@
     color: var(--ink);
 
     &:nth-of-type(1) {
+      --from: var(--day);
       --sky: var(--haze);
+
+      padding-block-start: 17svh;
     }
 
     &:nth-of-type(2) {
@@ -644,6 +698,17 @@
 
   & .wrap {
     max-inline-size: var(--text);
+  }
+
+  /* The title, the text and the sources of a chapter share one left edge */
+  & .chapter > .wrap,
+  & .chapter .part > .wrap {
+    max-inline-size: var(--page);
+    padding-inline: var(--edge);
+
+    & > * {
+      max-inline-size: var(--text);
+    }
   }
 
   & .part h2 {
@@ -1770,6 +1835,8 @@
 
     & .part[data-pinned] > .wrap {
       grid-column: 2;
+      inline-size: 100%;
+      min-inline-size: 0;
       padding-inline: 0;
     }
   }

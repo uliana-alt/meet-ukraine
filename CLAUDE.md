@@ -34,7 +34,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 
 | # | Slug | Content |
 |---|---|---|
-| 0 | `overview` | Ukraine in world context: area, population and so on, compared with other countries in a lively, interactive way |
+| 0 | `overview` | Ukraine in world context: area, population and so on, compared with other countries in a lively, interactive way. It is one overview of the whole country, not a string of separate stories (owner, December 2026) |
 | 1 | `democracy` | Cossacks, Pylyp Orlyk's Constitution, Revolution on Granite, Orange Revolution, Revolution of Dignity |
 | 2 | `land` | Working title «Чорнозем». Historical export records (e.g. sugar), breadbasket of Europe, Africa and the world |
 | 3 | `science` | Mechnikov, Waksman, Puluj and others |

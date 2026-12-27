@@ -235,20 +235,41 @@
 
 /* The overview chapter */
 .art-journey .country {
-  fill: var(--day);
+  fill: var(--wheat);
 }
 
 .art-journey .rail {
   fill: none;
-  stroke: var(--wheat);
+  stroke: var(--day);
   stroke-width: 9;
   stroke-dasharray: 1;
-  stroke-dashoffset: calc(1 - var(--p));
   stroke-linejoin: round;
 }
 
 .art-journey .halt {
   fill: #fff;
+  stroke: var(--day);
+  stroke-width: 6;
+}
+
+.art-journey text {
+  fill: var(--ink);
+  font-family: var(--font-body);
+  font-size: 48px;
+  font-weight: 700;
+}
+
+/* The train makes its journey once, when the page opens */
+@media (prefers-reduced-motion: no-preference) {
+  .art-journey .rail {
+    animation: ride 5s ease-in-out both;
+  }
+}
+
+@keyframes ride {
+  from {
+    stroke-dashoffset: 1;
+  }
 }
 
 .art-overlay {
