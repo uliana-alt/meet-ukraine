@@ -164,6 +164,8 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 ## Next steps
 
+**Seven new pages, approved by the owner on 27 December 2026, but not to be started yet.** The order is: the review of every page (myth-busting out, new facts in), then the owner's own review of the pages, then the new pages, so that all the writing rules are settled first. The pages: the Ukrainian language, Christmas, symbols, how old Ukraine is, famous people born in Ukraine, names, folklore. The evidence and the dates are in `../meet-ukraine-launch/search-plan.md`.
+
 1. The owner's list above.
 2. At launch: connect the domain to GitHub Pages with the Cloudflare proxy off, wait for GitHub's certificate, then turn the proxy on with SSL set to Full. Check that visits are counted once, that visitors from the EU are not excluded (Web Analytics, Manage site).
 3. Recordings for the pronunciation list, which need a Ukrainian speaker.
