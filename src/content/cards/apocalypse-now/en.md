@@ -15,4 +15,4 @@ In the late 1970s the director Francis Ford Coppola moved this journey to the wa
 
 Cinema is fond of Conrad. Ridley Scott made his first feature film, “The Duellists”, from one of his stories. Then came “Alien”, where the ship is called the Nostromo, after a Conrad novel.
 
-The writer was born in Berdychiv or in the nearby village of Terekhove, and both remember him. Berdychiv has a Conrad museum in its monastery, where a display case was made for a fragment of the Otago, a sailing ship he once commanded. Terekhove has a village museum, and in it there is a map. It shows the places he did go to.
+Back where Conrad came from, two places remember him, because he was born either in Berdychiv or in the nearby village of Terekhove. Berdychiv has a Conrad museum in its monastery, where a display case was made for a fragment of the Otago, a sailing ship he once commanded. Terekhove has a village museum, and in it there is a map. It shows the places he did go to.

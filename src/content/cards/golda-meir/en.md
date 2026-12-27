@@ -15,4 +15,4 @@ They sent invitations to the whole district and managed to get hold of a hall. G
 
 Sixty years later, in 1969, a decade before Margaret Thatcher in Britain, the same Golda became prime minister of Israel. That autumn she went back to her old school. One class greeted her in headbands the children had made, each with a Star of David.
 
-Baseina Street has a plaque in her memory, and an archive in Kyiv keeps the record of her birth, entry number 194. It is on the national list of unique documents, as is the birth record of Taras Shevchenko, Ukraine's great poet. **And the school in Milwaukee where the books ran short is now named after her.**
+Both cities remember her. In Kyiv, Baseina Street has a plaque in her memory, and an archive in the city keeps the record of her birth, entry number 194. It is on the national list of unique documents, as is the birth record of Taras Shevchenko, Ukraine's great poet. **And the school in Milwaukee where the books ran short is now named after her.**

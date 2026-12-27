@@ -9,7 +9,7 @@ status: draft
 
 The computer was at his mother's work, in a Kyiv institute. Max was allowed to use it once her tasks were done, which did not leave much time. So he would go to the park near his home, write a program in a notebook in pencil, correct it there, and then quickly type it in.
 
-Max's grandmother, Frima Lukatskaya, was an astrophysicist who studied variable stars at an observatory tucked away in Kyiv's Holosiiv forest. In the early 1980s she took her small grandson there. He sat in a chair under a telescope that dwarfed him and listened to her talk about the endless reach of space.
+The family had an astrophysicist, too: Max's grandmother, Frima Lukatska. She studied variable stars at an observatory tucked away in Kyiv's Holosiiv forest. In the early 1980s she took her small grandson there. He sat in a chair under a telescope that dwarfed him and listened to her talk about the endless reach of space.
 
 In 1991 his family, who were Jewish, moved to Chicago. Within a few years Levchin had co-founded PayPal.
 

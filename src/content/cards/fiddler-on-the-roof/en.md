@@ -15,8 +15,8 @@ The first story about Tevye the milkman came out in 1894, in Yiddish.
 
 In 1960 the playwright Joe Stein bought an English translation. For a long time the authors of the musical could not explain to their director what the story was about. “It's about tradition!” one of them finally burst out. The answer was: “Now go write a song called ‘Tradition’.”
 
-In 1967 the musical was staged in Tokyo. “Do they understand this show in America?” a Japanese producer asked Stein. Stein was puzzled. Why did he ask? “Because it's so Japanese!”
+Tradition is understood everywhere. In 1967 the musical was staged in Tokyo. “Do they understand this show in America?” a Japanese producer asked Stein. Stein was puzzled. Why did he ask? “Because it's so Japanese!”
 
-The show ran on Broadway for eight years, a record at the time. In Kyiv, in another play based on the same stories, Bohdan Stupka was Tevye about four hundred times. **To his ear, the music of this Yiddish prose was Ukrainian.**
+On Broadway itself the show ran for eight years, a record at the time. In Kyiv, in another play based on the same stories, Bohdan Stupka was Tevye about four hundred times. **To his ear, the music of this Yiddish prose was Ukrainian.**
 
 The designer, Danylo Lider, put a jug of milk on the stage, and candles. They ran back into the depths, rose, and melted into the stars of the Milky Way. The Franko Theatre still performs a renewed version.

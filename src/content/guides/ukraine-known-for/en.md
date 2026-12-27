@@ -10,7 +10,7 @@ status: draft
 
 ## Land that feeds people
 
-Grain from the Ukrainian steppe was already feeding ancient Athens. Ukraine has so much black soil that it would cover the whole of Italy, with some left over. For twenty seasons in a row, from 2005/06 to 2024/25, no country exported more sunflower oil. [See how it all grows](../../land/).
+Grain from the Ukrainian steppe was already feeding ancient Athens, and no wonder: Ukraine has so much black soil that it would cover the whole of Italy, with some left over. Sunflowers grow here too. For twenty seasons in a row, from 2005/06 to 2024/25, no country exported more sunflower oil. [See how it all grows](../../land/).
 
 ## Aircraft
 
@@ -18,7 +18,7 @@ Kyiv is the birthplace of Igor Sikorsky, who gave the world its first mass-produ
 
 ## Space
 
-The programme that launched the first satellite was led by Serhii Korolov, who was born in Zhytomyr. The first welding in space was done with equipment from Kyiv, and the city of Dnipro built rockets. [Meet the Ukrainians who helped people leave the Earth](../../space/).
+The programme that launched the first satellite was led by Serhii Korolov, who was born in Zhytomyr. The machine that first welded metal in space came from Kyiv, and rockets were built in the city of Dnipro. [Meet the Ukrainians who helped people leave the Earth](../../space/).
 
 ## Songs
 
@@ -28,11 +28,11 @@ In the Carpathian Mountains, meanwhile, herders talked from one mountain to the 
 
 ## Art
 
-Before Easter, Ukrainians write on eggs. The word for a decorated egg, pysanka, comes from the verb “to write” (<span lang="uk">«писати»</span>). You draw a pattern in beeswax, dip the egg in dye, go back to the wax, and at the very end melt it all off, so that every colour appears at once. The pysanka has been on UNESCO's heritage list since 2024, and in the town of Kolomyia it has a museum of its own, which looks like a giant pysanka.
+Ukraine has given the world great cinema. In Brussels in 1958, more than a hundred critics and historians voted for the best films of all time, and one of the twelve chosen was “Earth” (<span lang="uk">«Земля»</span>), a silent film by Oleksandr Dovzhenko, shot in the Poltava region.
 
-Ukraine has given the world great cinema too. In Brussels in 1958, more than a hundred critics and historians voted for the best films of all time, and one of the twelve chosen was “Earth” (<span lang="uk">«Земля»</span>), a silent film by Oleksandr Dovzhenko, shot in the Poltava region.
+Some of its art fits in the palm of your hand. Before Easter, Ukrainians write on eggs. The word for a decorated egg, pysanka, comes from the verb “to write” (<span lang="uk">«писати»</span>). You draw a pattern in beeswax, dip the egg in dye, go back to the wax, and at the very end melt it all off, so that every colour appears at once. The pysanka has been on UNESCO's heritage list since 2024, and in the town of Kolomyia it has a museum of its own, which looks like a giant pysanka.
 
-Petrykivka painting, which UNESCO lists as part of humanity's heritage, is done with a brush made of cat hair. Mariia Prymachenko's animals look like nothing else on Earth, and Kazymyr Malevych was born in Kyiv. [A cow for a sack of pictures, and other prices](../../art/).
+The same list includes Petrykivka painting, which is done with a brush made of cat hair. The Ukrainian village also raised artists the whole world knows: Mariia Prymachenko, whose animals look like nothing else on Earth, and Kazymyr Malevych, who was born in Kyiv and learned to paint from village women. [A cow for a sack of pictures, and other prices](../../art/).
 
 ## A state in your phone
 

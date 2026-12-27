@@ -37,7 +37,7 @@ It was easy to test. In the garden stood a little tangerine tree, which a few da
 
 Very early the next morning he saw what he had been hoping for. The cells had surrounded the thorn on every side, just as white blood cells gather around a splinter in your finger. **He was watching a body defend itself.** In 1908 this brought him the Nobel Prize, which he shared with Paul Ehrlich.
 
-In 1886, following the example of Paris, a station that vaccinated people against rabies opened in Odesa, with Mechnikov at its head. Later he worked in Paris for Louis Pasteur himself, and there he became interested in sour milk. Could it be the reason why people in Bulgaria lived so long? He drank it himself, his friends followed, and then doctors began to recommend it. You might think of him the next time you are choosing a yoghurt.
+Mechnikov set about defending people himself, too. In 1886, following the example of Paris, a station that vaccinated against rabies opened in Odesa, with him at its head. Later he worked in Paris for Louis Pasteur himself, and there he became interested in sour milk. Could it be the reason why people in Bulgaria lived so long? He drank it himself, his friends followed, and then doctors began to recommend it. You might think of him the next time you are choosing a yoghurt.
 
 ## Himself first
 
@@ -81,7 +81,7 @@ In September 1916, in Odesa, an eye doctor named Volodymyr Filatov had to rebuil
 
 But what he wanted most was to give people back their sight. The cornea, the clear window of the eye, sometimes turns cloudy and has to be replaced. But where could so many new ones come from? Filatov proved that the cornea of someone who has died will do, as long as the eye is kept cold, at three or four degrees Celsius. In 1949 he performed his thousandth transplant with his own hands. The story goes that people addressed their letters to him simply “The institute where they make eyes”.
 
-In 1950, in the woods of Feofaniia outside Kyiv, in what had once been the guest house of a monastery, Serhii Lebediev's engineers switched on a machine that could calculate. It had six thousand vacuum tubes, a third as many as America's ENIAC, and they all lit up at once. The room turned into the tropics. **The ceiling had to be taken apart** to let the heat out.
+Outside Kyiv, too, people knew how to work with what they had. In 1950, in the woods of Feofaniia, in what had once been the guest house of a monastery, Serhii Lebediev's engineers switched on a machine that could calculate. It had six thousand vacuum tubes, a third as many as America's ENIAC, and they all lit up at once. The room turned into the tropics. **The ceiling had to be taken apart** to let the heat out.
 
 Two mathematicians gave the machine a problem that each of them had already solved on his own. Their answers matched, but the machine's was different. Lebediev sat down and spent a whole day working through everything by hand. The next day he came in smiling. The machine was right and the people were wrong, both of them, in exactly the same place.
 

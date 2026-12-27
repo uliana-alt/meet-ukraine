@@ -20,7 +20,7 @@ Before we board, let's take a walk. By the roadside near Rakhiv stands a white a
 
 Geographers from Austria-Hungary set up seven of these markers around the empire, to measure heights from. They took sea level at Trieste, on the Adriatic, and carried it inland step by step, all the way to the Carpathians. **High in the mountains, this stone holds a record of the level of the sea.**
 
-A brass button used to shine at its foot.
+The stone promised its visitors luck, too. A brass button used to shine at its foot.
 
 > _Rub it and make a wish,_ visitors were told, _and it will come true._
 
@@ -56,9 +56,7 @@ Then the passage forked. And forked again. And again.
 
 Within six months there were ten kilometres of passages on the map. Today there are more than two hundred and sixty, and **nobody has seen the end yet**. Straightened out, they would reach almost from Paris to Brussels. It is the longest gypsum cave in the world. The ceiling is usually about as high as your chest, and gypsum crystals grow along the walls. The cave is called Optymistychna: the Optimistic.
 
-In Odesa, people made the labyrinth themselves. In the nineteenth century the city was growing so fast that the stone for it was cut straight out of the ground below. As Odesa rose, tunnels spread beneath it and around it. More than fifteen hundred kilometres of them have been mapped. The famous old quarries under Paris run to about three hundred.
-
-**That is longer than our whole journey from Rakhiv to Kharkiv.**
+In Odesa, people made the labyrinth themselves. In the nineteenth century the city was growing so fast that the stone for it was cut straight out of the ground below. As Odesa rose, tunnels spread beneath it and around it. More than fifteen hundred kilometres of them have been mapped, **longer than our whole journey from Rakhiv to Kharkiv**. The famous old quarries under Paris run to about three hundred.
 
 ## Five minutes down
 

@@ -56,7 +56,7 @@ In the 1940s work began on a car factory in Dnipro. In 1951 the factory was give
 
 It made missiles, and later it made rockets that launch satellites. Eventually, the missiles themselves became launch rockets. The rocket named Dnipro was simply a missile that had been taken off combat duty and given peaceful work. In November 2013 one of them put **32 satellites into orbit in a single launch**, which was a record at the time. The one it broke, 29 satellites, had been set by an American rocket only the day before.
 
-When the Buran space shuttle flew in November 1988, it was lifted by Energia, a rocket with four boosters around it. Those boosters were made in Dnipro. Five weeks later, an aircraft created to carry the shuttle took off in Kyiv. It was called Mriya, and we tell its story separately.
+Dnipro helped a space shuttle to fly as well. When Buran was launched in November 1988, it was lifted by Energia, a rocket with four boosters around it. Those boosters were made in Dnipro. Five weeks later, an aircraft created to carry the shuttle took off in Kyiv. It was called Mriya, and we tell its story separately.
 
 Later, Dnipro's rockets went to sea. A rocket gets its strongest push from the spinning Earth at the equator, so it can lift more from there. There is not much land along the equator, but there is as much ocean as anyone could want. Americans, Norwegians, Russians and Ukrainians took an old oil platform and turned it into a spaceport. It spent eleven days sailing from California to the middle of the Pacific, and there **a rocket from Dnipro took off with nothing but water all around**. This happened thirty-six times.
 

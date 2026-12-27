@@ -9,7 +9,7 @@ status: draft
 
 New York, February 1982, the stage of Radio City Music Hall. At a charity gala, with the famous Rockettes, a man of eighty is kicking up his heels. On either side of him is a former pupil: Al Pacino and Robert De Niro.
 
-He was born in 1901 to a Jewish family, when Budaniv belonged to Austria-Hungary, and his name then was Israel Strassberg. His father went to New York first, found work pressing clothes in a garment factory, and sent for the family.
+The dancer is Lee Strasberg. He was born in 1901 to a Jewish family, when Budaniv belonged to Austria-Hungary, and his name then was Israel Strassberg. His father went to New York first, found work pressing clothes in a garment factory, and sent for the family.
 
 The boy from Budaniv became a teacher of actors. He started from the system of the director Konstantin Stanislavski and developed it in his own way. An actor had to recall a smell, a touch or a sound from real life, and the true feeling would come back by itself. The newspapers simply called it the Method. In 1953 two thousand people applied to his studio, and he took two. Dustin Hoffman got in at the sixth attempt.
 

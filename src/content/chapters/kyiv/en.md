@@ -34,7 +34,7 @@ The cathedral is about a thousand years old, and people have been writing on its
 
 Researchers have found some seven thousand inscriptions, in Church Slavonic, Greek, Latin, Armenian and Polish. People scratched prayers, news and jokes. The scholar Viacheslav Korniienko describes some of them as humorous. Others show that there was a school here, because the children left **their grammar exercises** on the walls.
 
-It was from this Kyiv that Anna, a daughter of Prince Yaroslav the Wise, set out for France. She married King Henry I, and after his death she helped their young son Philip to rule. One of her sisters married the king of Hungary, another the king of Norway. It may have been Anna who brought with her a book, half of which, scholars believe, had been copied out at Saint Sophia. French kings later swore their oaths on it.
+The writing stayed on the walls, but Anna, a daughter of Prince Yaroslav the Wise, set out from here for France. She married King Henry I, and after his death she helped their young son Philip to rule. Her sisters became queens as well: one married the king of Hungary, another the king of Norway. It may have been Anna who brought to France a book, half of which, scholars believe, had been copied out at Saint Sophia. French kings later swore their oaths on it.
 
 The princesses went off to thrones across Europe. **The grammar exercises are still where they were.**
 
@@ -66,7 +66,7 @@ At the bottom the ball rolls out onto Kontraktova Square, the square of contract
 
 One Kyiv meeting of those days needed no contract. In February 1847 Franz Liszt met Princess Carolyne von Sayn-Wittgenstein in the city. She believed in him as a composer. The next year he gave up the life of a travelling virtuoso for good and settled in Weimar, and she followed him there.
 
-Halshka's paper is older than the fair. In October 1615 a noblewoman named Halshka Hulevychivna signed it and gave away her estate. On this land, she decided, there would be a school.
+One paper in Podil is older than both Liszt and that fair. In October 1615 a noblewoman named Halshka Hulevychivna signed it, giving away her estate. On this land, she decided, there would be a school.
 
 It taught languages, arithmetic and music, and also rhetoric, the art of persuading people. It was open to every class of society. The school grew into the Kyiv-Mohyla Academy, and from the academy came Hetman Ivan Mazepa, the philosopher Hryhorii Skovoroda, and Pylyp Orlyk, the same Orlyk who would later set written limits on a hetman's power.
 

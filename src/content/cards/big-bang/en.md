@@ -9,7 +9,7 @@ status: draft
 
 Gamow's first instrument was a microscope, a present from his father. As a boy in Odesa he decided to test whether the bread at communion really turns into flesh. He hid a crumb in his cheek, ran home and put it under the lens, next to an ordinary crumb dipped in wine. He could see no difference. “I think it was the experiment that made me a scientist,” he remembered.
 
-At the university in Odesa the mathematics lectures were held in the dark, because there was no electricity. Gamow tried to escape the Soviet state by kayak: he and his wife, from Crimea, heading for Turkey. A storm drove them back. In 1933 they went to a congress in Brussels and never returned.
+Learning to be one was not easy. At the university in Odesa the mathematics lectures were held in the dark, because there was no electricity. Once he was a scientist, Gamow tried to escape the Soviet state by kayak: he and his wife, from Crimea, heading for Turkey. A storm drove them back, but in 1933 they went to a congress in Brussels and never returned.
 
 In America, Gamow and his student Ralph Alpher took up the question of where matter comes from. They worked out that hydrogen and helium, the commonest elements in the universe, could have formed at the very beginning, when it was hot and dense. The sums agreed with what astronomers see.
 

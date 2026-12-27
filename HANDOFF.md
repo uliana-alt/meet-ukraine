@@ -168,7 +168,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 ## Next steps
 
-**Comparisons with what readers know are on every page that needs one** (27 December 2026). The evidence is in `../meet-ukraine-sources/additions/comparisons.md`. Next: reread the English texts and smooth passages whose sentences do not connect, then the owner reviews the pages.
+**Comparisons with what readers know are on every page that needs one** (27 December 2026). The evidence is in `../meet-ukraine-sources/additions/comparisons.md`. The Ukrainian texts have been reread for sentences that do not connect, and the same places were changed in English. Next: reread the English texts in full, then the owner reviews the pages.
 
 **Seven new pages, approved by the owner on 27 December 2026, but not to be started yet.** The order is: the review of every page (myth-busting out, new facts in), then the owner's own review of the pages, then the new pages, so that all the writing rules are settled first. The pages: the Ukrainian language, Christmas, symbols, how old Ukraine is, famous people born in Ukraine, names, folklore. “How old is Ukraine?” is a full chapter (`history`), which answers the question directly near the top; the others are guides unless the owner says otherwise. The evidence and the dates are in `../meet-ukraine-launch/search-plan.md`.
 

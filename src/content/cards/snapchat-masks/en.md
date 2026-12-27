@@ -15,7 +15,7 @@ Then they gave the app to ordinary people, who held the phone sideways and compl
 
 “We taught people how to take selfies,” said the lead designer, Lidiya Bogdanovich.
 
-In May 2015 Monastyrshin was in Marrakech, competing in the world finals of the student programming contest. His Odesa university team finished ahead of Princeton and Stanford. Snapchat itself had started out as the idea of Stanford students.
+Meanwhile Monastyrshin was competing as well. In May 2015 he was in Marrakech, in the world finals of the student programming contest. His Odesa university team finished ahead of Princeton and Stanford. Snapchat itself had started out as the idea of Stanford students.
 
 That same year Looksery, an American company with a team in Odesa, was bought by Snapchat for 150 million dollars in cash and shares. Instagram got masks like these in 2017. On the wall of the Odesa office hung a board where Monastyrshin used to write down what the company was worth.
 

@@ -24,9 +24,9 @@ Grass made this soil. Feather grass grew on the steppe, died back year after yea
 
 One stretch of feather-grass steppe was kept on purpose. In 1898, in the south of Ukraine, a landowner named Friedrich Falz-Fein took it out of farming so that it could stay as it was. This was Askania-Nova, the oldest nature reserve in the world to be founded on open steppe.
 
-When scientists set about naming soils, they listened to the peasants, who simply called them by their colour. **That is how “black earth”, chornozem, entered science.**
+Peasants gave this earth its name. When scientists set about naming soils, they listened to the people who worked them and simply called them by their colour. **That is how “black earth”, chornozem, entered science.**
 
-Ukraine has more than thirty-four million hectares of black soils. **That is an area larger than Italy.**
+And Ukraine has more than thirty-four million hectares of black soils. **That is an area larger than Italy.**
 
 ## A stone in three ports
 
@@ -44,7 +44,7 @@ And one detail in Demosthenes' speech is easy to check on a map. Leukon, he said
 
 In Ukrainian the Milky Way has another name: **the Chumak Way** (<span lang="uk">«Чумацький Шлях»</span>). It is named after the men who hauled goods across the steppe by ox cart.
 
-At first the chumaks went for salt and fish. In the nineteenth century, more and more often, they carried wheat to the sea. They set out before sunrise. Their great carts, built with almost no iron, held up to a tonne and a half. A day's journey was some twenty kilometres. In front rode the otaman, a leader the chumaks elected themselves. The cook was excused from all other work. On the lead cart there was often a rooster. It woke the caravan while it was still dark, and its crowing guided back anyone who had got lost in the steppe.
+At first the chumaks went for salt and fish. In the nineteenth century, more and more often, they carried wheat to the sea. They set out before sunrise. Their great carts, built with almost no iron, held up to a tonne and a half. A day's journey was some twenty kilometres. Everyone in the caravan had a job. In front rode the otaman, a leader the chumaks elected themselves. The cook only cooked, and was excused from everything else. Even the rooster that often rode on the lead cart had its duties. It woke the caravan while it was still dark, and its crowing guided back anyone who had got lost in the steppe.
 
 A chumak packed two shirts. One was soaked in tar against rain, dust and insects, and stayed on for the whole journey. The other was kept clean, in case he died on the way.
 

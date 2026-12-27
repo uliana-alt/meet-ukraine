@@ -68,7 +68,7 @@ So it was built, roughly eighteen thousand times. The An-2 did not need a runway
 > “An aircraft is, above all, for the person who works in the sky.”
 > Oleh Antonov
 
-After that, Kyiv began to think on a larger scale. In 1965 the An-22 became the biggest aeroplane in the world. None of the existing tail designs suited it. Antonov recalled that one night, when he had just painted a picture called The Storm, he suddenly saw a new one, woke up and sketched it with a few strokes of a felt-tip pen. An ugly aircraft, he said, does not fly at all.
+After that, Kyiv began to think on a larger scale. In 1965 the An-22 became the biggest aeroplane in the world, and a giant like that needed a new kind of tail, because none of the existing ones suited it. Antonov recalled that it came to him one night, when he had just painted a picture called The Storm. He woke up and sketched it with a few strokes of a felt-tip pen. Beauty mattered too: an ugly aircraft, he said, does not fly at all.
 
 The Americans overtook the An-22 three years later, and in 1982 the An-124 Ruslan brought the title back to Kyiv. The Ruslan's nose lifts up, its front wheels “kneel”, and the cargo drives straight in. **In 1994 a Ruslan carried a railway locomotive from Canada to Ireland.** In 2005 one took an ancient obelisk home from Italy to Ethiopia, although it did need three trips.
 
@@ -96,7 +96,7 @@ To picture its size, park it beside the airliners you have seen at airports, and
 
 Fully loaded, Mriya weighed about as much as eight Boeing 737-800s. It could carry around 250 tonnes, almost twice as much as the cargo version of the Boeing 747-8. Roc first flew thirty years after Mriya, on engines taken from two retired Boeing 747s. It carries its load, vehicles built for hypersonic flight, under the wing and lets go of it in mid-air.
 
-Then the shuttle programme was closed, and the largest aircraft in the world had almost nothing left to carry. Its engines were taken off and used on Ruslans, and for seven years Mriya stood idle.
+Then Mriya lost its job. The shuttle programme was closed, and the largest aircraft in the world had almost nothing left to carry. Its engines were taken off and used on Ruslans, and for seven years it stood idle.
 
 But Kyiv was not going to let an aircraft like that go to waste. In May 2001 Mriya took off again, rebuilt for work that no other aeroplane could do. It carried generators and wind turbine blades. It delivered aid to Haiti and Japan after earthquakes. Once, it even lifted a whole art exhibition ten kilometres above Kyiv: **five hundred paintings by Ukrainian artists**.
 

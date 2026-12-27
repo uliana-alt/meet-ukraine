@@ -28,7 +28,7 @@ In 1955, two years before Fortran came out in America, Yushchenko and Volodymyr 
 
 Before the winter of 1961 it had helped to make steel as well. In a steelworks in what is now Kamianske, instruments took readings from a converter, the huge vessel in which iron becomes steel. A teleprinter sent them to Kyiv, more than three hundred kilometres away. The computer did the sums and told the operator exactly when to tip the vessel.
 
-Today the note about the key is called a pointer. Everyone who has learned to program knows it. **Few of them know that one of the first such notes was written in a forest outside Kyiv.**
+As for the note about the key, where it all began, today it is called a pointer. Everyone who has learned to program knows it. **Few of them know that one of the first such notes was written in a forest outside Kyiv.**
 
 ## The well
 

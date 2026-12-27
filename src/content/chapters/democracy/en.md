@@ -48,7 +48,7 @@ The agreement is usually called the Constitution of Pylyp Orlyk. It was in force
 
 ## A hundred karbovantsi
 
-The next time came two centuries later, and you could read about it on the money.
+Two centuries later Ukrainians were once again deciding what their state should be, and you could read about it on its money.
 
 On 5 January 1918 the Ukrainian People's Republic put its first banknote into circulation: one hundred karbovantsi. It was designed by Heorhii Narbut, one of the artists reviving a Ukrainian style. On the front, the value was written in Ukrainian. On the back it appeared **in the languages of the country's three largest minorities**.
 
@@ -64,7 +64,7 @@ Ten in the morning, 2 October 1990. Students are arriving on Kyiv's main square 
 
 They have five demands. Among them are new elections, military service at home for Ukrainian soldiers, and the resignation of the prime minister.
 
-The police could not bring themselves to break up the camp. When parliament was told that the students' health was failing, part of the chamber laughed. After that Oles Honchar, one of the most respected writers in the country, left the Communist Party.
+The police could not bring themselves to break up the camp. In parliament, when the deputies were told that the students' health was failing, part of the chamber laughed. After that Oles Honchar, one of the most respected writers in the country, left the Communist Party.
 
 And Kyiv came to the square. “The Maidan was drowning in flowers” (<span lang="uk">«Майдан потопав у квітах»</span>), one of the students, Viktor Roh, remembered. The singer Anzhelika Rudnytska had a philosophy lecturer whom everyone was afraid of. At the exam the lecturer gave her top marks, handed back her record book and said: “I am proud of you” (<span lang="uk">«Я вами пишаюся»</span>).
 
@@ -74,7 +74,7 @@ That year had begun with outstretched hands. On 21 January people formed a human
 
 The following year everyone was asked about independence. On 1 December 1991 more than ninety per cent of those who voted said yes. There was a majority in every region, in Kyiv, in Crimea and in Sevastopol.
 
-The square is now called Independence Square, Maidan Nezalezhnosti. The whole world knows it simply as the Maidan.
+The square where the students sat is now called Independence Square, Maidan Nezalezhnosti. The whole world knows it simply as the Maidan.
 
 ## An orange winter
 
@@ -82,7 +82,7 @@ Back to November 2004, and to Nataliia Dmytruk.
 
 By the time she came off air, her family were already on the Maidan or helping those who were. Her son was living in a tent. Her mother, who is deaf, was cooking and inviting demonstrators in for hot borshch. Dmytruk herself joined the strike by her programme's journalists. They had one condition: **they would go back on air only with the truth.**
 
-The day after the vote, a hundred thousand people stood in the centre of Kyiv. A day later there were four hundred tents along Khreshchatyk, the main street. Kyivans brought tea and warm clothes and gave strangers a bed for the night. They handed the police flowers and tied orange ribbons to their shields. In all that time not a single shot was fired.
+By then the Maidan had been standing for several days. The day after the vote, a hundred thousand people had come out into the centre of Kyiv. A day later there were four hundred tents along Khreshchatyk, the main street. Kyivans brought tea and warm clothes and gave strangers a bed for the night. They handed the police flowers and tied orange ribbons to their shields. In all that time not a single shot was fired.
 
 On 3 December the Supreme Court ordered the vote to be held again. On 26 December the country went back to the polls and Viktor Yushchenko won: **the very man Dmytruk had named with her hands.**
 
@@ -94,7 +94,7 @@ On 21 November 2013 the government halted its preparations for an agreement with
 > (<span lang="uk">«Зустрічаємося о 22:30 під монументом Незалежності. Одягайтеся тепло, беріть парасольки, чай, каву, гарний настрій і друзів»</span>)
 > Mustafa Nayyem, 21 November 2013
 
-It reads like an invitation to a stroll. The protest lasted ninety-four days.
+It reads like an invitation to a stroll. What followed was a protest that lasted ninety-four days.
 
 On 7 December a piano appeared in front of the line of police guarding the president's offices. It had been bought second-hand and painted blue and yellow overnight in a garage, and the police had been told it was on its way to somebody's home. Markiian Matsekh, aged twenty-two, took off his jacket, sat down facing the riot shields and played Chopin. In the cold his fingers would hardly move, so the concert lasted a minute and a half. The photograph went round the world. Soon there were pianos on Khreshchatyk too, and ten years later passers-by were still playing the street pianos of central Kyiv.
 
@@ -104,7 +104,7 @@ The last time these bells sounded the alarm, people say, was in 1240, when the M
 
 **And Kyiv woke up.** From every end of the city people set out for the centre on foot, in the middle of a winter's night. Within an hour there were thousands of them. The security forces pulled back.
 
-The Maidan had a kitchen, a library, even an open university. That winter people there were shot at. The country named the hundred and seven who died the Heroes of the Heavenly Hundred, and remembers each of them by name. The Maidan did not give way, and on 22 February 2014 Ukraine learned that the president had fled.
+The Maidan lived like a small town, with a kitchen, a library and even an open university. That same winter, these people were shot at. The country named the hundred and seven who died the Heroes of the Heavenly Hundred, and remembers each of them by name. The Maidan did not give way, and on 22 February 2014 Ukraine learned that the president had fled.
 
 Ukrainians call that winter the Revolution of Dignity.
 
@@ -114,6 +114,6 @@ Revolutions look good in photographs. But democracy has another side that is har
 
 In 1994 Leonid Kravchuk, the first president of independent Ukraine, lost an election. In the Commonwealth of Independent States, which had taken the place of the Soviet Union, that had never happened to a sitting president before.
 
-In 2019 two rivals met for a debate in Kyiv's Olympic Stadium, in front of twenty-two thousand people. Two days later the sitting president, Petro Poroshenko, conceded as soon as the polls had closed and the exit polls were out. He had won twenty-four per cent. His opponent, a television comedian named Volodymyr Zelenskyy, had seventy-three.
+In 2019 two rivals even argued it out before the vote in front of twenty-two thousand people, in a debate at Kyiv's Olympic Stadium. Two days later the sitting president, Petro Poroshenko, conceded as soon as the polls had closed and the exit polls were out. He had won twenty-four per cent. His opponent, a television comedian named Volodymyr Zelenskyy, had seventy-three.
 
 The Cossacks chose their otaman for a year and put earth on his head, so that he would remember whose servant he was. The Sich is long gone, and nobody puts earth on anybody's head. **But the reminders have never stopped.**
