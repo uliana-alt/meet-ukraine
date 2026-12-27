@@ -38,7 +38,7 @@ places:
   - { word: 'Kolomyia', ukrainian: 'Коломи́я', say: 'ko-lo-MIH-yah' }
   - { word: 'Kontraktova', ukrainian: 'Контракто́ва', say: 'kon-trahk-TOH-vah' }
   - { word: 'Korolivka', ukrainian: 'Королі́вка', say: 'ko-ro-LEEV-kah' }
-  - { word: 'Kyiv', ukrainian: 'Ки́їв', say: 'KIH-yeev' }
+  - { word: 'Kyiv', ukrainian: 'Ки́їв', say: 'KEE-iv' }
   - { word: 'Lviv', ukrainian: 'Львів', say: 'LVEEV' }
   - {
       word: 'Maidan Nezalezhnosti',

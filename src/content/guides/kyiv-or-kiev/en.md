@@ -10,7 +10,7 @@ status: draft
 
 ## How to say it
 
-Two syllables, not one. The first has the short sound in “bit”, the second the long one in “see”. English does not have quite the same sounds, so don't worry about being perfect. If you say something close to that, people in Kyiv will understand you, and they will be pleased.
+Roughly **KEE-iv**, rather than KEE-yev. That is two syllables: the first sounds like “key”, the second rhymes with “give”. This is the closer of the two to the Ukrainian name. English does not have quite the same sounds, so don't worry about being perfect. If you say something close to that, people in Kyiv will understand you, and they will be pleased.
 
 There is [a list of other Ukrainian names and how to say them](../../pronunciation/).
 
