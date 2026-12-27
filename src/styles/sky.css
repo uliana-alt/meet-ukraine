@@ -161,8 +161,11 @@
     --from: var(--dawn);
     --sky: var(--dawn);
 
-    padding-block: 9svh 6svh;
-    background: linear-gradient(var(--from), var(--sky) 12svh);
+    /* How tall the change of colour is. The text starts below it, where the contrast is right */
+    --fade: 4rem;
+
+    padding-block: calc(var(--fade) + 1rem) 2rem;
+    background: linear-gradient(var(--from), var(--sky) var(--fade));
   }
 
   & .part:nth-of-type(6n + 2) {
@@ -174,8 +177,6 @@
   & .part:nth-of-type(6n + 3) {
     --from: var(--night);
     --sky: var(--haze);
-
-    padding-block-start: 17svh;
   }
 
   & .part:nth-of-type(6n + 4) {
@@ -186,25 +187,16 @@
   & .part:nth-of-type(6n + 5) {
     --from: var(--wheat);
     --sky: var(--day);
-
-    padding-block-start: 17svh;
     color: #fff;
-  }
-
-  & .part:nth-of-type(6n + 2) {
-    padding-block-start: 17svh;
   }
 
   & .part:nth-of-type(6n) {
     --from: var(--day);
     --sky: var(--haze);
-
-    padding-block-start: 17svh;
   }
 
   /* The space chapter has its own colours, because its story spends longer in the dark */
   & [data-chapter='space'] .part {
-    padding-block-start: 17svh;
     color: var(--ink);
 
     &:nth-of-type(1) {
@@ -247,7 +239,6 @@
 
   /* The science chapter: the dark of an X-ray room, then sea, soil, a city and glowing tubes */
   & [data-chapter='science'] .part {
-    padding-block-start: 17svh;
     color: var(--ink);
 
     &:nth-of-type(1) {
@@ -264,14 +255,10 @@
     &:nth-of-type(3) {
       --from: var(--haze);
       --sky: var(--dawn);
-
-      padding-block-start: 9svh;
     }
 
     &:nth-of-type(4) {
       --sky: var(--wheat);
-
-      padding-block-start: 9svh;
     }
 
     &:nth-of-type(5) {
@@ -296,7 +283,6 @@
 
   /* The land chapter: a field, the sea, a night on the steppe and a village with gas lamps */
   & [data-chapter='land'] .part {
-    padding-block-start: 17svh;
     color: var(--ink);
 
     &:nth-of-type(1) {
@@ -320,16 +306,13 @@
     &:nth-of-type(4) {
       --from: var(--night);
       --sky: var(--night);
-
-      padding-block-start: 9svh;
+      --fade: 0rem;
       color: #fff;
     }
 
     &:nth-of-type(5) {
       --from: var(--night);
       --sky: var(--haze);
-
-      padding-block-start: 20svh;
     }
 
     &:nth-of-type(6) {
@@ -340,7 +323,6 @@
 
   /* The democracy chapter: a winter morning, parchment, money, a square in October, an orange winter, a night of bells */
   & [data-chapter='democracy'] .part {
-    padding-block-start: 15svh;
     color: var(--ink);
 
     &:nth-of-type(1) {
@@ -355,38 +337,28 @@
     &:nth-of-type(3) {
       --from: var(--dawn);
       --sky: var(--wheat);
-
-      padding-block-start: 9svh;
     }
 
     &:nth-of-type(4) {
       --from: var(--wheat);
       --sky: var(--day);
-
-      padding-block-start: 20svh;
       color: #fff;
     }
 
     &:nth-of-type(5) {
       --from: var(--day);
       --sky: var(--sun);
-
-      padding-block-start: 20svh;
     }
 
     &:nth-of-type(6) {
       --from: var(--sun);
       --sky: var(--night);
-
-      padding-block-start: 20svh;
       color: #fff;
     }
 
     &:nth-of-type(7) {
       --from: var(--night);
       --sky: var(--haze);
-
-      padding-block-start: 22svh;
     }
   }
 
@@ -461,7 +433,7 @@
     gap: var(--space-s);
     max-inline-size: 48rem;
     margin-inline: auto;
-    padding: 0 var(--edge) var(--space-l);
+    padding: 0 var(--edge);
   }
 
   & .art-exports {
@@ -477,7 +449,7 @@
   & .art-cities {
     inline-size: min(var(--column), 100% - 2 * var(--edge));
     margin-inline: auto;
-    padding-block-end: var(--space-l);
+    padding-block-end: 0;
   }
 
   & .art-hill {
@@ -521,7 +493,6 @@
 
   /* The Art chapter: a sunny yard, a studio in Paris, a dark gallery, a yellow banknote and a morning */
   & [data-chapter='art'] .part {
-    padding-block-start: 10svh;
     color: var(--ink);
 
     &:nth-of-type(1) {
@@ -531,31 +502,23 @@
     &:nth-of-type(2) {
       --from: var(--dawn);
       --sky: var(--day);
-
-      padding-block-start: 17svh;
       color: #fff;
     }
 
     &:nth-of-type(3) {
       --from: var(--day);
       --sky: var(--haze);
-
-      padding-block-start: 17svh;
     }
 
     &:nth-of-type(4) {
       --from: var(--haze);
       --sky: var(--night);
-
-      padding-block-start: 22svh;
       color: #fff;
     }
 
     &:nth-of-type(5) {
       --from: var(--night);
       --sky: var(--haze);
-
-      padding-block-start: 22svh;
     }
 
     &:nth-of-type(6) {
@@ -566,21 +529,16 @@
 
   /* The Kyiv chapter: underground, a morning on the hill, evening by the river */
   & [data-chapter='kyiv'] .part {
-    padding-block-start: 12svh;
     color: var(--ink);
 
     &:nth-of-type(1) {
       --sky: var(--night);
-
-      padding-block-start: 20svh;
       color: #fff;
     }
 
     &:nth-of-type(2) {
       --from: var(--night);
       --sky: var(--dawn);
-
-      padding-block-start: 20svh;
     }
 
     &:nth-of-type(3) {
@@ -591,6 +549,7 @@
     &:nth-of-type(4) {
       --from: var(--haze);
       --sky: var(--haze);
+      --fade: 0rem;
     }
 
     &:nth-of-type(5) {
@@ -601,59 +560,45 @@
     &:nth-of-type(6) {
       --from: var(--wheat);
       --sky: var(--night);
-
-      padding-block-start: 22svh;
       color: #fff;
     }
   }
 
   /* The overview chapter: a day over the map, a night of history, a morning */
   & [data-chapter='overview'] .part {
-    padding-block-start: 10svh;
     color: var(--ink);
 
     &:nth-of-type(1) {
       --from: var(--day);
       --sky: var(--haze);
-
-      padding-block-start: 17svh;
     }
 
     &:nth-of-type(2) {
       --from: var(--haze);
       --sky: var(--haze);
-
-      padding-block-start: 4svh;
+      --fade: 0rem;
     }
 
     &:nth-of-type(3) {
       --from: var(--haze);
       --sky: var(--wheat);
-
-      padding-block-start: 15svh;
     }
 
     &:nth-of-type(4) {
       --from: var(--wheat);
       --sky: var(--day);
-
-      padding-block-start: 17svh;
       color: #fff;
     }
 
     &:nth-of-type(5) {
       --from: var(--day);
       --sky: var(--night);
-
-      padding-block-start: 17svh;
       color: #fff;
     }
 
     &:nth-of-type(6) {
       --from: var(--night);
       --sky: var(--dawn);
-
-      padding-block-start: 20svh;
     }
   }
 
@@ -663,53 +608,39 @@
 
     &:nth-of-type(1) {
       --sky: var(--night);
-
-      padding-block-start: 17svh;
       color: #fff;
     }
 
     &:nth-of-type(2) {
       --from: var(--night);
       --sky: var(--dawn);
-
-      padding-block-start: 22svh;
     }
 
     &:nth-of-type(3) {
       --from: var(--dawn);
       --sky: var(--haze);
-
-      padding-block-start: 9svh;
     }
 
     &:nth-of-type(4) {
       --from: var(--haze);
       --sky: var(--day);
-
-      padding-block-start: 15svh;
       color: #fff;
     }
 
     &:nth-of-type(5) {
       --from: var(--day);
       --sky: var(--night);
-
-      padding-block-start: 17svh;
       color: #fff;
     }
 
     &:nth-of-type(6) {
       --from: var(--night);
       --sky: var(--dawn);
-
-      padding-block-start: 22svh;
     }
 
     &:nth-of-type(7) {
       --from: var(--dawn);
       --sky: var(--wheat);
-
-      padding-block-start: 11svh;
     }
   }
 
@@ -726,6 +657,11 @@
     & > * {
       max-inline-size: var(--text);
     }
+  }
+
+  /* A drawing that ends a section: the section's own padding is enough below it */
+  & .chapter .part > :last-child {
+    margin-block-end: 0;
   }
 
   & .part h2 {
