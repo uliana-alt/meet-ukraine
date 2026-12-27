@@ -28,7 +28,7 @@ A city is no different. Kyiv is what its own people call it, in their own langua
 
 You have probably done this before. The island known as Ceylon under the British Empire chose a name of its own in 1972: Sri Lanka. Peter Dickinson of the Atlantic Council, an American think tank, calls changes like this a far more meaningful comparison for Kyiv than Moscow or Rome. **Ukraine's choice deserves the same respect.**
 
-So say Kyiv, and write Kyiv. It is one short word, and to a Ukrainian it says: **I know who you are**.
+So say Kyiv, and write Kyiv. It is one short word, and to a Ukrainian it says: **I know who you are, and I respect your country**.
 
 ## The eldest brother's city
 
