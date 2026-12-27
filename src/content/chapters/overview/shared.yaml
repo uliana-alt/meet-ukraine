@@ -5,7 +5,7 @@ sections:
   - {}
   - art: overlay
   - art: cities
-  - {}
+  - art: ages
   - {}
 sources:
   - title: 'Population, total'

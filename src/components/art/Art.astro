@@ -67,6 +67,19 @@ const capitals: { key: UiKey; x: number; y: number }[] = [
   { key: 'europe.kyiv', x: 1021, y: -150 },
 ];
 
+/** Dates in the life of Ukraine, and of cities readers know, drawn to scale. */
+const ages: { year: number; key: UiKey; ours?: boolean; about?: boolean }[] = [
+  { year: -50, key: 'ages.paris', about: true },
+  { year: 880, key: 'ages.capital', ours: true, about: true },
+  { year: 1147, key: 'ages.moscow' },
+  { year: 1187, key: 'ages.name', ours: true },
+  { year: 1244, key: 'ages.berlin' },
+  { year: 1625, key: 'ages.newYork' },
+  { year: 1991, key: 'ages.independence', ours: true },
+];
+/** Where a year stands on the line, as a share of it. */
+const yearAt = (year: number) => ((year + 100) / 2130).toFixed(4);
+
 /** The Sich council seen from above: circles of people round the one they choose. */
 const council = [62, 82, 102, 122, 142].flatMap((radius, ring) => {
   const count = Math.round(radius / 2.9);
@@ -1142,6 +1155,32 @@ const field = Array.from({ length: 60 }, (_, i) => {
 )}
 
 {name === 'cities' && <CityMap locale={locale} />}
+
+{name === 'ages' && (
+  <ol
+    class="art art-ages"
+    role="list"
+    style={`--since: ${yearAt(880)}`}
+    data-scroll
+  >
+    {ages.map(({ year, key, ours, about }) => (
+      <li
+        class:list={[key.replace('ages.', ''), { ours }]}
+        style={`--at: ${yearAt(year)}`}
+      >
+        <strong>
+          {(year < 0
+            ? t('ages.bc')
+            : about
+              ? t('ages.about')
+              : '{year}'
+          ).replace('{year}', String(Math.abs(year)))}
+        </strong>
+        <span>{t(key)}</span>
+      </li>
+    ))}
+  </ol>
+)}
 
 {name === 'overlay' && (
   <fieldset class="art art-overlay">

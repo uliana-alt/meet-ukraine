@@ -23,6 +23,7 @@ export const artNames = [
   'weld',
   'europe',
   'cities',
+  'ages',
   'overlay',
   'mriya',
   'yard',
@@ -73,8 +74,8 @@ export const artNames = [
 ] as const;
 export type ArtName = (typeof artNames)[number];
 
-/** Drawings the reader works with. They follow the text that explains them. */
-export const handsOnArt: ArtName[] = ['overlay', 'cities'];
+/** These drawings follow the text that explains them. The others come before it. */
+export const artAfterText: ArtName[] = ['overlay', 'cities', 'ages'];
 
 /** On wide screens these drawings stay in place while the text moves past them. */
 export const pinnedArt: ArtName[] = [

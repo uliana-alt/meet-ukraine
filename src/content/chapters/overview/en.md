@@ -34,15 +34,7 @@ They stand in different corners of the country, and each has its own age and its
 
 Ukraine has been independent since 1991. **But the first state with its capital in Kyiv arose more than 1,100 years ago.** Historians call it Kyivan Rus. At its height it reached from the Carpathians to the Volga, and from the Black Sea to the Baltic.
 
-A chronicler wrote down the word “Ukraine” in 1187, more than half a century before Berlin first appeared in a document. Compare Kyiv with cities you know:
-
-|                                         |               |
-| --------------------------------------- | ------------: |
-| Paris becomes a Roman town              |   about 50 BC |
-| **Kyiv becomes the capital of a state** | **about 880** |
-| Moscow is first mentioned               |          1147 |
-| Berlin is first mentioned               |          1244 |
-| New York is founded                     |          1625 |
+A chronicler wrote down the word “Ukraine” in 1187, more than half a century before Berlin first appeared in a document. Compare Ukraine with cities you know.
 
 ## What Ukrainians can do
 

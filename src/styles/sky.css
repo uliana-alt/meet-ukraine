@@ -464,6 +464,11 @@
     padding: 0 var(--edge) var(--space-l);
   }
 
+  & .art-ages {
+    inline-size: min(var(--column), 100% - 2 * var(--edge));
+    margin: var(--space-l) auto;
+  }
+
   & .art-cities {
     inline-size: min(var(--column), 100% - 2 * var(--edge));
     margin-inline: auto;
@@ -751,7 +756,7 @@
     font-weight: 400;
   }
 
-  & .part li {
+  & .part li:not(.art li) {
     margin-block-end: 0.8em;
     font-size: 1.375rem;
     line-height: 1.5;
