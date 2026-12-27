@@ -27,7 +27,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 - When a chapter mentions a Ukrainian app, or one with a Ukrainian founder, link to its website, App Store and Google Play pages (`apps` in `shared.yaml`, addresses in `src/content/apps.ts`).
 - Chapters are full stories, not captions. Sections may have no photo.
 - Never use Russian: not in content, UI, locales, placeholders or sample text.
-- Use Ukrainian-based spellings: Kyiv, Kharkiv, Lviv, Chornozem, Mriya. Do not show the Russian-based ones even as examples of what not to write. The only exception is the guide “Kyiv or Kiev?”, because people search for that question. Keep established English forms of personal names (Sikorsky). Exception: use "Korolov", and mention the familiar spelling "Korolyov" once so readers recognise him.
+- Use Ukrainian-based spellings: Kyiv, Kharkiv, Lviv, Chornozem, Mriya. Do not show the Russian-based ones even as examples of what not to write. The only exception is the guide “Kyiv or Kiev?”, because people search for that question: it lists the right names beside the old ones, Chornobyl among them (owner, December 2026). Keep established English forms of personal names (Sikorsky). Exception: use "Korolov", and mention the familiar spelling "Korolyov" once so readers recognise him.
 - Every number, date, record and "first" or "largest" claim needs a source. Never invent facts, quotes or sources. Mark anything unverified `TODO: verify` and keep it out of the published build.
 
 ## Chapters

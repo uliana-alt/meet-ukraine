@@ -19,6 +19,7 @@ places:
   - { word: 'Cherkasy', ukrainian: 'Черка́си', say: 'cher-KAH-sih' }
   - { word: 'Chernihiv', ukrainian: 'Черні́гів', say: 'cher-NEE-heev' }
   - { word: 'Chernivtsi', ukrainian: 'Чернівці́', say: 'cher-neev-TSEE' }
+  - { word: 'Chornobyl', ukrainian: 'Чорно́биль', say: 'chor-NOH-bil' }
   - { word: 'Derzhprom', ukrainian: 'Держпро́м', say: 'derzh-PROM' }
   - { word: 'Dnipro', ukrainian: 'Дніпро́', say: 'dnee-PROH' }
   - { word: 'Fastiv', ukrainian: 'Фа́стів', say: 'FAHS-teev' }

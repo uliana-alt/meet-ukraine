@@ -30,9 +30,9 @@ And in North Dakota there is a tiny town called Kief. Ukrainian settlers named i
 
 ## A voice that was heard
 
-For years Ukraine had been asking for its capital to be spelled the Ukrainian way. In October 2018 Ukrainians said it all together, and loudly enough that it was hard to miss. The foreign ministry and a centre called StratCom Ukraine started a campaign named [#KyivNotKiev](https://en.wikipedia.org/wiki/KyivNotKiev). They picked the ten busiest airports in the world and the ten most popular news outlets, and wrote a separate post to each, asking it to spell the city's name the Ukrainian way. **Anyone could join in**: put a frame on a profile photo, share an example of the spelling, or write to an editor.
+Ukraine made “Kyiv” the official spelling in 1995, and had been asking others to use it ever since. In October 2018 Ukrainians said it all together, and loudly enough that it was hard to miss. The foreign ministry and a centre called StratCom Ukraine started a campaign named [#KyivNotKiev](https://en.wikipedia.org/wiki/KyivNotKiev). They picked the ten busiest airports in the world and the ten most popular news outlets, and wrote a separate post to each, asking it to spell the city's name the Ukrainian way. **Anyone could join in**: put a frame on a profile photo, share an example of the spelling, or write to an editor.
 
-And they were heard. Airports began to change the spelling. In June 2019 the United States Board on Geographic Names switched to Kyiv, and on 14 August so did the Associated Press, whose stylebook many American newspapers follow.
+And they were heard. Airports began to change the spelling. In June 2019 the United States Board on Geographic Names switched to Kyiv, and on 14 August so did the Associated Press, whose stylebook many American newspapers follow. In October the International Air Transport Association (IATA) joined them, and in September 2020 so did the English Wikipedia. Since 2022, when Ukraine stood up to Russia's full-scale invasion, the Ukrainian name has been spreading faster still.
 
 The Kyiv Post had been spelling it that way since 1997.
 
@@ -44,9 +44,12 @@ The dish is now **chicken Kyiv**. In 2022 Sainsbury's in Britain, Woolworths in 
 
 ## Other names, the Ukrainian way
 
-- **Kharkiv**
-- **Lviv**
-- **Odesa**, with one s
-- **Ukraine**, without “the”
+The same rule works for every Ukrainian city: take the name from Ukrainian.
+
+- **Kharkiv**, not Kharkov
+- **Lviv**, not Lvov
+- **Odesa**, not Odessa: just one s
+- **Chornobyl**, not Chernobyl
+- **Ukraine**, not “the Ukraine”
 
 Now that you can say it, [take a walk through Kyiv](../../kyiv/).
