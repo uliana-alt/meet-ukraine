@@ -85,7 +85,7 @@ Drafts appear in `npm run dev` and `npm run build:drafts`, never in the publishe
 
 A card works the same way, in `src/content/cards/<slug>/`, with `after` naming the chapter it follows. It can also list `apps`. `tags` are shown at the top, such as “Ukrainian engineering”: choose from `cardTags` in `src/content/schemas.ts`, and add the words to `src/i18n/ui/` for a new one. Give it at least one fact: the build then refuses to publish the card until a person has checked it. The homepage lists all cards by title; the full block appears after the chapter.
 
-A guide, in `src/content/guides/<slug>/`, answers a question people type into search engines, such as “What is Ukraine known for?”. Its text links to the chapters and cards that tell the full story, with relative links (`../../air/`). List every fact it relies on in `facts`: they are not shown as figures, but the guide cannot be published until they are verified.
+A guide, in `src/content/guides/<slug>/`, answers a question people type into search engines, such as “What is Ukraine known for?”. Its text links to the chapters and cards that tell the full story, with relative links (`../../air/`). List every fact it relies on in `facts`: they are not shown as figures, but the guide cannot be published until they are verified. `art` in its `shared.yaml` puts a drawing under the intro. For a short story set apart, write it between `<aside>` and `</aside>`, with an empty line after the first and before the second.
 
 ## Adding a drawing
 

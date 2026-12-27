@@ -4,7 +4,7 @@ description: "How to say and spell the name of Ukraine's capital, and how Ukrain
 search:
   title: 'Kyiv or Kiev? How to pronounce and spell it'
   description: "It is Kyiv. How to pronounce the name of Ukraine's capital, where it comes from, and how Ukrainians won their #KyivNotKiev campaign, chicken included."
-intro: 'It is Kyiv. That is how the name of the city sounds in Ukrainian. Say it in two syllables, with the first one a little louder. Here is where the name comes from, and how Ukrainians got it spelled properly, even on a box of frozen chicken.'
+intro: 'It is Kyiv. That is how the name of the city sounds in Ukrainian. Say it in two syllables, with the first one a little louder. Read on to find out where the name comes from, and how Ukrainians got it spelled properly, even on a box of frozen chicken.'
 status: draft
 ---
 
@@ -53,6 +53,18 @@ You can read posts with the hashtag on [X](https://x.com/hashtag/KyivNotKiev), [
 ## The chicken is Kyiv too
 
 The dish is now **chicken Kyiv**. In 2022 Sainsbury's in Britain, Woolworths in Australia and Loblaw in Canada all announced the new name for their packets, and producers in New Zealand followed. Not everyone has got round to it yet, so you may still meet the old label. Now you know how to correct it.
+
+<aside>
+
+### The president and the chicken
+
+On 1 August 1991 President George H. W. Bush spoke to Ukraine's parliament. Ukraine was on its way to independence. He advised it not to hurry, and warned against “suicidal nationalism”.
+
+William Safire, a columnist at The New York Times, named it the **“Chicken Kiev” speech**, as the city was still spelled then. It was a joke about a dish, and about losing one's nerve. The name has stuck to the speech ever since.
+
+Ukrainians made up their own minds. **Twenty-three days later Ukraine declared its independence.** On 1 December more than ninety per cent of those who voted said yes to it. And on 25 December the man who announced that the United States recognised Ukraine was Bush himself.
+
+</aside>
 
 ## Other names, the Ukrainian way
 
