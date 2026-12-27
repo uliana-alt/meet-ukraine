@@ -30,6 +30,8 @@ Kiev передає російську назву міста, Kyiv — укра�
 
 Газета Kyiv Post писала Kyiv іще з 1997 року.
 
+Дописи з цим гаслом можна почитати в [X](https://x.com/hashtag/KyivNotKiev), [Instagram](https://www.instagram.com/explore/tags/kyivnotkiev/), [Facebook](https://www.facebook.com/hashtag/kyivnotkiev), [YouTube](https://www.youtube.com/hashtag/kyivnotkiev) і [Bluesky](https://bsky.app/hashtag/KyivNotKiev). Або додати свій.
+
 ## Котлета теж Kyiv
 
 Котлета по-київськи англійською тепер **chicken Kyiv**. 2022 року нову назву для своїх пачок оголосили британська мережа Sainsbury's, австралійська Woolworths і канадська Loblaw, а згодом до них долучилися виробники в Новій Зеландії. Перейменували її ще не всі, тож десь ви побачите й старий напис. Тепер ви знаєте, як його виправити.
