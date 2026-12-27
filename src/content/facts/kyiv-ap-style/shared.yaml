@@ -1,6 +1,6 @@
 claim: 'The AP Stylebook changed its spelling of the Ukrainian capital from Kiev to Kyiv on 14 August 2019.'
 value: { type: date, value: 2019-08-14 }
-verified: false
+verified: true
 sources:
   - title: 'Kiev no more: AP Stylebook changes spelling of Ukrainian capital to Kyiv'
     publisher: 'Kyiv Post'
