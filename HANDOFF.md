@@ -33,7 +33,8 @@ If two files disagree, `CLAUDE.md` wins.
 | Homepage records        | 11 records, none verified yet                                          |
 | `kyiv` chapter          | Full draft in both languages. Needs the owner's edits and a fact check |
 | `art` chapter           | Full draft in both languages. Needs the owner's edits and a fact check |
-| 4 guides                | Answers to what people search for. Drafts in both languages            |
+| `kyiv-or-kiev` guide    | **Text done**, approved by the owner on 27 December 2026               |
+| 3 more guides           | Answers to what people search for. Drafts in both languages            |
 | Map of the stories      | Built, 25 places. Draft texts                                          |
 | Pronunciations          | On every English page, with a list at `/en/pronunciation/`. Draft      |
 | Social preview images   | One for each page and language                                         |
@@ -121,8 +122,10 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 **To publish the four guides**
 
-- [ ] Read them in both languages (`src/content/guides/`): what Ukraine is known for, inventions, Ukraine for kids, Kyiv or Kiev
-- [ ] Check the facts with `../meet-ukraine-sources/guides.md`. A guide also needs the facts of the chapters it draws on, so guides come after those chapters. `kyiv-or-kiev` depends on one fact only and can go first
+- [ ] Read them in both languages (`src/content/guides/`): what Ukraine is known for, inventions, Ukraine for kids
+- [x] `kyiv-or-kiev`: the owner approved the text on 27 December 2026. Do not change it without asking
+- [ ] `kyiv-or-kiev`: confirm the fact `kyiv-ap-style` (AP Stylebook, 14 August 2019), then set it to `verified: true` and both texts to `ready`. It links to the `kyiv` chapter and the pronunciation list, so publish those with it or before it
+- [ ] Check the facts with `../meet-ukraine-sources/guides.md`. A guide also needs the facts of the chapters it draws on, so guides come after those chapters.
 
 **Homepage records**
 
