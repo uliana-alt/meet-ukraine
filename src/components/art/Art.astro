@@ -84,6 +84,63 @@ const exports: { key: UiKey; says: UiKey; share: number; place: number }[] = [
 ];
 const percent = new Intl.NumberFormat(locale, { style: 'percent' });
 
+/** Ukraine's places in the Global Innovation Index 2026, beside countries readers know. */
+const rankings: {
+  key: UiKey;
+  says: UiKey;
+  place: number;
+  others: Record<string, number>;
+}[] = [
+  {
+    key: 'rankings.models',
+    says: 'rankings.modelsSays',
+    place: 1,
+    others: { DE: 21, JP: 34, FR: 44 },
+  },
+  {
+    key: 'rankings.women',
+    says: 'rankings.womenSays',
+    place: 4,
+    others: { SE: 5, US: 10, GB: 14 },
+  },
+  {
+    key: 'rankings.online',
+    says: 'rankings.onlineSays',
+    place: 5,
+    others: { GB: 7, JP: 9, US: 17 },
+  },
+  {
+    key: 'rankings.it',
+    says: 'rankings.itSays',
+    place: 9,
+    others: { GB: 22, DE: 48, US: 57 },
+  },
+  {
+    key: 'rankings.students',
+    says: 'rankings.studentsSays',
+    place: 15,
+    others: { GB: 25, US: 28, DE: 34 },
+  },
+  {
+    key: 'rankings.apps',
+    says: 'rankings.appsSays',
+    place: 15,
+    others: { US: 20, GB: 24, FR: 28 },
+  },
+  {
+    key: 'rankings.energy',
+    says: 'rankings.energySays',
+    place: 25,
+    others: { GB: 42, US: 51, DE: 56 },
+  },
+  {
+    key: 'rankings.teachers',
+    says: 'rankings.teachersSays',
+    place: 28,
+    others: { DE: 46, US: 73, GB: 89 },
+  },
+];
+
 /** Names on the map of Rus, in the units of rus.ts. */
 const rusPlaces: {
   key: UiKey;
@@ -92,7 +149,7 @@ const rusPlaces: {
   dot?: boolean;
   at?: 'start' | 'middle';
 }[] = [
-  { key: 'rus.name', x: 270, y: -400, at: 'middle' },
+  { key: 'rus.name', x: 230, y: -370, at: 'middle' },
   { key: 'rus.kyiv', x: -105, y: -57, dot: true },
   { key: 'rus.novgorod', x: -42, y: -948, dot: true },
   { key: 'rus.carpathians', x: -720, y: 340, at: 'middle' },
@@ -1223,6 +1280,30 @@ const field = Array.from({ length: 60 }, (_, i) => {
 
 {name === 'cities' && <CityMap locale={locale} />}
 
+{name === 'rankings' && (
+  <div class="art art-rankings">
+    <ul role="list">
+      {rankings.map(({ key, says, place, others }) => (
+        <li class:list={{ top: place < 10 }}>
+          <strong>
+            {t('exports.place').replace('{value}', String(place))}
+          </strong>
+          <h2>{t(key)}</h2>
+          <p>{t(says)}</p>
+          <dl>
+            {Object.entries(others).map(([code, rank]) => (
+              <div>
+                <dt>{region.of(code)}</dt>
+                <dd>{rank}</dd>
+              </div>
+            ))}
+          </dl>
+        </li>
+      ))}
+    </ul>
+  </div>
+)}
+
 {name === 'rus' && (
   <figure class="art art-rus">
     <svg viewBox="-1150 -1400 2300 2150" aria-hidden="true">
@@ -1244,6 +1325,16 @@ const field = Array.from({ length: 60 }, (_, i) => {
           </text>
         </g>
       ))}
+      <g class="later">
+        <circle cx="352" cy="-653" r="17" />
+        <path d="M366 -640L575 -450" />
+        <text x="590" y="-395">
+          {t('rus.moscow')}
+        </text>
+        <text x="590" y="-315">
+          {t('rus.moscowLater')}
+        </text>
+      </g>
     </svg>
     <figcaption>{t('rus.note')}</figcaption>
   </figure>

@@ -59,6 +59,6 @@ Ukrainian cities are old, too. **Kyiv was already a capital when no document had
 - **Make a state easy to use.** Ukraine was the first country in the world to make the passport in your phone equal to the paper one. [Digital nation](../digital/)
 - **Stand up for freedom.** More than once, Ukrainians have gone out to the Maidan, Kyiv's main square, to remind those in power whom they serve. [Democracy](../democracy/)
 
-And a couple of records besides: Kyiv has the deepest metro station in Europe, Arsenalna, and the Ternopil region has the longest gypsum cave in the world, Optymistychna.
+And a couple of records besides: Kyiv has the deepest metro station in Europe, Arsenalna, and the Ternopil region has the longest gypsum cave in the world, Optymistychna. [Where else Ukraine is ahead of richer countries](../guides/ukraine-in-rankings/).
 
 **Large, ancient and capable.** If you remember only three words about Ukraine, let it be these.

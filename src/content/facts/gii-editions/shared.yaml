@@ -1,0 +1,8 @@
+claim: 'Ukraine has performed above expectations for its level of development in 14 editions of the Global Innovation Index, 2026 included.'
+value: { type: number, value: 14 }
+verified: false
+sources:
+  - title: 'GII 2026 results'
+    publisher: 'WIPO'
+    url: https://www.wipo.int/web-publications/global-innovation-index-2026/en/gii-2026-results.html
+    accessed: 2026-12-27

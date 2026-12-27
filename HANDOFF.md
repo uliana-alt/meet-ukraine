@@ -29,13 +29,13 @@ If two files disagree, `CLAUDE.md` wins.
 | `land` chapter          | Full draft in both languages. Needs the owner's edits and a fact check |
 | `democracy` chapter     | Full draft in both languages. Needs the owner's edits and a fact check |
 | `digital` chapter       | Full draft in both languages. Needs the owner's edits and a fact check |
-| `overview` chapter      | Full draft in both languages. Needs the owner's edits and a fact check |
+| `overview` chapter      | **Text done**, approved by the owner on 27 December 2026               |
 | `engineering` chapter   | Empty draft page. To be written later, when the owner says so          |
 | Homepage records        | 11 records, none verified yet                                          |
 | `kyiv` chapter          | Full draft in both languages. Needs the owner's edits and a fact check |
 | `art` chapter           | Full draft in both languages. Needs the owner's edits and a fact check |
 | `kyiv-or-kiev` guide    | **Text done**, approved by the owner on 27 December 2026               |
-| 3 more guides           | Answers to what people search for. Drafts in both languages            |
+| 4 more guides           | Answers to what people search for. Drafts in both languages            |
 | Map of the stories      | Built, 25 places. Draft texts                                          |
 | Pronunciations          | On every English page, with a list at `/en/pronunciation/`. Draft      |
 | Social preview images   | One for each page and language                                         |
@@ -100,7 +100,8 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 **To publish the `overview` chapter**
 
-- [ ] Read `overview` in both languages (`src/content/chapters/overview/`) and correct what sounds wrong or flat
+- [x] `overview`: the owner approved the Ukrainian text on 27 December 2026. Do not change it without asking
+- [ ] Read the English `overview` (`src/content/chapters/overview/en.md`) and correct what sounds wrong or flat
 - [ ] Check the facts with `../meet-ukraine-sources/overview.md`. Its first section lists what to check first
 
 **To publish the `kyiv` chapter**
@@ -169,7 +170,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 ## Next steps
 
-**Comparisons with what readers know are on every page that needs one** (27 December 2026). The evidence is in `../meet-ukraine-sources/additions/comparisons.md`. The Ukrainian texts have been reread for sentences that do not connect, and the same places were changed in English. The owner is now reviewing the pages. The opener of `overview` was redesigned (map beside the title). It was then rewritten in Ukrainian as one short overview of the whole country (map of Europe, table, the breadbasket, map of five cities, a map of Rus, a timeline of city ages, what Ukrainians can do). The English follows only when the owner has approved the Ukrainian: the English text there now is a first draft with the same sections. Still to do: reread the English texts in full. **Rankings:** the owner sent Ukraine's places in the Global Innovation Index and wants them presented with comparisons, not on `overview`. The checked table is in `../meet-ukraine-sources/additions/rankings-gii-2026.md`; the form awaits the owner's choice. **The owner will have the `land` (Chornozem) chapter rewritten** (27 December 2026): export figures already checked for it are at the end of `../meet-ukraine-sources/additions/chapters-overview.md`.
+**Comparisons with what readers know are on every page that needs one** (27 December 2026). The evidence is in `../meet-ukraine-sources/additions/comparisons.md`. The Ukrainian texts have been reread for sentences that do not connect, and the same places were changed in English. The owner is now reviewing the pages. The opener of `overview` was redesigned (map beside the title). It was then rewritten in Ukrainian as one short overview of the whole country (map of Europe, table, the breadbasket, map of five cities, a map of Rus, a timeline of city ages, what Ukrainians can do). The English follows only when the owner has approved the Ukrainian: the English text there now is a first draft with the same sections. Still to do: reread the English texts in full. **Rankings:** the owner sent Ukraine's places in the Global Innovation Index and asked for a page of their own: the guide `ukraine-in-rankings`, a draft in both languages. The checked table is in `../meet-ukraine-sources/additions/rankings-gii-2026.md`. The index is new every year, so the page needs updating each autumn. **The owner will have the `land` (Chornozem) chapter rewritten** (27 December 2026): export figures already checked for it are at the end of `../meet-ukraine-sources/additions/chapters-overview.md`.
 
 **Seven new pages, approved by the owner on 27 December 2026, but not to be started yet.** The order is: the review of every page (myth-busting out, new facts in), then the owner's own review of the pages, then the new pages, so that all the writing rules are settled first. The pages: the Ukrainian language, Christmas, symbols, how old Ukraine is, famous people born in Ukraine, names, folklore. “How old is Ukraine?” is a full chapter (`history`), which answers the question directly near the top; the others are guides unless the owner says otherwise. The evidence and the dates are in `../meet-ukraine-launch/search-plan.md`.
 

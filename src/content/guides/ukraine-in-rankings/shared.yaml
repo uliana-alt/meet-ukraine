@@ -1,0 +1,59 @@
+order: 5
+art: rankings
+facts:
+  - gii-place
+  - gii-editions
+sources:
+  - title: 'Ukraine ranking in the Global Innovation Index 2026'
+    publisher: 'WIPO'
+    url: https://www.wipo.int/edocs/gii-ranking/2026/ua.pdf
+    accessed: 2026-12-27
+  - title: 'GII 2026 results'
+    publisher: 'WIPO'
+    url: https://www.wipo.int/web-publications/global-innovation-index-2026/en/gii-2026-results.html
+    accessed: 2026-12-27
+  - title: 'Appendix III – Sources and definitions'
+    publisher: 'WIPO'
+    url: https://www.wipo.int/web-publications/global-innovation-index-2026/en/appendix-iii-sources-and-definitions.html
+    accessed: 2026-12-27
+  - title: 'Utility models'
+    publisher: 'WIPO'
+    url: https://www.wipo.int/en/web/patents/topics/utility_models
+    accessed: 2026-12-27
+  - title: 'United Kingdom ranking in the Global Innovation Index 2026'
+    publisher: 'WIPO'
+    url: https://www.wipo.int/edocs/gii-ranking/2026/gb.pdf
+    accessed: 2026-12-27
+  - title: 'United States of America ranking in the Global Innovation Index 2026'
+    publisher: 'WIPO'
+    url: https://www.wipo.int/edocs/gii-ranking/2026/us.pdf
+    accessed: 2026-12-27
+  - title: 'Germany ranking in the Global Innovation Index 2026'
+    publisher: 'WIPO'
+    url: https://www.wipo.int/edocs/gii-ranking/2026/de.pdf
+    accessed: 2026-12-27
+  - title: 'France ranking in the Global Innovation Index 2026'
+    publisher: 'WIPO'
+    url: https://www.wipo.int/edocs/gii-ranking/2026/fr.pdf
+    accessed: 2026-12-27
+  - title: 'Japan ranking in the Global Innovation Index 2026'
+    publisher: 'WIPO'
+    url: https://www.wipo.int/edocs/gii-ranking/2026/jp.pdf
+    accessed: 2026-12-27
+  - title: 'Sweden ranking in the Global Innovation Index 2026'
+    publisher: 'WIPO'
+    url: https://www.wipo.int/edocs/gii-ranking/2026/se.pdf
+    accessed: 2026-12-27
+  - title: 'China ranking in the Global Innovation Index 2026'
+    publisher: 'WIPO'
+    url: https://www.wipo.int/edocs/gii-ranking/2026/cn.pdf
+    accessed: 2026-12-27
+read:
+  en:
+    - 'https://www.wipo.int/edocs/gii-ranking/2026/ua.pdf'
+    - 'https://www.wipo.int/web-publications/global-innovation-index-2026/en/gii-2026-results.html'
+    - 'https://www.wipo.int/web-publications/global-innovation-index-2026/en/appendix-iii-sources-and-definitions.html'
+  uk:
+    - 'https://www.wipo.int/edocs/gii-ranking/2026/ua.pdf'
+    - 'https://www.wipo.int/web-publications/global-innovation-index-2026/en/gii-2026-results.html'
+    - 'https://www.wipo.int/web-publications/global-innovation-index-2026/en/appendix-iii-sources-and-definitions.html'

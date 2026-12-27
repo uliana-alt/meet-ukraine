@@ -375,9 +375,91 @@
   letter-spacing: 0.12em;
 }
 
+/* Not there yet, so it is grey: an empty circle, and a line to a note beside the map */
+.art-rus .later :is(circle, path) {
+  fill: none;
+  stroke: #5d6675;
+  stroke-width: 7;
+}
+
+.art-rus .later path {
+  stroke-width: 5;
+}
+
+.art-rus .later text {
+  fill: #a3adbd;
+  font-size: 66px;
+  font-weight: 400;
+}
+
 .art-rus figcaption {
   margin-block-start: 1rem;
   font-size: 1.0625rem;
+}
+
+/* A place in the world for each card, with the places of countries the reader knows */
+.art-rankings ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.art-rankings li {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto 1fr auto;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: var(--day);
+  color: #fff;
+}
+
+.art-rankings .top {
+  background: var(--night);
+}
+
+.art-rankings strong {
+  color: var(--wheat);
+  font-size: 4rem;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.art-rankings h2 {
+  margin: 0;
+  font-size: 1.6rem;
+  line-height: 1.15;
+}
+
+.art-rankings p {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.45;
+}
+
+.art-rankings dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin: 0.5rem 0 0;
+  padding-block-start: 0.75rem;
+  border-block-start: 1px solid rgb(255 255 255 / 0.4);
+  font-size: 1.0625rem;
+}
+
+.art-rankings dl div {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.art-rankings dd {
+  margin: 0;
+  font-weight: 700;
 }
 
 /* A line of time to scale. Ukrainian cities stand on one side, others on the other. */

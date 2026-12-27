@@ -56,6 +56,8 @@ Cards carry a tag at the top, such as “Ukrainian engineering”. A tag must be
 
 Guides: short pages that answer what people type into search engines, such as “What is Ukraine known for?” (asked for by the owner in December 2026). They lead to the chapters.
 
+The guide `ukraine-in-rankings` holds world rankings, each beside the places of countries readers know. `overview` only links to it, to stay short (owner, December 2026).
+
 Extras: a map and a pronunciation glossary (audio later).
 
 ## Tech stack

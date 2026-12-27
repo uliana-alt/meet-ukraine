@@ -1,0 +1,8 @@
+claim: 'Ukraine ranks 67th among the 139 economies in the Global Innovation Index 2026.'
+value: { type: number, value: 67 }
+verified: false
+sources:
+  - title: 'Ukraine ranking in the Global Innovation Index 2026'
+    publisher: 'WIPO'
+    url: https://www.wipo.int/edocs/gii-ranking/2026/ua.pdf
+    accessed: 2026-12-27
