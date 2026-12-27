@@ -24,6 +24,7 @@ export const artNames = [
   'europe',
   'exports',
   'cities',
+  'rus',
   'ages',
   'overlay',
   'mriya',
@@ -76,7 +77,13 @@ export const artNames = [
 export type ArtName = (typeof artNames)[number];
 
 /** These drawings follow the text that explains them. The others come before it. */
-export const artAfterText: ArtName[] = ['overlay', 'exports', 'cities', 'ages'];
+export const artAfterText: ArtName[] = [
+  'overlay',
+  'exports',
+  'cities',
+  'rus',
+  'ages',
+];
 
 /** On wide screens these drawings stay in place while the text moves past them. */
 export const pinnedArt: ArtName[] = [

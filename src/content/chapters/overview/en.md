@@ -40,9 +40,15 @@ They stand in different corners of the country, and each has its own age and its
 
 ## How old is Ukraine?
 
-Ukraine has been independent since 1991. **But the first state with its capital in Kyiv arose more than 1,100 years ago.** Historians call it Kyivan Rus. At its height it reached from the Carpathians to the Volga, and from the Black Sea to the Baltic.
+Ukraine has been independent since 1991. **But the first state with its capital in Kyiv arose more than 1,100 years ago.** People of the time simply called it Rus (<span lang="uk">«Русь»</span>). The name “Kyivan Rus” came from historians in the nineteenth century. At its height it reached from the Carpathians to the Volga, and from the Black Sea to the Baltic.
 
-A chronicler wrote down the word “Ukraine” in 1187, more than half a century before Berlin first appeared in a document. Its cities are old, too. Compare them with ones you know.
+**The heir of Rus is Ukraine.** Its capital and Saint Sophia Cathedral are here, and the trident that Prince Volodymyr stamped on his coins became the Ukrainian coat of arms. Muscovy later took over the name of Rus: in 1721 Tsar Peter I named his state Russia and proclaimed it an empire. Ukrainians, meanwhile, went on being called Ruthenians for centuries, in some places until the twentieth.
+
+A chronicler wrote down the word “Ukraine” in 1187, more than half a century before Berlin first appeared in a document.
+
+## How old are the cities?
+
+Ukrainian cities are old, too. **Kyiv was already a capital when no document had yet mentioned Moscow or Berlin.** Compare them with cities you know.
 
 ## What Ukrainians can do
 

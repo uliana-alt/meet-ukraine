@@ -436,6 +436,11 @@
     padding: 0 var(--edge);
   }
 
+  & .art-rus {
+    inline-size: min(56rem, 100% - 2 * var(--edge));
+    margin: var(--space-l) auto;
+  }
+
   & .art-exports {
     inline-size: min(var(--column), 100% - 2 * var(--edge));
     margin: var(--space-l) auto;
@@ -597,6 +602,14 @@
     }
 
     &:nth-of-type(6) {
+      --from: var(--night);
+      --sky: var(--night);
+      --fade: 0rem;
+
+      color: #fff;
+    }
+
+    &:nth-of-type(7) {
       --from: var(--night);
       --sky: var(--dawn);
     }

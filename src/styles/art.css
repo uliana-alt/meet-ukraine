@@ -326,6 +326,60 @@
   }
 }
 
+/* Rus at its height. Its area is a tint, today's Ukraine a line */
+.art-rus svg {
+  display: block;
+  inline-size: 100%;
+  border-radius: 1rem;
+  background: var(--day);
+}
+
+.art-rus .land {
+  fill: var(--night);
+  stroke: rgb(255 255 255 / 0.25);
+  stroke-width: 3;
+}
+
+.art-rus .extent {
+  fill: var(--sun);
+  fill-opacity: 0.85;
+}
+
+.art-rus :is(.today, .rivers) {
+  fill: none;
+}
+
+.art-rus .rivers {
+  stroke: var(--day);
+  stroke-width: 9;
+}
+
+.art-rus .today {
+  stroke: #fff;
+  stroke-width: 11;
+}
+
+.art-rus text {
+  fill: var(--night);
+  font-size: 74px;
+  font-weight: 700;
+}
+
+.art-rus .water text {
+  fill: #fff;
+  font-weight: 400;
+}
+
+.art-rus .name text {
+  font-size: 150px;
+  letter-spacing: 0.12em;
+}
+
+.art-rus figcaption {
+  margin-block-start: 1rem;
+  font-size: 1.0625rem;
+}
+
 /* A line of time to scale. Ukrainian cities stand on one side, others on the other. */
 .art-ages {
   --line: 0.5rem;
@@ -357,7 +411,7 @@
 .art-ages ol::after {
   inset-block-start: calc(var(--since) * 100%);
   background: var(--sun);
-  transform: scaleY(var(--p));
+  transform: scaleY(min(1, var(--p) * 2));
   transform-origin: 0 0;
 }
 
@@ -456,7 +510,7 @@
 
   .art-ages ol::after {
     inset-inline-start: calc(var(--since) * 100%);
-    transform: scaleX(var(--p));
+    transform: scaleX(min(1, var(--p) * 2));
   }
 
   .art-ages li,

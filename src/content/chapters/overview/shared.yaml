@@ -6,6 +6,7 @@ sections:
   - art: overlay
   - art: exports
   - art: cities
+  - art: rus
   - art: ages
   - {}
 sources:
@@ -133,6 +134,22 @@ sources:
     publisher: 'Library of Congress'
     url: https://guides.loc.gov/residence-act
     accessed: 2026-12-27
+  - title: 'Rus’'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CR%5CU%5CRushDA.htm
+    accessed: 2026-12-28
+  - title: 'Russia'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CR%5CU%5CRussia.htm
+    accessed: 2026-12-28
+  - title: 'Trident'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrident.htm
+    accessed: 2026-12-28
+  - title: 'Русь, а не Київська Русь! Чому важливо називати правильно'
+    publisher: 'Укрінформ'
+    url: https://www.ukrinform.ua/rubric-society/4003201-rus-a-ne-kiivska-rus-comu-vazlivo-nazivati-pravilno.html
+    accessed: 2026-12-28
 read:
   en:
     - 'http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CY%5CKyivanRushDA.htm'
