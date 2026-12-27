@@ -90,3 +90,27 @@ sources:
     publisher: 'Kyiv Post'
     url: https://www.kyivpost.com/uk/post/81450
     accessed: 2026-12-25
+  - title: 'Кібернетична техніка: зародження і розвиток наукового напряму в Україні'
+    publisher: 'Вісник НАН України'
+    url: https://nasu-periodicals.org.ua/index.php/visnyk/article/download/10103/9290/18624
+    accessed: 2026-12-27
+  - title: 'MTender'
+    publisher: 'Quintagroup'
+    url: https://quintagroup.com/cms/cases/mtender
+    accessed: 2026-12-27
+  - title: 'Українська кібернетика. Випробовуючи людський фактор'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/ukrainian-cybernetics-glushkov/28703734.html
+    accessed: 2026-12-27
+  - title: 'How the Soviets invented the internet and why it didn’t work'
+    publisher: 'Aeon'
+    url: https://aeon.co/essays/how-the-soviets-invented-the-internet-and-why-it-didnt-work
+    accessed: 2026-12-27
+  - title: 'Відкритий код у Дії: ділимося досвідом цифровізації державних сервісів зі світом'
+    publisher: 'Дія'
+    url: https://diia.gov.ua/news/vidkritij-kod-u-diyi-dilimosya-dosvidom-cifrovizaciyi-derzhavnih-servisiv-zi-svitom
+    accessed: 2026-12-27
+  - title: 'Код «Дії» відкривають для розробників з інших країн'
+    publisher: 'Укрінформ'
+    url: https://www.ukrinform.ua/rubric-technology/3839537-kod-dii-vidkrivaut-dla-rozrobnikiv-z-insih-krain.html
+    accessed: 2026-12-27

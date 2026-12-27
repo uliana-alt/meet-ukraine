@@ -22,6 +22,10 @@ In other words, a woman would paint over her own work time after time, and never
 
 They mixed their paint with egg yolk and put it on with their fingers and with cat hair. A brush made of it is called a <span lang="uk">«котячка»</span>, _kotiachka_, and you can't make one unless the cat agrees. Nataliia Rybak, who paints in Petrykivka today, calls it diplomatic work. You never hold the cat by force. You snip a little fur, very gently, from under a paw and under the chin, and afterwards the cat receives **a tasty fee** (<span lang="uk">«смачний гонорар»</span>).
 
+Kateryna Bilokur, from Bohdanivka, a village in what is now the Kyiv region, painted with cat hair too. She made her own brushes: a bit of cat, a bit of cow, a cherry twig, a scrap of metal from a tin can. They came out as fine as needles. In the spring of 1940 she heard the singer Oksana Petrusenko on the radio, in a folk song about a viburnum in the meadow (<span lang="uk">«Чи я в лузі не калина була»</span>), and wrote her a letter. She addressed it to “Kyiv, the Academic Theatre, Oksana Petrusenko” (<span lang="uk">«Київ, академічний театр, Оксані Петрусенко»</span>). With it she sent a viburnum of her own, drawn on a scrap of canvas.
+
+The letter arrived. That same year Bilokur's paintings were shown at an exhibition in Poltava, and later the museum of folk decorative art in Kyiv gave them a large hall of their own.
+
 In 2013 UNESCO added Petrykivka painting to its list of humanity's intangible cultural heritage. The cats are still working.
 
 ## The cushion that got there first
@@ -43,6 +47,8 @@ Sonia Delaunay was born in Ukraine and brought up by relatives in Saint Petersbu
 The client paid nothing. He had only just been born.
 
 When it was finished, Sonia took a second look. The scraps had fallen into place as if a Cubist had arranged them. She and her husband, Robert, began trying the same thing on other objects and on canvas. Once the blanket had done its duty in the cradle, it was mounted and framed. In 1962 Delaunay boasted that galleries were showing it as **“one of the first abstract paintings”**. Today it belongs to the Centre Pompidou.
+
+Sonia took on cars as well. In 1967, when she was over eighty, she was invited to design the colours for a Matra sports car, which was to be sold in aid of medical research. She gave some thought to road safety. She didn't want other drivers to stare and have an accident, she explained. She also chose the colours so that they would blend into blue once the car was moving.
 
 Late in life she dictated her memoirs. Her passion for pure colour had a simple explanation, she said. These were the colours of her childhood, of Ukraine, of village weddings where red and green dresses with ribbons flew about in the dance.
 
@@ -72,9 +78,11 @@ Mariia Prymachenko was seventeen. She was minding geese by the river in Bolotnia
 
 The neighbours ordered a stove. They paid with a piglet. The piglet grew up and had eight of her own, and for several years the family lived off **the artist's first fee**.
 
-Then animals nobody had ever seen moved into her pictures: a blue lion, a Ukrainian cobra, creatures without a name in any textbook. In 1937 her work travelled to the World's Fair in Paris. The painter Mykola Hlushchenko, who lived in France for many years, used to say that Picasso stopped in front of it and bowed to the genius of this Ukrainian woman. There is no way to check that now.
+Then animals nobody had ever seen moved into her pictures: a blue lion, a Ukrainian cobra, creatures without a name in any textbook. In 1937 her work travelled to the World's Fair in Paris.
 
-What she thought of Picasso, though, we do know. One day a journalist brought an album of his work to Bolotnia. Prymachenko leafed through it for a long time. Then she gave her verdict:
+Prymachenko wrote the captions for her animals herself, mostly on the back and often in rhyme: “Ada the little dog isn't afraid of a snake” (<span lang="uk">«Собачка Ада не боїться гада»</span>), or “A billion years have flown, and monkeys like these were never known” (<span lang="uk">«Мільярд літ прогуло, а таких мавп не було»</span>). She also has an idler who lay down under an apple tree so that an apple would fall into his mouth. It hit him on the forehead.
+
+Idlers weren't the only ones she judged. One day a journalist brought an album of Picasso's work to Bolotnia. Prymachenko leafed through it for a long time. Then she gave her verdict:
 
 > “No, in our village they wouldn't understand this.”
 

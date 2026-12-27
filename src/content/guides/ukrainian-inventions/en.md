@@ -12,13 +12,15 @@ status: draft
 
 **The kerosene lamp.** Lviv, 1853. Two pharmacists, Jan Zeh and Ignacy Łukasiewicz, lit the first lamp of its kind in the pharmacy. Lviv belonged to the Austrian Empire at the time, and Poland remembers Łukasiewicz with pride as well.
 
-**Postal codes for a whole country.** Kharkiv, 1932. Some cities, such as London, already had postal districts of their own. The Kharkiv system covered all of what was then Soviet Ukraine, about 25,000 places. Local historians consider it the first of its kind in the world.
+**Postal codes for a whole country.** Kharkiv, 1932. A single system covered all of what was then Soviet Ukraine, about 25,000 places. Local historians consider it the first of its kind in the world.
 
 **The kidney transplant.** On 3 April 1933 Yurii Voronyi became the first surgeon to give one person the kidney of another. It happened in Kherson or in Kharkiv. [His father has probably helped you too](../../science/).
 
 **The pointer in programming.** Kyiv, 1955. In the Address Language of Kateryna Yushchenko and Volodymyr Koroliuk, one memory cell could refer to another. [Your phone does the same](../../cards/pointer/).
 
 **Welding in space.** Kyiv, 1969. A machine called Vulkan, from the Paton Institute, [welded metal where nothing weighs anything](../../space/).
+
+**Welding living tissue.** Kyiv. After an injury and an operation on his leg, Borys Paton, the director of the same institute, began to wonder: what if tissue could be welded instead of stitched? Engineers and surgeons set to work together. The edges of a wound are clamped, a high-frequency current passes through, and protein from the cells themselves holds them together. Surgeons call it the boiled egg effect. By 2004 more than two thousand people had been operated on this way in Kyiv's clinics.
 
 **Masks that stay on your face.** Odesa. The technology behind Snapchat's masks was made by [a team that had been told it was impossible](../../cards/snapchat-masks/).
 
@@ -33,6 +35,8 @@ status: draft
 **A vaccine against cholera.** Volodymyr Khavkin, from Odesa, developed it in Paris and [tried it on himself](../../science/).
 
 **Streptomycin, the first antibiotic to treat tuberculosis.** Albert Schatz found it in the laboratory of Selman Waksman, who was born in the Podillia region of Ukraine. [A chicken helped](../../science/).
+
+**The head that shrank the hard disk.** Lubomyr Romankiw, who spent his childhood in Zhovkva, near Lviv, was still learning English when he started school in Canada. When words failed him, he wrote his answers to the problems in Ukrainian, and his teachers found someone to translate. In the 1970s, by then at IBM in the United States, he and David Thompson invented the thin-film magnetic head. Disks could now hold far more, while becoming smaller and cheaper.
 
 ## Ahead of their time
 

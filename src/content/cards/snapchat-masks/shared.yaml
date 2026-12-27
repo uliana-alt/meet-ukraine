@@ -20,3 +20,15 @@ sources:
     publisher: 'Kyiv Post'
     url: https://archive.kyivpost.com/technology/preparing-ipo-snap-reveals-sum-acquisition-ukrainian-startup-looksery.html
     accessed: 2026-12-26
+  - title: 'Standings for ACM-ICPC 2015 World Finals'
+    publisher: 'Competitive Programming Hall Of Fame'
+    url: https://cphof.org/standings/icpc/2015
+    accessed: 2026-12-27
+  - title: 'Шаровари, вінок і гопак: в Snap розробили лінзи до Дня незалежності України'
+    publisher: 'dev.ua'
+    url: https://dev.ua/news/sharovary-vinok-i-hopak-v-snap-rozrobyly-linzy-do-dnia-nezalezhnosti-ukrainy
+    accessed: 2026-12-27
+  - title: 'Snap creates exclusive lenses for Ukraine’s Independence Day'
+    publisher: 'AIN'
+    url: https://en.ain.ua/2021/08/20/snap-creates-lenses-for-independence-day-of-ukraine
+    accessed: 2026-12-27

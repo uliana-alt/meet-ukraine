@@ -13,6 +13,8 @@ He was born in 1901 to a Jewish family, when Budaniv belonged to Austria-Hungary
 
 The boy from Budaniv became a teacher of actors. He started from the system of the director Konstantin Stanislavski and developed it in his own way. An actor had to recall a smell, a touch or a sound from real life, and the true feeling would come back by itself. The newspapers simply called it the Method. In 1953 two thousand people applied to his studio, and he took two. Dustin Hoffman got in at the sixth attempt.
 
+The sheets where actors signed in for class in 1955 are now kept by the Library of Congress. On 29 April Paul Newman left a bold signature, and soon after him Marilyn Monroe left a faint one. Even the taxi driver was learning to act: Patricia Bosworth, a member of the studio, recalled that he drove Strasberg all over New York in return for free lessons.
+
 Then, at seventy-three, the teacher had to sit the exam himself. Al Pacino persuaded Francis Ford Coppola to give him a part in the second “Godfather”. Strasberg played the old gangster Hyman Roth and was nominated for an Oscar.
 
 **He lost it to another actor in the same film: his own pupil, De Niro.**

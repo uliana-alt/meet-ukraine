@@ -24,7 +24,13 @@ The programme that launched the first satellite was led by Serhii Korolov, who w
 
 “Carol of the Bells” is a Ukrainian song, “Shchedryk” (<span lang="uk">«Щедрик»</span>). [There isn't a single bell in it](../../cards/shchedryk/). And the tune of “Hava Nagila” came from Sadhora, now a district of the city of Chernivtsi. [At first it had no words](../../cards/hava-nagila/).
 
+In the Carpathian Mountains, meanwhile, herders talked from one mountain to the next on the trembita, a long wooden horn that can be heard ten kilometres (six miles) away. The best ones, they say, are made from a spruce that has been struck by lightning.
+
 ## Art
+
+Before Easter, Ukrainians write on eggs. The word for a decorated egg, pysanka, comes from the verb “to write” (<span lang="uk">«писати»</span>). You draw a pattern in beeswax, dip the egg in dye, go back to the wax, and at the very end melt it all off, so that every colour appears at once. The pysanka has been on UNESCO's heritage list since 2024, and in the town of Kolomyia it has a museum of its own, which looks like a giant pysanka.
+
+Ukraine has given the world great cinema too. In Brussels in 1958, more than a hundred critics and historians voted for the best films of all time, and one of the twelve chosen was “Earth” (<span lang="uk">«Земля»</span>), a silent film by Oleksandr Dovzhenko, shot in the Poltava region.
 
 Petrykivka painting, which UNESCO lists as part of humanity's heritage, is done with a brush made of cat hair. Mariia Prymachenko's animals look like nothing else on Earth, and Kazymyr Malevych was born in Kyiv. [A cow for a sack of pictures, and other prices](../../art/).
 

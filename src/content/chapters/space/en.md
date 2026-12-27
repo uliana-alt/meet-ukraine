@@ -48,6 +48,8 @@ Korolov, whose name you may have seen spelled Korolyov, survived Stalin's labour
 
 The whole world wanted to know who was behind this, but it was a secret. The newspapers simply wrote “the Chief Designer”. **People learned his name in January 1966, from the announcement of his death.**
 
+Today you can pay him a visit. The single-storey house in Zhytomyr where he was born is now a museum, and across the road there is a hall called “Space” (<span lang="uk">«Космос»</span>). It holds a capsule that has been in orbit, and you are allowed to look inside. They say it still smells of space. The same hall keeps nine milligrams of lunar soil. Kondratyuk has a crater on the Moon, and Zhytomyr has a pinch of the Moon itself.
+
 ## The city that built rockets
 
 In the 1940s work began on a car factory in Dnipro. In 1951 the factory was given a different job.
@@ -66,7 +68,9 @@ On 20 November 1998 the first part of the International Space Station went into 
 
 To build a home in space, you need its parts to find each other. In October 1967 two spacecraft managed this for the first time with no people on board. They searched for each other, moved closer and docked, all by themselves. The equipment that guided them was made in Kyiv.
 
-Then the parts have to be joined together. Kyiv is home to the Paton Institute, where they know just about everything there is to know about welding. In the 1960s its people were asked a question that nobody had ever had to ask before: can you weld metal in a place where nothing weighs anything? In October 1969 their apparatus, called Vulkan, **carried out the first welding in space**. In 1984 two cosmonauts left their station with a hand tool from the same institute, and they cut, soldered and welded metal out in open space.
+Then the parts have to be joined together. Kyiv is home to the Paton Institute, where they know just about everything there is to know about welding. In the 1960s its people were asked a question that nobody had ever had to ask before: can you weld metal in a place where nothing weighs anything? They tried it first aboard an aircraft, where weightlessness lasts half a minute at most. Then, in October 1969, their apparatus, called Vulkan, **carried out the first welding in space**. In 1984 two cosmonauts left their station with a hand tool from the same institute, and they cut, soldered and welded metal out in open space.
+
+In the same October that Vulkan was at work, two astronomers from Kyiv University, Klym Churiumov and Svitlana Herasymenko, were back in Kyiv, going through the photographic plates from an expedition. One plate had come out spoiled, and while they were still away Herasymenko had wanted to throw it out. Luckily, she thought better of it, because on that plate was a comet nobody knew about. It now carries both their surnames, and you may have seen it spelled Churyumov–Gerasimenko. In November 2014 a European probe touched down on it, the first landing on a comet in history. When Herasymenko saw it close up, she said that it reminded her of a lady's boot.
 
 ## Twenty more seconds
 
@@ -85,6 +89,8 @@ He had brought along a Ukrainian flag and the “Kobzar”, the poems of Taras S
 So let us return to August 1962 and the man with the radio.
 
 He was singing for Korolov. The Chief Designer, whose name could not be spoken in public, loved this song. Some say that he asked for it himself, and that he sang along from the ground.
+
+There was already a Falcon in orbit. That was the call sign of Andriyan Nikolayev, who was flying in the neighbouring spacecraft. On the radio, Popovych was Golden Eagle (<span lang="uk">«Беркут»</span>).
 
 Why am I not a falcon, why can't I fly? Generations of Ukrainians had sung those words standing on the ground. Up where Popovych was, the question no longer made sense, so he sang it differently.
 

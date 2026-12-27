@@ -13,3 +13,32 @@ facts:
   - shchedryk-premiere
   - diia-passport
   - independence-yes
+sources:
+  - title: 'Pysanka, Ukrainian tradition and art of decorating eggs'
+    publisher: 'UNESCO Intangible Cultural Heritage'
+    url: https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134
+    accessed: 2026-12-27
+  - title: 'Easter egg'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CA%5CEasteregg.htm
+    accessed: 2026-12-27
+  - title: 'Єдиний у світі музей писанки відзначає 25-річчя'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/24785846.html
+    accessed: 2026-12-27
+  - title: 'The Greatest: A First ‘Best’ Chance'
+    publisher: 'Keyframe, Fandor'
+    url: https://keyframe.fandor.com/first-and-foremost/
+    accessed: 2026-12-27
+  - title: '10 знакових українських фільмів, які були створені до 1991 року'
+    publisher: 'Межа'
+    url: https://mezha.ua/articles/10-znakovih-ukrajinskih-filmiv-do-1991-316973/
+    accessed: 2026-12-27
+  - title: 'Trembita'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrembitaIT.htm
+    accessed: 2026-12-27
+  - title: 'Духові інструменти Гуцульщини'
+    publisher: 'ZAXID.NET'
+    url: https://zaxid.net/duhovi_instrumenti_gutsulshhini_n1448031
+    accessed: 2026-12-27

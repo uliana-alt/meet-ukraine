@@ -18,7 +18,7 @@ The laboratory had several lamps, but only one of them gave off the rays they ne
 
 Ivan Puluj studied to be a priest and became a physicist. In 1881 he made a lamp that shone with a cold light. Inside its glass bulb stood a slanted plate, coated with a substance that glowed when the current was on. The lamp won an award at an exhibition in Paris and went into production, and in time it reached laboratories on both sides of the ocean.
 
-Nobody knew what else it could do, and neither did Puluj. Then, at the end of 1895, Wilhelm Röntgen announced that he had found invisible rays that pass through the human body. Röntgen was the first to understand that this was something new. What Puluj understood was that **for fourteen years he had owned one of the best lamps in the world** for producing them.
+At the end of 1895 Wilhelm Röntgen discovered invisible rays that pass through the human body. Puluj looked at his lamp with new eyes. It turned out that **for fourteen years he had owned one of the best lamps in the world** for producing them.
 
 He set to work. By early February his X-ray pictures had been printed in Paris, and in the spring they appeared in London too. Two to five seconds were enough to take one. In Prague, where he taught, he demonstrated the rays to a full hall. In the audience sat a small boy named Egon Erwin Kisch, who would grow up to be a famous reporter. Many years later he remembered seeing a safe, a Great Dane and a man lit up from within on the stage, and, for the first time in his life, **living, moving skeletons inside living people**.
 
@@ -77,6 +77,10 @@ The father's patterns now help people find the nearest hospital. **The son showe
 
 ## Whatever was at hand
 
+In September 1916, in Odesa, an eye doctor named Volodymyr Filatov had to rebuild a patient's lower eyelid. He took the material from the patient. He rolled a flap of the person's own skin into a tube and did not cut it off completely, so that it would stay alive until it had taken root in its new place. The method became known as Filatov's round stalk. Such stalks rebuilt faces, and until the 1970s they were the main way of closing large defects in the skin.
+
+But what he wanted most was to give people back their sight. The cornea, the clear window of the eye, sometimes turns cloudy and has to be replaced. But where could so many new ones come from? Filatov proved that the cornea of someone who has died will do, as long as the eye is kept cold, at three or four degrees Celsius. In 1949 he performed his thousandth transplant with his own hands. The story goes that people addressed their letters to him simply “The institute where they make eyes”.
+
 In 1950, in the woods of Feofaniia outside Kyiv, in what had once been the guest house of a monastery, Serhii Lebediev's engineers switched on a machine that could calculate. It had six thousand vacuum tubes, and they all lit up at once. The room turned into the tropics. **The ceiling had to be taken apart** to let the heat out.
 
 Two mathematicians gave the machine a problem that each of them had already solved on his own. Their answers matched, but the machine's was different. Lebediev sat down and spent a whole day working through everything by hand. The next day he came in smiling. The machine was right and the people were wrong, both of them, in exactly the same place.
@@ -86,6 +90,8 @@ The machine, known as MESM, is often called the first electronic computer in con
 In Kyiv itself, meanwhile, the surgeon Mykola Amosov was short of one small thing: a valve for the human heart. In the early 1960s Kyiv had no way of buying one abroad. The nylon needed to sew one could not be found in the country either. But Amosov did have a nylon shirt, which he had brought back from Italy. **The first valves were cut out of it.**
 
 Within six months the fabric stiffened, and the patients had to be operated on again. So he kept looking. In 1965 he created a valve on which blood clots did not form, **the first of its kind in the world**.
+
+Amosov ran a second team as well as his clinic, a department that built models of how the mind works. There, in the first half of the 1970s, they made a robot called TAIR, a three-wheeled cart controlled by a network of a hundred artificial “neurons”. It was tested in the park beside the clinic. The cart was given a place to go, and on the way it had to steer around trees, benches and passers-by on its own.
 
 ## Next time
 

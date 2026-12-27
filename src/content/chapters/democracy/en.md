@@ -28,7 +28,7 @@ The man they chose had to refuse. Then he had to refuse again. They coaxed him, 
 
 Then he was handed the mace, and the old Cossacks **put a handful of earth on his head**. It meant: you are not our master, you are our servant.
 
-Guillaume de Beauplan, a French engineer who spent seventeen years in these lands, wrote that the Cossacks killed any man who refused. Historians think he was exaggerating: the curses and threats were part of the ceremony. Another of his remarks rings truer. The otaman's power is absolute, he wrote, yet **he does nothing without the council**.
+Guillaume de Beauplan, a French engineer who spent seventeen years in these lands, described how a new otaman was greeted. The man promised to serve his comrades faithfully. Everyone clapped and shouted “Glory! Glory!” (<span lang="uk">«Слава! Слава!»</span>), and then the Cossacks bowed to him one by one, and he gave them his hand. The otaman's power is absolute, Beauplan wrote, yet **he does nothing without the council**.
 
 ## The hetman who promised not to take offence
 
@@ -70,7 +70,9 @@ And Kyiv came to the square. “The Maidan was drowning in flowers” (<span lan
 
 On 15 October about a hundred thousand people gathered. **On 17 October the prime minister resigned.**
 
-A year later everyone was asked about independence. On 1 December 1991 more than ninety per cent of those who voted said yes. There was a majority in every region, in Kyiv, in Crimea and in Sevastopol.
+That year had begun with outstretched hands. On 21 January people formed a human chain from Kyiv through Zhytomyr, Rivne and Lviv all the way to Ivano-Frankivsk, about seven hundred kilometres. It was their way of remembering how two Ukrainian republics had joined into one in 1919. In the Rivne region the buses that had been booked never set off. People there had seen that coming, and one of the organisers recalls that seventy thousand reached the road in private vehicles. Even the official count for the whole chain was four hundred and fifty thousand.
+
+The following year everyone was asked about independence. On 1 December 1991 more than ninety per cent of those who voted said yes. There was a majority in every region, in Kyiv, in Crimea and in Sevastopol.
 
 The square is now called Independence Square, Maidan Nezalezhnosti. The whole world knows it simply as the Maidan.
 
@@ -93,6 +95,8 @@ On 21 November 2013 the government halted its preparations for an agreement with
 > Mustafa Nayyem, 21 November 2013
 
 It reads like an invitation to a stroll. The protest lasted ninety-four days.
+
+On 7 December a piano appeared in front of the line of police guarding the president's offices. It had been bought second-hand and painted blue and yellow overnight in a garage, and the police had been told it was on its way to somebody's home. Markiian Matsekh, aged twenty-two, took off his jacket, sat down facing the riot shields and played Chopin. In the cold his fingers would hardly move, so the concert lasted a minute and a half. The photograph went round the world. Soon there were pianos on Khreshchatyk too, and ten years later passers-by were still playing the street pianos of central Kyiv.
 
 On the night of 10 to 11 December, security forces surrounded the square. Only a few hundred people were left on it. Then, above the city, the bells of St Michael's Golden-Domed Cathedral began to ring. Ivan Sydor, a young bell-ringer, was using the biggest ones, because they carry furthest. He rang for more than four hours, until his hands bled.
 

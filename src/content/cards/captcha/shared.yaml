@@ -20,3 +20,11 @@ sources:
     publisher: 'High Signal Security'
     url: https://ramimac.me/history-of-captcha
     accessed: 2026-12-26
+  - title: 'Maximum Impact'
+    publisher: 'STORIED, University of Illinois'
+    url: https://storied.illinois.edu/maximum-impact/
+    accessed: 2026-12-27
+  - title: 'The Levchin Prize for Real-World Cryptography'
+    publisher: 'IACR, Real World Crypto Symposium'
+    url: https://rwc.iacr.org/LevchinPrize/winners.html
+    accessed: 2026-12-27

@@ -23,7 +23,7 @@ status: draft
 - **Pryvit** (<span lang="uk">«Привіт»</span>) means “Hi!”
 - **Diakuiu** (<span lang="uk">«Дякую»</span>) means “Thank you!”
 
-## Five surprises
+## Eight surprises
 
 **A brush from a cat.** In the village of Petrykivka, artists paint flowers with a brush made of cat hair. Nobody ever holds the cat by force, and after its haircut it gets a treat. [More about art](../../art/).
 
@@ -35,6 +35,12 @@ status: draft
 
 **A chicken that helped doctors.** The microbe behind an important medicine turned up in the throat of a healthy chicken. The scientist Selman Waksman joked that the chicken deserved the credit. [More about science](../../science/).
 
+**A flea in golden shoes.** An artist called Mykola Siadrystyi fitted a real flea with golden shoes. He also drilled along the inside of a hair and stood a rose in it, like a flower in a vase. For the finest movements he held his breath, or even worked between two beats of his heart. His museum is in the Kyiv Pechersk Lavra, an old monastery.
+
+**A house made of mammoth.** In the village of Mezhyrich, a man was digging a cellar in his yard when he hit a mammoth bone. The spot turned out to be a camp of ancient hunters, with four buildings made of mammoth bones. They probably sheltered there from the cold. One building took at least twenty skulls. The camp is about 18,000 years old, roughly four times as old as the Great Pyramid in Egypt.
+
+**A train run by children.** There is a narrow-gauge railway in a Kyiv park. Children drive the trains, work as conductors and look after the station, while experienced instructors keep watch. Anyone can ride, even grown-ups.
+
 ## Quiz
 
 1. Which is bigger, Ukraine or France?
@@ -42,8 +48,9 @@ status: draft
 3. How many wheels did the Mriya have?
 4. Which bird flies up to the house in the song “Shchedryk”?
 5. How many letters are there in the Ukrainian alphabet?
+6. Which insect was given golden shoes?
 
-**Answers:** 1. Ukraine. 2. A cat. 3. Thirty-two. 4. [A swallow](../../cards/shchedryk/). 5. Thirty-three.
+**Answers:** 1. Ukraine. 2. A cat. 3. Thirty-two. 4. [A swallow](../../cards/shchedryk/). 5. Thirty-three. 6. A flea.
 
 ## Questions for the classroom
 

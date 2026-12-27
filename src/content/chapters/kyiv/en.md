@@ -28,7 +28,9 @@ On 31 December 1989 the first passengers walked in. They went along the platform
 
 ## A pupil was here
 
-Now up to Saint Sophia. The cathedral is about a thousand years old, and people have been writing on its walls for almost as long.
+Now up to Saint Sophia. Above the altar the Virgin raises her hands in prayer, six metres tall. She is made of about two million little cubes of coloured glass, and people have long believed that as long as she is there, Kyiv will stand. The company in the stair towers is merrier: musicians and acrobats look out from the walls, painted there in the eleventh century.
+
+The cathedral is about a thousand years old, and people have been writing on its walls for almost as long.
 
 Researchers have found some seven thousand inscriptions, in Church Slavonic, Greek, Latin, Armenian and Polish. People scratched prayers, news and jokes. The scholar Viacheslav Korniienko describes some of them as humorous. Others show that there was a school here, because the children left **their grammar exercises** on the walls.
 
@@ -44,7 +46,9 @@ The story goes that it was a bet. His fellow architects insisted that nothing co
 
 He built it with something that made the people of Kyiv laugh: cement. Grey powder, they said, was no match for good Kyiv brick. So Horodetskyi showed them what it could do. Lizards crept over the walls, frogs sat down on the roof with their mouths wide open, and two elephants carried the rainwater away through their trunks.
 
-When the scaffolding came down, somebody in the crowd is supposed to have shouted, “What a chimaera!” (<span lang="uk">«Ото химера!»</span>). It has been the House with Chimaeras ever since. There isn't, as it happens, a single real chimaera on it.
+When the scaffolding came down, somebody in the crowd is supposed to have shouted, “What a chimaera!” (<span lang="uk">«Ото химера!»</span>). It has been the House with Chimaeras ever since.
+
+The owner suited the house. He was one of the first people in Kyiv to have a car. The story goes that he first drove it down Khreshchatyk in leather shorts and driving goggles, with a monkey on his shoulder, and that the horses reared as he passed.
 
 ## Seventy horses and one motor
 
@@ -58,7 +62,11 @@ In 1905 a shorter way opened nearby, straight up the slope. The carriages, motor
 
 ## Halshka's gift
 
-At the bottom the ball rolls out onto Kontraktova Square. Here, in October 1615, a noblewoman named Halshka Hulevychivna signed a paper and gave away her estate. On this land, she decided, there would be a school.
+At the bottom the ball rolls out onto Kontraktova Square, the square of contracts. Every winter merchants and landowners used to come down to Podil for a fair. They traded in wheat, and later in sugar, and they signed contracts. The Contracts House is still standing.
+
+One Kyiv meeting of those days needed no contract. In February 1847 Franz Liszt met Princess Carolyne von Sayn-Wittgenstein in the city. She believed in him as a composer. The next year he gave up the life of a travelling virtuoso for good and settled in Weimar, and she followed him there.
+
+Halshka's paper is older than the fair. In October 1615 a noblewoman named Halshka Hulevychivna signed it and gave away her estate. On this land, she decided, there would be a school.
 
 It taught languages, arithmetic and music, and also rhetoric, the art of persuading people. It was open to every class of society. The school grew into the Kyiv-Mohyla Academy, and from the academy came Hetman Ivan Mazepa, the philosopher Hryhorii Skovoroda, and Pylyp Orlyk, the same Orlyk who would later set written limits on a hetman's power.
 

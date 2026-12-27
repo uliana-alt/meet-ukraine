@@ -16,11 +16,11 @@ A swallow in the middle of winter? Long ago, people in Ukraine welcomed the new 
 
 ## Four notes
 
-Mykola Leontovych, a composer and teacher, started from that folk song. Out of its short tune he made a piece for a whole choir, in which some voices hold on to the same four notes while others grow up around them. The student choir of Kyiv University first sang “Shchedryk” (<span lang="uk">«Щедрик»</span>) in December 1916.
+Mykola Leontovych, a composer and teacher, started from that folk song. The teacher was still taking lessons himself, and this was his homework: to rework a folk song so that one motif keeps repeating. He worked on it for years. Out of the short folk tune he made a piece for a whole choir, in which some voices hold on to the same four notes while others grow up around them. The student choir of Kyiv University first sang “Shchedryk” (<span lang="uk">«Щедрик»</span>) in December 1916.
 
 ## A choir instead of ambassadors
 
-Two years later Ukraine was a republic, and it needed to introduce itself to the world. The state sent Europe a choir. The conductor Oleksandr Koshyts took it from Prague to Barcelona, and everywhere “Shchedryk” was the audience's favourite.
+Two years later Ukraine was a republic, and it needed to introduce itself to the world. The state sent Europe a choir. The conductor Oleksandr Koshyts took it from Prague to Barcelona, and everywhere “Shchedryk” was the audience's favourite. Sometimes listeners passed up cards asking for it, or for another song they loved that was not on the programme that evening.
 
 On 5 October 1922, a rainy Thursday, the choir walked on stage at Carnegie Hall in New York. In its singing, the New York Herald heard **“the heave of the deep sea”**. Leontovych did not live to see that evening.
 

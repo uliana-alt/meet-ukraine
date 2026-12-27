@@ -11,8 +11,8 @@ The year is 1868. Józef Korzeniowski, nine years old, is studying a map of Afri
 
 He grew up, became a sailor, took the name Joseph Conrad, and did go there. What he saw became “Heart of Darkness”, in which a sailor travels up a river, deep into Africa, to find the mysterious Kurtz. The hero of the story also remembers his childhood, a map and its blank spaces. **And he says almost word for word what little Conrad said: “When I grow up I will go there.”**
 
-In the late 1970s the director Francis Ford Coppola moved this journey to the war in Vietnam. He kept the river. He kept Kurtz too, played by Marlon Brando. But you will not find Conrad's name in the credits of “Apocalypse Now”.
+In the late 1970s the director Francis Ford Coppola moved this journey to the war in Vietnam. He kept the river. He kept Kurtz too, played by Marlon Brando. Coppola had sent the actor the book in advance, but Brando turned up for filming without having read it. The director gave him another copy. This time he read it.
 
-Cinema borrowed more than that from him. The ship in “Alien” is called the Nostromo, after another of his novels.
+Cinema is fond of Conrad. Ridley Scott made his first feature film, “The Duellists”, from one of his stories. Then came “Alien”, where the ship is called the Nostromo, after a Conrad novel.
 
-People still argue about where exactly the writer was born: some say Berdychiv, others the nearby village of Terekhove. Berdychiv has a Conrad museum in its monastery. Terekhove has a village museum, and in it there is a map. It shows the places he did go to.
+The writer was born in Berdychiv or in the nearby village of Terekhove, and both remember him. Berdychiv has a Conrad museum in its monastery, where a display case was made for a fragment of the Otago, a sailing ship he once commanded. Terekhove has a village museum, and in it there is a map. It shows the places he did go to.

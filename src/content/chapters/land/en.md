@@ -22,6 +22,8 @@ Dig into a Ukrainian field. The spade goes into black, and then more black, and 
 
 Grass made this soil. Feather grass grew on the steppe, died back year after year, and its roots turned to humus. Burrowing animals stirred the mixture. You can still see their filled-in tunnels, dark blots in the pale clay below.
 
+One stretch of feather-grass steppe was kept on purpose. In 1898, in the south of Ukraine, a landowner named Friedrich Falz-Fein took it out of farming so that it could stay as it was. This was Askania-Nova, the oldest nature reserve in the world to be founded on open steppe.
+
 When scientists set about naming soils, they listened to the peasants, who simply called them by their colour. **That is how “black earth”, chornozem, entered science.**
 
 Ukraine has more than thirty-four million hectares of black soils. **That is an area larger than Italy.**
@@ -34,13 +36,15 @@ As much grain reaches us from the Black Sea, he said, as from everywhere else pu
 
 Leukon, the Bosporan king, charged Athenian merchants no duty and loaded their ships first. Athens thanked him in its own way: it made him a citizen and voted him a golden crown. The decrees were carved in stone and set up in three places: in the Bosporan Kingdom, at Piraeus, the port of Athens, and by the way out of the Black Sea.
 
-Demosthenes wanted to win his case, and historians still argue over whether he exaggerated. But one of his details is easy to check on a map. Leukon, he said, had opened a second port for grain, every bit as good as the first. It was in Crimea, and it was called Theodosia. **It is still there: Feodosia.**
+The trade was already old. Back in the fifth century BC, Herodotus had set down who lived to the north of Olbia, a Greek city on the Black Sea coast. Among the peoples there were Scythian farmers. They grew grain, he wrote, not to eat but to sell.
+
+And one detail in Demosthenes' speech is easy to check on a map. Leukon, he said, had opened a second port for grain, every bit as good as the first. It was in Crimea, and it was called Theodosia. **It is still there: Feodosia.**
 
 ## The Chumak Way
 
 In Ukrainian the Milky Way has another name: **the Chumak Way** (<span lang="uk">«Чумацький Шлях»</span>). It is named after the men who hauled goods across the steppe by ox cart.
 
-At first the chumaks went for salt and fish. In the nineteenth century, more and more often, they carried wheat to the sea. They set out before sunrise. Their great carts, built with almost no iron, held up to a tonne and a half. A day's journey was some twenty kilometres. In front rode the otaman, a leader the chumaks elected themselves. The cook was excused from all other work.
+At first the chumaks went for salt and fish. In the nineteenth century, more and more often, they carried wheat to the sea. They set out before sunrise. Their great carts, built with almost no iron, held up to a tonne and a half. A day's journey was some twenty kilometres. In front rode the otaman, a leader the chumaks elected themselves. The cook was excused from all other work. On the lead cart there was often a rooster. It woke the caravan while it was still dark, and its crowing guided back anyone who had got lost in the steppe.
 
 A chumak packed two shirts. One was soaked in tar against rain, dust and insects, and stayed on for the whole journey. The other was kept clean, in case he died on the way.
 
@@ -78,9 +82,11 @@ The works fell silent long ago, but you can still hear the family name at any Uk
 
 A seed is the smallest cargo that can change a country.
 
-In the 1870s Mennonites, German-speaking farmers from southern Ukraine, settled in Kansas. Family stories say they brought their seed in trunks and kitchen crocks. Historians argue over whether it happened that way. But hard winter wheat from the Ukrainian steppe took to the Great Plains better than what was growing there, and **a vast number of the wheats grown in Kansas today descend from it**.
+In the 1870s Mennonites, German-speaking farmers from southern Ukraine, settled in Kansas. Family stories say they brought their seed in trunks and kitchen crocks. Hard winter wheat from the Ukrainian steppe took to the Great Plains better than what was growing there, and **a vast number of the wheats grown in Kansas today descend from it**.
 
 In 1900 the American scientist Mark Carleton went looking for something hardier still. He found it in Starobilsk, in eastern Ukraine. The wheat was named Kharkof, after Kharkiv, and by his own estimate it was giving Kansas half its harvest fourteen years later. It was this wheat, he wrote, that had practically made Montana a wheat state.
+
+In Canada, meanwhile, Fife's three ears had found an heir. In the winter of 1903–1904 Charles Saunders was sorting through new varieties without a mill or an oven. So he took a few grains from each stalk, chewed them, and judged by the dough in his mouth whether they would make good bread. That is how he found Marquis, the child of Fife's wheat and one from India. By 1918 it was being sown from Nebraska to northern Saskatchewan.
 
 In Myronivka, near Kyiv, the plant breeder Vasyl Remeslo did what had cost Fife nearly his whole crop, only the other way round. He sowed spring wheat just before winter, and kept whatever survived. In 1963 the result reached the fields: Myronivska 808. **In some years it grew on more than ten million hectares.** German farmers had a pet name for it: Miro.
 

@@ -107,3 +107,31 @@ sources:
     publisher: 'Листи до приятелів'
     url: https://lysty.net.ua/os-ya-sokil/
     accessed: 2026-12-25
+  - title: 'Експозиція “Космос”'
+    publisher: 'cosmosmuseum.info'
+    url: https://cosmosmuseum.info/ekspozicija-kosmos/
+    accessed: 2026-12-27
+  - title: 'Космічна мрія музею Сергія Корольова'
+    publisher: 'Укрінформ'
+    url: https://www.ukrinform.ua/rubric-technology/3089121-kosmicna-mria-muzeu-sergia-korolova.html
+    accessed: 2026-12-27
+  - title: 'Зварювання в космосі'
+    publisher: 'Енциклопедія Сучасної України'
+    url: https://esu.com.ua/article-16595
+    accessed: 2026-12-27
+  - title: 'Борис Патон винаходи: як український геній зварив танки, космос і живі тканини'
+    publisher: 'visnyk-nanu.org.ua'
+    url: https://visnyk-nanu.org.ua/borys-paton-vynahody-yak-ukrayinskyj-genij-zvaryv-tanky-kosmos-i-zhyvi-tkanyny/
+    accessed: 2026-12-27
+  - title: "How The 'Rosetta' Comet Discovery Narrowly Avoided The Soviet Dustbin"
+    publisher: 'Radio Free Europe/Radio Liberty'
+    url: https://www.rferl.org/a/rosetta-comet-discovery-saved-from-soviet-garbage/26688851.html
+    accessed: 2026-12-27
+  - title: 'Happy birthday! An interview with Svetlana Gerasimenko'
+    publisher: 'European Space Agency'
+    url: https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Happy_birthday_An_interview_with_Svetlana_Gerasimenko
+    accessed: 2026-12-27
+  - title: 'Клим Іванович Чурюмов: людина та комета'
+    publisher: 'Universe Space Tech'
+    url: https://universemagazine.com/klym-ivanovych-churyumov-lyudyna-ta-kometa/
+    accessed: 2026-12-27

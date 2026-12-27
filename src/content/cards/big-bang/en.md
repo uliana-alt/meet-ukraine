@@ -15,4 +15,8 @@ In America, Gamow and his student Ralph Alpher took up the question of where mat
 
 Alpher, Gamow. Almost alpha and gamma. Only beta was missing, so Gamow added a friend, the physicist Hans Bethe. **And so, in 1948, the story of the universe began with alpha, beta, gamma.**
 
+They celebrated the paper with a bottle of liqueur. Gamow redid the label: where the name of the drink had been, it says YLEM, from an ancient Greek word for the stuff the world was made of. The bottle is now on show at the National Air and Space Museum in Washington.
+
 The name “Big Bang” came from a rival of the theory, the astronomer Fred Hoyle. He meant to make fun of it.
+
+Gamow, meanwhile, had found a new puzzle, DNA. In 1954 he founded the RNA Tie Club, with twenty places, one for each amino acid. Members were entitled to a tie. Francis Crick, one of the discoverers of the structure of DNA, kept his.

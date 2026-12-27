@@ -26,6 +26,8 @@ When you are short of space, you have to be clever. Instead of the number itself
 
 In 1955, together with Volodymyr Koroliuk, Yushchenko built this idea into the Address Language, one of the world's first high-level programming languages. It ran on a computer called Kyiv. According to Yushchenko's son, that machine was taught to recognise letters, both printed and handwritten.
 
+Before the winter of 1961 it had helped to make steel as well. In a steelworks in what is now Kamianske, instruments took readings from a converter, the huge vessel in which iron becomes steel. A teleprinter sent them to Kyiv, more than three hundred kilometres away. The computer did the sums and told the operator exactly when to tip the vessel.
+
 Today the note about the key is called a pointer. Everyone who has learned to program knows it. **Few of them know that one of the first such notes was written in a forest outside Kyiv.**
 
 ## The well
@@ -46,17 +48,21 @@ The cosmonauts took advice from colleagues in Georgia, found some programmers, a
 
 And everyone saw. A cancer centre had bought fifty “devices with a holder and an attachment” (<span lang="uk">«пристрій з тримачем із насадкою»</span>). They were mops. The education department in Sumy wanted to buy a capuchin monkey. Nobody offered to sell one, but Viktor Nestulia, an analyst at Transparency International, asked the question out loud: “And why do you need a capuchin?” (<span lang="uk">«А навіщо вам капуцин?»</span>). Once every expense had to be reported, the system even acquired a pie, price eight hryvnias.
 
-In London, Prozorro won a world award for public procurement. Some people still try to be clever. But how the winners were chosen used to be, as one businessman puts it, “a secret under seven seals” (<span lang="uk">«таємницею за сімома печатками»</span>). **Now anyone can ask about the capuchin.**
+In London, Prozorro won a world award for public procurement. And next door, Moldova built a system of its own, MTender, on the Prozorro code. Some people still try to be clever. But how the winners were chosen used to be, as one businessman puts it, “a secret under seven seals” (<span lang="uk">«таємницею за сімома печатками»</span>). **Now anyone can ask about the capuchin.**
 
 ## A state in your pocket
 
-The app is called Diia. It is short for “the State and I” (<span lang="uk">«Держава і я»</span>), and it is also simply the Ukrainian word for action.
+In the early 1960s some young computer scientists in Kyiv were seeing in the New Year, and invented themselves a country. Cybertonia (<span lang="uk">«Кібертонія»</span>) had a constitution, a currency on punched cards, and a council of robots headed by a robot that played the saxophone. Instead of invitations to their parties, the Cybertonians issued joke passports, and even marriage certificates.
+
+Sixty years on, the joke is a government service. The app is called Diia. It is short for “the State and I” (<span lang="uk">«Держава і я»</span>), and it is also simply the Ukrainian word for action.
 
 On 23 August 2021 the passport in Diia became equal in law to the paper one. **Ukraine was the first country in the world to do this.** You show your screen, and that is enough. You need the booklet only to cross the border.
 
 After that, much of what people used to queue for moved into the phone. A baby is born: one application brings the birth certificate, the tax number and the benefits. You are selling your car: you send the buyer a QR code, and the buyer signs and picks the number plates. A fine takes a minute to pay, though that makes it no more enjoyable.
 
 In 2026 Diia has **more than twenty-four million users**. That same year the United Nations compared online public services in 194 countries. Ukraine came sixth in the world and second in Europe.
+
+The recipe has been shared. In March 2024 the Ministry of Digital Transformation opened up the code of Diia, so that other countries could build apps of their own on it. For test runs it was populated with imaginary citizens, complete with imaginary data. Cybertonia would have approved.
 
 ## A state in a suitcase
 

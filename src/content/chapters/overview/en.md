@@ -24,6 +24,10 @@ A brass button used to shine at its foot.
 
 > _Rub it and make a wish,_ visitors were told, _and it will come true._
 
+In these same mountains grows a forest that is in no hurry either. Uholka-Shyrokyi Luh is considered the largest primeval beech forest in Europe. In 2010 scientists from Ukraine and Switzerland spent two months living there in camps and measuring the trees. A young beech can stand in the shade for more than a hundred years, until an old neighbour falls and lets in the light.
+
+The oldest beech whose rings could be counted reliably was at least 464 years old. When it sprouted, Shakespeare had not yet been born. Its trunk was only 63 centimetres thick.
+
 ## Try it on for size
 
 How big is Ukraine? A number won't tell you much. Take a country you know and lay it on top.
@@ -41,6 +45,8 @@ In 1816 an astronomer, Friedrich Struve, and an army surveyor, Carl Tenner, set 
 The line begins at Hammerfest in Norway, on the shore of the Arctic Ocean, and crosses ten of today's countries. For more than a century afterwards, its figures were used to calculate the shape of the Earth. In 2005 UNESCO added it to the World Heritage List, the first monument of science and technology to be included.
 
 It ends near the Danube delta, in the Ukrainian village of Stara Nekrasivka. The address is simple: Poshtova Street, which means Post Street. **There stands one end of the ruler that measured the planet.**
+
+Downstream, where the Danube meets the sea, Ukraine is still growing. This is the youngest part of the delta, only about three hundred years old. New islands and spits appear, and every year the edge of the land moves further out to sea: by thirty centimetres in some places, by thirty metres in others.
 
 ## A hundred metres on their stomachs
 
@@ -67,6 +73,8 @@ Put the building we are about to visit into this shaft and it would vanish compl
 ## End of the line
 
 And here it is. Kharkiv, Freedom Square, the Derzhprom building: nine towers of glass and concrete, sixty-three metres high, built in the 1920s. Bridges link the towers far above the ground, so people cross from one to the next without coming down. And it was placed so that the setting sun would shine right through it.
+
+When the foundations of this skyscraper were being dug, the builders came across mammoth bones. They were taken to the Museum of Nature nearby.
 
 Look back. You left mountains where a stone remembers the level of the sea. You passed a labyrinth with no end in sight. You slept through a capital on its high bank. And in all that time, nobody once asked for your passport at a border.
 

@@ -15,6 +15,10 @@ Then they gave the app to ordinary people, who held the phone sideways and compl
 
 “We taught people how to take selfies,” said the lead designer, Lidiya Bogdanovich.
 
-In 2015 Looksery, an American company with a team in Odesa, was bought by Snapchat for 150 million dollars in cash and shares. On the wall of the Odesa office hung a board where Monastyrshin used to write down what the company was worth.
+In May 2015 Monastyrshin was in Marrakech, competing in the world finals of the student programming contest. His Odesa university team finished ahead of Princeton and Stanford. Snapchat itself had started out as the idea of Stanford students.
 
-Six years on, Bogdanovich said that her three-year-old daughter already held a phone the right way. And her grandparents still did not know the words “augmented reality”. They just said “funny faces”.
+That same year Looksery, an American company with a team in Odesa, was bought by Snapchat for 150 million dollars in cash and shares. On the wall of the Odesa office hung a board where Monastyrshin used to write down what the company was worth.
+
+In August 2021, for the thirtieth anniversary of Ukraine's independence, Snapchat let people try on a traditional wreath or a Cossack forelock, or dance the hopak.
+
+That same summer, Bogdanovich said that her three-year-old daughter already held a phone the right way. And her grandparents still did not know the words “augmented reality”. They just said “funny faces”.
