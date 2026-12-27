@@ -18,6 +18,16 @@ There is [a list of other Ukrainian names and how to say them](../../pronunciati
 
 “Kiev” comes from the Russian name of the city, and “Kyiv” from the Ukrainian one (<span lang="uk">«Київ»</span>). English got used to the first over the centuries. Then an independent country appeared on the map, with its own name for its own capital.
 
+## Why it matters
+
+Think of a friend whose name you have been getting wrong. Once they tell you how it goes, you say it their way from then on. It costs you nothing, and it means a lot to them.
+
+A city is no different. Kyiv is what its own people call it, in their own language. When you write Kyiv, you take the name straight from Ukrainian and not by way of Russian. You show that you see Ukraine as it is: **a country with its own language, its own history and its own voice**. The Christian Science Monitor, an American newspaper, put it simply when it switched to Kyiv in 2009: “We like to call people what they want to be called.”
+
+You have probably done this before. In 1995, the same year Ukraine made “Kyiv” official, Bombay officially became Mumbai, the name its Marathi speakers had always used.
+
+So say Kyiv, and write Kyiv. It is one short word, and to a Ukrainian it says: **I know who you are**.
+
 ## The eldest brother's city
 
 The name most likely means “Kyi's city”. An old chronicle tells of three brothers, Kyi, Shchek and Khoryv, and their sister, Lybid. Each brother lived on a hill of his own. Together they founded a city and named it **after the eldest**. Shchek's hill, the chronicler adds, is called Shchekavytsia, and Khoryv's is Khoryvytsia.
