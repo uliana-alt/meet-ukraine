@@ -44,7 +44,7 @@ And if the hetman breaks the people's rights and liberties, his officers and cou
 
 **A ruler had promised, in writing, not to be offended by criticism.** The Constitution of the United States was still seventy-seven years away.
 
-The agreement is usually called the Constitution of Pylyp Orlyk. It was in force only briefly, from 1711 to 1713, and only on the right bank of the Dnipro. It was also a child of its time: it gave only one faith the right to live in the country. The next time, Ukrainians would write that part differently.
+The agreement is usually called the Constitution of Pylyp Orlyk. It was in force from 1711 to 1713 on the right bank of the Dnipro.
 
 ## A hundred karbovantsi
 

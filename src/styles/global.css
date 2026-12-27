@@ -73,3 +73,8 @@ blockquote p {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+/* Added by src/keep-together.ts, for example around “An-225”. */
+.unbroken {
+  white-space: nowrap;
+}

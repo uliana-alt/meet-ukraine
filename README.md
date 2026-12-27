@@ -118,6 +118,7 @@ Cloudflare Web Analytics counts visits. The domain is at Cloudflare, which adds 
 - Folder names (slugs) are short, lower case, in English, with hyphens.
 - No UI text in components, no numbers or dates typed by hand where a fact exists, no links that start with `/`.
 - Links to other sites open in a new tab. `src/middleware.ts` does this for every page, so write plain links. Links within the site stay in the same tab.
+- Write ordinary spaces and hyphens. `src/keep-together.ts` keeps «у Києві», “105 metres”, “An-225” and the like on one line on every page. Add new cases there, with a test.
 - CSS uses variables and logical properties (`margin-inline`, not `margin-left`).
 - Small commits, with a subject that says what changes: “Add space chapter draft”. Run `npm run check` first.
 - Comments explain why, not what.
