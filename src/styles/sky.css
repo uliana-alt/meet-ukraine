@@ -1339,10 +1339,6 @@
       --network: #f00;
     }
 
-    & .networks .bluesky {
-      --network: #1185fe;
-    }
-
     /* A short story set apart from the text */
     & aside {
       max-inline-size: var(--text);

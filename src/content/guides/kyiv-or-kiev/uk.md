@@ -53,7 +53,6 @@ Kyiv — одне коротке слово. А для українця воно
 <li class="instagram"><a href="https://www.instagram.com/explore/tags/kyivnotkiev/"><strong>Instagram</strong> <span>#KyivNotKiev</span> <small>Фото й відео</small></a></li>
 <li class="facebook"><a href="https://www.facebook.com/hashtag/kyivnotkiev"><strong>Facebook</strong> <span>#KyivNotKiev</span> <small>Дописи</small></a></li>
 <li class="youtube"><a href="https://www.youtube.com/hashtag/kyivnotkiev"><strong>YouTube</strong> <span>#KyivNotKiev</span> <small>Відео</small></a></li>
-<li class="bluesky"><a href="https://bsky.app/hashtag/KyivNotKiev"><strong>Bluesky</strong> <span>#KyivNotKiev</span> <small>Дописи</small></a></li>
 </ul>
 
 ## Котлета теж Kyiv
@@ -75,6 +74,8 @@ Kyiv — одне коротке слово. А для українця воно
 ## Як допомогти іноземцеві
 
 Англійською немає нашого звука «и», тож ідеально не вийде, і це не страшно. Попросіть сказати **KEE-iv**, а не KEE-yev: це ближче до української назви. Складів два, перший голосніший. Він звучить як слово key, а другий римується з give.
+
+Є й проста підказка. Кожен, хто говорить англійською, знає слово **naïve**: дві крапки над літерою і дві голосні поруч. **Kyïv** влаштовано так само. І крапки тут не випадкові: це наша літера ї.
 
 ## Інші назви, теж по-українськи
 
