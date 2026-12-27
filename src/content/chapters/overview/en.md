@@ -1,6 +1,6 @@
 ---
 title: Ukraine in the world
-description: A train across a whole country, a stone that everyone misread, a labyrinth with no end in sight, and a chance to try Ukraine on for size.
+description: A train across a whole country, a stone that remembers the sea, a labyrinth with no end in sight, and a chance to try Ukraine on for size.
 search:
   title: 'How big is Ukraine compared with your country?'
   description: 'Is Ukraine bigger than France, the UK or Texas? Lay it over other countries, then cross the largest country entirely in Europe by train.'
@@ -14,15 +14,15 @@ That is 1,325 kilometres without a single border. In a straight line, it is abou
 
 Here, **it is all one country**.
 
-## The stone that everyone misread
+## The stone that remembers the sea
 
-Before we board, let's take a walk. By the roadside near Rakhiv stands a white and blue obelisk with a Latin inscription from 1887. The local guidebook used to explain that on this very spot, scientists had worked out the exact centre of Europe. A brass button shone at its foot. Rub it, visitors were told, and your wish will come true.
+Before we board, let's take a walk. By the roadside near Rakhiv stands a white and blue obelisk with a Latin inscription from 1887. There are mountains all around it. What it tells you about is the sea.
 
-The trouble is, the inscription says nothing of the kind.
+Geographers from Austria-Hungary set up seven of these markers around the empire, to measure heights from. They took sea level at Trieste, on the Adriatic, and carried it inland step by step, all the way to the Carpathians. **High in the mountains, this stone holds a record of the level of the sea.**
 
-Geographers from Austria-Hungary set up seven of these markers around the empire, to measure heights from. They took sea level at Trieste, on the Adriatic, and carried it inland step by step. There isn't a word on the stone about the centre of Europe.
+A brass button used to shine at its foot.
 
-No need to be disappointed. The centre of Europe has more than one address: Slovakia has a stone of its own, and Lithuania has a centre of its own. The one near Rakhiv keeps something rarer. **High in the mountains, it holds a record of the level of the sea.**
+> _Rub it and make a wish,_ visitors were told, _and it will come true._
 
 ## Try it on for size
 

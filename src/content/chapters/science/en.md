@@ -18,7 +18,7 @@ The laboratory had several lamps, but only one of them gave off the rays they ne
 
 Ivan Puluj studied to be a priest and became a physicist. In 1881 he made a lamp that shone with a cold light. Inside its glass bulb stood a slanted plate, coated with a substance that glowed when the current was on. The lamp won an award at an exhibition in Paris and went into production, and in time it reached laboratories on both sides of the ocean.
 
-Nobody knew what else it could do, and neither did Puluj. Then, at the end of 1895, Wilhelm Röntgen announced that he had found invisible rays that pass through the human body. **Röntgen was the first to understand that this was something new.** What Puluj understood was that for fourteen years he had owned one of the best lamps in the world for producing them.
+Nobody knew what else it could do, and neither did Puluj. Then, at the end of 1895, Wilhelm Röntgen announced that he had found invisible rays that pass through the human body. Röntgen was the first to understand that this was something new. What Puluj understood was that **for fourteen years he had owned one of the best lamps in the world** for producing them.
 
 He set to work. By early February his X-ray pictures had been printed in Paris, and in the spring they appeared in London too. Two to five seconds were enough to take one. In Prague, where he taught, he demonstrated the rays to a full hall. In the audience sat a small boy named Egon Erwin Kisch, who would grow up to be a famous reporter. Many years later he remembered seeing a safe, a Great Dane and a man lit up from within on the stage, and, for the first time in his life, **living, moving skeletons inside living people**.
 

@@ -24,7 +24,7 @@ Grass made this soil. Feather grass grew on the steppe, died back year after yea
 
 When scientists set about naming soils, they listened to the peasants, who simply called them by their colour. **That is how “black earth”, chornozem, entered science.**
 
-You may hear that Ukraine has a quarter of all the chornozem in the world. It doesn't, and there is no need to exaggerate. Ukraine has more than thirty-four million hectares of black soils. **That is an area larger than Italy.**
+Ukraine has more than thirty-four million hectares of black soils. **That is an area larger than Italy.**
 
 ## A stone in three ports
 

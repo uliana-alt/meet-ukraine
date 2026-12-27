@@ -1,10 +1,10 @@
 ---
 title: 'Ukrainian inventions'
-description: 'What really was invented in Ukraine, what Ukrainians made elsewhere, and what the lists online get wrong.'
+description: 'What was invented in Ukraine, what Ukrainians made in other countries, and the ideas that came ahead of their time.'
 search:
-  title: 'Ukrainian inventions: what is true and what is not'
-  description: 'The kerosene lamp, welding in space, the first kidney transplant, Snapchat masks. And the X-ray, the CD and the helicopter: what Ukrainians really did.'
-intro: 'The internet is full of lists of things “invented in Ukraine”, and many of them stretch the truth. That is a pity, because the truth is more interesting. Here is what really was made here, what our people made in other countries, and what is better left out of an argument.'
+  title: 'Ukrainian inventions the whole world uses'
+  description: 'The kerosene lamp, welding in space, the first kidney transplant, Snapchat masks. And a route to the Moon, written down in a notebook.'
+intro: 'A lamp that lit homes before electricity, the first transplanted kidney, the masks on your phone. Here is what was made in Ukraine, what Ukrainians made in other countries, and which ideas arrived ahead of their time.'
 status: draft
 ---
 
@@ -34,16 +34,12 @@ status: draft
 
 **Streptomycin, the first antibiotic to treat tuberculosis.** Albert Schatz found it in the laboratory of Selman Waksman, who was born in the Podillia region of Ukraine. [A chicken helped](../../science/).
 
-## Nice, but not quite
+## Ahead of their time
 
-**“A Ukrainian invented the helicopter.”** Machines had left the ground before Sikorsky's. What he made was a helicopter that really worked and could be built by the hundred.
+**A lamp for invisible rays.** Ivan Puluj made it in 1881, fourteen years before X-rays were discovered. Once they were, his lamp turned out to be [one of the best in the world for producing them](../../science/).
 
-**“Ivan Puluj discovered X-rays before Röntgen.”** His lamp was one of the best in the world for producing them. But [Röntgen was the first to understand that they were something new](../../science/).
+**A route to the Moon.** Yurii Kondratyuk described it in a notebook while a world war thundered around him. Half a century later, [that is how people got there](../../space/).
 
-**“The compact disc was invented in Kyiv.”** From the late 1960s Viacheslav Petrov's group in Kyiv did work on optical discs, for large computers. The disc that music was sold on came from Philips and Sony.
+**Power by agreement.** In 1710 Pylyp Orlyk and the Cossacks made an agreement that [put limits on a hetman's power](../../democracy/): Orlyk's own.
 
-**“NASA took its route to the Moon from Kondratyuk.”** Yurii Kondratyuk described that route decades earlier, but NASA's engineers [reached it on their own](../../space/).
-
-**“Orlyk's constitution was the first in the world.”** The treaty of 1710 [put limits on a ruler's power](../../democracy/), and that is quite enough. There is no need to call it the first.
-
-**“Ukraine has a quarter of the world's black earth.”** It has less. But it is still [an area larger than Italy](../../land/).
+**Data written with light.** In the late 1960s Viacheslav Petrov's group in Kyiv began to work on optical discs for large computers.

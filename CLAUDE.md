@@ -15,6 +15,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 
 - Present Ukraine as a successful country, never as a victim. That includes not framing it as a victim whose achievements others took credit for.
 - Never frame chapters as "dreams". Ukrainians didn't dream, they made it real.
+- Write about what Ukraine has. Do not bust myths: if a popular claim is not true, leave it out without mentioning it, and tell the true, wonderful thing instead (owner, December 2026).
 - No downbeat topics such as Chornobyl. Mriya's destruction in 2022 gets one line, no more.
 - No chapters on hospitality, food, sport or Eurovision. Sports champions can appear as fact cards.
 - Chapters are concrete and focused. Do not group them into parts.
@@ -48,7 +49,7 @@ Homepage: a block of records, everything where Ukraine is the first, the largest
 
 Cards carry a tag at the top, such as “Ukrainian engineering”. A tag must be true of the story: a person who left as a child is “Born in Ukraine”.
 
-Guides: short pages that answer what people type into search engines, such as “What is Ukraine known for?” (asked for by the owner in December 2026). They lead to the chapters and say plainly which popular claims are not true.
+Guides: short pages that answer what people type into search engines, such as “What is Ukraine known for?” (asked for by the owner in December 2026). They lead to the chapters.
 
 Extras: a map and a pronunciation glossary (audio later).
 
