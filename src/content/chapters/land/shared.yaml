@@ -121,3 +121,7 @@ sources:
     publisher: 'Farms.com'
     url: https://www.farms.com/reflections-on-farm-and-food-history/lives-lived-archive/sir-charles-e-saunders
     accessed: 2026-12-27
+  - title: 'Surface area (sq. km), Portugal'
+    publisher: 'World Bank'
+    url: https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=PT
+    accessed: 2026-12-27

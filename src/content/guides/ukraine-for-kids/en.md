@@ -12,7 +12,7 @@ status: draft
 
 - **Where is it?** In the east of Europe, by the Black Sea
 - **How big is it?** Bigger than France. It is the largest country that lies entirely in Europe
-- **How many people live there?** About 40 million
+- **How many people live there?** About 40 million, almost as many as in Canada
 - **What is the capital?** Kyiv
 - **What is the language?** Ukrainian. Its alphabet has 33 letters
 - **What is the money called?** The hryvnia
@@ -29,7 +29,7 @@ status: draft
 
 **A plane with thirty-two wheels.** The Mriya was the heaviest aircraft in history. Once it carried a whole exhibition into the sky above Kyiv: five hundred paintings. [More about aircraft](../../air/).
 
-**A station under a hill.** Arsenalna, in Kyiv, is more than a hundred metres down. The ride up on the escalators takes about five minutes. [Take a trip across the whole country](../../overview/).
+**A station under a hill.** Arsenalna, in Kyiv, is more than a hundred metres down. The Statue of Liberty would fit in there, pedestal and all. The ride up on the escalators takes about five minutes. [Take a trip across the whole country](../../overview/).
 
 **A cave with no end.** In the cave called Optymistychna, people have found more than 260 kilometres of passages. Nobody has seen the end yet.
 

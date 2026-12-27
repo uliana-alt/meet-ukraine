@@ -16,6 +16,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 - Present Ukraine as a successful country, never as a victim. That includes not framing it as a victim whose achievements others took credit for.
 - Never frame chapters as "dreams". Ukrainians didn't dream, they made it real.
 - Write about what Ukraine has. Do not bust myths: if a popular claim is not true, leave it out without mentioning it, and tell the true, wonderful thing instead (owner, December 2026).
+- **Ukrainians are the ones who act.** When something changed for the better, say who in Ukraine did it, not that the world came round. The world did not “change its mind” about Kyiv: Ukrainians spoke up and were heard (owner, December 2026). Before calling something a leftover or an exception, check whether it is still so: the dish is chicken Kyiv now.
 - **Compare with what readers already know, everywhere.** An age, size, depth, distance or date means little on its own. If a page says how old Kyiv is, it also says how old New York, Paris, Berlin and Moscow are. Compare like with like (first written mention with first written mention), give every compared figure its own source, and let the numbers speak without mocking anyone (owner, December 2026).
 - No downbeat topics such as Chornobyl. Mriya's destruction in 2022 gets one line, no more.
 - No chapters on hospitality, food, sport or Eurovision. Sports champions can appear as fact cards.

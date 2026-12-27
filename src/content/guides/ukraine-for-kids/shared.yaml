@@ -49,3 +49,11 @@ sources:
     publisher: 'Телеграф'
     url: https://news.telegraf.com.ua/ukr/kiev/2024-04-24/5848023-kiivska-dityacha-zaliznitsya-urochisto-vidkrie-noviy-sezon-podrobitsi
     accessed: 2026-12-27
+  - title: 'Statue Statistics'
+    publisher: 'U.S. National Park Service'
+    url: https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm
+    accessed: 2026-12-27
+  - title: 'Population, total: Canada'
+    publisher: 'World Bank'
+    url: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CA
+    accessed: 2026-12-27

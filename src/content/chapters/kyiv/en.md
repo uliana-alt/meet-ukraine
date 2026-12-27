@@ -30,7 +30,7 @@ On 31 December 1989 the first passengers walked in. They went along the platform
 
 Now up to Saint Sophia. Above the altar the Virgin raises her hands in prayer, six metres tall. She is made of about two million little cubes of coloured glass, and people have long believed that as long as she is there, Kyiv will stand. The company in the stair towers is merrier: musicians and acrobats look out from the walls, painted there in the eleventh century.
 
-The cathedral is about a thousand years old, and people have been writing on its walls for almost as long.
+The cathedral is about a thousand years old, and people have been writing on its walls for almost as long. When the first inscriptions appeared, work on Notre-Dame in Paris had not begun. No document had yet mentioned Berlin or Moscow. And New York was still about six centuries away.
 
 Researchers have found some seven thousand inscriptions, in Church Slavonic, Greek, Latin, Armenian and Polish. People scratched prayers, news and jokes. The scholar Viacheslav Korniienko describes some of them as humorous. Others show that there was a school here, because the children left **their grammar exercises** on the walls.
 

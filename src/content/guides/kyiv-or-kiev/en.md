@@ -1,10 +1,10 @@
 ---
 title: 'Kyiv or Kiev?'
-description: "How to say and spell the name of Ukraine's capital, and why the chicken kept its old name."
+description: "How to say and spell the name of Ukraine's capital, and how Ukrainians got the world to write it their way."
 search:
   title: 'Kyiv or Kiev? How to pronounce and spell it'
-  description: "It is Kyiv. How to pronounce the name of Ukraine's capital, where the old spelling came from, when the world changed it, and what happened to the chicken."
-intro: 'It is Kyiv. That is how the name of the city sounds in Ukrainian. Say it in two syllables, with the first one a little louder. Here is where the old spelling came from, and why the chicken has kept it.'
+  description: "It is Kyiv. How to pronounce the name of Ukraine's capital, where it comes from, and how Ukrainians won their #KyivNotKiev campaign, chicken included."
+intro: 'It is Kyiv. That is how the name of the city sounds in Ukrainian. Say it in two syllables, with the first one a little louder. Here is where the name comes from, and how Ukrainians got it spelled properly, even on a box of frozen chicken.'
 status: draft
 ---
 
@@ -20,7 +20,7 @@ There is [a list of other Ukrainian names and how to say them](../../pronunciati
 
 ## The eldest brother's city
 
-The name most likely means “Kyi's city”. An old chronicle tells of three brothers and a sister who settled on the hills above the Dnipro. They built a small town and named it **after the eldest brother**, Kyi.
+The name most likely means “Kyi's city”. An old chronicle tells of three brothers, Kyi, Shchek and Khoryv, and their sister, Lybid. Each brother lived on a hill of his own. Together they founded a city and named it **after the eldest**. Shchek's hill, the chronicler adds, is called Shchekavytsia, and Khoryv's is Khoryvytsia.
 
 ## Under other names
 
@@ -28,17 +28,17 @@ In the Icelandic sagas Kyiv is <span lang="non">Kænugarðr</span>. Icelanders s
 
 And in North Dakota there is a tiny town called Kief. Ukrainian settlers named it after Kyiv early in the twentieth century, when that was a common way to spell the city in English.
 
-## When the world changed its mind
+## A voice that was heard
 
-In October 2018 Ukraine's foreign ministry and a centre called StratCom Ukraine started a campaign named [#KyivNotKiev](https://en.wikipedia.org/wiki/KyivNotKiev). They picked the ten busiest airports in the world and the ten most popular news outlets, and wrote a separate post to each, asking it to spell the city's name the Ukrainian way. **Anyone could join in**: put a frame on a profile photo, share an example of the spelling, or write to an editor.
+For years Ukraine had been asking for its capital to be spelled the Ukrainian way. In October 2018 Ukrainians said it all together, and loudly enough that it was hard to miss. The foreign ministry and a centre called StratCom Ukraine started a campaign named [#KyivNotKiev](https://en.wikipedia.org/wiki/KyivNotKiev). They picked the ten busiest airports in the world and the ten most popular news outlets, and wrote a separate post to each, asking it to spell the city's name the Ukrainian way. **Anyone could join in**: put a frame on a profile photo, share an example of the spelling, or write to an editor.
 
-Airports began to change the spelling. In June 2019 the United States Board on Geographic Names switched to Kyiv, and on 14 August so did the Associated Press, whose stylebook many American newspapers follow.
+And they were heard. Airports began to change the spelling. In June 2019 the United States Board on Geographic Names switched to Kyiv, and on 14 August so did the Associated Press, whose stylebook many American newspapers follow.
 
 The Kyiv Post had been spelling it that way since 1997.
 
-## What about the chicken?
+## The chicken is Kyiv too
 
-The Associated Press thought of that. The city is now Kyiv, but in its stylebook the dish [is still chicken Kiev](https://archive.kyivpost.com/ukraine-politics/kiev-no-more-ap-stylebook-changes-spelling-of-ukrainian-capital-to-kyiv.html).
+The dish is now **chicken Kyiv**. In 2022 Sainsbury's in Britain, Woolworths in Australia and Loblaw in Canada all announced the new name for their packets, and producers in New Zealand followed. Not everyone has got round to it yet, so you may still meet the old label. Now you know how to correct it.
 
 ## Other names, the Ukrainian way
 

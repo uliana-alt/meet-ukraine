@@ -88,7 +88,7 @@ In 1900 the American scientist Mark Carleton went looking for something hardier 
 
 In Canada, meanwhile, Fife's three ears had found an heir. In the winter of 1903–1904 Charles Saunders was sorting through new varieties without a mill or an oven. So he took a few grains from each stalk, chewed them, and judged by the dough in his mouth whether they would make good bread. That is how he found Marquis, the child of Fife's wheat and one from India. By 1918 it was being sown from Nebraska to northern Saskatchewan.
 
-In Myronivka, near Kyiv, the plant breeder Vasyl Remeslo did what had cost Fife nearly his whole crop, only the other way round. He sowed spring wheat just before winter, and kept whatever survived. In 1963 the result reached the fields: Myronivska 808. **In some years it grew on more than ten million hectares.** German farmers had a pet name for it: Miro.
+In Myronivka, near Kyiv, the plant breeder Vasyl Remeslo did what had cost Fife nearly his whole crop, only the other way round. He sowed spring wheat just before winter, and kept whatever survived. In 1963 the result reached the fields: Myronivska 808. **In some years it grew on more than ten million hectares.** The whole of Portugal is smaller than that. German farmers had a pet name for it: Miro.
 
 ## Wheat of their own
 

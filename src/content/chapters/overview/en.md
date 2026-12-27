@@ -54,9 +54,9 @@ In May 1966 two cavers from Lviv dug their way in beside a spring, near the vill
 
 Then the passage forked. And forked again. And again.
 
-Within six months there were ten kilometres of passages on the map. Today there are more than two hundred and sixty, and **nobody has seen the end yet**. It is the longest gypsum cave in the world. The ceiling is usually about as high as your chest, and gypsum crystals grow along the walls. The cave is called Optymistychna: the Optimistic.
+Within six months there were ten kilometres of passages on the map. Today there are more than two hundred and sixty, and **nobody has seen the end yet**. Straightened out, they would reach almost from Paris to Brussels. It is the longest gypsum cave in the world. The ceiling is usually about as high as your chest, and gypsum crystals grow along the walls. The cave is called Optymistychna: the Optimistic.
 
-In Odesa, people made the labyrinth themselves. In the nineteenth century the city was growing so fast that the stone for it was cut straight out of the ground below. As Odesa rose, tunnels spread beneath it and around it. More than fifteen hundred kilometres of them have been mapped.
+In Odesa, people made the labyrinth themselves. In the nineteenth century the city was growing so fast that the stone for it was cut straight out of the ground below. As Odesa rose, tunnels spread beneath it and around it. More than fifteen hundred kilometres of them have been mapped. The famous old quarries under Paris run to about three hundred.
 
 **That is longer than our whole journey from Rakhiv to Kharkiv.**
 
@@ -68,7 +68,7 @@ The station is 105.5 metres down. Until 2022 there was none deeper anywhere in t
 
 Why dig so deep? Because above the station rises the steep bank of the Dnipro. **It isn't that the metro is so low. It's that Kyiv is so high.**
 
-Put the building we are about to visit into this shaft and it would vanish completely, with forty metres to spare above the roof.
+Put the building we are about to visit into this shaft and it would vanish completely, with forty metres to spare above the roof. The Statue of Liberty would disappear too, pedestal, torch and all.
 
 ## End of the line
 

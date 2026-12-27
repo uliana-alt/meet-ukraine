@@ -70,7 +70,7 @@ And Kyiv came to the square. “The Maidan was drowning in flowers” (<span lan
 
 On 15 October about a hundred thousand people gathered. **On 17 October the prime minister resigned.**
 
-That year had begun with outstretched hands. On 21 January people formed a human chain from Kyiv through Zhytomyr, Rivne and Lviv all the way to Ivano-Frankivsk, about seven hundred kilometres. It was their way of remembering how two Ukrainian republics had joined into one in 1919. In the Rivne region the buses that had been booked never set off. People there had seen that coming, and one of the organisers recalls that seventy thousand reached the road in private vehicles. Even the official count for the whole chain was four hundred and fifty thousand.
+That year had begun with outstretched hands. On 21 January people formed a human chain from Kyiv through Zhytomyr, Rivne and Lviv all the way to Ivano-Frankivsk, about seven hundred kilometres. That is further than from Paris to Marseille as the crow flies. It was their way of remembering how two Ukrainian republics had joined into one in 1919. In the Rivne region the buses that had been booked never set off. People there had seen that coming, and one of the organisers recalls that seventy thousand reached the road in private vehicles. Even the official count for the whole chain was four hundred and fifty thousand.
 
 The following year everyone was asked about independence. On 1 December 1991 more than ninety per cent of those who voted said yes. There was a majority in every region, in Kyiv, in Crimea and in Sevastopol.
 
