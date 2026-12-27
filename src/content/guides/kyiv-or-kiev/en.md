@@ -26,7 +26,7 @@ Think of a friend whose name you have been getting wrong. Once they tell you how
 
 A city is no different. Kyiv is what its own people call it, in their own language. When you write Kyiv, you take the name straight from Ukrainian and not by way of Russian. You show that you see Ukraine as it is: **a country with its own language, its own history and its own voice**. The Christian Science Monitor, an American newspaper, put it simply when it switched to Kyiv in 2009: “We like to call people what they want to be called.”
 
-You have probably done this before. In 1972 Ceylon became Sri Lanka. In 1995, the same year Ukraine made “Kyiv” official, Bombay officially became Mumbai, the name its Marathi speakers had always used. Both had once been ruled by an empire, and both chose to be known by a name of their own. Peter Dickinson of the Atlantic Council, an American think tank, calls this a far more meaningful comparison for Kyiv than Moscow or Rome. **Ukraine's choice deserves the same respect.**
+You have probably done this before. The island known as Ceylon under the British Empire chose a name of its own in 1972: Sri Lanka. Peter Dickinson of the Atlantic Council, an American think tank, calls changes like this a far more meaningful comparison for Kyiv than Moscow or Rome. **Ukraine's choice deserves the same respect.**
 
 So say Kyiv, and write Kyiv. It is one short word, and to a Ukrainian it says: **I know who you are**.
 
