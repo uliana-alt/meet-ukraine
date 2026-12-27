@@ -688,3 +688,111 @@
 .art-piglets .eye {
   fill: var(--ink);
 }
+
+/* Sunset behind the bell tower of the Lavra, with the slogan as real text */
+.art-lavra {
+  position: relative;
+  container-type: inline-size;
+  margin: var(--space-l) 0;
+}
+
+.art-lavra svg {
+  display: block;
+  inline-size: 100%;
+  aspect-ratio: 900 / 640;
+}
+
+.art-lavra .high {
+  stop-color: #27406f;
+}
+
+.art-lavra .middle {
+  stop-color: #d9774a;
+}
+
+.art-lavra .low {
+  stop-color: var(--wheat);
+}
+
+.art-lavra .near {
+  stop-color: #fff0c2;
+}
+
+.art-lavra .far {
+  stop-color: var(--sun);
+  stop-opacity: 0;
+}
+
+.art-lavra .disc {
+  fill: #fff3d0;
+}
+
+/* The sun comes down behind the tower */
+.art-lavra .sun {
+  transform: translateY(calc((1 - clamp(0, var(--p) * 2, 1)) * -70px));
+}
+
+.art-lavra .bank {
+  fill: #0b1830;
+}
+
+.art-lavra .water {
+  fill: #132a50;
+}
+
+.art-lavra .glint {
+  stroke: var(--sun);
+  stroke-width: 2;
+  stroke-linecap: round;
+  opacity: 0.3;
+}
+
+.art-lavra p {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: 14cqi;
+  max-inline-size: none;
+  margin: 0;
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 11.5cqi;
+  font-weight: 700;
+  line-height: 0.95;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.art-lavra s {
+  position: relative;
+  display: inline-block;
+  text-decoration: none;
+}
+
+/* The red line crosses out the old name while scrolling */
+.art-lavra s::after {
+  content: '';
+  position: absolute;
+  inset-inline: -0.08em;
+  inset-block-start: 0.45em;
+  block-size: 0.07em;
+  background: #ff4b3e;
+  transform: rotate(-1.5deg) scaleX(clamp(0, (var(--p) - 0.3) * 5, 1));
+  transform-origin: 0 50%;
+}
+
+@container (inline-size < 34rem) {
+  .art-lavra svg {
+    aspect-ratio: 4 / 5;
+  }
+
+  .art-lavra p {
+    inset-block-end: 5cqi;
+    font-size: 21cqi;
+  }
+
+  .art-lavra p > * {
+    display: block;
+    inline-size: fit-content;
+    margin-inline: auto;
+  }
+}

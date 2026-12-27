@@ -93,6 +93,8 @@ export const collections = {
       order: z.int().positive(),
       /** Facts the text relies on. They are not shown, but must be verified. */
       facts: z.array(reference('facts')).min(1),
+      /** A drawing between the intro and the text. */
+      art: z.enum(artNames).optional(),
       sources: z.array(sourceSchema).default([]),
     }),
   }),

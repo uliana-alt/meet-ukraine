@@ -3,6 +3,7 @@ import { getFact } from '../../content';
 import type { ArtName } from '../../content/schemas';
 import { useTranslations, type UiKey } from '../../i18n';
 import { formatFactValue } from '../../i18n/format';
+import { bellTower, cathedral, church, glints, trees } from './lavra';
 import { maze } from './maze';
 import { areas, outlines } from './outlines';
 import { planePath, type PlaneName } from './planes';
@@ -1695,4 +1696,55 @@ const field = Array.from({ length: 60 }, (_, i) => {
       </g>
     ))}
   </svg>
+)}
+
+{name === 'lavra' && (
+  <figure class="art art-lavra" data-scroll>
+    <svg
+      viewBox="0 0 900 640"
+      preserveAspectRatio="xMidYMin slice"
+      aria-hidden="true"
+    >
+      <defs>
+        <linearGradient id="lavra-sky" x2="0" y2="1">
+          <stop class="high" />
+          <stop class="middle" offset="0.55" />
+          <stop class="low" offset="1" />
+        </linearGradient>
+        <radialGradient id="lavra-glow">
+          <stop class="near" />
+          <stop class="far" offset="1" />
+        </radialGradient>
+      </defs>
+      <path fill="url(#lavra-sky)" d="M0 0H900V330H0Z" />
+      <g class="sun">
+        <circle fill="url(#lavra-glow)" cx="450" cy="132" r="210" />
+        <circle class="disc" cx="450" cy="132" r="42" />
+      </g>
+      <g class="bank">
+        <path
+          fill-rule="evenodd"
+          transform="translate(450 304) scale(2.6)"
+          d={bellTower}
+        />
+        <path transform="translate(662 306) scale(2.1)" d={cathedral} />
+        <path transform="translate(262 306) scale(2.1)" d={church} />
+        <path transform="translate(112 308) scale(1.7)" d={church} />
+        <path transform="translate(824 308) scale(1.6)" d={church} />
+        {trees.map(({ x, y, r }) => (
+          <circle cx={x} cy={y} r={r} />
+        ))}
+        <path d="M0 304H900V640H0Z" />
+      </g>
+      <path class="water" d="M0 462Q160 448 330 456T640 452T900 462V640H0Z" />
+      {glints.map(({ x, y, length }) => (
+        <path class="glint" d={`M${x - length / 2} ${y}h${length}`} />
+      ))}
+    </svg>
+    {/* The campaign's slogan is in English in every language. */}
+    <p lang="en">
+      <span>{t('lavra.new')}</span> <span>{t('lavra.not')}</span>{' '}
+      <s>{t('lavra.old')}</s>
+    </p>
+  </figure>
 )}

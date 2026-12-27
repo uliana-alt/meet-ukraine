@@ -65,5 +65,8 @@
   "tag.science": "Ukrainian science",
   "unit.squareKilometer": "{value} km²",
   "unit.tonne": "{value} t",
-  "voronoi.label": "Map of a city divided into areas, each showing which hospital is nearest"
+  "voronoi.label": "Map of a city divided into areas, each showing which hospital is nearest",
+  "lavra.new": "Kyiv",
+  "lavra.not": "not",
+  "lavra.old": "Kiev"
 }

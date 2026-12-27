@@ -65,5 +65,8 @@
   "tag.science": "Українська наука",
   "unit.squareKilometer": "{value} км²",
   "unit.tonne": "{value} т",
-  "voronoi.label": "Мапа міста, поділена на ділянки: кожна показує, котра лікарня найближча"
+  "voronoi.label": "Мапа міста, поділена на ділянки: кожна показує, котра лікарня найближча",
+  "lavra.new": "Kyiv",
+  "lavra.not": "not",
+  "lavra.old": "Kiev"
 }
