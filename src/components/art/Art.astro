@@ -68,25 +68,33 @@ const capitals: { key: UiKey; x: number; y: number }[] = [
 ];
 
 /** Ukraine's share of world exports in 2021/22, in percent, and its place among exporters. */
-const exports: { key: UiKey; share: number; place: number }[] = [
-  { key: 'exports.meal', share: 54, place: 1 },
-  { key: 'exports.oil', share: 46, place: 1 },
-  { key: 'exports.rapeseed', share: 20, place: 3 },
-  { key: 'exports.barley', share: 17, place: 3 },
-  { key: 'exports.corn', share: 12, place: 4 },
-  { key: 'exports.wheat', share: 9, place: 5 },
+const exports: { key: UiKey; says: UiKey; share: number; place: number }[] = [
+  { key: 'exports.meal', says: 'exports.mealShare', share: 54, place: 1 },
+  { key: 'exports.oil', says: 'exports.oilShare', share: 46, place: 1 },
+  {
+    key: 'exports.rapeseed',
+    says: 'exports.rapeseedShare',
+    share: 20,
+    place: 3,
+  },
+  { key: 'exports.barley', says: 'exports.barleyShare', share: 17, place: 3 },
+  { key: 'exports.corn', says: 'exports.cornShare', share: 12, place: 4 },
+  { key: 'exports.wheat', says: 'exports.wheatShare', share: 9, place: 5 },
 ];
 const percent = new Intl.NumberFormat(locale, { style: 'percent' });
 
-/** How old cities are, drawn to scale. `far` moves a name away from a close neighbour. */
+/** How old cities are, drawn to scale. `far` moves a name away from a close neighbour,
+ * and `row` lists the names of cities that are almost the same age. */
 const ages: {
   year: number;
   key: UiKey;
   ours?: boolean;
   about?: boolean;
   far?: boolean;
+  row?: number;
 }[] = [
-  { year: -50, key: 'ages.paris', about: true },
+  { year: -50, key: 'ages.paris', about: true, far: true },
+  { year: 47, key: 'ages.london' },
   { year: 880, key: 'ages.kyiv', ours: true, about: true },
   { year: 1147, key: 'ages.moscow', far: true },
   { year: 1244, key: 'ages.berlin' },
@@ -95,6 +103,9 @@ const ages: {
   { year: 1524, key: 'ages.dnipro', ours: true },
   { year: 1625, key: 'ages.newYork' },
   { year: 1654, key: 'ages.kharkiv', ours: true, far: true },
+  { year: 1781, key: 'ages.losAngeles', row: 0 },
+  { year: 1788, key: 'ages.sydney', row: 1 },
+  { year: 1790, key: 'ages.washington', row: 2 },
 ];
 /** Where a year stands on the line, as a share of it. */
 const yearAt = (year: number) => ((year + 200) / 2230).toFixed(4);
@@ -1174,15 +1185,18 @@ const field = Array.from({ length: 60 }, (_, i) => {
 )}
 
 {name === 'exports' && (
-  <figure class="art art-exports" data-scroll>
+  <figure class="art art-exports">
     <figcaption>{t('exports.title')}</figcaption>
     <ul role="list">
-      {exports.map(({ key, share, place }) => (
-        <li class:list={{ first: place === 1 }} style={`--share: ${share}%`}>
-          <span>{t(key)}</span>
-          <strong>{percent.format(share / 100)}</strong>
-          <small>{t('exports.place').replace('{value}', String(place))}</small>
-          <i aria-hidden="true" />
+      {exports.map(({ key, says, share, place }) => (
+        <li class:list={{ first: place === 1 }}>
+          <strong>
+            {t('exports.place').replace('{value}', String(place))}
+          </strong>
+          <b>{t(key)}</b>
+          <span>
+            {t(says)} ({percent.format(share / 100)})
+          </span>
         </li>
       ))}
     </ul>
@@ -1194,10 +1208,10 @@ const field = Array.from({ length: 60 }, (_, i) => {
 {name === 'ages' && (
   <figure class="art art-ages" data-scroll>
     <ol role="list" style={`--since: ${yearAt(880)}`}>
-      {ages.map(({ year, key, ours, about, far }) => (
+      {ages.map(({ year, key, ours, about, far, row }) => (
         <li
-          class:list={{ ours, far, bc: year < 0 }}
-          style={`--at: ${yearAt(year)}`}
+          class:list={{ ours, far, bc: year < 0, row: row !== undefined }}
+          style={`--at: ${yearAt(year)}; --row: ${row ?? 0}`}
         >
           <strong>{t(key)}</strong>
           <span>

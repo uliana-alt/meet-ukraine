@@ -117,6 +117,22 @@ sources:
     publisher: 'Bin.ua'
     url: https://bin.ua/news/economics/aic/348308-zernovij-eksport-ukrayini-majzhe-375-mln-tonn-u.html
     accessed: 2026-12-27
+  - title: 'Roman Londinium – AD 47'
+    publisher: 'HeritageDaily'
+    url: https://www.heritagedaily.com/2023/02/londinium-ad-47/146190
+    accessed: 2026-12-27
+  - title: 'Happy Birthday, Los Angeles! But is the Story of the City’s Founding a Myth?'
+    publisher: 'PBS SoCal'
+    url: https://pbssocal.org/updaily/socal_focus/history/la-as-subject/birth-of-the-pueblo-of-los-angeles-los-pobladores-and-la-as-a-spanish-colonial-outpost.html
+    accessed: 2026-12-27
+  - title: 'From Terra Australis to Australia'
+    publisher: 'State Library of New South Wales'
+    url: https://www.sl.nsw.gov.au/stories/terra-australis-australia
+    accessed: 2026-12-27
+  - title: 'Residence Act: Primary Documents in American History'
+    publisher: 'Library of Congress'
+    url: https://guides.loc.gov/residence-act
+    accessed: 2026-12-27
 read:
   en:
     - 'http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CY%5CKyivanRushDA.htm'
