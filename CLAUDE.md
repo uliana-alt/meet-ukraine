@@ -16,6 +16,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 - Present Ukraine as a successful country, never as a victim. That includes not framing it as a victim whose achievements others took credit for.
 - Never frame chapters as "dreams". Ukrainians didn't dream, they made it real.
 - Write about what Ukraine has. Do not bust myths: if a popular claim is not true, leave it out without mentioning it, and tell the true, wonderful thing instead (owner, December 2026).
+- **Compare with what readers already know, everywhere.** An age, size, depth, distance or date means little on its own. If a page says how old Kyiv is, it also says how old New York, Paris, Berlin and Moscow are. Compare like with like (first written mention with first written mention), give every compared figure its own source, and let the numbers speak without mocking anyone (owner, December 2026).
 - No downbeat topics such as Chornobyl. Mriya's destruction in 2022 gets one line, no more.
 - No chapters on hospitality, food, sport or Eurovision. Sports champions can appear as fact cards.
 - Chapters are concrete and focused. Do not group them into parts.
@@ -40,6 +41,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 | 6 | `digital` | Digital nation |
 | 7 | `art` | Petrykivka, Malevych and the Verbivka embroideries, Sonia Delaunay, Archipenko, Narbut, Prymachenko. The Black Square is a card, not part of the chapter |
 | 8 | `kyiv` | A walk downhill from the Golden Gate to the Dnipro: metro mosaics, Saint Sophia, the House with Chimaeras, tram and funicular, Mohyla Academy, Paton Bridge |
+| 9 | `history` | Approved, not started. «Скільки років Україні?»: Kyivan Rus, Olha, Yaroslav and the daughter who became queen of France, up to today. The page itself must give a good, direct answer to the question near the top, and compare ages with cities and countries readers know |
 
 The order above is provisional. Titles are working titles.
 
