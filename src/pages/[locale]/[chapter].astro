@@ -39,6 +39,8 @@ const t = useTranslations(locale);
 const { title, description, intro, search, status } = chapter.text.data;
 const { art, cover, leadArt, leadPhoto, read, sections, sources } =
   chapter.shared.data;
+// This drawing has words in it, so it follows the title instead of lying behind it.
+const artUnderTitle = art === 'phone';
 const html = splitSections(chapter.text.rendered?.html ?? '');
 const cards = (await getCards(locale)).filter(
   ({ shared }) => shared.data.after?.id === chapter.slug,
@@ -74,9 +76,10 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
   <article class="chapter" data-chapter={chapter.slug}>
     <div class="opener">
       {cover && <Photo slug={cover.id} locale={locale} priority />}
-      {art && <Art name={art} locale={locale} />}
+      {art && !artUnderTitle && <Art name={art} locale={locale} />}
       <div class="wrap">
         <h1 style={`--letters: ${longestWord}`}>{title}</h1>
+        {art && artUnderTitle && <Art name={art} locale={locale} />}
         <Intro html={introHtml} />
         {leadPhoto && <Album slugs={[leadPhoto.id]} locale={locale} />}
         {leadArt ? (

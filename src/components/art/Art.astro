@@ -345,29 +345,43 @@ const heights =
 const phoneServices: { key: UiKey; x: number; y: number; icon: string }[] = [
   {
     key: 'phone.wedding',
-    x: 10,
-    y: 72,
-    // Two rings
+    x: -30,
+    y: 36,
+    // Two rings, joined
     icon: 'M18 40a13 13 0 1 0 26 0a13 13 0 1 0 -26 0M34 40a13 13 0 1 0 26 0a13 13 0 1 0 -26 0',
   },
   {
+    key: 'phone.divorce',
+    x: -30,
+    y: 186,
+    // Two rings, apart
+    icon: 'M12 40a12 12 0 1 0 24 0a12 12 0 1 0 -24 0M42 40a12 12 0 1 0 24 0a12 12 0 1 0 -24 0',
+  },
+  {
     key: 'phone.car',
-    x: 10,
-    y: 292,
+    x: -30,
+    y: 336,
     // A car from the side
     icon: 'M14 48V38L24 35L31 24H48L56 35L63 38V48ZM20 48a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M46 48a6 6 0 1 0 12 0a6 6 0 1 0 -12 0',
   },
   {
     key: 'phone.child',
     x: 510,
-    y: 72,
+    y: 36,
     // A smiling baby with a curl
     icon: 'M20 40a18 18 0 1 0 36 0a18 18 0 1 0 -36 0M38 22c-5 -7 5 -11 5 -4M32 37v2M44 37v2M31 46a9 7 0 0 0 14 0',
   },
   {
+    key: 'phone.business',
+    x: 510,
+    y: 186,
+    // A briefcase
+    icon: 'M15 28H61V56H15ZM30 28V20H46V28M15 40H61',
+  },
+  {
     key: 'phone.taxes',
     x: 510,
-    y: 292,
+    y: 336,
     // A sheet with lines
     icon: 'M23 18H45L54 27V58H23ZM30 34H47M30 42H47M30 50H41',
   },
@@ -1223,11 +1237,14 @@ const field = Array.from({ length: 60 }, (_, i) => {
 {name === 'phone' && (
   <svg
     class="art art-opener art-phone"
-    viewBox="0 0 720 460"
+    viewBox="-40 0 800 460"
     role="img"
     aria-label={t('phone.label')}
   >
-    <path class="link" d="M210 110H250M210 330H250M470 110H510M470 330H510" />
+    <path
+      class="link"
+      d="M210 74H250M210 224H250M210 374H250M470 74H510M470 224H510M470 374H510"
+    />
     <rect class="body" x="250" y="4" width="220" height="452" rx="32" />
     <rect class="screen" x="260" y="14" width="200" height="432" rx="24" />
     {/* The passport: a face, lines of data and a code to show */}
@@ -1254,10 +1271,18 @@ const field = Array.from({ length: 60 }, (_, i) => {
     <path class="tick" d="M345 392l11 11l20 -22" />
     {phoneServices.map(({ key, x, y, icon }) => (
       <g transform={`translate(${x} ${y})`}>
-        <rect class="card" width="200" height="76" rx="18" />
+        <rect class="card" width="240" height="76" rx="18" />
         <path class="icon" d={icon} />
-        <text class="service" x="76" y="46">
-          {t(key)}
+        <text class="service">
+          {/* The verb on the first line, the rest on the second */}
+          {t(key)
+            .split(/ (.*)/)
+            .filter(Boolean)
+            .map((line, i, lines) => (
+              <tspan x="76" y={(lines.length > 1 ? 33 : 46) + i * 26}>
+                {line}
+              </tspan>
+            ))}
         </text>
       </g>
     ))}

@@ -765,7 +765,7 @@
   }
 
   /* Text keeps a readable measure; pictures and tiles may use the whole width */
-  & .wrap > :where(:not(.tiles, .album, .art, .lead, figure)) {
+  & .wrap > :where(:not(.tiles, .album, .art, .lead, figure, h1)) {
     max-inline-size: var(--text);
   }
 
@@ -1637,14 +1637,17 @@
     stroke: var(--wheat);
   }
 
-  /* In the sky under the title, above the intro */
+  /* In the flow, under the title, however many lines the title takes */
   & .opener .art-phone {
-    align-self: start;
     justify-self: center;
-    inline-size: min(92vw, 60rem);
+    inline-size: 100%;
     block-size: auto;
     max-block-size: 48svh;
-    margin-block-start: calc(22svh + 5rem);
+    margin-block: 2.5rem 22svh;
+
+    & + .intro {
+      margin-block-start: 0;
+    }
   }
 
   & .art-phone {

@@ -3,8 +3,7 @@ core: false
 sections:
   - {}
   - art: weld
-  - art: phone
-    apps: [gitlab, grammarly, diia]
+  - apps: [gitlab, grammarly, diia]
   - {}
   - {}
 sources:
