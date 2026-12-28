@@ -115,6 +115,10 @@ sources:
     publisher: 'Nfront'
     url: https://nfront.org.ua/?p=27697
     accessed: 2026-12-26
+  - title: 'Туди так просто не потрапити: як виглядає Будинок із химерами у Києві'
+    publisher: 'Телеграф'
+    url: https://news.telegraf.com.ua/ukr/obshhestvo/2025-06-03/5910907-tudi-tak-prosto-ne-potrapiti-yak-viglyadae-budinok-iz-khimerami-u-kievi
+    accessed: 2026-12-28
 read:
   en:
     - 'https://www.gu.se/en/news/researchers-document-thousand-year-old-graffiti-in-kyiv'
