@@ -181,6 +181,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [x] `air`: the flight academy in Kropyvnytskyi, where foreigners still come to learn
 - [x] `engineering`: begin with a president who was an engineer (Leonid Kuchma), the strength of Ukrainian engineering then and now, software, other inventions, and international companies that make things in Ukraine
 - [x] Separate pages: Ihor Sikorsky, Yevhen Paton, Serhii Korolov, Mykola Amosov, Serhii Lebediev and the MESM computer
+- [x] A page about Mriya: card `mriya`, after `air`
 - [x] A separate page on defence tech: sea drones (Magura V5, Sea Baby), long-range and FPV drones, ground robots, DELTA and machine vision, electronic warfare, Brave1
 
 All of these are first drafts for the owner to read, with sources in `../meet-ukraine-sources/engineering.md`. `engineering` has no `art` in `shared.yaml` yet, so it is not on the homepage. The five people and defence tech are cards with `after: engineering` and `kind: person` or `story`. Specific drones, ground robots and electronic warfare from the owner's list still need checking.

@@ -138,6 +138,8 @@ export const collections = {
       fact: reference('facts'),
       /** The chapter that tells the story. */
       chapter: reference('chapters').optional(),
+      /** A page of its own, if it has one. It is linked instead of the chapter. */
+      card: reference('cards').optional(),
     }),
   }),
   recordTexts: defineCollection({

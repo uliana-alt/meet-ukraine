@@ -1,0 +1,58 @@
+after: air
+tags: [engineering]
+art: mriya
+facts:
+  - mriya-first-flight
+  - mriya-takeoff-weight
+  - mriya-payload
+  - mriya-heaviest-item
+  - mriya-longest-item
+  - mriya-wingspan
+sources:
+  - title: '21 грудня 1988 року Ан-225 «Мрія» вперше піднявся в небо'
+    publisher: 'АрміяInform'
+    url: https://armyinform.com.ua/2019/12/21/21-grudnya-1988-roku-an-225-mriya-vpershe-pidnyavsya-v-nebo/
+    accessed: 2026-12-28
+  - title: '38 років тому в небо вперше піднялася легендарна «Мрія»'
+    publisher: 'УНІАН'
+    url: https://unian.info/weapons/38-rokiv-tomu-v-nebo-vpershe-pidnyalasya-lehendarna-mriya-ya-7166
+    accessed: 2026-12-28
+  - title: 'Багатоцільовий транспортний літак Ан-225 «Мрія»'
+    publisher: 'Мілітарний'
+    url: https://militarnyi.com/uk/articles/bagatotsilovyj-transportnyj-litak-an-225-mriya/
+    accessed: 2026-12-28
+  - title: '33 роки тому Ан-225 «Мрія» вперше піднявся у небо'
+    publisher: 'Бабель'
+    url: https://babel.ua/texts/74420-33-roki-tomu-an-225-mriya-vpershe-pidnyavsya-u-nebo-i-vidtodi-vstanoviv-ponad-200-svitovih-rekordiv-zgaduyemo-istoriyu-naybilshogo-ta-yedinogo-u-sviti-litaka-u-15-arhivnih-foto
+    accessed: 2026-12-28
+  - title: 'Перший політ «Мрії»: як це було'
+    publisher: 'Ти Київ'
+    url: https://tykyiv.com/ce-kyiv/pershii-polit-mriyi-iak-tse-bulo/
+    accessed: 2026-12-28
+  - title: 'Massive crowds greet An-225’s arrival in Perth'
+    publisher: 'Australian Aviation'
+    url: https://australianaviation.com.au/2016/05/massive-crowds-greet-an-225s-arrival-in-perth/
+    accessed: 2026-12-28
+  - title: 'An-225 Mriya brings humanitarian aid to Japan'
+    publisher: 'Kyiv Post'
+    url: https://www.kyivpost.com/content/ukraine/an-225-mriya-brings-humanitarian-aid-to-japan-100872.html
+    accessed: 2026-12-28
+  - title: 'Antonov’s Heavy Hauler for Hire'
+    publisher: 'HistoryNet'
+    url: https://historynet.com/antonovs-heavy-hauler-hire/
+    accessed: 2026-12-28
+  - title: 'Ukraine’s Mriya An-225 aircraft sets new record'
+    publisher: 'Kyiv Post'
+    url: https://archive.kyivpost.com/article/content/ukraine-politics/ukraines-mriya-an-225-aircraft-sets-new-record-69397.html
+    accessed: 2026-12-28
+read:
+  en:
+    - 'https://australianaviation.com.au/2016/05/massive-crowds-greet-an-225s-arrival-in-perth/'
+    - 'https://www.kyivpost.com/content/ukraine/an-225-mriya-brings-humanitarian-aid-to-japan-100872.html'
+    - 'https://historynet.com/antonovs-heavy-hauler-hire/'
+  uk:
+    - 'https://armyinform.com.ua/2019/12/21/21-grudnya-1988-roku-an-225-mriya-vpershe-pidnyavsya-v-nebo/'
+    - 'https://unian.info/weapons/38-rokiv-tomu-v-nebo-vpershe-pidnyalasya-lehendarna-mriya-ya-7166'
+    - 'https://militarnyi.com/uk/articles/bagatotsilovyj-transportnyj-litak-an-225-mriya/'
+    - 'https://babel.ua/texts/74420-33-roki-tomu-an-225-mriya-vpershe-pidnyavsya-u-nebo-i-vidtodi-vstanoviv-ponad-200-svitovih-rekordiv-zgaduyemo-istoriyu-naybilshogo-ta-yedinogo-u-sviti-litaka-u-15-arhivnih-foto'
+    - 'https://tykyiv.com/ce-kyiv/pershii-polit-mriyi-iak-tse-bulo/'

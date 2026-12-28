@@ -2,7 +2,7 @@
 import { getCollection, getEntry } from 'astro:content';
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import { siteConfig } from '../../site.config';
-import { getChapters, getFact, type getPronouncer } from '../content';
+import { getCards, getChapters, getFact, type getPronouncer } from '../content';
 import { defaultLocale, useTranslations } from '../i18n';
 import { formatFactValue } from '../i18n/format';
 
@@ -15,11 +15,16 @@ interface Props {
 const { locale, say } = Astro.props;
 const t = useTranslations(locale);
 const chapters = (await getChapters(locale)).map(({ slug }) => slug);
+const cards = (await getCards(locale)).map(({ slug }) => slug);
 const all = await Promise.all(
   (await getCollection('records'))
     .sort((a, b) => a.data.order - b.data.order)
     .map(async ({ id, data }) => ({
       ...data,
+      path:
+        data.card && cards.includes(data.card.id)
+          ? `cards/${data.card.id}`
+          : chapters.find((slug) => slug === data.chapter?.id),
       fact: await getFact(data.fact.id, locale),
       text:
         (await getEntry('recordTexts', `${id}/${locale}`)) ??
@@ -67,11 +72,11 @@ const groups = [
       <>
         <h3>{title}</h3>
         <ul role="list" class={name}>
-          {items.map(({ figure, fact, chapter, text }) => (
+          {items.map(({ figure, fact, path, text }) => (
             <li>
               <h4>
-                {chapter && chapters.includes(chapter.id) ? (
-                  <a href={getRelativeLocaleUrl(locale, chapter.id)}>
+                {path ? (
+                  <a href={getRelativeLocaleUrl(locale, path)}>
                     {text?.data.title}
                   </a>
                 ) : (
