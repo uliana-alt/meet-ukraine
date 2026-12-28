@@ -27,7 +27,7 @@ const [creditStart, creditEnd] = t('photo.credit')
 <figure
   style={
     photo.kind === 'photo' &&
-    `--own-width: ${photo.file.width}px; --own-ratio: ${photo.file.width / photo.file.height}`
+    `--own-width: ${Math.min(photo.file.width, photo.maxWidth ?? Infinity)}px; --own-ratio: ${photo.file.width / photo.file.height}`
   }
 >
   {photo.kind === 'photo' ? (

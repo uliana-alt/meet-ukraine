@@ -224,6 +224,8 @@ export const photoSchema = <Image extends z.ZodType>(image: Image) =>
       /** For example "CC BY-SA 4.0" or "Used with permission". */
       licence: text,
       licenceUrl: z.url().optional(),
+      /** Shows the photo no wider than this many pixels, such as for a small thing like a coin. */
+      maxWidth: z.int().positive().optional(),
       /** Changes made to the original, which some licences require us to state. */
       changes: text.optional(),
     }),
