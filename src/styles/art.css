@@ -19,8 +19,7 @@
   stroke-dashoffset: calc(1 - var(--p));
 }
 
-.stop,
-.art-scale .plane {
+.stop {
   opacity: clamp(0, calc((var(--p) - var(--at)) * 12 + 1), 1);
 }
 
@@ -48,9 +47,16 @@
   flex: 1;
 }
 
+.art-scale .title {
+  margin: 0;
+  padding-inline: var(--space-m);
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
 .art-scale ul {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--space-m);
   justify-content: center;
   margin: 0;

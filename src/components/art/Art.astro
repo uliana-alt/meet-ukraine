@@ -292,10 +292,10 @@ const stops: {
   },
 ];
 
-const scale: { plane: PlaneName; fact: string; start: number }[] = [
-  { plane: 'muromets', fact: 'muromets-wingspan', start: 0 },
-  { plane: 'ruslan', fact: 'ruslan-wingspan', start: 0.3 },
-  { plane: 'mriya', fact: 'mriya-wingspan', start: 0.6 },
+const scale: { plane: PlaneName; fact: string }[] = [
+  { plane: 'muromets', fact: 'muromets-wingspan' },
+  { plane: 'ruslan', fact: 'ruslan-wingspan' },
+  { plane: 'mriya', fact: 'mriya-wingspan' },
 ];
 const spans =
   name === 'scale'
@@ -565,20 +565,17 @@ const field = Array.from({ length: 60 }, (_, i) => {
 )}
 
 {name === 'scale' && (
-  <figure class="art art-scale" data-scroll>
+  <figure class="art art-scale">
+    <p class="title">{t('scale.title')}</p>
     <svg viewBox="-48 -46 96 92" aria-hidden="true">
-      {[...scale].reverse().map(({ plane, start }) => (
-        <path
-          class:list={['plane', plane]}
-          style={`--at: ${start}`}
-          d={planePath(plane)}
-        />
+      {[...scale].reverse().map(({ plane }) => (
+        <path class:list={['plane', plane]} d={planePath(plane)} />
       ))}
     </svg>
     <figcaption>
       <ul>
-        {spans.map(({ plane, start, data }) => (
-          <li class={plane} style={`--at: ${start}`}>
+        {spans.map(({ plane, data }) => (
+          <li class={plane}>
             <strong>{formatFactValue(data.value, locale, t)}</strong>
             <span>{data.text.label}</span>
           </li>

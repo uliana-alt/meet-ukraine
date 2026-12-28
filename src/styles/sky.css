@@ -206,6 +206,16 @@
     margin: 0;
   }
 
+  /* A photo under the first words stands on the pale end of the sky */
+  & .opener .album {
+    margin-block-start: var(--space-l);
+    color: var(--night);
+  }
+
+  & .opener .album :is(figcaption, figcaption *) {
+    color: inherit;
+  }
+
   & .art-opener {
     align-self: start;
     block-size: 78svh;
@@ -1822,7 +1832,12 @@
     stroke-width: 0.4;
   }
 
-  & :is(.art-scale li, .art-rockets figcaption) strong {
+  &
+    :is(
+      .art-scale li strong,
+      .art-scale .title,
+      .art-rockets figcaption strong
+    ) {
     font-family: var(--font-heading);
     font-weight: 400;
   }

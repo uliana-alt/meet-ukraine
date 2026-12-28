@@ -1,25 +1,16 @@
 order: 5
 core: true
 art: mriya
+leadPhoto: white-house
 sections:
-  - art: yard
+  - album: [sikorsky]
   - art: flight
-    facts: [sikorsky-grand, muromets-kyiv]
-  - art: rescue
-    facts: [sikorsky-vs300]
-  - art: an2
-    facts: [antonov-kyiv, an2-built]
+    album: [sikorsky-grand]
+  - album: [sikorsky-vs300]
+  - album: [antonov-stamp, an2, ruslan-ramp]
   - art: scale
-    facts:
-      - mriya-first-flight
-      - muromets-wingspan
-      - ruslan-wingspan
-      - mriya-wingspan
-      - mriya-takeoff-weight
-      - mriya-payload
-      - mriya-heaviest-item
-      - mriya-longest-item
-      - mriya-records
+    facts: [muromets-wingspan, ruslan-wingspan, mriya-wingspan]
+    album: [mriya-buran, mriya-flight]
   - {}
   - {}
 sources:
@@ -171,6 +162,38 @@ sources:
     publisher: 'Укрінформ'
     url: https://www.ukrinform.ua/rubric-economy/2016675-tak-vigladae-ukrainska-mria.html
     accessed: 2026-12-28
+  - title: "Il'ya Muromets"
+    publisher: 'Smithsonian National Air and Space Museum'
+    url: https://airandspace.si.edu/multimedia-gallery/web11916-2011hjpg
+    accessed: 2026-12-25
+  - title: "Igor Sikorsky's VS-300 Helicopter Transformed Aviation 75 Years Ago"
+    publisher: 'Lockheed Martin'
+    url: https://news.lockheedmartin.com/2014-09-12-Igor-Sikorsky-s-VS-300-Helicopter-Transformed-Aviation-75-Years-Ago
+    accessed: 2026-12-25
+  - title: 'Antonov Design Bureau History'
+    publisher: 'FundingUniverse'
+    url: https://www.fundinguniverse.com/company-histories/antonov-design-bureau-history/
+    accessed: 2026-12-25
+  - title: '73 роки тому вперше здійнявся у небо Ан-2'
+    publisher: 'АрміяInform'
+    url: https://armyinform.com.ua/2020/08/31/73-roky-tomu-vpershe-zdijnyavsya-u-nebo-legendarnyj-an-2/
+    accessed: 2026-12-26
+  - title: 'Olexander Halunenko: greatest payload'
+    publisher: 'FAI, World Air Sports Federation'
+    url: https://ciam.fai.org/record/15193
+    accessed: 2026-12-28
+  - title: 'Heaviest item airlifted'
+    publisher: 'Guinness World Records'
+    url: https://www.guinnessworldrecords.com/world-records/heaviest-item-airlifted
+    accessed: 2026-12-25
+  - title: 'Longest cargo piece flown by aircraft'
+    publisher: 'Guinness World Records'
+    url: https://www.guinnessworldrecords.com/world-records/113917-longest-cargo-piece-flown-by-aircraft
+    accessed: 2026-12-25
+  - title: '33 роки тому Ан-225 «Мрія» вперше піднявся у небо'
+    publisher: 'Бабель'
+    url: https://babel.ua/texts/74420-33-roki-tomu-an-225-mriya-vpershe-pidnyavsya-u-nebo-i-vidtodi-vstanoviv-ponad-200-svitovih-rekordiv-zgaduyemo-istoriyu-naybilshogo-ta-yedinogo-u-sviti-litaka-u-15-arhivnih-foto
+    accessed: 2026-12-25
 read:
   en:
     - 'https://sikorskyarchives.com/igor-sikorsky-sergei-rachmaninoff/'
