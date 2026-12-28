@@ -454,15 +454,6 @@ const roots = Array.from({ length: 24 }, (_, i) => {
   const lean = ((i * 29) % 21) - 10;
   return `M${x} 90q${lean} ${depth * 0.25} 0 ${depth * 0.5}t${lean / 2} ${depth * 0.5}`;
 });
-/** Old burrows that animals dug through the soil and that later filled in. */
-const burrows = [
-  [58, 432, 15],
-  [128, 462, -20],
-  [206, 426, 10],
-  [262, 470, -12],
-  [86, 500, 5],
-] as const;
-
 /** Stars of the Milky Way, scattered along a slanting band. */
 const stars = Array.from({ length: 150 }, (_, i) => {
   const along = ((i * 61) % 150) / 150;
@@ -866,16 +857,6 @@ const field = Array.from({ length: 60 }, (_, i) => {
       </linearGradient>
     </defs>
     <rect y="90" width="300" height="450" fill="url(#soil-depth)" />
-    {burrows.map(([cx, cy, turn]) => (
-      <ellipse
-        class="burrow"
-        cx={cx}
-        cy={cy}
-        rx="19"
-        ry="9"
-        transform={`rotate(${turn} ${cx} ${cy})`}
-      />
-    ))}
     {roots.map((d) => (
       <path class="root" d={d} pathLength="1" />
     ))}

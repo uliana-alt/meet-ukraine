@@ -18,10 +18,13 @@ The people who farmed this earth named it, simply for its colour. Scientists lis
 
 Ukraine has more than thirty-four million hectares of black soils, an area larger than Italy. And it is land that works. More than half the country is under the plough. Across the world, the average is one hectare of land in nine.
 
-|                              | Ukraine | France | Germany | Poland | United Kingdom |
-| ---------------------------- | ------: | -----: | ------: | -----: | -------------: |
-| Ploughland, million hectares |    32.9 |   17.0 |    11.7 |   11.1 |            6.0 |
-| Share of the country's land  |     57% |    32% |     33% |    36% |            25% |
+| Country        | Ploughland, million hectares | Share of the country's land |
+| :------------- | ---------------------------: | --------------------------: |
+| **Ukraine**    |                     **32.9** |                     **57%** |
+| France         |                         17.0 |                         32% |
+| Germany        |                         11.7 |                         33% |
+| Poland         |                         11.1 |                         36% |
+| United Kingdom |                          6.0 |                         25% |
 
 ## Breadbasket of the world
 
