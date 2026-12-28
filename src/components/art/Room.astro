@@ -295,14 +295,14 @@ const things = [
   }
 
   label:hover input {
-    background: var(--plus), var(--sun);
+    background: var(--plus), #ffe3a6;
     scale: 1.2;
   }
 
-  /* The open one is large and yellow, with a dot instead of the plus */
+  /* The open one is the same plus, only bright yellow */
   label input:checked {
-    background: radial-gradient(var(--night) 30%, var(--sun) 34%);
-    scale: 1.3;
+    background: var(--plus), var(--sun);
+    scale: 1.2;
   }
 
   input:focus-visible {
