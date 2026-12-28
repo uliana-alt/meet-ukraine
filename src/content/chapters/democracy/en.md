@@ -22,22 +22,26 @@ Where did Ukrainians get this habit of holding power to account? Start with the 
 
 In a Ukrainian village, a family farmed its own holding. And after peasants joined the Cossacks in 1648, serfdom was abolished in the Cossack state. People who run their own field want a say in running their town and their country too. That is why Ukrainians say democracy is in their blood.
 
-The dates bear it out. In 1068 the people of Kyiv met at a viche, a public assembly, threw out Prince Iziaslav and put another man on the throne. Later, one Ukrainian town after another received Magdeburg law, the right to its own council and its own court. It was born in the German city of Magdeburg and spread across Central and Eastern Europe. **Ukrainian cities were part of this large family.**
+The dates bear it out. In 1068 the people of Kyiv met at a viche, a public assembly, threw out Prince Iziaslav and put another man on the throne. Later, one Ukrainian town after another received Magdeburg law, the right to its own council and its own court. It was born in the German city of Magdeburg and spread across Central and Eastern Europe. London, Vienna and New York gained self-government through charters of their own. **Here is when some famous cities won the right to run their own affairs.**
 
-| Century | Ukrainian cities                                           | Other cities of Europe                                                        |
-| :------ | :--------------------------------------------------------- | :---------------------------------------------------------------------------- |
-| 13th    | The first communities in Lviv, Halych and Volodymyr        | Kraków: 1257, Prague (Lesser Town): 1257                                      |
-| 14th    | **Lviv: 1356**, Kamianets-Podilskyi: 1374                  | Vilnius: 1387, Brest (Belarus): 1390                                          |
-| 15th    | Lutsk: 1432, Kremenets: 1438, **Kyiv: end of the century** | Kaunas: 1408, Buda (now part of Budapest): middle of the century, Minsk: 1499 |
+| Year                        | City      | What it received                      |
+| :-------------------------- | :-------- | :------------------------------------ |
+| 1215                        | London    | The right to elect a mayor every year |
+| 1221                        | Vienna    | Its first city charter                |
+| 1257                        | Kraków    | Magdeburg law                         |
+| **1356**                    | **Lviv**  | **Magdeburg law**                     |
+| 1387                        | Vilnius   | Magdeburg law                         |
+| **1432**                    | **Lutsk** | **Magdeburg law**                     |
+| **End of the 15th century** | **Kyiv**  | **Magdeburg law**                     |
+| 1653                        | New York  | Its first city government             |
 
-By the early 1640s most towns of Ukraine west of the Dnipro lived by this law, and in 1752 Hetman Kyrylo Rozumovskyi granted it to Poltava.
+By the early 1640s most towns of Ukraine west of the Dnipro lived by Magdeburg law, and in 1752 Hetman Kyrylo Rozumovskyi granted it to Poltava.
 
 **Each nation took its own road to freedom. Here are a few steps along the way.**
 
 | What happened                                             | In Ukraine                                         | Around the world                                           |
 | :-------------------------------------------------------- | :------------------------------------------------- | :--------------------------------------------------------- |
 | Subjects get the better of their ruler                    | **1068**, the Kyiv viche threw out Prince Iziaslav | England: 1215, the barons made the king accept Magna Carta |
-| A city gets its own government                            | **1356**, Lviv                                     | Vilnius: 1387, New York: 1653                              |
 | A ruler's power is limited in writing, article by article | **1710**, Pylyp Orlyk's treaty                     | United States: 1787, Poland: 1791                          |
 | Women win the vote in national elections                  | **1917**, a law of the Central Rada                | United States: 1920, France: 1944, Switzerland: 1971       |
 
