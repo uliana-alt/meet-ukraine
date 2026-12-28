@@ -33,49 +33,46 @@
   font-weight: 700;
 }
 
+/* Three planes to one scale, one under another, each with its name beside it */
 .art-scale {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-
-.art-scale svg {
-  inline-size: 100%;
-  min-block-size: 0;
-  max-block-size: 44rem;
-  flex: 1;
+  gap: var(--space-m);
 }
 
 .art-scale .title {
-  margin: 0;
-  padding-inline: var(--space-m);
   font-size: 1.5rem;
   line-height: 1.2;
 }
 
 .art-scale ul {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-m);
-  justify-content: center;
+  gap: 0.75rem;
   margin: 0;
-  padding: var(--space-m);
+  padding: 0;
   list-style: none;
 }
 
 .art-scale li {
-  max-inline-size: 13rem;
+  display: grid;
+  /* No wider than lets all three fit the height of the screen */
+  grid-template-columns: min(62%, 50svh - 6rem) minmax(0, 1fr);
+  gap: var(--space-m);
+  align-items: center;
+}
+
+.art-scale svg {
+  inline-size: 100%;
+  fill: currentcolor;
+}
+
+.art-scale li :is(strong, span) {
+  display: block;
 }
 
 .art-scale li strong {
-  display: block;
   font-size: 2rem;
   line-height: 1.1;
-}
-
-.art-scale li span {
-  font-size: 0.9375rem;
 }
 
 /* Rockets to one scale, each with its name under it */

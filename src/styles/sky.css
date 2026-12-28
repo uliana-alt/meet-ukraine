@@ -1812,7 +1812,7 @@
     fill: #a5650f;
   }
 
-  & .art-rockets {
+  & :is(.art-rockets, .art-scale) {
     max-inline-size: 44rem;
     margin: 0 auto var(--space-l);
     padding-inline: var(--edge);
@@ -1836,11 +1836,6 @@
 
   & .art-scale .muromets {
     color: var(--sun);
-  }
-
-  & .art-scale path.muromets {
-    stroke: var(--night);
-    stroke-width: 0.4;
   }
 
   &
@@ -2645,7 +2640,7 @@
       margin: 0;
     }
 
-    & .part[data-pinned] > .art-rockets {
+    & .part[data-pinned] > :is(.art-rockets, .art-scale) {
       max-block-size: 44rem;
       padding: 2rem 0;
     }

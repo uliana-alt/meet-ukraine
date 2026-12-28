@@ -13,7 +13,7 @@ import { icons, type IconName } from './icons';
 import { rus } from './rus';
 import { bellTower, cathedral, church, glints, trees } from './lavra';
 import { areas, outlines } from './outlines';
-import { planePath, type PlaneName } from './planes';
+import { planePath } from './planes';
 import { rocketPaths, type RocketName } from './rockets';
 
 interface Props {
@@ -292,10 +292,15 @@ const stops: {
   },
 ];
 
-const scale: { plane: PlaneName; fact: string }[] = [
-  { plane: 'muromets', fact: 'muromets-wingspan' },
-  { plane: 'ruslan', fact: 'ruslan-wingspan' },
-  { plane: 'mriya', fact: 'mriya-wingspan' },
+/** All three share one width, so they are drawn to one scale. Heights are in metres. */
+const scale: {
+  plane: 'muromets' | 'ruslan' | 'mriya';
+  fact: string;
+  height: number;
+}[] = [
+  { plane: 'muromets', fact: 'muromets-wingspan', height: 18 },
+  { plane: 'ruslan', fact: 'ruslan-wingspan', height: 70 },
+  { plane: 'mriya', fact: 'mriya-wingspan', height: 87 },
 ];
 const spans =
   name === 'scale'
@@ -577,22 +582,23 @@ const field = Array.from({ length: 60 }, (_, i) => {
 
 {name === 'scale' && (
   <figure class="art art-scale">
-    <p class="title">{t('scale.title')}</p>
-    <svg viewBox="-48 -46 96 92" aria-hidden="true">
-      {[...scale].reverse().map(({ plane }) => (
-        <path class:list={['plane', plane]} d={planePath(plane)} />
-      ))}
-    </svg>
-    <figcaption>
-      <ul>
-        {spans.map(({ plane, data }) => (
-          <li class={plane}>
+    <figcaption class="title">{t('scale.title')}</figcaption>
+    <ul>
+      {spans.map(({ plane, height, data }) => (
+        <li class={plane}>
+          <svg
+            viewBox={`-44.4 ${-height / 2} 88.8 ${height}`}
+            aria-hidden="true"
+          >
+            <path d={planePath(plane)} />
+          </svg>
+          <div>
             <strong>{formatFactValue(data.value, locale, t)}</strong>
-            <span>{data.text.label}</span>
-          </li>
-        ))}
-      </ul>
-    </figcaption>
+            <span>{t(`scale.${plane}`)}</span>
+          </div>
+        </li>
+      ))}
+    </ul>
   </figure>
 )}
 

@@ -23,7 +23,7 @@ const plans = {
   },
   ruslan: {
     length: 69,
-    span: 73.3,
+    span: 73.7,
     body: 7.4,
     wing: { root: -12, tip: 9, rootChord: 14, tipChord: 4 },
     engines: [12, 20],
