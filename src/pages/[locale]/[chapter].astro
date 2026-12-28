@@ -10,6 +10,7 @@ import {
   getCards,
   getChapters,
   getPronouncer,
+  splitOpening,
   splitSections,
 } from '../../content';
 import { artAfterText, pinnedArt } from '../../content/schemas';
@@ -47,7 +48,7 @@ const say = await getPronouncer(locale);
 // In page order, because only the first appearance gets a pronunciation.
 const introHtml = say.inText(intro);
 const leadHtml = say.inHtml(html.lead);
-const sectionsHtml = html.sections.map(say.inHtml);
+const sectionsHtml = html.sections.map(say.inHtml).map(splitOpening);
 const longestWord = Math.max(...title.split(' ').map((word) => word.length));
 ---
 
@@ -78,17 +79,21 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
         )}
       </div>
     </div>
-    {sections.map(({ photo, art, facts, apps }, index) => (
+    {sections.map(({ photo, album, art, facts, apps }, index) => (
       <section
         class="part"
         data-pinned={art && pinnedArt.includes(art) ? '' : undefined}
       >
+        {/* Pictures stand inside the section, after its first paragraph */}
+        <div class="wrap">
+          <Fragment set:html={sectionsHtml[index]?.opening} />
+        </div>
         {photo && <Photo slug={photo.id} locale={locale} />}
         {art && !artAfterText.includes(art) && (
           <Art name={art} locale={locale} />
         )}
         <div class="wrap">
-          <Fragment set:html={sectionsHtml[index]} />
+          <Fragment set:html={sectionsHtml[index]?.rest} />
           <AppLinks names={apps} locale={locale} />
           <FactList
             slugs={facts
@@ -104,6 +109,13 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
         </div>
         {art && artAfterText.includes(art) && (
           <Art name={art} locale={locale} />
+        )}
+        {album.length > 0 && (
+          <div class="album">
+            {album.map(({ id }) => (
+              <Photo slug={id} locale={locale} />
+            ))}
+          </div>
         )}
       </section>
     ))}

@@ -18,7 +18,12 @@ if (photo.kind === 'placeholder' && !siteConfig.includeDrafts)
   throw new Error(`Photo "${slug}" is still a placeholder`);
 ---
 
-<figure>
+<figure
+  style={
+    photo.kind === 'photo' &&
+    `--own-width: ${photo.file.width}px; --own-ratio: ${photo.file.width / photo.file.height}`
+  }
+>
   {photo.kind === 'photo' ? (
     <Picture
       src={photo.file}
@@ -26,7 +31,6 @@ if (photo.kind === 'placeholder' && !siteConfig.includeDrafts)
       formats={['avif', 'webp']}
       widths={[480, 960, 1600, 2400]}
       sizes="100vw"
-      style={`--own-width: ${photo.file.width}px`}
       loading={priority ? 'eager' : 'lazy'}
       fetchpriority={priority ? 'high' : 'auto'}
     />

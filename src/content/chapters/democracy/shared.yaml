@@ -9,13 +9,20 @@ sections:
     facts: [orlyk-treaty]
   - photo: karbovanets-1917
   - art: tents
+    album: [granite-demands, granite-posters]
     facts: [granite-students, independence-yes, independence-crimea]
   - photo: orange-maidan
+    album: [orange-bridge, orange-night]
     facts: [orange-revote]
   - photo: dignity-khreshchatyk
+    album: [dignity-tents, dignity-square]
     art: bell
   - facts: [debate-crowd]
 sources:
+  - title: 'Історичний аспект розвитку конституційної теорії розподілу влади'
+    publisher: 'Освіта.ua'
+    url: https://osvita.ua/vnz/reports/law/10106/
+    accessed: 2026-12-28
   - title: 'Ведуча сурдоперекладу УТ-1 Наталя Дмитрук розповіла 100-тисячній аудиторії глухих українців про фальсифікацію виборів'
     publisher: 'Детектор медіа'
     url: https://detector.media/withoutsection/article/21611/2004-11-25-veducha-surdoperekladu-ut-1-natalya-dmytruk-rozpovila-100-tysyachniy-audytorii-glukhykh-ukraintsiv-pro-falsyfikatsiyu-vyboriv/

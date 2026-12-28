@@ -815,6 +815,19 @@
     }
   }
 
+  /* Rows about Ukraine: their first cell is bold in the text file */
+  & :is(.part, .guide-page, .card-page) tr:has(> td:first-child > strong) {
+    background: var(--sun);
+    color: var(--ink);
+  }
+
+  &
+    :is(.part, .guide-page, .card-page)
+    table:has(td:first-child > strong)
+    :is(th, td) {
+    padding-inline: 0.6em;
+  }
+
   & :is(.part, .guide-page, .card-page) th {
     font-size: 0.85em;
     font-weight: 400;
@@ -1390,9 +1403,37 @@
 
     & img {
       inline-size: 100%;
-      /* Never wider than the file itself, or it blurs */
-      max-inline-size: min(56rem, var(--own-width, 56rem));
+      /* Never wider than the file itself, or it blurs, and never taller than the screen */
+      max-inline-size: min(
+        56rem,
+        var(--own-width, 56rem),
+        38rem * var(--own-ratio, 1.5)
+      );
       block-size: auto;
+    }
+  }
+
+  /* A row of photos of one height: each is as wide as its shape asks */
+  & .part > .album {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    align-items: flex-start;
+    inline-size: min(100% - 2 * var(--edge), var(--column));
+    margin: 1rem auto var(--space-l);
+
+    & figure {
+      flex: 0 1 calc(24rem * var(--own-ratio, 1.5));
+      margin: 0;
+    }
+
+    & img {
+      inline-size: 100%;
+      block-size: auto;
+    }
+
+    & figcaption {
+      max-inline-size: 100%;
     }
   }
 
@@ -2410,15 +2451,17 @@
       padding-inline: var(--edge);
     }
 
-    /* A photo above the drawing and the text takes both columns */
-    & .part[data-pinned] > figure:has(> picture) {
-      grid-column: 1 / -1;
+    /* Everything but the drawing goes in the second column */
+    & .part[data-pinned] > :is(figure:has(> picture), .album) {
+      grid-column: 2;
+      inline-size: 100%;
+      margin-inline: 0;
     }
 
     & .part[data-pinned] > .art {
       position: sticky;
       inset-block-start: 5svh;
-      grid-column: 1;
+      grid-area: 1 / 1 / span 4;
       align-self: start;
       block-size: 90svh;
       margin: 0;

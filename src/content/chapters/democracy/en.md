@@ -85,7 +85,7 @@ The agreement is usually called the Constitution of Pylyp Orlyk. It was in force
 | Who looks after public money       | A treasurer under oath, not the hetman     | Congress: nothing may be spent without a law | The Sejm: the king cannot change what it decides    |
 | Who judges                         | A General Court, independent of the hetman | The Supreme Court and lower courts           | Courts separate from both the king and the Sejm     |
 
-**What would later be called the separation of powers, the Cossacks had put in writing by 1710.**
+Today this is called the separation of powers: some make the laws, others carry them out, and others judge. The best-known explanation of why it matters came from the French philosopher Montesquieu in 1748. **The Cossacks wrote down separate powers for the hetman, the council and the court in 1710.**
 
 ## A hundred karbovantsi
 
@@ -109,7 +109,7 @@ The Soviet Union was already shaking, and Moscow was preparing a new union treat
 
 The police could not bring themselves to break up the camp. In parliament, when the deputies were told that the students' health was failing, part of the chamber laughed. After that Oles Honchar, one of the most respected writers in the country, left the Communist Party.
 
-And Kyiv came to the square. “The Maidan was drowning in flowers” (<span lang="uk">«Майдан потопав у квітах»</span>), one of the students, Viktor Roh, remembered. Among the hunger strikers was Anzhelika Rudnytska, a future singer. When she came to her philosophy exam, the lecturer, whom everyone was afraid of, gave her top marks for her courage on the square. She said: “I am proud of you” (<span lang="uk">«Я вами пишаюся»</span>).
+And Kyiv came to the square: people cheered the students on and sang with them, as [this film from the archive of Suspilne](https://mediateka.suspilne.media/en/media/9899), the public broadcaster, shows. “The Maidan was drowning in flowers” (<span lang="uk">«Майдан потопав у квітах»</span>), one of the students, Viktor Roh, remembered. Among the hunger strikers was Anzhelika Rudnytska, a future singer. When she came to her philosophy exam, the lecturer, whom everyone was afraid of, gave her top marks for her courage on the square. She said: “I am proud of you” (<span lang="uk">«Я вами пишаюся»</span>).
 
 On 15 October about a hundred thousand people gathered. **On 17 October the prime minister resigned, and parliament resolved that it was too early to conclude a union treaty.** Ukraine never signed it.
 
@@ -123,6 +123,8 @@ The very next day Poland and Canada recognised independent Ukraine. And the Sovi
 
 The square where the students sat is now called Independence Square, Maidan Nezalezhnosti. “Maidan” is simply the Ukrainian for a square. When those in power forget about the people, Ukrainians come out onto the maidans of their own towns, and the biggest crowd always gathers in Kyiv. That is why the protests themselves are called Maidans. **There have been three: the Revolution on Granite in 1990, the Orange Revolution in 2004 and the Revolution of Dignity, which began in 2013.**
 
+See for yourself: [archive photos from Ukrinform](https://www.ukrinform.ua/rubric-society/2316357-revolucia-na-graniti-arhivni-foto.html) and [a film of the students talking with the authorities](https://mediateka.suspilne.media/en/media/14776).
+
 ## An orange winter
 
 Back to November 2004, and to Nataliia Dmytruk.
@@ -132,6 +134,8 @@ By the time Nataliia came off air, her whole family were already on the Maidan o
 By then the Maidan had been standing for several days. The day after the vote, a hundred thousand people had come out into the centre of Kyiv. A day later there were four hundred tents along Khreshchatyk, the main street. Kyivans brought tea and warm clothes and gave strangers a bed for the night. They handed the police flowers and tied orange ribbons to their shields. In all that time not a single shot was fired.
 
 On 3 December the Supreme Court ordered the vote to be held again. On 26 December the country went back to the polls and Viktor Yushchenko won: **the very man Dmytruk had named with her hands.**
+
+There are more pictures of those days on [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Orange_Revolution).
 
 ## Bells in the night
 
@@ -155,7 +159,7 @@ The last time these bells sounded the alarm, people say, was in 1240, when the M
 
 The Maidan lived like a small town, with a kitchen, a library and even a university, with lectures for the protesters right there on the square. That same winter, these people were shot at. The country named the hundred and seven who died the Heroes of the Heavenly Hundred, and remembers each of them by name. The Maidan did not give way, and on 22 February 2014 Ukraine learned that the president had fled.
 
-Ukrainians call that winter the Revolution of Dignity. A documentary about it, [Winter on Fire](https://www.netflix.com/title/80031666), is on Netflix.
+Ukrainians call that winter the Revolution of Dignity. A documentary about it, [Winter on Fire](https://www.netflix.com/title/80031666), is on Netflix. Photos and films by those who took part are kept in the [Digital Archive of the Maidan](https://digitalmaidan.org/).
 
 ## Knowing how to lose
 

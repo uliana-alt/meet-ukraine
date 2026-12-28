@@ -67,7 +67,10 @@ async function loadModel(): Promise<ContentModel> {
           core: data.core,
           photos: ids([
             ...(data.cover ? [data.cover] : []),
-            ...data.sections.flatMap(({ photo }) => photo ?? []),
+            ...data.sections.flatMap(({ photo, album }) => [
+              ...(photo ? [photo] : []),
+              ...album,
+            ]),
           ]),
           facts: ids(data.sections.flatMap(({ facts }) => facts)),
           sections: data.sections.length,
@@ -227,6 +230,23 @@ export function splitSections(html: string) {
   // Text before the first heading, if there is any.
   const lead = /^\s*<h2[ >]/.test(html) ? '' : (sections.shift() ?? '');
   return { lead, sections };
+}
+
+/**
+ * Splits a section after its heading and first paragraph, where its picture goes.
+ * A paragraph that ends with a colon keeps the block it announces.
+ */
+export function splitOpening(html: string) {
+  const opening =
+    /^\s*<h2[^]*?<\/h2>(?:\s*<p>[^]*?<\/p>)?/.exec(html)?.[0] ?? '';
+  const rest = html.slice(opening.length);
+  const announced = opening.endsWith(':</p>')
+    ? (/^\s*<(p|blockquote|ul|ol|table)\b[^]*?<\/\1>/.exec(rest)?.[0] ?? '')
+    : '';
+  return {
+    opening: opening + announced,
+    rest: rest.slice(announced.length),
+  };
 }
 
 /** The list of pronunciations for readers of one language, if there is one to show. */

@@ -76,7 +76,7 @@ Drafts appear in `npm run dev` and `npm run build:drafts`, never in the publishe
 
 1. Read the notes in `research/<slug>.md` and the editorial rules in [CLAUDE.md](CLAUDE.md).
 2. Create `src/content/chapters/<slug>/` with `shared.yaml`, `en.md` and `uk.md`. Copy the shape of `air`. Write the Ukrainian first, then translate it into natural English (rules in `CLAUDE.md`, Localization).
-3. Put each number and date that is shown as a figure in `src/content/facts/<slug>/`, with its source and `verified: false`.
+3. Put each number and date that is shown as a figure in `src/content/facts/<slug>/`, with its source and `verified: false`. A section's photo and drawing appear after its first paragraph, and the photos in `album` after its text. In a table, make the first cell bold (`**…**`) to colour a row about Ukraine.
 4. Keep the source document `../meet-ukraine-sources/<slug>.md` as you go, outside this repository.
 5. Give the chapter its colours in `src/styles/sky.css`.
 6. Add its new Ukrainian names and words to `src/content/pronunciation/en.yaml`, with the stress checked in a Ukrainian source. The pages then show the pronunciation at the first appearance by themselves.

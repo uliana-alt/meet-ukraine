@@ -54,6 +54,8 @@ export const collections = {
         .array(
           z.strictObject({
             photo: reference('photos').optional(),
+            /** More photos, in a row under the text. */
+            album: z.array(reference('photos')).default([]),
             art: z.enum(artNames).optional(),
             facts: z.array(reference('facts')).default([]),
             /** Links to the apps this section mentions. */
