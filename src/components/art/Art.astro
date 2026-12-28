@@ -484,50 +484,6 @@ const field = Array.from({ length: 60 }, (_, i) => {
   </svg>
 )}
 
-{name === 'yard' && (
-  <svg class="art art-yard" viewBox="0 0 120 120" aria-hidden="true">
-    <g class="plane">
-      <path d="M58.5 26h3v64h-3ZM36 90h48v5H36ZM38 90L58 62h4L82 90h-5L60 66L43 90Z" />
-      <path
-        class="rotor"
-        d="M16 26C30 21 46 24 60 28C74 32 90 35 104 30C90 38 74 38 60 32C46 27 30 26 16 26Z"
-      />
-      <path
-        class="rotor back"
-        d="M104 42C90 37 74 40 60 44C46 48 30 51 16 46C30 54 46 54 60 48C74 43 90 42 104 42Z"
-      />
-      <path d="M50 78h20v12h-20Z" />
-    </g>
-  </svg>
-)}
-
-{name === 'rescue' && (
-  <svg class="art art-rescue" viewBox="0 0 160 140" aria-hidden="true">
-    <g class="plane">
-      <g class="hover">
-        <path d="M48 34C48 24 58 20 70 20H86C92 20 94 26 100 29L142 32V36L100 41C92 46 84 48 72 48H62C52 48 48 42 48 34Z" />
-        <path d="M74 12h4v9h-4ZM22 10h108v3H22ZM138 20h3v26h-3ZM56 48h2v7h-2ZM86 46h2v9h-2ZM48 55h48v2H48Z" />
-        <path class="rope" d="M72 48h1.4v36H72Z" />
-        <circle cx="72.7" cy="86" r="3.2" />
-        <path d="M70 89h5.4l1 12h-7.4Z" />
-      </g>
-      <path d="M34 112h84l-7 12H42Z" />
-    </g>
-  </svg>
-)}
-
-{name === 'an2' && (
-  <svg class="art art-an2" viewBox="0 0 200 128" aria-hidden="true">
-    {Array.from({ length: 40 }, (_, i) => (
-      <path
-        class:list={['plane', i === 19 && 'one']}
-        transform={`translate(${12.5 + (i % 8) * 25} ${13 + Math.floor(i / 8) * 25.4})`}
-        d={planePath('an2')}
-      />
-    ))}
-  </svg>
-)}
-
 {name === 'flight' && (
   <svg
     class="art art-flight"
@@ -658,15 +614,6 @@ const field = Array.from({ length: 60 }, (_, i) => {
   </svg>
 )}
 
-{name === 'sputnik' && (
-  <svg class="art art-sputnik" viewBox="0 0 200 130" aria-hidden="true">
-    <g class="plane">
-      <circle cx="140" cy="50" r="21" />
-      <path d="M126 36L12 22L12 23.6L124 40ZM122 46L6 58L6 59.6L122 50ZM124 58L18 98L18.6 99.4L126 62ZM131 66L48 126L49 127.2L135 69Z" />
-    </g>
-  </svg>
-)}
-
 {name === 'rockets' && (
   <figure class="art art-rockets">
     <figcaption>
@@ -690,16 +637,6 @@ const field = Array.from({ length: 60 }, (_, i) => {
       })}
     </ul>
   </figure>
-)}
-
-{name === 'sprout' && (
-  <svg class="art art-sprout" viewBox="0 0 160 140" aria-hidden="true">
-    <g class="plane hover">
-      <path d="M79 122C76 96 78 74 82 50L85 50.6C81 74 80 96 82 122Z" />
-      <path d="M81 78C58 80 40 68 34 46C58 44 76 56 81 78ZM82 64C84 40 100 24 124 20C126 44 110 62 82 64ZM83 50C74 38 74 24 84 12C94 24 94 38 83 50Z" />
-      <path d="M80 120C70 126 62 126 54 134C64 134 72 132 80 126C82 132 86 136 92 139C90 132 86 126 82 120Z" />
-    </g>
-  </svg>
 )}
 
 {name === 'lamp' && (

@@ -37,14 +37,6 @@ const plans = {
     engines: [2.8, 5.4],
     tail: { span: 7, chord: 2.2 },
   },
-  an2: {
-    length: 12.4,
-    span: 18.2,
-    body: 1.8,
-    wing: { root: -3, tip: -2.6, rootChord: 2.6, tipChord: 2 },
-    engines: [],
-    tail: { span: 7.2, chord: 1.8 },
-  },
 } satisfies Record<string, Plan>;
 
 export type PlaneName = keyof typeof plans;

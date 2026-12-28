@@ -928,26 +928,6 @@
     fill: currentcolor;
   }
 
-  & .art-yard,
-  & .art-rescue {
-    block-size: min(80vw, 26rem);
-    margin-block-end: var(--space-l);
-  }
-
-  & .art-an2 {
-    max-inline-size: 60rem;
-    margin: 0 auto var(--space-l);
-    padding-inline: var(--edge);
-  }
-
-  & .art-an2 .plane {
-    opacity: 0.35;
-  }
-
-  & .art-an2 .one {
-    opacity: 1;
-  }
-
   & .art-flight {
     max-block-size: 90svh;
     margin-block-end: var(--space-l);
@@ -977,12 +957,6 @@
 
   & .art-flight .stop circle {
     fill: var(--sun);
-  }
-
-  & .art-sputnik,
-  & .art-sprout {
-    block-size: min(70vw, 24rem);
-    margin-block-end: var(--space-l);
   }
 
   & .art-moon {
