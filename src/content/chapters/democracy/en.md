@@ -24,12 +24,12 @@ In a Ukrainian village, a family farmed its own holding. And after peasants join
 
 The dates bear it out. In 1068 the people of Kyiv met at a viche, a public assembly, threw out Prince Iziaslav and put another man on the throne. Later, one Ukrainian town after another received Magdeburg law, the right to its own council and its own court. Lviv got it in 1356, Kyiv at the end of the 15th century. **Here is how those years look beside the dates of other countries.**
 
-| What happened                                             | In Ukraine                          | Elsewhere                                            |
-| :-------------------------------------------------------- | :---------------------------------- | :--------------------------------------------------- |
-| A ruler has to reckon with his people                     | **1068**, the viche in Kyiv         | England, Magna Carta: 1215                           |
-| A city gets its own government                            | **1356**, Lviv                      | Vilnius: 1387, New York: 1653                        |
-| A ruler's power is limited in writing, article by article | **1710**, Pylyp Orlyk's treaty      | United States: 1787, Poland: 1791                    |
-| Women win the vote in national elections                  | **1917**, a law of the Central Rada | United States: 1920, France: 1944, Switzerland: 1971 |
+| What happened                                             | In Ukraine                                         | Elsewhere                                                  |
+| :-------------------------------------------------------- | :------------------------------------------------- | :--------------------------------------------------------- |
+| Subjects get the better of their ruler                    | **1068**, the Kyiv viche threw out Prince Iziaslav | England: 1215, the barons made the king accept Magna Carta |
+| A city gets its own government                            | **1356**, Lviv                                     | Vilnius: 1387, New York: 1653                              |
+| A ruler's power is limited in writing, article by article | **1710**, Pylyp Orlyk's treaty                     | United States: 1787, Poland: 1791                          |
+| Women win the vote in national elections                  | **1917**, a law of the Central Rada                | United States: 1920, France: 1944, Switzerland: 1971       |
 
 Nowhere was this habit of being your own master stronger than among the Cossacks.
 
