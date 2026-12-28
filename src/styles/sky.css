@@ -1706,6 +1706,35 @@
     }
   }
 
+  /* A single photo fills the screen, and the title stands on its sky */
+  & .opener h1:has(+ .gallery > :only-child) {
+    z-index: 1;
+    text-shadow: 0 0 1.5rem rgb(0 0 0 / 45%);
+  }
+
+  & .opener .gallery:has(> :only-child) {
+    margin: calc(-12svh - clamp(3.25rem, 9vw, 7rem)) calc(50% - 50vw) 2.5rem;
+
+    & figure {
+      flex: 1 1 100%;
+    }
+
+    & figure:not([data-photo='petrykivka-plate']) img {
+      block-size: 92svh;
+      border: 0;
+      box-shadow: none;
+      object-fit: cover;
+      object-position: 70% 50%;
+      mask-image: linear-gradient(transparent, #000 30%, #000 80%, transparent);
+    }
+
+    & figcaption {
+      max-inline-size: var(--page);
+      margin-inline: auto;
+      padding-inline: var(--edge);
+    }
+  }
+
   /* A gallery needs a dark wall, so the sky stays deep and its text is white */
   & .opener:has(.gallery) {
     background: linear-gradient(var(--night), var(--day));

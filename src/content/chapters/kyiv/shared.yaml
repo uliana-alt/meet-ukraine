@@ -1,7 +1,7 @@
 order: 8
 core: false
 art: hill
-gallery: [kyiv-sophia-square]
+gallery: [kyiv-lavra-evening]
 leadPhoto: golden-gate
 sections:
   - album: [zoloti-vorota-mosaic]
@@ -111,6 +111,10 @@ sources:
     publisher: 'Енциклопедія Сучасної України'
     url: https://www.esu.com.ua/pdf/file/16975.pdf
     accessed: 2026-12-28
+  - title: 'Найглибша станція метро в Києві: Арсенальна на 105,5 метра'
+    publisher: 'Nfront'
+    url: https://nfront.org.ua/?p=27697
+    accessed: 2026-12-26
 read:
   en:
     - 'https://www.gu.se/en/news/researchers-document-thousand-year-old-graffiti-in-kyiv'
