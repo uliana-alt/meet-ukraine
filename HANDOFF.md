@@ -230,6 +230,7 @@ Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner'
 
 - The sources of a page include those of its `facts`. When you take a figure off a page, move its sources to the `sources` of the page if the text still rests on them.
 - A chapter needs exactly one `## Heading` for each entry under `sections` in its `shared.yaml`, in every language. Otherwise the build stops.
+- All pages share one left edge. Text goes in a `.wrap`; a block whose background fills the screen uses `padding-inline: var(--bar)`. The widths are defined once, at the top of `src/styles/sky.css` (`--edge`, `--page`, `--text`, `--bar`). Never give a block with text its own width and centre it: that is how the edges drifted apart before 28 December 2026. Only photos and drawings are centred.
 - The colours of the sky are set by a section's position in the chapter (`.part:nth-of-type` in `src/styles/sky.css`). The default was chosen for `air`. `space`, `science`, `land`, `democracy` and `digital` have their own sets, such as `[data-chapter='space']`; do the same for other chapters.
 - In the `rockets` drawing the golden parts are the ones made in Dnipro. Heights come from facts, outlines from `src/components/art/rockets.ts`.
 - Kondratyuk did not give NASA its route to the Moon, although many websites say so. `space.md` in the source documents explains why the text is worded as it is.

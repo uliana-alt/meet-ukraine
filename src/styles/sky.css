@@ -757,7 +757,15 @@
     }
   }
 
+  /* The one left edge of the site. Everything that holds text is a .wrap, or has
+     padding-inline: var(--bar) when its background fills the screen. */
   & .wrap {
+    max-inline-size: var(--page);
+    padding-inline: var(--edge);
+  }
+
+  /* Text keeps a readable measure; pictures and tiles may use the whole width */
+  & .wrap > :where(:not(.tiles, .album, .art, .lead, figure)) {
     max-inline-size: var(--text);
   }
 
@@ -1887,7 +1895,7 @@
 
   /* Homepage chapters: each tile is a small opening screen of its chapter */
   & .chapters {
-    padding: 8svh var(--edge) 10svh;
+    padding: 8svh var(--bar) 10svh;
     background: linear-gradient(var(--day), var(--haze) 6rem);
   }
 
@@ -1979,7 +1987,7 @@
   }
 
   & .guides {
-    padding: 8svh var(--edge) 4svh;
+    padding: 8svh var(--bar) 4svh;
     background: linear-gradient(var(--wheat), var(--haze) 4rem);
   }
 
@@ -2329,7 +2337,7 @@
   /* Homepage: records, and the list of cards */
   & .records,
   & .cards {
-    padding: 8svh var(--edge);
+    padding: 8svh var(--bar);
   }
 
   & .records {
@@ -2441,7 +2449,7 @@
   & .card {
     max-inline-size: none;
     margin: 0;
-    padding: 12svh var(--edge);
+    padding: 12svh var(--bar);
     border: 0;
     background: var(--night);
     color: #fff;
@@ -2449,7 +2457,7 @@
 
   & .card > div {
     max-inline-size: 60rem;
-    margin-inline: auto;
+    margin-inline: 0;
     padding: var(--space-m) 0 0;
   }
 
@@ -2460,7 +2468,7 @@
     flex-wrap: wrap;
     gap: 0.4rem;
     max-inline-size: 60rem;
-    margin: 0 auto var(--space-m);
+    margin: 0 0 var(--space-m);
     padding: 0;
     list-style: none;
 
