@@ -1441,7 +1441,7 @@
         100%,
         56rem,
         var(--own-width, 56rem),
-        38rem * var(--own-ratio, 1.5)
+        58rem * var(--own-ratio, 1.5)
       );
       margin: 0;
     }

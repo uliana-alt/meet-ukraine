@@ -140,7 +140,7 @@ By the time Nataliia came off air, her whole family were already on the Maidan o
 
 By then the Maidan had been standing for several days. The day after the vote, a hundred thousand people had come out into the centre of Kyiv. A day later there were four hundred tents along Khreshchatyk, the main street. Kyivans brought tea and warm clothes and gave strangers a bed for the night.
 
-Orange was the colour of Viktor Yushchenko’s supporters. They wore it on scarves, ribbons and little flags to say: I am here too. That is how the revolution became the Orange one. They handed the police flowers and tied orange ribbons to their shields. In all that time not a single shot was fired.
+Orange was the colour of Our Ukraine (<span lang="uk">«Наша Україна»</span>), Viktor Yushchenko’s political force. People put on orange scarves and ribbons and carried little flags to say: I am here too. That is how the revolution became the Orange one. They handed the police flowers and tied orange ribbons to their shields. In all that time not a single shot was fired.
 
 <!-- photos: orange-bridge, orange-night -->
 

@@ -1379,9 +1379,8 @@
     }
   }
 
-  /* In the sea beside it, because the city is smaller than its label */
-  & [data-id='40'] {
-    text-anchor: end;
+  & .dot {
+    fill: var(--ink);
   }
 
   & [data-id='30'] text:first-child {

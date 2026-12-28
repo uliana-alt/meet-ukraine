@@ -27,7 +27,7 @@ If two files disagree, `CLAUDE.md` wins.
 | `space` chapter              | Full draft in both languages. Needs the owner's edits and a fact check                                      |
 | `science` chapter            | Full draft in both languages. Needs the owner's edits and a fact check                                      |
 | `land` chapter               | Ukrainian rewritten on 28 December 2026, waiting for the owner's edits. English is a rough draft until then |
-| `democracy` chapter          | Full draft in both languages. Needs the owner's edits and a fact check                                      |
+| `democracy` chapter          | **Text done**, approved by the owner on 28 December 2026                                                    |
 | `digital` chapter            | Full draft in both languages. Needs the owner's edits and a fact check                                      |
 | `overview` chapter           | **Text done**, approved by the owner on 27 December 2026                                                    |
 | `engineering` chapter        | Empty draft page. To be written later, when the owner says so                                               |
@@ -81,7 +81,9 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 **To publish the `democracy` chapter**
 
-- [ ] Read `democracy` in both languages (`src/content/chapters/democracy/`) and correct what sounds wrong or flat, above all the Ukrainian
+- [x] `democracy`: the owner approved the Ukrainian text on 28 December 2026. Do not change it without asking
+- [ ] Read the English `democracy` (`src/content/chapters/democracy/en.md`) and correct what sounds wrong or flat
+- [ ] Optional: a photo of the square in October 1990. None is freely licensed; it needs permission from Ukrinform or Suspilne
 - [ ] Check the facts with `../meet-ukraine-sources/democracy.md`. Its first section lists what to check first. The owner confirmed all 6 figures on 28 December 2026
 - [ ] Find a stronger source for 1994: that no sitting president in the CIS had lost an election before
 - [ ] Approve the English wording of Orlyk's line about not taking offence, which is our translation

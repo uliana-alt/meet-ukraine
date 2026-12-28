@@ -28,6 +28,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 - When a chapter mentions a Ukrainian app, or one with a Ukrainian founder, link to its website, App Store and Google Play pages (`apps` in `shared.yaml`, addresses in `src/content/apps.ts`).
 - Chapters are full stories, not captions. Sections may have no photo.
 - Never use Russian: not in content, UI, locales, placeholders or sample text.
+- In Ukrainian, write «Совєцький Союз» and «совєцький», never «Радянський» (owner, 28 December 2026). Titles of sources and exact quotations stay as they are.
 - Use Ukrainian-based spellings: Kyiv, Kharkiv, Lviv, Chornozem, Mriya. Do not show the Russian-based ones even as examples of what not to write. The only exception is the guide “Kyiv or Kiev?”, because people search for that question: it lists the right names beside the old ones, Chornobyl among them. The guide “Ukraine or the Ukraine?” likewise shows the form with the article (owner, December 2026). Keep established English forms of personal names (Sikorsky). Exception: use "Korolov", and mention the familiar spelling "Korolyov" once so readers recognise him.
 - Every number, date, record and "first" or "largest" claim needs a source. Never invent facts, quotes or sources. Mark anything unverified `TODO: verify` and keep it out of the published build.
 
@@ -120,6 +121,7 @@ The owner chose the interactive scrolling story, “the sky” (December 2026): 
 - Use typefaces by Ukrainian designers. In use: Kyiv*Type (Dmytro Rastvortsev, free, files must stay unmodified) and Arsenal (Andrij Shevchenko, OFL). The owner rejected Fixel.
 - With no exclusive photos, illustrations are drawn in code (`src/components/art`), to scale and from sourced figures.
 - The first time a Ukrainian name or word appears on a page, its pronunciation follows in brackets. It comes from `src/content/pronunciation/`, never typed into the text. Leave a word out if its stress is in doubt, and list any stress not yet found in a source in `../meet-ukraine-sources/pronunciation.md`.
+- Photos stand in the middle of the page, one under another, never two in a row (owner, 28 December 2026).
 - Photos and drawings stand inside a section, after its heading and first paragraph, never before the heading (owner, 28 December 2026).
 - Text uses the width of the page, gaps are moderate, and titles do not shout. Tables are welcome for comparing figures (owner, December 2026).
 - A page shows up to five sources worth reading under “Find out more”, chosen for each language (`read`), and folds the rest (owner, December 2026).

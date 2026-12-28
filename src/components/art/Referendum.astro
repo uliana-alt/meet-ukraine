@@ -33,6 +33,8 @@ const legend = [
         <title>{`${name(id)}: ${number.format(yes)}%`}</title>
       </path>
     ))}
+    {/* Sevastopol is small, so a dot marks it and its label stands beside it */}
+    <circle class="dot" cx="198" cy="424" r="7" />
     {regions.map(({ id, yes, x, y }) => (
       <g
         class="label"
