@@ -16,6 +16,7 @@ sections:
       - ruslan-wingspan
       - mriya-wingspan
       - mriya-takeoff-weight
+      - mriya-payload
       - mriya-heaviest-item
       - mriya-longest-item
       - mriya-records

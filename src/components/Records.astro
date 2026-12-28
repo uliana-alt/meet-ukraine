@@ -45,7 +45,11 @@ const groups = [
     title: t('records.most'),
     items: most.map((record) => ({
       ...record,
-      figure: formatFactValue(record.fact.value, locale, t),
+      // A bare count says nothing by itself, so the title gives it.
+      figure:
+        'unit' in record.fact.value && record.fact.value.unit
+          ? formatFactValue(record.fact.value, locale, t)
+          : undefined,
     })),
   },
   {
@@ -65,7 +69,6 @@ const groups = [
         <ul role="list" class={name}>
           {items.map(({ figure, fact, chapter, text }) => (
             <li>
-              <p class="figure">{figure}</p>
               <h4>
                 {chapter && chapters.includes(chapter.id) ? (
                   <a href={getRelativeLocaleUrl(locale, chapter.id)}>
@@ -75,6 +78,7 @@ const groups = [
                   text?.data.title
                 )}
               </h4>
+              {figure && <p class="figure">{figure}</p>}
               <p set:html={say.inText(text?.data.detail ?? '')} />
               {!fact.verified && <small>{t('fact.unverified')}</small>}
             </li>

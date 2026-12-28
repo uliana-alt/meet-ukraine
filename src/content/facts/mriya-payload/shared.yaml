@@ -1,0 +1,8 @@
+claim: 'On 11 September 2001 Mriya lifted 253.82 tonnes, the greatest payload any aircraft has carried.'
+value: { type: number, value: 253.8, unit: tonne }
+verified: false
+sources:
+  - title: 'Olexander Halunenko: greatest payload'
+    publisher: 'FAI, World Air Sports Federation'
+    url: https://ciam.fai.org/record/15193
+    accessed: 2026-12-28
