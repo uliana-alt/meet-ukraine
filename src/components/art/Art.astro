@@ -1,6 +1,6 @@
 ---
 import plate from './plate.jpg';
-import { backPetals, frontPetals, heart, seeds } from './sunflower';
+import { backPetals, crumbs, frontPetals, heart, seeds } from './sunflower';
 import { getFact } from '../../content';
 import CityMap from '../map/CityMap.astro';
 import { outline, project, size } from '../map/ukraine';
@@ -824,7 +824,23 @@ const villagePoints = villageMap
 )}
 
 {name === 'sunflower' && (
-  <svg class="art art-sunflower" viewBox="0 0 804 1130" aria-hidden="true">
+  <svg class="art art-sunflower" viewBox="0 0 804 1330" aria-hidden="true">
+    {/* A clod of black soil: the deep dark layer, with the roots in it */}
+    <path
+      class="soil"
+      d="M30 1130C90 1092 160 1100 226 1086C300 1070 350 1052 420 1056C500 1054 560 1078 630 1084C700 1090 744 1100 780 1132C792 1190 768 1240 712 1268C640 1308 540 1322 420 1326C290 1326 170 1312 96 1272C36 1240 14 1184 30 1130Z"
+    />
+    <path
+      class="soil-top"
+      d="M30 1130C90 1092 160 1100 226 1086C300 1070 350 1052 420 1056C500 1054 560 1078 630 1084C700 1090 744 1100 780 1132C720 1122 676 1130 610 1116C540 1104 480 1092 416 1096C344 1098 300 1116 232 1122C160 1130 96 1118 30 1130Z"
+    />
+    <path
+      class="root"
+      d="M420 1090C418 1150 426 1210 414 1282M419 1130C380 1160 330 1166 276 1210M421 1150C470 1176 516 1176 566 1222M417 1196C390 1220 366 1230 344 1262M420 1210C446 1230 470 1238 486 1268M330 1172C300 1168 270 1172 236 1168M516 1186C552 1184 580 1172 620 1176"
+    />
+    {crumbs.map(({ x, y, r }) => (
+      <circle class="crumb" cx={x} cy={y} r={r} />
+    ))}
     <path
       class="stem"
       d="M398 520C410 700 392 900 404 1130H438C426 900 444 700 432 520Z"

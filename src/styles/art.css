@@ -1395,3 +1395,22 @@
 .art-sunflower .young {
   fill: #8d8a35;
 }
+
+.art-sunflower .soil {
+  fill: #17100d;
+}
+
+.art-sunflower .soil-top {
+  fill: #35241b;
+}
+
+.art-sunflower .crumb {
+  fill: #35241b;
+}
+
+.art-sunflower .root {
+  fill: none;
+  stroke: #cdb08a;
+  stroke-width: 6;
+  stroke-linecap: round;
+}

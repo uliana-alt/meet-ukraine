@@ -83,3 +83,14 @@ export const seeds = Array.from({ length: 300 }, (_, i) => {
     ring: far < 0.36 ? 'young' : far < 0.68 ? 'ripe' : 'outer',
   };
 });
+
+/** Crumbs of soil around the roots. */
+export const crumbs = Array.from({ length: 44 }, (_, i) => {
+  const turn = i * 2.39996;
+  const far = Math.sqrt((i + 3) / 48);
+  return {
+    x: n(404 + Math.cos(turn) * far * 330),
+    y: n(1206 + Math.sin(turn) * far * 84),
+    r: 4 + ((i * 7) % 6),
+  };
+});
