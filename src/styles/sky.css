@@ -790,6 +790,24 @@
     }
   }
 
+  /* A table of words, not numbers, reads from the start and from the top */
+  &
+    :is(.part, .guide-page, .card-page)
+    table:has(td:nth-child(2)[align='left']),
+  &
+    :is(.part, .guide-page, .card-page)
+    table:has(td:nth-child(2)[style*='left']) {
+    & :is(th, td) {
+      text-align: start;
+      vertical-align: top;
+      hyphens: auto;
+    }
+
+    & th:not(:first-child) {
+      font-weight: 700;
+    }
+  }
+
   & :is(.part, .guide-page, .card-page) th {
     font-size: 0.85em;
     font-weight: 400;
@@ -1095,20 +1113,16 @@
     fill: var(--sun);
   }
 
-  & .art-year {
-    inline-size: min(80vw, 22rem);
+  /* A photo inside a chapter keeps to the column of the text */
+  & .part > figure:has(> picture) {
+    inline-size: min(100% - 2 * var(--edge), var(--column));
     margin: 0 auto var(--space-l);
-  }
 
-  & .art-year path {
-    fill: none;
-    stroke: var(--ink);
-    stroke-width: 2;
-  }
-
-  & .art-year .council {
-    stroke: var(--day);
-    stroke-width: 9;
+    & img {
+      inline-size: 100%;
+      max-inline-size: 56rem;
+      block-size: auto;
+    }
   }
 
   & .art-tents {

@@ -2,8 +2,9 @@ order: 1
 core: true
 art: maidan
 sections:
+  - {}
   - art: council
-  - art: year
+  - photo: orlyk-manuscript
     facts: [orlyk-treaty]
   - {}
   - art: tents
@@ -144,6 +145,46 @@ sources:
     publisher: 'The Irish Times'
     url: https://irishtimes.com/world/europe/2024/07/24/kyiv-letter-ukraines-street-pianos-play-on-a-decade-after-debuting-during-maidan-revolution
     accessed: 2026-12-27
+  - title: 'Магдебурзьке право'
+    publisher: 'Енциклопедія історії України'
+    url: https://www.history.org.ua/?termin=Magdeburzke_pravo
+    accessed: 2026-12-28
+  - title: 'Віче'
+    publisher: 'Енциклопедія історії України'
+    url: https://www.history.org.ua/?termin=Viche
+    accessed: 2026-12-28
+  - title: 'Peasants'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CE%5CPeasants.htm
+    accessed: 2026-12-28
+  - title: 'Виборчі права в українській конституційній традиції'
+    publisher: 'Львівський державний університет внутрішніх справ'
+    url: https://dspace.lvduvs.edu.ua/bitstream/1234567890/2543/1/%d0%a1%d1%82%d0%b5%d1%86%d1%8e%d0%ba%202.pdf
+    accessed: 2026-12-28
+  - title: 'Magna Carta'
+    publisher: 'The National Archives (UK)'
+    url: https://beta.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta
+    accessed: 2026-12-28
+  - title: 'A Charter for New Amsterdam: February 2, 1653'
+    publisher: 'NYC Department of Records & Information Services'
+    url: https://www.archives.nyc/blog/2023/1/31/a-charter-for-new-amsterdam-february-2-1653
+    accessed: 2026-12-28
+  - title: 'First European Constitution'
+    publisher: 'Government of Poland'
+    url: https://www.gov.pl/web/libya/first-european-constitution--article-of-prof-wojciech-roszkowski
+    accessed: 2026-12-28
+  - title: "Key facts about women's suffrage around the world"
+    publisher: 'Pew Research Center'
+    url: https://www.pewresearch.org/short-reads/2020/10/05/key-facts-about-womens-suffrage-around-the-world-a-century-after-u-s-ratified-19th-amendment/
+    accessed: 2026-12-28
+  - title: "Eighty years on, France marks milestone in women's right to vote"
+    publisher: 'Euronews'
+    url: https://www.euronews.com/2024/04/21/eighty-years-on-france-marks-milestone-in-womens-right-to-vote
+    accessed: 2026-12-28
+  - title: 'Constitution of 3 May 1791'
+    publisher: 'Wikisource'
+    url: https://en.wikisource.org/wiki/Constitution_of_3_May_1791
+    accessed: 2026-12-28
 read:
   en:
     - 'https://www.rferl.org/a/living-chain-across-ukraine-independence-soviet-union/32788067.html'

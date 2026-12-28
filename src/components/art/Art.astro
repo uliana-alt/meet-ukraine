@@ -231,12 +231,6 @@ const council = [62, 82, 102, 122, 142].flatMap((radius, ring) => {
   });
 });
 
-/** The weeks of a year. The three long marks are Christmas, Easter and the Intercession in 1710, by the calendar then in use. */
-const weeks = Array.from({ length: 52 }, (_, i) => ({
-  turn: ((i + 0.5) * 360) / 52,
-  council: [14, 39, 51].includes(i),
-  at: (i / 60).toFixed(3),
-}));
 const t = useTranslations(locale);
 
 /** Longitude and latitude to drawing units. */
@@ -1037,24 +1031,6 @@ const field = Array.from({ length: 60 }, (_, i) => {
     ))}
     <circle class="chosen" cx="160" cy="160" r="8" />
     <path class="earth" d="M152 157C155 149 165 149 168 157Q160 161 152 157Z" />
-  </svg>
-)}
-
-{name === 'year' && (
-  <svg
-    class="art art-year"
-    viewBox="0 0 300 300"
-    aria-hidden="true"
-    data-scroll
-  >
-    {weeks.map(({ turn, council, at }) => (
-      <path
-        class:list={[{ council }]}
-        d={council ? 'M150 6V52' : 'M150 20V38'}
-        transform={`rotate(${turn} 150 150)`}
-        style={`--at: ${at}`}
-      />
-    ))}
   </svg>
 )}
 

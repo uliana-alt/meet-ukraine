@@ -30,7 +30,7 @@ src/
     pages/<slug>/       Pages about the site itself: privacy
     places/<slug>/      Places on the map, with the pages that mention them
     pronunciation/      How to say Ukrainian names, one file per language that needs it
-    photos/<slug>/      Photos with author, source and licence (none yet)
+    photos/<slug>/      Photos with author, source and licence
     schemas.ts          What each file may contain
     check.ts            Publishing rules that stop the build
     index.ts            How pages read the content

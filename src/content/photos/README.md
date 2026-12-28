@@ -1,6 +1,6 @@
 # Photos
 
-None yet: photos are optional. To add one, make a folder `<slug>/` here with the image and:
+Photos are optional. `orlyk-manuscript` is an example. To add one, make a folder `<slug>/` here with the image and:
 
 - `shared.yaml`: `kind: photo`, `file`, `author`, `source`, `licence` (required), and `sourceUrl`, `licenceUrl`, `changes` (optional)
 - `en.yaml`, `uk.yaml`: `alt` (required) and `caption` (optional)

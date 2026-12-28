@@ -170,7 +170,7 @@
   fill-opacity: 0.3;
 }
 
-:is(.art-council .cossack, .art-year path, .art-tents g) {
+:is(.art-council .cossack, .art-tents g) {
   opacity: clamp(0, calc((var(--p) - var(--at)) * 8), 1);
 }
 

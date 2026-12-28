@@ -55,7 +55,6 @@ export const artNames = [
   'field',
   'maidan',
   'council',
-  'year',
   'tents',
   'bell',
   'phone',

@@ -4,7 +4,7 @@ description: A handful of earth on a leader's head, a banknote in four languages
 search:
   title: 'Democracy in Ukraine: from the Cossacks to the Maidan'
   description: "How Cossacks chose their leaders, what Pylyp Orlyk's treaty of 1710 promised, and how Ukrainians on the Maidan reminded their rulers whom they serve."
-intro: 'A treaty with a hetman that put limits on his power in writing. Students on cold granite. Millions of people in the squares. Here you will see how Ukrainians, generation after generation, have reminded those in power who chooses them, and got their way.'
+intro: 'Ukrainians have long chosen their own leaders, and told them where their power ends. The Cossacks met every year to elect their otaman, Hetman Pylyp Orlyk signed an agreement that limited his own power, and in our own time people have come out onto the Maidan three times and got their way each time. This page tells how it happened.'
 status: draft
 ---
 
@@ -16,9 +16,26 @@ Except that today her hands are saying something else entirely.
 
 That morning, viewers who could hear heard the official version. **Those who couldn't got the truth.**
 
+## Their own masters
+
+Where did Ukrainians get this habit of holding power to account? Start with the land.
+
+In a Ukrainian village, a family farmed its own holding. The custom of the Russian commune, which shared the land out afresh among its households from time to time, was not part of Ukrainian tradition. And after peasants joined the Cossacks in 1648, serfdom was abolished in the Cossack state. People who run their own field want a say in running their town and their country too. That is why Ukrainians say democracy is in their blood.
+
+The dates bear it out. In 1068 the people of Kyiv met at a viche, a public assembly, threw out Prince Iziaslav and put another man on the throne. Later, one Ukrainian town after another received Magdeburg law, the right to its own council and its own court. Lviv got it in 1356, Kyiv at the end of the 15th century. **Here is how those years look beside the dates of other countries.**
+
+| What happened                                             | In Ukraine                          | Elsewhere                                            |
+| :-------------------------------------------------------- | :---------------------------------- | :--------------------------------------------------- |
+| A ruler has to reckon with his people                     | **1068**, the viche in Kyiv         | England, Magna Carta: 1215                           |
+| A city gets its own government                            | **1356**, Lviv                      | Vilnius: 1387, New York: 1653                        |
+| A ruler's power is limited in writing, article by article | **1710**, Pylyp Orlyk's treaty      | United States: 1787, Poland: 1791                    |
+| Women win the vote in national elections                  | **1917**, a law of the Central Rada | United States: 1920, France: 1944, Switzerland: 1971 |
+
+Nowhere was this habit of being your own master stronger than among the Cossacks.
+
 ## A handful of earth
 
-A few centuries earlier, at the Zaporozhian Sich, the year began with an election.
+At the Zaporozhian Sich, the year began with an election.
 
 The Sich was a Cossack fortress on the lower Dnipro. On 1 January, after church and dinner, a cannon was fired and the Cossacks came out onto the square. Their chief, the otaman, set his hat down in front of them all and laid his mace, the sign of power, on top of it. His year was over. Then the choosing began, and it was stormy, sometimes with quarrels and scuffles.
 
@@ -26,7 +43,7 @@ The man they chose had to refuse. Then he had to refuse again. They coaxed him, 
 
 Then he was handed the mace, and the old Cossacks **put a handful of earth on his head**. It meant: you are not our master, you are our servant.
 
-Guillaume de Beauplan, a French engineer who spent seventeen years in these lands, described how a new otaman was greeted. The man promised to serve his comrades faithfully. Everyone clapped and shouted “Glory! Glory!” (<span lang="uk">«Слава! Слава!»</span>), and then the Cossacks bowed to him one by one, and he gave them his hand. The otaman's power is absolute, Beauplan wrote, yet **he does nothing without the council**.
+Guillaume de Beauplan, a French engineer who spent seventeen years in these lands, described how a new otaman was greeted. The man promised to serve his comrades faithfully. Everyone clapped and shouted “Glory! Glory!” (<span lang="uk">«Слава! Слава!»</span>), and then the Cossacks bowed to him one by one, and he gave them his hand. From then on everyone obeyed him. Yet even he, Beauplan wrote, **did nothing without the council**.
 
 ## The hetman who promised not to take offence
 
@@ -42,7 +59,15 @@ And if the hetman breaks the people's rights and liberties, his officers and cou
 
 **A ruler had promised, in writing, not to be offended by criticism.** The Constitution of the United States was still seventy-seven years away.
 
-The agreement is usually called the Constitution of Pylyp Orlyk. It was in force from 1711 to 1713 on the right bank of the Dnipro.
+The agreement is usually called the Constitution of Pylyp Orlyk. It was in force from 1711 to 1713 on the right bank of the Dnipro. Here is how it looks beside two celebrated constitutions from the end of the same century.
+
+|                                    | Orlyk, 1710                                | United States, 1787                          | Poland, 1791                                        |
+| :--------------------------------- | :----------------------------------------- | :------------------------------------------- | :-------------------------------------------------- |
+| How often the representatives meet | The General Council: three times a year    | Congress: at least once a year               | The Sejm: every two years, and more often if needed |
+| Who looks after public money       | A treasurer under oath, not the hetman     | Congress: nothing may be spent without a law | The Sejm: the king cannot change what it decides    |
+| Who judges                         | A General Court, independent of the hetman | The Supreme Court and lower courts           | Courts separate from both the king and the Sejm     |
+
+**What would later be called the separation of powers, the Cossacks had put in writing by 1710.**
 
 ## A hundred karbovantsi
 

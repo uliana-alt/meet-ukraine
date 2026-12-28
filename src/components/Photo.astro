@@ -81,8 +81,12 @@ if (photo.kind === 'placeholder' && !siteConfig.includeDrafts)
   }
 
   figcaption {
-    padding: var(--space-s) var(--space-m);
-    font-size: 0.875rem;
+    padding-block: var(--space-s);
+    font-size: 1rem;
+  }
+
+  small {
+    display: block;
   }
 
   figcaption:empty {
