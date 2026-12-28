@@ -21,7 +21,7 @@ If two files disagree, `CLAUDE.md` wins.
 | ---------------------------- | ---------------------------------------------------------------------- |
 | Site, languages, checks      | Working, in English and Ukrainian                                      |
 | Design                       | Chosen: “the sky”                                                      |
-| `air` chapter                | Full draft in both languages. Needs the owner's edits and a fact check |
+| `air` chapter                | **Text done**, approved by the owner on 28 December 2026               |
 | `shchedryk` card             | Full draft in both languages. Needs the same                           |
 | 13 more cards                | Full drafts in both languages. Need the owner's edits and a fact check |
 | `space` chapter              | **Text done**, approved by the owner on 28 December 2026               |
@@ -52,7 +52,8 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 **To publish the `air` chapter and the card**
 
-- [ ] Read `air` in both languages (`src/content/chapters/air/`) and correct what sounds wrong or flat, above all the Ukrainian
+- [x] `air`: the owner approved the Ukrainian text on 28 December 2026. Do not change it without asking
+- [ ] Read the English `air` (`src/content/chapters/air/en.md`) after it is translated again: the Ukrainian has changed a lot
 - [ ] Read the `shchedryk` card in both languages. It is now a full story with the words of the song. Its sources are in `../meet-ukraine-sources/guides.md`
 - [ ] Check the facts of `air` with the one-page `../meet-ukraine-sources/air-checklist.md`. The passages are in `air.md` beside it. All 15 figures, including the card's first two, still say “Not checked yet”
 - [ ] Decide on “Liudmyla” as Mriya's almost-name: it has only one source. Find a second one, or cut it
