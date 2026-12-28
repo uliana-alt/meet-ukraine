@@ -270,7 +270,6 @@ const stops: {
     key: 'flight.petersburg',
     note: 'flight.takeoff',
     start: 0,
-    city: true,
   },
   { point: [30.23, 56.5], key: 'flight.breakfast', start: 0.34 },
   {
@@ -287,7 +286,8 @@ const stops: {
     point: [30.52, 50.45],
     key: 'flight.kyiv',
     note: 'flight.domes',
-    start: 0.94,
+    // Visible from the start, so that the reader sees where he is flying.
+    start: 0,
     city: true,
   },
 ];
@@ -526,12 +526,23 @@ const field = Array.from({ length: 60 }, (_, i) => {
 {name === 'flight' && (
   <svg
     class="art art-flight"
-    viewBox="0 0 390 520"
+    viewBox="0 -64 390 584"
     role="img"
     aria-label={t('flight.label')}
     data-scroll
   >
+    <text class="title" x="195" y="-34" text-anchor="middle">
+      {t('flight.title')}
+    </text>
     <path class="river" d={`M${line(dnipro)}`} />
+    <text
+      class="river-name"
+      x={at(30.03, 52.9)[0] - 14}
+      y={at(30.03, 52.9)[1]}
+      text-anchor="end"
+    >
+      {t('flight.dnipro')}
+    </text>
     <path class="route ghost" d={`M${line(route)}`} />
     <path class="route drawn" d={`M${line(route)}`} pathLength="1" />
     {stops.map(({ point, key, note, start, left, city }) => {

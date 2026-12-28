@@ -964,6 +964,17 @@
     stroke-width: 3;
   }
 
+  & .art-flight .title {
+    fill: currentcolor;
+    font-family: var(--font-heading);
+    font-size: 18px;
+  }
+
+  & .art-flight .river-name {
+    fill: #8fbdf0;
+    font-size: 17px;
+  }
+
   & .art-flight .stop circle {
     fill: var(--sun);
   }
