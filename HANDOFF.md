@@ -25,7 +25,7 @@ If two files disagree, `CLAUDE.md` wins.
 | `shchedryk` card             | Full draft in both languages. Needs the same                           |
 | 13 more cards                | Full drafts in both languages. Need the owner's edits and a fact check |
 | `space` chapter              | Full draft in both languages. Needs the owner's edits and a fact check |
-| `science` chapter            | Full draft in both languages. Needs the owner's edits and a fact check |
+| `science` chapter            | **Text done**, approved by the owner on 28 December 2026               |
 | `land` chapter               | **Text done**, approved by the owner on 28 December 2026               |
 | `democracy` chapter          | **Text done**, approved by the owner on 28 December 2026               |
 | `digital` chapter            | Full draft in both languages. Needs the owner's edits and a fact check |
@@ -61,14 +61,15 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 **To publish the `space` chapter**
 
 - [ ] Read `space` in both languages (`src/content/chapters/space/`) and correct what sounds wrong or flat, above all the Ukrainian
-- [ ] Check the facts with `../meet-ukraine-sources/space.md`. Its first section lists what to check first. All 12 figures still say “Not checked yet”
+- [ ] Check the facts with `../meet-ukraine-sources/space.md`. Its first section lists what to check first. The page shows no separate figures any more, except the heights of the rockets in the drawing
 - [ ] Approve the Ukrainian wording of two Kondratyuk quotes and one Houbolt quote, which are our translations
 - [ ] Name the cosmonaut who welded in open space in 1984? Suggested: no, because she is now a Russian politician
 
 **To publish the `science` chapter**
 
-- [ ] Read `science` in both languages (`src/content/chapters/science/`) and correct what sounds wrong or flat, above all the Ukrainian
-- [ ] Check the facts with `../meet-ukraine-sources/science.md`. Its first section lists what to check first. All 8 figures still say “Not checked yet”
+- [x] `science`: the owner approved the Ukrainian text on 28 December 2026. Do not change it without asking
+- [ ] Read the English `science` (`src/content/chapters/science/en.md`) after it is translated again: the Ukrainian has changed a lot
+- [ ] Check the facts with `../meet-ukraine-sources/science.md`. Its first section lists what to check first. The page shows no separate figures any more
 - [ ] Approve the Ukrainian wording of the Mechnikov and Waksman quotes, which are our translations
 - [ ] Ask a specialist about the part on Ivan Puluj
 

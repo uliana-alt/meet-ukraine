@@ -3,22 +3,20 @@ core: true
 art: vostok
 sections:
   - art: moon
-    facts: [kondratyuk-book]
+    album: [kondratiuk]
   - art: sputnik
-    facts: [sputnik-launch]
+    album: [korolov-glider]
   - art: rockets
-    facts:
-      - energia-height
-      - zenit-height
-      - antares-height
-      - vega-height
-      - dnipro-satellites
-      - sea-launch-count
-  - facts: [space-welding, zoria-launch]
+    facts: [energia-height, zenit-height, antares-height, vega-height]
+  - album: [churiumov, herasymenko]
   - art: sprout
-    facts: [kadeniuk-launch, kadeniuk-pupils]
-  - {}
+    album: [kadeniuk-plants]
+  - album: [popovych-orbit]
 sources:
+  - title: 'Yuriy Drohobych'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/Yuriy_Drohobych
+    accessed: 2026-12-28
   - title: 'Pioneers of Rocket Technology: Selected Works (NASA TT F-9285)'
     publisher: 'NASA, 1965'
     url: https://www.tsiolkovsky.org/wp-content/uploads/2022/04/310-tsiolkovsky-pioneers-of-rocket-technology-selected-works-english-1965.pdf
@@ -151,6 +149,54 @@ sources:
     publisher: 'Урядовий курʼєр'
     url: https://ukurier.gov.ua/uk/articles/yim-vidomij-shlyah-do-zirok/
     accessed: 2026-12-28
+  - title: 'Кондратюк Юрій Васильович'
+    publisher: 'Енциклопедія історії України'
+    url: https://www.history.org.ua/?termin=Kondratyuk_Yu
+    accessed: 2026-12-25
+  - title: 'Sputnik'
+    publisher: 'NASA History'
+    url: https://www.nasa.gov/history/sputnik/index.html
+    accessed: 2026-12-25
+  - title: 'Dnepr (rocket)'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/Dnepr_(rocket)
+    accessed: 2026-12-25
+  - title: 'Sea Launch'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/Sea_Launch
+    accessed: 2026-12-25
+  - title: 'Електрозварювання Інститут ім. Є. Патона НАНУ'
+    publisher: 'Енциклопедія Сучасної України'
+    url: https://esu.com.ua/article-17742
+    accessed: 2026-12-25
+  - title: 'Welding in Space'
+    publisher: 'KPI'
+    url: https://iat.kpi.ua/?p=3317
+    accessed: 2026-12-25
+  - title: 'Zarya Module'
+    publisher: 'NASA'
+    url: https://www.nasa.gov/international-space-station/zarya-module/
+    accessed: 2026-12-25
+  - title: 'Заря (модуль МКС)'
+    publisher: 'Вікіпедія'
+    url: https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D1%80%D1%8F_(%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C_%D0%9C%D0%9A%D0%A1)
+    accessed: 2026-12-25
+  - title: 'STS-87'
+    publisher: 'NASA'
+    url: https://www.nasa.gov/mission/sts-87/
+    accessed: 2026-12-25
+  - title: 'Леонід Каденюк'
+    publisher: 'Музей космонавтики ім. С. П. Корольова'
+    url: https://cosmosmuseum.info/leonid-kadenjuk/
+    accessed: 2026-12-25
+  - title: '24-та річниця польоту українського космонавта Леоніда Каденюка'
+    publisher: 'Аерокосмічний портал України'
+    url: https://space.com.ua/2021/11/19/24-richnitsya-polotu-ukrayinskogo-kosmonavta-leonida-kadenyuka/
+    accessed: 2026-12-25
+  - title: 'Юрій Кондратюк'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/965539.html
+    accessed: 2026-12-26
 read:
   en:
     - 'https://www.nasa.gov/wp-content/uploads/2023/04/sp-4504-enchanted-rendezvous.pdf'
