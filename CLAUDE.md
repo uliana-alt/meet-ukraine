@@ -85,13 +85,13 @@ Extras: a map and a pronunciation glossary (audio later).
 
 The basic pages are published first, then about one a week. Many finished pages will therefore stay hidden for a while (owner, 28 December 2026). The dates are still to be settled with the owner.
 
-The first 18 pages (approved by the owner, 28 December 2026), published together with the homepage, privacy, map and pronunciation pages:
+The first 17 pages (approved by the owner, 28 December 2026), published together with the homepage, privacy, map and pronunciation pages:
 
 - Chapters: `overview`, `air`, `space`, `science`, `land`, `digital`, `democracy`, `art`, `kyiv`.
-- Guides: `kyiv-or-kiev`, `ukraine-or-the-ukraine`, `ukraine-known-for`.
+- Guides: `kyiv-or-kiev`, `ukraine-known-for`.
 - Cards: `mriya`, `shchedryk`, `whatsapp`, `snapchat-masks`, `black-square`, `golda-meir`.
 
-`ukrainian-inventions` and `engineering` come later, because they link to many cards that are hidden at first. The owner decided against moving `ukrainian-inventions` to the first group, though its text is done.
+`ukrainian-inventions` and `engineering` come later, because they link to many cards that are hidden at first. The owner decided against moving `ukrainian-inventions` to the first group, though its text is done, and moved `ukraine-or-the-ukraine` to the second group.
 
 ## Localization
 

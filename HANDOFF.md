@@ -190,7 +190,7 @@ All of these are first drafts for the owner to read, with sources in `../meet-uk
 
 **Publishing in stages, asked for by the owner on 28 December 2026: basic pages first, then about one a week.** What exists: a page with `status: draft` is left out of the public build. What is missing:
 
-- [x] The owner's list of basic pages: 18 pages, in `CLAUDE.md` under “Publishing order”
+- [x] The owner's list of basic pages: 17 pages, in `CLAUDE.md` under “Publishing order”
 - [ ] A publication date in `shared.yaml`, separate from `status`, so that a finished page waits for its day
 - [ ] Links in texts to a page that is still hidden must become plain words, and tiles and table rows must work without them
 - [ ] A weekly automatic build, once the owner has approved deploying
