@@ -19,6 +19,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 - Write about what Ukraine has. Do not bust myths: if a popular claim is not true, leave it out without mentioning it, and tell the true, wonderful thing instead (owner, December 2026).
 - **Ukrainians are the ones who act.** When something changed for the better, say who in Ukraine did it, not that the world came round. The world did not “change its mind” about Kyiv: Ukrainians spoke up and were heard (owner, December 2026). Before calling something a leftover or an exception, check whether it is still so: the dish is chicken Kyiv now.
 - **Compare with what readers already know, everywhere.** An age, size, depth, distance or date means little on its own. If a page says how old Kyiv is, it also says how old New York, Paris, Berlin and Moscow are. Compare like with like (first written mention with first written mention), give every compared figure its own source, weave the comparison into the sentence so that the next “she” or “it” still points to the right person, and let the numbers speak without mocking anyone (owner, December 2026).
+- Never show or mention three ears of wheat: Ukrainians think of the Holodomor and the “law of three ears” (owner, December 2026). Check every symbol for what it means to a Ukrainian.
 - No downbeat topics such as Chornobyl. Mriya's destruction in 2022 gets one line, no more.
 - No chapters on hospitality, food, sport or Eurovision. Sports champions can appear as fact cards.
 - Chapters are concrete and focused. Do not group them into parts.
@@ -50,7 +51,9 @@ The order above is provisional. Titles are working titles.
 
 Between chapters: "It's actually Ukrainian" cards, each showing that something famous is Ukrainian. Shchedryk (Carol of the Bells) is one of these, not a chapter.
 
-Homepage: a block of records, everything where Ukraine is the first, the largest, the deepest or the best (asked for by the owner in December 2026). Each one needs a source and must still be true today.
+Homepage (rebuilt in December 2026): first a few sentences about the country, then the chapters as tiles with their drawings, the famous things that are Ukrainian, the records and the short answers. A chapter’s `description` is its line there: one connected sentence that a newcomer understands before reading, never a list of riddles.
+
+Its block of records: everything where Ukraine is the first, the largest, the deepest or the best (asked for by the owner in December 2026). Each one needs a source and must still be true today.
 
 Cards carry a tag at the top, such as “Ukrainian engineering”. A tag must be true of the story: a person who left as a child is “Born in Ukraine”.
 

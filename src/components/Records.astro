@@ -30,28 +30,57 @@ const all = await Promise.all(
 const records = all.filter(
   ({ fact }) => fact.verified || siteConfig.includeDrafts,
 );
+// Firsts have a date, the rest a size.
+const most = records.filter(({ fact }) => fact.value.type !== 'date');
+const firsts = records
+  .filter(({ fact }) => fact.value.type === 'date')
+  .map((record) => ({
+    ...record,
+    year: String(record.fact.value.value).slice(0, 4),
+  }))
+  .sort((a, b) => a.year.localeCompare(b.year));
+const groups = [
+  {
+    name: 'most',
+    title: t('records.most'),
+    items: most.map((record) => ({
+      ...record,
+      figure: formatFactValue(record.fact.value, locale, t),
+    })),
+  },
+  {
+    name: 'firsts',
+    title: t('records.firsts'),
+    items: firsts.map((record) => ({ ...record, figure: record.year })),
+  },
+].filter(({ items }) => items.length > 0);
 ---
 
-{records.length > 0 && (
+{groups.length > 0 && (
   <section class="records" aria-labelledby="records">
     <h2 id="records">{t('records.title')}</h2>
-    <ul role="list">
-      {records.map(({ fact, chapter, text }) => (
-        <li>
-          <p class="figure">{formatFactValue(fact.value, locale, t)}</p>
-          <h3>
-            {chapter && chapters.includes(chapter.id) ? (
-              <a href={getRelativeLocaleUrl(locale, chapter.id)}>
-                {text?.data.title}
-              </a>
-            ) : (
-              text?.data.title
-            )}
-          </h3>
-          <p set:html={say.inText(text?.data.detail ?? '')} />
-          {!fact.verified && <small>{t('fact.unverified')}</small>}
-        </li>
-      ))}
-    </ul>
+    {groups.map(({ name, title, items }) => (
+      <>
+        <h3>{title}</h3>
+        <ul role="list" class={name}>
+          {items.map(({ figure, fact, chapter, text }) => (
+            <li>
+              <p class="figure">{figure}</p>
+              <h4>
+                {chapter && chapters.includes(chapter.id) ? (
+                  <a href={getRelativeLocaleUrl(locale, chapter.id)}>
+                    {text?.data.title}
+                  </a>
+                ) : (
+                  text?.data.title
+                )}
+              </h4>
+              <p set:html={say.inText(text?.data.detail ?? '')} />
+              {!fact.verified && <small>{t('fact.unverified')}</small>}
+            </li>
+          ))}
+        </ul>
+      </>
+    ))}
   </section>
 )}

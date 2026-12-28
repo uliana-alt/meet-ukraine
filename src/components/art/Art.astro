@@ -459,14 +459,14 @@ const stars = Array.from({ length: 150 }, (_, i) => {
   };
 });
 
-/** Ears in the field: three at first, then row upon row. */
+/** Ears in the field, row upon row. */
 const field = Array.from({ length: 60 }, (_, i) => {
   const row = Math.floor(i / 15);
   const nth = i % 15;
   return {
     x: 24 + nth * 54 + (row % 2) * 27,
     y: 130 + row * 42,
-    at: row === 3 && nth > 5 && nth < 9 ? -1 : ((i * 23) % 60) / 70,
+    at: ((i * 23) % 60) / 70 - 0.2,
   };
 });
 ---
@@ -809,18 +809,29 @@ const field = Array.from({ length: 60 }, (_, i) => {
   </svg>
 )}
 
-{name === 'wheat' && (
+{name === 'sunflower' && (
   <svg class="art art-opener" viewBox="-60 -60 120 120" aria-hidden="true">
     <g class="plane">
-      {[-1, 0, 1].map((side) => (
-        <g transform={`translate(0 52) rotate(${side * 17})`}>
-          <path d="M-0.700 0H0.700V-60H-0.700Z" />
-          <path
-            d={ear}
-            transform={`translate(0 ${side === 0 ? -50 : -44}) scale(0.950)`}
-          />
-        </g>
+      <path d="M-1.200 -7H1.200V56H-1.200Z" />
+      <path d="M1 34C8 20 20 18 28 20C25 30 14 38 1 38ZM-1 46C-8 32 -20 30 -28 32C-25 42 -14 50 -1 50Z" />
+      {Array.from({ length: 20 }, (_, i) => (
+        <path
+          d="M-3.600 -15C-4.400 -22 -2 -29 0 -32C2 -29 4.400 -22 3.600 -15Z"
+          transform={`translate(0 -22) rotate(${i * 18})`}
+        />
       ))}
+      {/* Seeds, each turned by the golden angle, as in a real flower */}
+      {Array.from({ length: 90 }, (_, i) => {
+        const turn = i * 2.39996;
+        const far = 1.35 * Math.sqrt(i);
+        return (
+          <circle
+            cx={(far * Math.cos(turn)).toFixed(2)}
+            cy={(far * Math.sin(turn) - 22).toFixed(2)}
+            r="0.850"
+          />
+        );
+      })}
     </g>
   </svg>
 )}

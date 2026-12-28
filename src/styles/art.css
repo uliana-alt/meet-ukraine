@@ -156,7 +156,7 @@
   fill-opacity: 0.22;
 }
 
-/* Three ears stand from the start, the rest of the field follows */
+/* The field comes up a few stalks at a time */
 .art-field g {
   opacity: clamp(0, calc((var(--p) - var(--at)) * 6), 1);
 }

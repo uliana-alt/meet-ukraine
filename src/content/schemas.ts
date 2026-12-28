@@ -45,7 +45,7 @@ export const artNames = [
   'thorn',
   'voronoi',
   'tubes',
-  'wheat',
+  'sunflower',
   'soil',
   'chumak',
   'lanterns',

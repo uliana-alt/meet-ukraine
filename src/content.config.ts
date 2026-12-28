@@ -74,6 +74,8 @@ export const collections = {
     schema: z.strictObject({
       /** The chapter this card follows. */
       after: reference('chapters'),
+      /** Its place among the cards the homepage shows first. The others are folded. */
+      home: z.int().positive().optional(),
       tags: z.array(z.enum(cardTags)).min(1),
       photo: reference('photos').optional(),
       art: z.enum(artNames).optional(),

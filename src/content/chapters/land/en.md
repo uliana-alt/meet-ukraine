@@ -79,9 +79,9 @@ Ukraine gave the world seed as well as bread. **About half the genes in today's 
 
 The first was brought to Kansas in the 1870s by Mennonites, German-speaking farmers from southern Ukraine. Family stories say the seed travelled in trunks and kitchen crocks. The second was found by an American scientist, Mark Carleton, who came across a hardy wheat in Starobilsk, in eastern Ukraine, in 1900. It was named Kharkof, after Kharkiv. It was this wheat, Carleton wrote, that had practically made Montana a wheat state. [Why an American loaf holds its shape](../cards/kharkiv-wheat/)
 
-In Canada it all began with three ears of wheat. In 1842 a farmer named David Fife was sent a handful of wheat off a ship by a friend in Glasgow, and sowed it in spring. It turned out to be winter wheat, and only one plant ripened. The story goes that it had five ears, but the family cow got to two of them.
+In Canada it all began with a single plant. In 1842 a farmer named David Fife was sent a handful of wheat off a ship by a friend in Glasgow, and sowed it in spring. It turned out to be winter wheat, and only one plant ripened. Within a few decades its descendants covered the Canadian prairies.
 
-Within a few decades the descendants of the other three covered the Canadian prairies. Nobody wrote down where that one grain had come from. But in 1904 Fife's wheat was compared with wheat from Galicia, in the west of Ukraine, and **the two were identical**. Back home it was called Halychanka: the Galician.
+Nobody wrote down where that one grain had come from. But in 1904 Fife's wheat was compared with wheat from Galicia, in the west of Ukraine, and **the two were identical**. Back home it was called Halychanka: the Galician.
 
 In the twentieth century Ukrainians bred a wheat that won over Europe as well. In Myronivka, near Kyiv, the plant breeder Vasyl Remeslo sowed spring wheat just before winter and kept whatever survived. In 1963 the result reached the fields: Myronivska 808. In some years it grew on more than ten million hectares, an area larger than Portugal. German farmers had a pet name for it: Miro.
 

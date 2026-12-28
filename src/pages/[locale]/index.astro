@@ -19,13 +19,22 @@ export const getStaticPaths = localePaths;
 
 const { locale } = Astro.params;
 const t = useTranslations(locale);
-const chapters = await getChapters(locale);
-const cards = await getCards(locale);
+// A chapter joins the homepage when it has a drawing, so an empty one stays out.
+const chapters = (await getChapters(locale)).filter(
+  ({ shared }) => shared.data.art,
+);
+// The best-known things come first; the rest are folded.
+const cards = (await getCards(locale)).sort(
+  (a, b) => (a.shared.data.home ?? 99) - (b.shared.data.home ?? 99),
+);
+const shown = cards.filter(({ shared }) => shared.data.home);
+const folded = cards.filter(({ shared }) => !shared.data.home);
 const say = await getPronouncer(locale);
 // In page order, because only the first appearance gets a pronunciation.
 const aboutHtml = say.inText(t('home.about'));
-const chapterHtml = chapters.map(({ text }) =>
-  say.inText(text.data.description),
+// The first chapter is the wide tile, with room for its intro.
+const chapterHtml = chapters.map(({ text }, index) =>
+  say.inText(index === 0 ? text.data.intro : text.data.description),
 );
 const guides = [
   ...(await getGuides(locale)).map(({ slug, text }) => ({
@@ -70,40 +79,44 @@ const guides = [
       <h1>{siteConfig.name}</h1>
       <p class="intro">{t('home.intro')}</p>
       <p set:html={aboutHtml} />
+      {chapters[0] && (
+        <p>
+          <a
+            class="start"
+            href={getRelativeLocaleUrl(locale, chapters[0].slug)}
+          >
+            {t('home.start')}: {chapters[0].text.data.title}
+          </a>
+        </p>
+      )}
     </div>
   </div>
   {chapters.length > 0 && (
-    <nav class="wrap chapters" aria-label={t('chapter.label')}>
-      <ol role="list">
-        {chapters.map(({ slug, text }, index) => (
-          <li>
-            <h2>
-              <a href={getRelativeLocaleUrl(locale, slug)}>{text.data.title}</a>
-            </h2>
-            <p set:html={chapterHtml[index]} />
-          </li>
-        ))}
-      </ol>
-    </nav>
-  )}
-  {guides.length > 0 && (
-    <nav class="wrap guides" aria-label={t('guides.label')}>
+    <nav class="chapters" aria-labelledby="chapters">
+      <h2 id="chapters">{t('home.chapters')}</h2>
       <ul role="list">
-        {guides.map(({ path, title, description }) => (
+        {chapters.map(({ slug, text, shared }, index) => (
           <li>
-            <a href={getRelativeLocaleUrl(locale, path)}>{title}</a>
-            <p>{description}</p>
+            {/* The aircraft is already at the top of the page */}
+            <Art
+              name={slug === 'air' ? 'yard' : shared.data.art!}
+              locale={locale}
+            />
+            <h3>
+              <a href={getRelativeLocaleUrl(locale, slug)}>{text.data.title}</a>
+            </h3>
+            <p set:html={chapterHtml[index]} />
           </li>
         ))}
       </ul>
     </nav>
   )}
-  <Records locale={locale} say={say} />
   {cards.length > 0 && (
     <section class="cards" aria-labelledby="cards">
       <h2 id="cards">{t('card.label')}</h2>
+      <p class="lead">{t('home.cards')}</p>
       <ul role="list">
-        {cards.map(({ slug, text, shared }) => (
+        {shown.map(({ slug, text, shared }) => (
           <li>
             <CardTags tags={shared.data.tags} locale={locale} />
             <h3>
@@ -115,13 +128,38 @@ const guides = [
           </li>
         ))}
       </ul>
+      {folded.length > 0 && (
+        <details>
+          <summary>{t('home.moreCards')}</summary>
+          <ul role="list">
+            {folded.map(({ slug, text, shared }) => (
+              <li>
+                <CardTags tags={shared.data.tags} locale={locale} />
+                <h3>
+                  <a href={getRelativeLocaleUrl(locale, `cards/${slug}`)}>
+                    {text.data.title}
+                  </a>
+                </h3>
+                <p set:html={say.inText(text.data.description)} />
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
     </section>
   )}
+  <Records locale={locale} say={say} />
+  {guides.length > 0 && (
+    <nav class="guides" aria-labelledby="guides">
+      <h2 id="guides">{t('home.guides')}</h2>
+      <ul role="list">
+        {guides.map(({ path, title, description }) => (
+          <li>
+            <a href={getRelativeLocaleUrl(locale, path)}>{title}</a>
+            <p>{description}</p>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )}
 </BaseLayout>
-
-<style>
-  ol {
-    padding: 0;
-    list-style: none;
-  }
-</style>

@@ -1,6 +1,6 @@
 order: 2
 core: true
-art: wheat
+art: sunflower
 sections:
   - art: soil
     facts: [black-soils]

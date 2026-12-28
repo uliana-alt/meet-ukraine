@@ -96,6 +96,61 @@
     font-size: clamp(3rem, 8vw, 6.5rem);
   }
 
+  /* On the homepage the words come first and the aircraft flies beside them */
+  & .opener.home {
+    min-block-size: 100svh;
+    background: linear-gradient(var(--night), var(--day));
+
+    & p {
+      max-inline-size: 38rem;
+      color: #fff;
+    }
+
+    & h1 + p {
+      margin-block-start: 2rem;
+    }
+
+    & .start {
+      display: inline-block;
+      margin-block-start: 0.75rem;
+      padding: 0.8rem 1.5rem;
+      border-radius: 2rem;
+      background: var(--sun);
+      color: var(--ink);
+      font-size: 1.25rem;
+      text-decoration: none;
+    }
+
+    & .start:is(:hover, :focus-visible) {
+      text-decoration: underline;
+    }
+
+    & .art-opener {
+      align-self: end;
+      block-size: 40svh;
+      margin-block: 0 4svh;
+    }
+
+    & .wrap {
+      padding-block-end: 46svh;
+    }
+
+    @media (min-width: 60rem) {
+      & .art-opener {
+        align-self: center;
+        justify-self: end;
+        inline-size: 50%;
+        block-size: 80svh;
+        margin-block: 0;
+      }
+
+      & .wrap {
+        align-content: center;
+        padding-block: 6svh;
+      }
+    }
+  }
+
   & .opener p {
     max-inline-size: var(--text);
     margin: 0;
@@ -1249,28 +1304,107 @@
     text-underline-offset: 0.12em;
   }
 
-  /* Homepage chapters */
+  /* Homepage chapters: each tile is a small opening screen of its chapter */
   & .chapters {
-    max-inline-size: none;
-    margin: 0;
-    padding: 6svh var(--edge) 10svh;
-    background: linear-gradient(var(--dawn), var(--haze));
+    padding: 8svh var(--edge) 10svh;
+    background: linear-gradient(var(--day), var(--haze) 6rem);
   }
 
-  & .chapters ol {
-    max-inline-size: var(--column);
+  & .chapters ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr));
+    gap: 1.25rem;
+    max-inline-size: var(--page);
     margin: 0 auto;
+    padding: 0;
+    list-style: none;
   }
 
-  & .chapters h2 {
+  & .chapters li {
+    position: relative;
+    display: grid;
+    grid-template-rows: 15rem auto 1fr;
     margin: 0;
-    font-size: clamp(2rem, 4vw, 2.75rem);
-    line-height: 1.15;
+    padding: 1.5rem;
+    overflow: clip;
+    border-radius: 1rem;
+    background: linear-gradient(var(--night), var(--day));
+    color: #fff;
+  }
+
+  & .chapters .art {
+    inline-size: 100%;
+    block-size: 13rem;
+    margin: 0;
+    pointer-events: none;
+  }
+
+  & .chapters .art .plane {
+    animation: none;
+    fill: #fff;
+  }
+
+  & .chapters h3 {
+    margin: 0;
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    line-height: 1.1;
   }
 
   & .chapters li > p {
-    margin-block: 0.6rem 2.25rem;
-    font-size: 1.25rem;
+    margin-block: 0.6rem 0;
+    font-size: 1.1875rem;
+    line-height: 1.45;
+  }
+
+  /* The whole tile is the link */
+  & .chapters h3 a::after {
+    position: absolute;
+    inset: 0;
+    content: '';
+  }
+
+  & .chapters li:has(a:focus-visible) {
+    outline: 0.2rem solid var(--ink);
+    outline-offset: 0.2rem;
+  }
+
+  @media (min-width: 60rem) {
+    /* Eight small tiles, six sizes and five firsts fill their rows */
+    & .chapters ul {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    & .records ul.most:not(.tags) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    & .records ul.firsts:not(.tags) {
+      grid-template-columns: repeat(5, 1fr);
+      gap: var(--space-m) 1.25rem;
+    }
+
+    /* The overview, where a newcomer should start */
+    & .chapters li:first-child {
+      grid-column: 1 / -1;
+      grid-template: 2fr 3fr / 1fr 1fr;
+      column-gap: 3rem;
+      padding: 2.5rem;
+    }
+
+    & .chapters li:first-child .art {
+      grid-row: 1 / 3;
+      grid-column: 2;
+      block-size: 22rem;
+    }
+
+    & .chapters li:first-child h3 {
+      align-self: end;
+      font-size: 3rem;
+    }
+
+    & .chapters li:first-child > p {
+      font-size: 1.5rem;
+    }
   }
 
   /* How to say a Ukrainian word, the first time it appears */
@@ -1281,19 +1415,9 @@
     opacity: 0.85;
   }
 
-  & .guides ul {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
-    gap: var(--space-m) var(--space-l);
-    max-inline-size: var(--column);
-    margin: 0 auto var(--space-l);
-    padding: 0;
-    list-style: none;
-  }
-
-  & .guides.wrap {
-    max-inline-size: none;
-    padding-inline: var(--edge);
+  & .guides {
+    padding: 8svh var(--edge) 4svh;
+    background: linear-gradient(var(--wheat), var(--haze) 4rem);
   }
 
   & .guides a {
@@ -1541,35 +1665,61 @@
   /* Homepage: records, and the list of cards */
   & .records,
   & .cards {
-    padding: 14svh var(--edge);
+    padding: 8svh var(--edge);
   }
 
   & .records {
-    background: linear-gradient(var(--haze), var(--wheat) 30%);
+    background: linear-gradient(var(--night), var(--wheat) 4rem);
   }
 
   & .cards {
-    background: var(--night);
+    background: linear-gradient(var(--haze), var(--night) 4rem);
     color: #fff;
   }
 
-  & .records h2,
-  & .cards h2 {
-    max-inline-size: var(--column);
-    margin: 0 auto var(--space-l);
-    font-size: clamp(2.25rem, 5vw, 3.5rem);
-    line-height: 1;
+  & :is(.chapters, .cards, .records, .guides) > h2 {
+    max-inline-size: var(--page);
+    margin: 0 auto var(--space-m);
+    padding-block-start: 2rem;
+    font-size: clamp(2.1rem, 4vw, 3rem);
+    line-height: 1.05;
   }
 
-  & .records ul,
-  & .cards ul {
+  & .cards > .lead {
+    max-inline-size: var(--page);
+    margin: 0 auto var(--space-m);
+    font-size: 1.375rem;
+  }
+
+  & :is(.cards, .records, .guides) ul:not(.tags) {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
-    gap: var(--space-l);
-    max-inline-size: var(--column);
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+    gap: var(--space-m) var(--space-l);
+    max-inline-size: var(--page);
     margin: 0 auto;
     padding: 0;
     list-style: none;
+  }
+
+  & .cards details {
+    max-inline-size: var(--page);
+    margin: var(--space-m) auto 0;
+  }
+
+  & .cards summary {
+    inline-size: fit-content;
+    margin-block-end: var(--space-m);
+    color: var(--sun);
+    font-size: 1.25rem;
+    cursor: pointer;
+  }
+
+  & .records > h3 {
+    max-inline-size: var(--page);
+    margin: var(--space-m) auto;
+    font-family: var(--font-body);
+    font-size: 1.375rem;
+    font-weight: 700;
   }
 
   & .records .figure {
@@ -1578,20 +1728,41 @@
     line-height: 1.1;
   }
 
-  & .records h3,
+  & .records .most li {
+    padding: 1.5rem;
+    border-radius: 1rem;
+    background: var(--night);
+    color: #fff;
+  }
+
+  & .records .most .figure {
+    color: var(--wheat);
+  }
+
+  & .records ul.most:not(.tags) {
+    gap: 1.25rem;
+  }
+
+  /* One line of time, from the earliest first to the latest */
+  & .records .firsts li {
+    padding-block-start: 1rem;
+    border-block-start: 0.25rem solid var(--ink);
+  }
+
+  & .records h4,
   & .cards h3 {
     margin-block: 0.35em 0.25em;
+    font-family: var(--font-heading);
     font-size: 1.5rem;
+    font-weight: 400;
     line-height: 1.2;
   }
 
-  & .records li p,
-  & .cards li p {
+  & :is(.records, .cards) li p {
     margin: 0;
   }
 
-  & .records li p:not(.figure),
-  & .cards li p {
+  & :is(.records, .cards) li p:not(.figure) {
     font-size: 1.125rem;
   }
 

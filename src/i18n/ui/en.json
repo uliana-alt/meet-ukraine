@@ -22,7 +22,7 @@
   "flight.vitebsk": "Vitebsk",
   "guides.label": "Guides",
   "hand.label": "Drawing of a hand in which the bones appear as you scroll",
-  "home.about": "You have seen the helicopter that began in a yard in Kyiv. You have hummed a tune that grew out of a Ukrainian folk song. You may write every day in an app co-founded by a boy from Fastiv. These are the stories of the people who made it all. Start with any one you like.",
+  "home.about": "The helicopter, Carol of the Bells, WhatsApp: behind them all are people from Ukraine. It is a country bigger than France, with a capital older than Moscow and Berlin, and soil that feeds hundreds of millions of people.",
   "home.description": "The people, ideas and machines that Ukraine has given the world.",
   "home.intro": "You know more about Ukraine than you think.",
   "home.searchDescription": "True stories about Ukraine: the Mriya, Carol of the Bells, Kyiv, black soil, rockets, science and art, for people meeting the country for the first time.",
@@ -134,5 +134,12 @@
   "exports.wheatShare": "one in every eleven tonnes on the world market",
   "lavra.new": "Kyiv",
   "lavra.not": "not",
-  "lavra.old": "Kiev"
+  "lavra.old": "Kiev",
+  "home.cards": "You know these already. Now find out where they came from.",
+  "home.chapters": "Get to know Ukraine",
+  "home.guides": "Short answers",
+  "home.moreCards": "Show the other stories",
+  "home.start": "Start here",
+  "records.firsts": "First in the world",
+  "records.most": "Largest, deepest, heaviest"
 }
