@@ -291,31 +291,37 @@
 
     &:nth-of-type(2) {
       --from: var(--wheat);
+      --sky: var(--wheat);
+      --fade: 0rem;
+    }
+
+    &:nth-of-type(3) {
+      --from: var(--wheat);
       --sky: var(--day);
 
       color: #fff;
     }
 
-    &:nth-of-type(3) {
+    &:nth-of-type(4) {
       --from: var(--day);
       --sky: var(--night);
 
       color: #fff;
     }
 
-    &:nth-of-type(4) {
+    &:nth-of-type(5) {
       --from: var(--night);
       --sky: var(--night);
       --fade: 0rem;
       color: #fff;
     }
 
-    &:nth-of-type(5) {
+    &:nth-of-type(6) {
       --from: var(--night);
       --sky: var(--haze);
     }
 
-    &:nth-of-type(6) {
+    &:nth-of-type(7) {
       --from: var(--haze);
       --sky: var(--wheat);
     }

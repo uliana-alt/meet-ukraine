@@ -4,13 +4,14 @@ art: wheat
 sections:
   - art: soil
     facts: [black-soils]
+  - art: exports
   - {}
   - art: chumak
     facts: [odesa-grain]
   - art: lanterns
     facts: [kobzar-1860]
   - art: field
-    facts: [kharkof-wheat, myronivska-area]
+    facts: [wheat-genes, myronivska-area]
   - facts: [grain-export, food-aid]
 sources:
   - title: 'From a Single Seed'
@@ -101,37 +102,57 @@ sources:
     publisher: 'LB.ua'
     url: https://lb.ua/economics/2026/11/17/781842_ukrayina_vidpravit_ponad_17_tis.html
     accessed: 2026-12-25
-  - title: 'Askaniia-Nova Biosphere Reserve'
-    publisher: 'Encyclopedia of Ukraine'
-    url: https://www.encyclopediaofukraine.com/pages%5CA%5CS%5CAskaniia6NovaBiosphereReserve.htm
-    accessed: 2026-12-27
-  - title: 'Askania-Nova: The first steppe bioreserve'
-    publisher: 'Ukrainer'
-    url: https://ukrainer.net/askania-nova/
-    accessed: 2026-12-27
-  - title: 'The Histories, Book 4, chapter 17'
-    publisher: 'Perseus Digital Library'
-    url: http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D4%3Achapter%3D17
-    accessed: 2026-12-27
   - title: 'Chumaks'
     publisher: 'Encyclopedia of Ukraine'
     url: https://www.encyclopediaofukraine.com/pages%5CC%5CH%5CChumaks.htm
-    accessed: 2026-12-27
-  - title: 'Sir Charles E. Saunders'
-    publisher: 'Farms.com'
-    url: https://www.farms.com/reflections-on-farm-and-food-history/lives-lived-archive/sir-charles-e-saunders
     accessed: 2026-12-27
   - title: 'Surface area (sq. km), Portugal'
     publisher: 'World Bank'
     url: https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=PT
     accessed: 2026-12-27
+  - title: 'Arable land (hectares)'
+    publisher: 'World Bank'
+    url: https://data.worldbank.org/indicator/AG.LND.ARBL.HA?locations=UA-FR-DE-PL-GB
+    accessed: 2026-12-27
+  - title: 'Arable land (% of land area)'
+    publisher: 'World Bank'
+    url: https://data.worldbank.org/indicator/AG.LND.ARBL.ZS?locations=UA-FR-DE-PL-GB-1W
+    accessed: 2026-12-27
+  - title: 'Розвиток цукробурякової промисловості у Наддніпрянській Україні в науковій спадщині К. Г. Воблого'
+    publisher: 'Запорізький національний університет'
+    url: https://history.znu.edu.ua/index.php/journal/article/download/64/56/111
+    accessed: 2026-12-27
+  - title: 'Україна у трійці лідерів світу з вирощування картоплі'
+    publisher: '24 Канал'
+    url: https://24tv.ua/ukrayinski-virobniki-kartopli-triytsi-lideriv-svitu_n2728157
+    accessed: 2026-12-27
+  - title: 'Україна торік увійшла до трійки найбільших світових експортерів меду'
+    publisher: 'Укрінформ'
+    url: https://www.ukrinform.ua/rubric-economy/4027255-ukraina-torik-uvijsla-do-trijki-najbilsih-svitovih-eksporteriv-medu.html
+    accessed: 2026-12-27
+  - title: 'Скільки українського меду імпортує Євросоюз і на яку суму'
+    publisher: 'Слово і діло'
+    url: https://www.slovoidilo.ua/2026/08/24/infografika/ekonomika/skilky-ukrayinskoho-medu-importuye-yevrosoyuz-yaku-sumu
+    accessed: 2026-12-27
+  - title: 'Supporting Exports of Ukrainian Food'
+    publisher: 'World Food Programme'
+    url: https://docs.wfp.org/api/documents/WFP-0000166350/download
+    accessed: 2026-12-27
+  - title: 'Україна годує 400 мільйонів осіб, заявив міністр аграрної політики'
+    publisher: 'Главред'
+    url: https://glavred.net/ukraine/ministr-pohvastalsya-chto-ukraina-kormit-400-mln-chelovek-10342001.html
+    accessed: 2026-12-27
+  - title: 'Ukraine’s Strategic Role and Challenges in the Global Food Market'
+    publisher: 'Economics of Systems Development'
+    url: https://esd-journal.sumy.ua/index.php/journal/article/download/101/94
+    accessed: 2026-12-27
 read:
   en:
     - 'http://www5.agr.gc.ca/resources/prod/doc/publications/marquis/wheat-ble_e.pdf'
-    - 'https://ukrainer.net/askania-nova/'
+    - 'https://www.encyclopediaofukraine.com/pages%5CC%5CH%5CChumaks.htm'
     - 'https://www.kansashistory.gov/kansapedia/turkey-red-wheat/16789'
     - 'https://www.gutenberg.org/ebooks/3176'
-    - 'https://www.farms.com/reflections-on-farm-and-food-history/lives-lived-archive/sir-charles-e-saunders'
+    - 'https://www.encyclopediaofukraine.com/pages%5CC%5CH%5CChernozem.htm'
   uk:
     - 'https://localhistory.org.ua/texts/statti/zabuti-dorogi-istoriia-chumatskogo-promislu/'
     - 'https://umoloda.kyiv.ua/number/3695/188/154538/'

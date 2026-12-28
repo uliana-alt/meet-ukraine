@@ -88,7 +88,7 @@ Launch languages: English (`en`, default) and Ukrainian (`uk`, not `ua`). Many m
 - Shared facts (numbers, dates, sources, photo references) are stored once, outside translations. Format numbers and dates with `Intl`.
 - Visible language switcher that opens the same page in the other language. A small script may suggest a language, but must never force a redirect.
 - Set `<html lang>` and `dir`, `hreflang` alternates (with `x-default`), and canonical URLs.
-- Chapters are written in Ukrainian first, then translated into English. The English must read as if it had been written in English: easy, natural and high quality, never word for word. Both must state the same facts with the same caution.
+- Chapters are written in Ukrainian first. English is the last step: it is translated only when the owner has finished editing the Ukrainian (owner, December 2026). Until then the English file is a rough draft kept only so that the sections match. The English must read as if it had been written in English: easy, natural and high quality, never word for word. Both must state the same facts with the same caution.
 - When the English translates a Ukrainian phrase, name or quote, give the original in parentheses: `(<span lang="uk">«…»</span>)`. Do this only where the original really was Ukrainian.
 - The build should report missing translations. A language goes live only when its core chapters are complete.
 - Use CSS logical properties (`margin-inline-start`, not `margin-left`) so right-to-left languages work later.

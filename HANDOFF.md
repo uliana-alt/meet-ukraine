@@ -17,31 +17,31 @@ If two files disagree, `CLAUDE.md` wins.
 
 ## Where things stand
 
-| Part                    | State                                                                  |
-| ----------------------- | ---------------------------------------------------------------------- |
-| Site, languages, checks | Working, in English and Ukrainian                                      |
-| Design                  | Chosen: “the sky”                                                      |
-| `air` chapter           | Full draft in both languages. Needs the owner's edits and a fact check |
-| `shchedryk` card        | Full draft in both languages. Needs the same                           |
-| 13 more cards           | Full drafts in both languages. Need the owner's edits and a fact check |
-| `space` chapter         | Full draft in both languages. Needs the owner's edits and a fact check |
-| `science` chapter       | Full draft in both languages. Needs the owner's edits and a fact check |
-| `land` chapter          | Full draft in both languages. Needs the owner's edits and a fact check |
-| `democracy` chapter     | Full draft in both languages. Needs the owner's edits and a fact check |
-| `digital` chapter       | Full draft in both languages. Needs the owner's edits and a fact check |
-| `overview` chapter      | **Text done**, approved by the owner on 27 December 2026               |
-| `engineering` chapter   | Empty draft page. To be written later, when the owner says so          |
-| Homepage records        | 11 records, none verified yet                                          |
-| `kyiv` chapter          | Full draft in both languages. Needs the owner's edits and a fact check |
-| `art` chapter           | Full draft in both languages. Needs the owner's edits and a fact check |
-| `kyiv-or-kiev` guide    | **Text done**, approved by the owner on 27 December 2026               |
-| 4 more guides           | Answers to what people search for. Drafts in both languages            |
-| Map of the stories      | Built, 25 places. Draft texts                                          |
-| Pronunciations          | On every English page, with a list at `/en/pronunciation/`. Draft      |
-| Social preview images   | One for each page and language                                         |
-| SEO                     | Built. Hidden from search engines until launch                         |
-| Website statistics      | Cloudflare counts by itself once the domain is proxied. Needs a check  |
-| Public website          | Never deployed. The deploy workflow exists but has not been tested     |
+| Part                    | State                                                                                                       |
+| ----------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Site, languages, checks | Working, in English and Ukrainian                                                                           |
+| Design                  | Chosen: “the sky”                                                                                           |
+| `air` chapter           | Full draft in both languages. Needs the owner's edits and a fact check                                      |
+| `shchedryk` card        | Full draft in both languages. Needs the same                                                                |
+| 13 more cards           | Full drafts in both languages. Need the owner's edits and a fact check                                      |
+| `space` chapter         | Full draft in both languages. Needs the owner's edits and a fact check                                      |
+| `science` chapter       | Full draft in both languages. Needs the owner's edits and a fact check                                      |
+| `land` chapter          | Ukrainian rewritten on 28 December 2026, waiting for the owner's edits. English is a rough draft until then |
+| `democracy` chapter     | Full draft in both languages. Needs the owner's edits and a fact check                                      |
+| `digital` chapter       | Full draft in both languages. Needs the owner's edits and a fact check                                      |
+| `overview` chapter      | **Text done**, approved by the owner on 27 December 2026                                                    |
+| `engineering` chapter   | Empty draft page. To be written later, when the owner says so                                               |
+| Homepage records        | 11 records, none verified yet                                                                               |
+| `kyiv` chapter          | Full draft in both languages. Needs the owner's edits and a fact check                                      |
+| `art` chapter           | Full draft in both languages. Needs the owner's edits and a fact check                                      |
+| `kyiv-or-kiev` guide    | **Text done**, approved by the owner on 27 December 2026                                                    |
+| 4 more guides           | Answers to what people search for. Drafts in both languages                                                 |
+| Map of the stories      | Built, 25 places. Draft texts                                                                               |
+| Pronunciations          | On every English page, with a list at `/en/pronunciation/`. Draft                                           |
+| Social preview images   | One for each page and language                                                                              |
+| SEO                     | Built. Hidden from search engines until launch                                                              |
+| Website statistics      | Cloudflare counts by itself once the domain is proxied. Needs a check                                       |
+| Public website          | Never deployed. The deploy workflow exists but has not been tested                                          |
 
 Only the privacy page is `ready`, so the published build has that and an almost empty homepage. That is intended.
 
@@ -73,7 +73,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 **To publish the `land` chapter**
 
-- [ ] Read `land` in both languages (`src/content/chapters/land/`) and correct what sounds wrong or flat, above all the Ukrainian
+- [ ] Read the new Ukrainian `land` (`src/content/chapters/land/uk.md`) and correct it. The English is translated after that
 - [ ] Check the facts with `../meet-ukraine-sources/land.md`. Its first section lists what to check first. All 7 figures still say “Not checked yet”
 - [ ] Approve the English wording of two lines from Shevchenko's poem, which is our translation
 - [ ] Check the export figures again before publishing: the sunflower oil forecast changes every month
