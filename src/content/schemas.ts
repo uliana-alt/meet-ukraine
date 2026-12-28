@@ -25,6 +25,7 @@ export const artNames = [
   'exports',
   'cities',
   'referendum',
+  'harvest',
   'rus',
   'rankings',
   'country',

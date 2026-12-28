@@ -30,7 +30,9 @@ Ukraine has more than thirty-four million hectares of black soils, an area large
 
 In 2021 Ukrainian food was feeding about 400 million people abroad. That is roughly **one in every twenty people on Earth**. That season Ukraine was among the world's five largest exporters of six different products at once.
 
-Ukraine also grows the third-largest potato crop in the world (2023 figures), ahead of the United States and Germany. In 2024 it was third in honey exports, too. Of the honey the European Union buys from abroad, almost every third kilogram is Ukrainian.
+<!-- art: exports -->
+
+<!-- art: harvest -->
 
 This is no recent fame. It goes back more than two thousand years.
 

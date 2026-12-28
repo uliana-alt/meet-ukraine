@@ -411,7 +411,7 @@
 }
 
 @media (width >= 60rem) {
-  .art-exports li:not(.first) {
+  .art-exports li:not(.first, .wide) {
     grid-column: span 1;
   }
 }

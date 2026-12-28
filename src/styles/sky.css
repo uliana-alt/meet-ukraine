@@ -529,6 +529,11 @@
     margin: var(--space-l) auto;
   }
 
+  /* Straight under the cards of the exports, with the same gap as between them */
+  & .art-harvest {
+    margin-block-start: calc(1rem - var(--space-l));
+  }
+
   & .art-ages {
     inline-size: min(var(--column), 100% - 2 * var(--edge));
     margin: var(--space-l) auto;

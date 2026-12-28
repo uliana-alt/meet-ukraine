@@ -4,7 +4,7 @@ art: sunflower
 sections:
   - art: soil
     facts: [black-soils]
-  - art: exports
+  - {}
   - {}
   - art: chumak
     facts: [odesa-grain]

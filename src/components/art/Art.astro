@@ -1522,6 +1522,20 @@ const field = Array.from({ length: 60 }, (_, i) => {
   </figure>
 )}
 
+{name === 'harvest' && (
+  <div class="art art-exports art-harvest">
+    <ul role="list">
+      {(['potatoes', 'honey'] as const).map((key) => (
+        <li class="wide">
+          <strong>{t('exports.place').replace('{value}', '3')}</strong>
+          <b>{t(`harvest.${key}`)}</b>
+          <span>{t(`harvest.${key}Says`)}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+)}
+
 {name === 'cities' && <CityMap locale={locale} />}
 
 {name === 'room' && <Room locale={locale} />}
