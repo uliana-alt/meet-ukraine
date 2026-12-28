@@ -1,6 +1,7 @@
 ---
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import Art from '../../components/art/Art.astro';
+import Album from '../../components/Album.astro';
 import AppLinks from '../../components/AppLinks.astro';
 import CardTeaser from '../../components/CardTeaser.astro';
 import FactList from '../../components/FactList.astro';
@@ -11,6 +12,7 @@ import {
   getChapters,
   getPronouncer,
   splitOpening,
+  splitPhotos,
   splitSections,
 } from '../../content';
 import { artAfterText, pinnedArt } from '../../content/schemas';
@@ -48,7 +50,12 @@ const say = await getPronouncer(locale);
 // In page order, because only the first appearance gets a pronunciation.
 const introHtml = say.inText(intro);
 const leadHtml = say.inHtml(html.lead);
-const sectionsHtml = html.sections.map(say.inHtml).map(splitOpening);
+const sectionsHtml = html.sections.map((section, index) => {
+  const { opening, rest } = splitOpening(say.inHtml(section));
+  const album = sections[index]?.album.map(({ id }) => id) ?? [];
+  const { blocks, left } = splitPhotos(rest, album);
+  return { opening, blocks, last: blocks.pop(), left };
+});
 const longestWord = Math.max(...title.split(' ').map((word) => word.length));
 ---
 
@@ -79,7 +86,7 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
         )}
       </div>
     </div>
-    {sections.map(({ photo, album, art, facts, apps }, index) => (
+    {sections.map(({ photo, art, facts, apps }, index) => (
       <section
         class="part"
         data-pinned={art && pinnedArt.includes(art) ? '' : undefined}
@@ -92,8 +99,20 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
         {art && !artAfterText.includes(art) && (
           <Art name={art} locale={locale} />
         )}
+        {sectionsHtml[index]?.blocks.map(({ html, photos }) => (
+          <>
+            <Album slugs={photos} locale={locale} />
+            <div class="wrap">
+              <Fragment set:html={html} />
+            </div>
+          </>
+        ))}
+        <Album
+          slugs={sectionsHtml[index]?.last?.photos ?? []}
+          locale={locale}
+        />
         <div class="wrap">
-          <Fragment set:html={sectionsHtml[index]?.rest} />
+          <Fragment set:html={sectionsHtml[index]?.last?.html} />
           <AppLinks names={apps} locale={locale} />
           <FactList
             slugs={facts
@@ -110,13 +129,7 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
         {art && artAfterText.includes(art) && (
           <Art name={art} locale={locale} />
         )}
-        {album.length > 0 && (
-          <div class="album">
-            {album.map(({ id }) => (
-              <Photo slug={id} locale={locale} />
-            ))}
-          </div>
-        )}
+        <Album slugs={sectionsHtml[index]?.left ?? []} locale={locale} />
       </section>
     ))}
     <div class="wrap sources">

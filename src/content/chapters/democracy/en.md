@@ -26,17 +26,16 @@ In a Ukrainian village, a family farmed its own holding. And after peasants join
 
 The dates bear it out. In 1068 the people of Kyiv met at a viche, a public assembly, threw out Prince Iziaslav and put another man on the throne. Later, one Ukrainian town after another received Magdeburg law, the right to its own council and its own court. It was born in the German city of Magdeburg and spread across Central and Eastern Europe. London, Vienna and New York gained self-government through charters of their own. **Here is when some famous cities won the right to run their own affairs.**
 
-| Year                        | City        | What it received                                  |
-| :-------------------------- | :---------- | :------------------------------------------------ |
-| 1215                        | London      | The right to elect a mayor every year             |
-| 1221                        | Vienna      | Its first city charter                            |
-| 1257                        | Kraków      | Magdeburg law                                     |
-| **1356**                    | **Lviv**    | **Magdeburg law**                                 |
-| 1387                        | Vilnius     | Magdeburg law                                     |
-| **1432**                    | **Lutsk**   | **Magdeburg law**                                 |
-| **End of the 15th century** | **Kyiv**    | **Magdeburg law**                                 |
-| 1653                        | New York    | Its first city government                         |
-| **1752**                    | **Poltava** | **Magdeburg law, from Hetman Kyrylo Rozumovskyi** |
+| Year                        | City      | What it received                      |
+| :-------------------------- | :-------- | :------------------------------------ |
+| 1215                        | London    | The right to elect a mayor every year |
+| 1221                        | Vienna    | Its first city charter                |
+| 1257                        | Kraków    | Magdeburg law                         |
+| **1356**                    | **Lviv**  | **Magdeburg law**                     |
+| 1387                        | Vilnius   | Magdeburg law                         |
+| **1432**                    | **Lutsk** | **Magdeburg law**                     |
+| **End of the 15th century** | **Kyiv**  | **Magdeburg law**                     |
+| 1653                        | New York  | Its first city government             |
 
 By the early 1640s most towns of Ukraine west of the Dnipro lived by Magdeburg law.
 
@@ -107,6 +106,8 @@ The Soviet Union was already shaking, and Moscow was preparing a new union treat
 
 **They demanded that Ukraine should not sign up to a new union.** They also wanted new elections, military service at home for Ukrainian soldiers, the resignation of the prime minister, and the Communist Party's property handed over to the people.
 
+<!-- photos: granite-demands, granite-posters -->
+
 The police could not bring themselves to break up the camp. In parliament, when the deputies were told that the students' health was failing, part of the chamber laughed. After that Oles Honchar, one of the most respected writers in the country, left the Communist Party.
 
 And Kyiv came to the square: people cheered the students on and sang with them, as [this film from the archive of Suspilne](https://mediateka.suspilne.media/en/media/9899), the public broadcaster, shows. “The Maidan was drowning in flowers” (<span lang="uk">«Майдан потопав у квітах»</span>), one of the students, Viktor Roh, remembered. Among the hunger strikers was Anzhelika Rudnytska, a future singer. When she came to her philosophy exam, the lecturer, whom everyone was afraid of, gave her top marks for her courage on the square. She said: “I am proud of you” (<span lang="uk">«Я вами пишаюся»</span>).
@@ -118,6 +119,8 @@ That year had begun with outstretched hands. On 21 January people formed a human
 The following year, on 24 August 1991, Ukraine's parliament declared independence. The last word was left to the people: on 1 December the whole country voted in a referendum.
 
 The ballot paper asked a single question: “Do you confirm the Act of Declaration of Independence of Ukraine?” (<span lang="uk">«Чи підтверджуєте ви Акт проголошення незалежності України?»</span>). Almost thirty-two million people came, 84 per cent of the voters. **More than ninety per cent of them said yes.** There was a majority for independence in every region: over 83 per cent in the Donetsk and Luhansk regions, 54 in Crimea, 57 in Sevastopol.
+
+<!-- photos: ballot-1991 -->
 
 The very next day Poland and Canada recognised independent Ukraine. And the Soviet Union, in which the students had spread out their sleeping bags, fell apart that same month. **It was Ukrainians who put the full stop there, and they did it by voting.**
 
@@ -134,6 +137,8 @@ By the time Nataliia came off air, her whole family were already on the Maidan o
 By then the Maidan had been standing for several days. The day after the vote, a hundred thousand people had come out into the centre of Kyiv. A day later there were four hundred tents along Khreshchatyk, the main street. Kyivans brought tea and warm clothes and gave strangers a bed for the night.
 
 Orange was the colour of Viktor Yushchenko’s supporters. They wore it on scarves, ribbons and little flags to say: I am here too. That is how the revolution became the Orange one. They handed the police flowers and tied orange ribbons to their shields. In all that time not a single shot was fired.
+
+<!-- photos: orange-bridge, orange-night -->
 
 On 3 December the Supreme Court ordered the vote to be held again. On 26 December the country went back to the polls and Viktor Yushchenko won: **the very man Dmytruk had named with her hands.**
 
@@ -160,6 +165,8 @@ The last time these bells sounded the alarm, people say, was in 1240, when the M
 **And Kyiv woke up.** From every end of the city people set out for the centre on foot, in the middle of a winter's night. Within an hour there were thousands of them. The security forces pulled back.
 
 The Maidan lived like a small town, with a kitchen, a library and even a university, with lectures for the protesters right there on the square. That same winter, these people were shot at. The country named the hundred and seven who died the Heroes of the Heavenly Hundred, and remembers each of them by name. The Maidan did not give way, and on 22 February 2014 Ukraine learned that the president had fled.
+
+<!-- photos: dignity-tents, dignity-square -->
 
 Ukrainians call that winter the Revolution of Dignity. A documentary about it, [Winter on Fire](https://www.netflix.com/title/80031666), is on Netflix. Photos and films by those who took part are kept in the [Digital Archive of the Maidan](https://digitalmaidan.org/).
 

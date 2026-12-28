@@ -1,0 +1,18 @@
+---
+import Photo from './Photo.astro';
+
+interface Props {
+  slugs: string[];
+  locale: string;
+}
+
+const { slugs, locale } = Astro.props;
+---
+
+{slugs.length > 0 && (
+  <div class="album">
+    {slugs.map((slug) => (
+      <Photo slug={slug} locale={locale} />
+    ))}
+  </div>
+)}

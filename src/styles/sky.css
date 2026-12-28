@@ -438,6 +438,11 @@
       --from: var(--night);
       --sky: var(--haze);
     }
+
+    &:nth-of-type(8) {
+      --from: var(--haze);
+      --sky: var(--dawn);
+    }
   }
 
   /* Title, intro and map share the first screen, and the story follows at once */
@@ -1403,17 +1408,17 @@
 
   /* A photo inside a chapter keeps to the column of the text */
   & .part > figure:has(> picture) {
-    inline-size: min(100% - 2 * var(--edge), var(--column));
+    /* Never wider than the file itself, or it blurs, and never taller than the screen */
+    inline-size: min(
+      100% - 2 * var(--edge),
+      56rem,
+      var(--own-width, 56rem),
+      38rem * var(--own-ratio, 1.5)
+    );
     margin: 0 auto var(--space-l);
 
     & img {
       inline-size: 100%;
-      /* Never wider than the file itself, or it blurs, and never taller than the screen */
-      max-inline-size: min(
-        56rem,
-        var(--own-width, 56rem),
-        38rem * var(--own-ratio, 1.5)
-      );
       block-size: auto;
     }
   }
@@ -1424,11 +1429,13 @@
     flex-wrap: wrap;
     gap: 1.5rem;
     align-items: flex-start;
+    justify-content: center;
     inline-size: min(100% - 2 * var(--edge), var(--column));
     margin: 1rem auto var(--space-l);
 
     & figure {
-      flex: 0 1 calc(24rem * var(--own-ratio, 1.5));
+      flex: var(--own-ratio, 1.5) 1 calc(9rem * var(--own-ratio, 1.5));
+      max-inline-size: calc(24rem * var(--own-ratio, 1.5));
       margin: 0;
     }
 
@@ -2466,7 +2473,7 @@
     & .part[data-pinned] > .art {
       position: sticky;
       inset-block-start: 5svh;
-      grid-area: 1 / 1 / span 4;
+      grid-area: 1 / 1 / span 12;
       align-self: start;
       block-size: 90svh;
       margin: 0;

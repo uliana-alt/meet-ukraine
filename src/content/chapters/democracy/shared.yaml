@@ -9,14 +9,13 @@ sections:
     facts: [orlyk-treaty]
   - photo: karbovanets-1917
   - art: tents
-    album: [granite-demands, granite-posters]
+    album: [granite-demands, granite-posters, ballot-1991]
     facts: [granite-students, independence-yes, independence-crimea]
   - photo: orange-maidan
     album: [orange-bridge, orange-night]
     facts: [orange-revote]
   - photo: dignity-khreshchatyk
     album: [dignity-tents, dignity-square]
-    art: bell
   - facts: [debate-crowd]
 sources:
   - title: 'Історичний аспект розвитку конституційної теорії розподілу влади'

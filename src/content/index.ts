@@ -249,6 +249,25 @@ export function splitOpening(html: string) {
   };
 }
 
+/**
+ * Splits text at `<!-- photos: one, two -->`, which shows those photos there.
+ * `known` is the section's `album`; a slug outside it is a mistake.
+ */
+export function splitPhotos(html: string, known: string[]) {
+  const [first = '', ...others] = html.split(/<!-- photos: (.*?) -->/);
+  const blocks: { html: string; photos: string[] }[] = [
+    { html: first, photos: [] },
+  ];
+  for (let i = 0; i < others.length; i += 2) {
+    const photos = (others[i] ?? '').split(',').map((slug) => slug.trim());
+    const unknown = photos.find((slug) => !known.includes(slug));
+    if (unknown) throw new Error(`Photo "${unknown}" is not in the album`);
+    blocks.push({ html: others[i + 1] ?? '', photos });
+  }
+  const placed = blocks.flatMap(({ photos }) => photos);
+  return { blocks, left: known.filter((slug) => !placed.includes(slug)) };
+}
+
 /** The list of pronunciations for readers of one language, if there is one to show. */
 export async function getPronunciation(locale: string) {
   const list = await getEntry('pronunciation', locale);
