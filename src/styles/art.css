@@ -1069,49 +1069,6 @@
 }
 
 /* The Art chapter: a wall that is painted again as the reader scrolls */
-.art-whitewash .wall {
-  fill: #fffdf7;
-}
-
-.art-whitewash .thatch {
-  fill: #d9a441;
-}
-
-.art-whitewash .clay {
-  fill: #a8603a;
-}
-
-.art-whitewash .flower {
-  opacity: clamp(0, calc((var(--p) - var(--at)) * 6 + 0.9), 1);
-}
-
-.art-whitewash .stem {
-  fill: none;
-  stroke: #3f7d3a;
-  stroke-width: 6;
-  stroke-linecap: round;
-}
-
-.art-whitewash .leaf {
-  fill: #3f7d3a;
-}
-
-.art-whitewash .tone-0 {
-  fill: #c8322b;
-}
-
-.art-whitewash .tone-1 {
-  fill: var(--day);
-}
-
-.art-whitewash .tone-2 {
-  fill: #d8641e;
-}
-
-.art-whitewash .heart {
-  fill: var(--sun);
-}
-
 .art-cushion .cloth {
   fill: #fbf4e4;
 }

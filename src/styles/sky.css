@@ -571,16 +571,6 @@
     max-block-size: 70svh;
   }
 
-  & .art-whitewash {
-    align-self: start;
-    margin-block-start: 58svh;
-  }
-
-  /* Keeps the text below the painted wall on wide screens */
-  & [data-chapter='art'] .opener h1 + p {
-    margin-block-start: max(78svh, calc(52svh + 44vw));
-  }
-
   &
     :is(
       .art-cushion,
@@ -1638,16 +1628,32 @@
   }
 
   /* In the flow, under the title, however many lines the title takes */
-  & .opener .art-phone {
+  & .opener :is(.art-phone, .art-petrykivka) {
     justify-self: center;
     inline-size: 100%;
     block-size: auto;
     max-block-size: 48svh;
     margin-block: 2.5rem 22svh;
 
-    & + .intro {
+    & + .intro,
+    & + .art-note + .intro {
       margin-block-start: 0;
     }
+  }
+
+  & .opener .art-petrykivka {
+    margin-block-end: 1rem;
+  }
+
+  & .opener .art-note {
+    inline-size: fit-content;
+    margin: 0 auto 22svh;
+    padding: 0.5rem 1.25rem;
+    border-radius: 2rem;
+    background: var(--night);
+    color: #fff;
+    font-size: 1.125rem;
+    text-align: center;
   }
 
   & .art-phone {

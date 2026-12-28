@@ -1,10 +1,13 @@
 ---
-/** The intro under a title. An empty line in the text file starts a new paragraph. */
+/** The intro under a title. An empty line in the text file starts a new paragraph, and **two stars** make bold. */
 interface Props {
   html: string;
 }
 
-const paragraphs = Astro.props.html.split(/\n+/).filter(Boolean);
+const paragraphs = Astro.props.html
+  .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+  .split(/\n+/)
+  .filter(Boolean);
 ---
 
 {paragraphs.map((paragraph) => (

@@ -1,4 +1,5 @@
 ---
+import { petrykivka } from './petrykivka';
 import { getFact } from '../../content';
 import CityMap from '../map/CityMap.astro';
 import IslandMap from './IslandMap.astro';
@@ -37,16 +38,6 @@ const maidan = [0, 1, 2].flatMap((row) => {
     at: ((((i * 11 + row * 5) % 12) - 4) / 14).toFixed(2),
   }));
 });
-
-/** Flowers on a whitewashed wall: a stem, comma-shaped petals and leaves, in the order they are painted. */
-const wallFlowers = [
-  { x: 110, y: 210, size: 0.8 },
-  { x: 230, y: 130, size: 1.15 },
-  { x: 370, y: 190, size: 0.95 },
-  { x: 510, y: 110, size: 1.3 },
-  { x: 660, y: 190, size: 0.95 },
-  { x: 790, y: 140, size: 1.1 },
-];
 
 /** Scraps of cloth: position, size, colour and the tilt they fall from. */
 const scraps = Array.from({ length: 30 }, (_, i) => {
@@ -1942,38 +1933,15 @@ const field = Array.from({ length: 60 }, (_, i) => {
   </svg>
 )}
 
-{name === 'whitewash' && (
+{name === 'petrykivka' && (
   <svg
-    class="art art-whitewash"
-    viewBox="0 0 900 380"
-    aria-hidden="true"
-    data-scroll
+    class="art art-opener art-petrykivka"
+    viewBox="0 0 1000 480"
+    role="img"
+    aria-label={t('petrykivka.label')}
   >
-    <path class="wall" d="M0 40H900V350H0Z" />
-    <path class="thatch" d="M-40 60L60 0H840L940 60Z" />
-    <path class="clay" d="M0 326H900V380H0Z" />
-    {wallFlowers.map(({ x, y, size }, i) => (
-      <g
-        class="flower"
-        style={`--at: ${(i / 8).toFixed(3)}`}
-        transform={`translate(${x} ${y})`}
-      >
-        <path class="stem" d={`M0 0Q${i % 2 ? -26 : 26} 90 0 ${328 - y}`} />
-        <g transform={`scale(${size})`}>
-          <path
-            class="leaf"
-            d="M4 74Q34 40 62 52Q44 82 4 74ZM4 100Q-26 66 -56 78Q-38 108 4 100Z"
-          />
-          {[0, 45, 90, 135, 180, 225, 270, 315].map((angle) => (
-            <path
-              class={`petal tone-${i % 3}`}
-              transform={`rotate(${angle})`}
-              d="M0 -10Q-22 -44 4 -54Q20 -36 0 -10Z"
-            />
-          ))}
-          <circle class="heart" r="13" />
-        </g>
-      </g>
+    {petrykivka.map(({ d, fill }) => (
+      <path d={d} fill={fill} />
     ))}
   </svg>
 )}

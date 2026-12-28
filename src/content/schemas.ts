@@ -67,7 +67,7 @@ export const artNames = [
   'selfie',
   'stitches',
   'keys',
-  'whitewash',
+  'petrykivka',
   'cushion',
   'patchwork',
   'hollow',
