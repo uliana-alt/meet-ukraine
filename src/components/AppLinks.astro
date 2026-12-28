@@ -14,7 +14,11 @@ const items = names.map((id) => {
   return {
     name: name[locale] ?? name.en,
     links: [
-      { label: t('app.website'), url: website },
+      {
+        // The address says where the button leads, in every language
+        label: new URL(website).hostname.replace(/^www\./, ''),
+        url: website,
+      },
       { label: 'App Store', url: appStore },
       { label: 'Google Play', url: googlePlay },
     ].filter(({ url }) => url),
@@ -29,7 +33,7 @@ const items = names.map((id) => {
         <strong>{name}</strong>
         {links.map(({ label, url }) => (
           <a href={url} aria-label={`${name}: ${label}`}>
-            {label}
+            {label} <span aria-hidden="true">↗</span>
           </a>
         ))}
       </li>
@@ -49,13 +53,28 @@ const items = names.map((id) => {
   li {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.25rem 1.25rem;
-    align-items: baseline;
+    gap: 0.5rem 0.75rem;
+    align-items: center;
+  }
+
+  strong {
+    margin-inline-end: 0.25rem;
   }
 
   a {
-    /* A comfortable size to tap */
-    padding-block: 0.25rem;
+    padding: 0.4rem 1.1rem;
+    border: 2px solid currentcolor;
+    border-radius: 2rem;
     color: inherit;
+    font-size: 1.0625rem;
+    font-weight: 700;
+    line-height: 1.4;
+    text-decoration: none;
+  }
+
+  a:is(:hover, :focus-visible) {
+    border-color: var(--sun);
+    background: var(--sun);
+    color: var(--night);
   }
 </style>
