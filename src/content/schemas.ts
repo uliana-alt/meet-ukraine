@@ -16,7 +16,7 @@ const partialDate = z.preprocess(
 
 /** Drawings in `src/components/art`. */
 export const artNames = [
-  'hill',
+  'kyiv',
   'mosaic',
   'slope',
   'climb',

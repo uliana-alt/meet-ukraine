@@ -638,8 +638,19 @@ const villagePoints = villageMap
 {name === 'vostok' && (
   <svg class="art art-opener" viewBox="-60 -60 120 120" aria-hidden="true">
     <g class="plane">
-      <path d="M0 -34A17 17 0 0 1 14.5 -8.2H-14.5A17 17 0 0 1 0 -34ZM-14.5 -6.8H14.5A17 17 0 0 1 9 -2.6H-9A17 17 0 0 1 -14.5 -6.8Z" />
-      <path d="M-9.5 -1H9.5L18 9H-18ZM-18 10.4H18L8 24H-8ZM-6 25.4H6L8.5 31H-8.5Z" />
+      <path d="M0 -34A17 17 0 0 1 14.5 -8.2H-14.5A17 17 0 0 1 0 -34Z" />
+      <path
+        class="shade"
+        d="M0 -34A17 17 0 0 1 14.5 -8.2H6A24 24 0 0 0 0 -34Z"
+      />
+      <circle class="window" cx="-5" cy="-19" r="4.5" />
+      <path
+        class="belt"
+        d="M-14.5 -6.8H14.5A17 17 0 0 1 9 -2.6H-9A17 17 0 0 1 -14.5 -6.8Z"
+      />
+      <path class="gold" d="M-9.5 -1H9.5L18 9H-18Z" />
+      <path class="module" d="M-18 10.4H18L8 24H-8Z" />
+      <path class="belt" d="M-6 25.4H6L8.5 31H-8.5Z" />
       <path d="M-17 9.2L-38 33L-37.4 33.5L-15.8 11ZM17 9.2L38 33L37.4 33.5L15.8 11ZM-3 -34L-9 -52L-8.3 -52.2L-2 -34ZM3 -34L9 -52L8.3 -52.2L2 -34Z" />
     </g>
   </svg>
@@ -814,20 +825,33 @@ const villagePoints = villageMap
 {name === 'sunflower' && (
   <svg class="art art-opener" viewBox="-60 -60 120 120" aria-hidden="true">
     <g class="plane">
-      <path d="M-1.200 -7H1.200V56H-1.200Z" />
-      <path d="M1 34C8 20 20 18 28 20C25 30 14 38 1 38ZM-1 46C-8 32 -20 30 -28 32C-25 42 -14 50 -1 50Z" />
+      <path class="leaf" d="M-1.200 -7H1.200V56H-1.200Z" />
+      <path
+        class="leaf"
+        d="M1 34C8 20 20 18 28 20C25 30 14 38 1 38ZM-1 46C-8 32 -20 30 -28 32C-25 42 -14 50 -1 50Z"
+      />
       {Array.from({ length: 20 }, (_, i) => (
         <path
+          class="petal back"
+          d="M-3.600 -15C-4.400 -22 -2 -29 0 -32C2 -29 4.400 -22 3.600 -15Z"
+          transform={`translate(0 -22) rotate(${i * 18 + 9})`}
+        />
+      ))}
+      {Array.from({ length: 20 }, (_, i) => (
+        <path
+          class="petal"
           d="M-3.600 -15C-4.400 -22 -2 -29 0 -32C2 -29 4.400 -22 3.600 -15Z"
           transform={`translate(0 -22) rotate(${i * 18})`}
         />
       ))}
+      <circle class="heart" cy="-22" r="16" />
       {/* Seeds, each turned by the golden angle, as in a real flower */}
       {Array.from({ length: 90 }, (_, i) => {
         const turn = i * 2.39996;
         const far = 1.35 * Math.sqrt(i);
         return (
           <circle
+            class="seed"
             cx={(far * Math.cos(turn)).toFixed(2)}
             cy={(far * Math.sin(turn) - 22).toFixed(2)}
             r="0.850"
@@ -1672,27 +1696,49 @@ const villagePoints = villageMap
   </fieldset>
 )}
 
-{name === 'hill' && (
-  <svg
-    class="art art-hill"
-    viewBox="0 0 900 340"
-    aria-hidden="true"
-    data-scroll
-  >
+{name === 'kyiv' && (
+  <svg class="art art-kyiv" viewBox="0 0 320 208" aria-hidden="true">
+    <circle class="moon" cx="262" cy="34" r="13" />
+    {[
+      [30, 30],
+      [84, 14],
+      [190, 22],
+      [222, 58],
+      [300, 72],
+      [14, 74],
+    ].map(([x, y]) => (
+      <circle class="star" cx={x} cy={y} r="1.1" />
+    ))}
+    <path
+      class="gold"
+      fill-rule="evenodd"
+      transform="translate(190 140) scale(1.28)"
+      d={bellTower}
+    />
+    <path
+      class="pale"
+      transform="translate(96 142) scale(1.45)"
+      d={cathedral}
+    />
+    <path class="pale" transform="translate(254 146) scale(1.1)" d={church} />
+    <path class="pale" transform="translate(30 147) scale(.95)" d={church} />
     <path
       class="land"
-      d="M0 130H250Q330 131 380 164T520 236T660 280T790 302H900V340H0Z"
+      d="M0 146Q8 136 18 143Q28 135 40 142Q52 134 62 141H128Q138 133 148 140Q158 134 168 140H214Q224 133 234 142Q246 136 256 145Q270 138 282 149Q298 146 320 158V176H0Z"
     />
-    <path
-      class="domes"
-      d="M40 130V92H52V84Q46 74 58 64Q70 74 64 84V92H84V66Q74 48 98 30Q122 48 112 66V92H132V84Q126 74 138 64Q150 74 144 84V92H156V130Z"
-    />
-    <path class="water" d="M770 308H900V340H770Z" />
-    <path
-      class="drawn"
-      d="M190 121H250Q334 122 384 155T523 227T662 271T780 293"
-    />
-    <circle class="ball traveller" r="10" />
+    <path class="water" d="M0 172Q80 166 160 171T320 169V208H0Z" />
+    {[
+      [96, 178, 54],
+      [190, 178, 34],
+      [100, 186, 34],
+      [190, 187, 46],
+      [92, 195, 20],
+      [192, 196, 24],
+      [254, 182, 22],
+      [30, 183, 18],
+    ].map(([x, y, w]) => (
+      <path class="glint" d={`M${x - w / 2} ${y}h${w}`} />
+    ))}
   </svg>
 )}
 

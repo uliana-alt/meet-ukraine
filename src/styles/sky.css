@@ -562,12 +562,7 @@
     padding-block-end: 0;
   }
 
-  & .art-hill {
-    align-self: start;
-    margin-block-start: 58svh;
-  }
-
-  /* Keeps the text below the hill on wide screens */
+  /* Keeps the text below the drawing on wide screens */
   & .art-mosaic {
     max-block-size: 70svh;
   }

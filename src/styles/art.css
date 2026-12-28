@@ -929,27 +929,41 @@
 }
 
 /* The Kyiv chapter */
-.art-hill .land,
 .art-slope .land,
 .art-climb .land {
   fill: var(--night);
 }
 
-.art-hill .domes {
-  fill: var(--wheat);
-}
-
-.art-hill .water,
 .art-weld .water {
   fill: var(--day);
 }
 
-.art-hill .drawn {
-  fill: none;
+/* The Kyiv Pechersk Lavra above the Dnipro at night */
+.art-kyiv .gold {
+  fill: var(--sun);
 }
 
-.art-hill .ball {
-  fill: var(--sun);
+.art-kyiv .pale {
+  fill: var(--wheat);
+}
+
+.art-kyiv :is(.moon, .star) {
+  fill: #fff3d0;
+}
+
+.art-kyiv .land {
+  fill: #0a1730;
+}
+
+.art-kyiv .water {
+  fill: var(--day);
+}
+
+.art-kyiv .glint {
+  stroke: var(--sun);
+  stroke-width: 2;
+  stroke-linecap: round;
+  opacity: 0.75;
 }
 
 .art-mosaic .tone-0,
@@ -1299,4 +1313,48 @@
       display: block;
     }
   }
+}
+
+/* The sunflower of the Chornozem chapter */
+.art .plane .leaf {
+  fill: #5fae57;
+}
+
+.art .plane .petal {
+  fill: var(--sun);
+}
+
+.art .plane .petal.back {
+  fill: #f08a1d;
+}
+
+.art .plane .heart {
+  fill: #4a2a17;
+}
+
+.art .plane .seed {
+  fill: #d99a4e;
+}
+
+/* The spacecraft of the Space chapter */
+.art .plane .shade {
+  fill: #c3d3e6;
+}
+
+.art .plane .window {
+  fill: #2f7fd6;
+  stroke: #8fa6c2;
+  stroke-width: 1.2;
+}
+
+.art .plane .belt {
+  fill: #e4572e;
+}
+
+.art .plane .gold {
+  fill: var(--sun);
+}
+
+.art .plane .module {
+  fill: #7fb2e8;
 }
