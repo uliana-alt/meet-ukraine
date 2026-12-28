@@ -15,7 +15,7 @@
   /* The widest block on a page, and the text inside it, so that left edges line up */
   --page: 80rem;
   --column: calc(var(--page) - 2 * var(--edge));
-  --text: 54rem;
+  --text: 64rem;
 }
 
 :root {
@@ -759,6 +759,11 @@
     margin: 0 0 0.6em;
     font-size: clamp(2rem, 4.2vw, 3.25rem);
     line-height: 1.02;
+  }
+
+  /* No single word alone on the last line */
+  & :is(p, li, figcaption) {
+    text-wrap: pretty;
   }
 
   & .part p {
