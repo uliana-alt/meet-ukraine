@@ -13,6 +13,14 @@ sections:
     album: [kadeniuk-plants]
   - album: [popovych-orbit]
 sources:
+  - title: 'Sergei Korolev'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/Sergei_Korolev
+    accessed: 2026-12-28
+  - title: 'Sergei P. Korolev'
+    publisher: 'NASA'
+    url: https://www.nasa.gov/history/sputnik/korolev.html
+    accessed: 2026-12-28
   - title: 'Завоювання міжплянетних просторів. Нью-Йорк, 1972'
     publisher: 'Diasporiana'
     url: https://diasporiana.org.ua/tehnichni-nauki/1581-kondratyuk-yu-zavoyuvannya-mizhplyanetnih-prostoriv/
