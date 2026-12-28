@@ -230,6 +230,12 @@
     overflow: visible;
   }
 
+  & .art-sunflower {
+    align-self: start;
+    block-size: 58svh;
+    margin-block-start: 30svh;
+  }
+
   & .art-opener .plane {
     fill: #fff;
     transform: rotate(28deg);
@@ -1733,6 +1739,7 @@
     }
 
     & figcaption {
+      text-align: end;
       max-inline-size: var(--page);
       margin-inline: auto;
       padding-inline: var(--edge);
