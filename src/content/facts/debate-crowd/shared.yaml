@@ -1,6 +1,6 @@
 claim: '22,000 people attended the presidential debate at the Olympic Stadium in Kyiv on 19 April 2019, according to the Ministry of Internal Affairs.'
 value: { type: number, value: 22000 }
-verified: false
+verified: true
 sources:
   - title: 'Вибори Президента: стрічка новин'
     publisher: 'Інтерфакс-Україна'

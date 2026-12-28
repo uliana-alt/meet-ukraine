@@ -1,6 +1,6 @@
 claim: 'In the referendum of 1 December 1991, 90.32 percent of those who voted confirmed the independence of Ukraine.'
 value: { type: number, value: 90.32, unit: percent }
-verified: false
+verified: true
 sources:
   - title: '35 років референдуму за незалежність'
     publisher: 'Слово і діло'

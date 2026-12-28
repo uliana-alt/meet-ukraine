@@ -1,6 +1,6 @@
 claim: '108 students began the hunger strike of the Revolution on Granite on 2 October 1990.'
 value: { type: number, value: 108 }
-verified: false
+verified: true
 sources:
   - title: 'Революція на граніті'
     publisher: 'Національний музей Революції Гідності'
