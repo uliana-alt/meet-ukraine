@@ -1,220 +1,319 @@
 /**
- * Petrykivka painting, built the way the painters build it: from single brush strokes.
- * Each stroke is narrow where the brush lands and full where it is pressed.
+ * A Petrykivka branch, built the way the painters build it: from single brush strokes.
+ * Each stroke is narrow where the brush lands and full where it is pressed, and the
+ * colour changes from one stroke to the next, as when a brush carries two paints.
  */
 interface Stroke {
   d: string;
   fill: string;
 }
+type Point = [x: number, y: number];
+type Curve = [Point, Point, Point, Point];
 
-const red = ['#8f1420', '#d3222c', '#f4622c', '#ffc23d'];
-const gold = ['#b8480f', '#f08a1c', '#ffc23d', '#fff0b0'];
-const sky = ['#1a4f9c', '#4f9be0', '#a9d8f5', '#ffffff'];
-const green = ['#2f7d3b', '#6db33f', '#b9d95a'];
+const crimson = '#a3182b';
+const vermilion = '#e8432e';
+const coral = '#ff9468';
+const cream = '#fff1d8';
+const amber = '#e58a1f';
+const honey = '#ffc65a';
+const leafDeep = '#2f8f83';
+const leafPale = '#bfe3cf';
 
 const strokes: Stroke[] = [];
 const n = (value: number) => Math.round(value * 10) / 10;
+const rad = (degrees: number) => (degrees * Math.PI) / 180;
+
+/** The colour part of the way from one paint to another. */
+function mix(from: string, to: string, part: number) {
+  const channel = (hex: string, i: number) => parseInt(hex.slice(i, i + 2), 16);
+  return `#${[1, 3, 5]
+    .map((i) =>
+      Math.round(channel(from, i) + (channel(to, i) - channel(from, i)) * part)
+        .toString(16)
+        .padStart(2, '0'),
+    )
+    .join('')}`;
+}
 
 /** A stroke from a point, in a direction (in degrees, 0 is up), bent to one side. */
 function stroke(
-  x: number,
-  y: number,
+  [x, y]: Point,
   angle: number,
   length: number,
   width: number,
   fill: string,
   bend = 0,
 ) {
-  const a = (angle * Math.PI) / 180;
+  const a = rad(angle);
   const at = (side: number, along: number) =>
     `${n(x + side * Math.cos(a) + along * Math.sin(a))} ${n(y + side * Math.sin(a) - along * Math.cos(a))}`;
-  const l = length;
   const w = width / 2;
   strokes.push({
     fill,
-    d: `M${at(0, 0)}C${at(bend * 0.2 + w * 0.5, l * 0.35)} ${at(bend + w * 1.5, l * 0.72)} ${at(bend + w * 0.5, l * 0.97)}C${at(bend, l * 1.04)} ${at(bend - w, l)} ${at(bend - w * 1.1, l * 0.82)}C${at(bend * 0.8 - w, l * 0.6)} ${at(bend * 0.1 - w * 0.4, l * 0.3)} ${at(0, 0)}Z`,
+    d: `M${at(0, 0)}C${at(bend + w * 0.4, length * 0.3)} ${at(bend + w * 1.5, length * 0.7)} ${at(w * 0.6, length * 0.96)}C${at(w * 0.2, length * 1.03)} ${at(-w * 0.7, length * 1.02)} ${at(-w * 0.8, length * 0.9)}C${at(bend - w * 0.9, length * 0.62)} ${at(bend - w * 0.5, length * 0.28)} ${at(0, 0)}Z`,
   });
 }
 
-function dot(x: number, y: number, r: number, fill: string) {
+function dot([x, y]: Point, r: number, fill: string) {
+  const size = n(r);
   strokes.push({
     fill,
-    d: `M${n(x - r)} ${n(y)}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0Z`,
+    d: `M${n(x - size)} ${n(y)}a${size} ${size} 0 1 0 ${2 * size} 0a${size} ${size} 0 1 0 ${-2 * size} 0Z`,
   });
 }
 
-/** A large flower: rings of petals, each petal a fan of strokes. */
-function flower(x: number, y: number, r: number, paint: string[], petals = 12) {
-  const [dark, main, light, pale] = paint;
-  const step = 360 / petals;
-  for (let i = 0; i < petals; i++) {
-    const a = i * step;
-    for (const side of [-1, 1]) {
-      stroke(x, y, a + side * step * 0.36, r * 0.93, r * 0.17, dark);
-      stroke(x, y, a + side * step * 0.2, r * 0.98, r * 0.15, main);
-    }
-    stroke(x, y, a, r, r * 0.13, light);
-    stroke(x, y, a, r * 0.8, r * 0.05, pale);
-  }
-  for (let i = 0; i < petals; i++) {
-    const a = (i + 0.5) * step;
-    stroke(x, y, a, r * 0.62, r * 0.17, dark);
-    stroke(x, y, a, r * 0.58, r * 0.11, main);
-    stroke(x, y, a, r * 0.52, r * 0.05, pale);
-  }
-  dot(x, y, n(r * 0.25), green[0]);
-  dot(x, y, n(r * 0.17), light);
-  for (let i = 0; i < petals; i++) {
-    const a = (i * step * Math.PI) / 180;
-    dot(
-      x + Math.sin(a) * r * 0.3,
-      y - Math.cos(a) * r * 0.3,
-      n(r * 0.035),
-      pale,
-    );
-  }
-  dot(x, y, n(r * 0.07), dark);
+/** A point on a curve and the direction there. */
+function along(
+  [p, q, r, s]: Curve,
+  t: number,
+): { point: Point; angle: number } {
+  const u = 1 - t;
+  const value = (i: 0 | 1) =>
+    u ** 3 * p[i] + 3 * u * u * t * q[i] + 3 * u * t * t * r[i] + t ** 3 * s[i];
+  const slope = (i: 0 | 1) =>
+    u * u * (q[i] - p[i]) + 2 * u * t * (r[i] - q[i]) + t * t * (s[i] - r[i]);
+  return {
+    point: [value(0), value(1)],
+    angle: (Math.atan2(slope(0), -slope(1)) * 180) / Math.PI,
+  };
 }
 
-/** A feathery leaf along a curved stem. */
-function leaf(x: number, y: number, angle: number, length: number, curve = 30) {
-  // The lighter half is on the outside, so that the two sides mirror each other
-  const lit = curve < 0 ? -1 : 1;
-  const parts = 9;
-  let [px, py] = [x, y];
-  for (let i = 0; i < parts; i++) {
-    const t = i / (parts - 1);
-    const a = angle + curve * t;
-    const size = length * (0.16 + 0.3 * Math.sin(Math.PI * (0.18 + t * 0.72)));
-    stroke(
-      px,
-      py,
-      a - lit * 48,
-      size,
-      size * 0.26,
-      green[0],
-      -lit * size * 0.12,
-    );
-    stroke(
-      px,
-      py,
-      a + lit * 48,
-      size,
-      size * 0.26,
-      green[1],
-      lit * size * 0.12,
-    );
-    stroke(
-      px,
-      py,
-      a + lit * 42,
-      size * 0.7,
-      size * 0.1,
-      green[2],
-      lit * size * 0.08,
-    );
-    const rad = (a * Math.PI) / 180;
-    px += (Math.sin(rad) * length * 0.8) / parts;
-    py -= (Math.cos(rad) * length * 0.8) / parts;
-  }
-  stroke(px, py, angle + curve, length * 0.22, length * 0.07, green[2]);
-}
-
-/** Guelder rose: a bunch of red berries, each with its light. */
-function berries(x: number, y: number, r: number) {
-  const rows = [3, 4, 3, 2, 1];
-  rows.forEach((count, row) => {
-    for (let i = 0; i < count; i++) {
-      const bx = x + (i - (count - 1) / 2) * r * 1.95;
-      const by = y + row * r * 1.7;
-      dot(bx, by, r, red[0]);
-      dot(bx - r * 0.1, by - r * 0.1, n(r * 0.8), red[1]);
-      stroke(
-        bx - r * 0.55,
-        by + r * 0.1,
-        25,
-        r * 0.8,
-        r * 0.3,
-        red[2],
-        -r * 0.1,
-      );
-      dot(bx + r * 0.3, by + r * 0.4, n(r * 0.14), red[3]);
-    }
+/** A stem that thins towards its end. */
+function stem(curve: Curve, width: number, fill: string) {
+  const parts = 18;
+  const side = (sign: number) =>
+    Array.from({ length: parts + 1 }, (_, i) => {
+      const { point, angle } = along(curve, i / parts);
+      const w = (width / 2) * (1 - (0.8 * i) / parts) * sign;
+      return `${n(point[0] + w * Math.cos(rad(angle)))} ${n(point[1] + w * Math.sin(rad(angle)))}`;
+    });
+  strokes.push({
+    fill,
+    d: `M${[...side(1), ...side(-1).reverse()].join('L')}Z`,
   });
 }
 
-/** A half-open bud on a stem. */
-function bud(x: number, y: number, angle: number, r: number, paint: string[]) {
-  for (const side of [-1, 1]) {
-    stroke(
-      x,
-      y,
-      angle + side * 38,
-      r * 0.85,
-      r * 0.32,
-      paint[0],
-      side * -r * 0.1,
-    );
-    stroke(x, y, angle + side * 20, r * 0.97, r * 0.28, paint[1]);
-    stroke(
-      x,
-      y,
-      angle + side * 75,
-      r * 0.6,
-      r * 0.16,
-      green[1],
-      side * -r * 0.1,
-    );
-  }
-  stroke(x, y, angle, r * 1.05, r * 0.24, paint[2]);
-  stroke(x, y, angle, r * 0.75, r * 0.1, paint[3]);
-}
-
-/** A thin twig of small strokes that fills the space between flowers. */
-function twig(
-  x: number,
-  y: number,
+/** A rounded petal: a fan of strokes, dark at the edges and light in the middle. */
+function petal(
+  from: Point,
   angle: number,
   length: number,
-  paint: string,
+  spread: number,
+  edge: string,
+  heart: string,
 ) {
-  const parts = 7;
-  for (let i = 0; i < parts; i++) {
-    const rad = (angle * Math.PI) / 180;
-    const px = x + (Math.sin(rad) * length * i) / parts;
-    const py = y - (Math.cos(rad) * length * i) / parts;
-    const size = length * (0.26 - i * 0.022);
-    stroke(px, py, angle + (i % 2 ? 38 : -38), size, size * 0.24, paint);
-  }
-  stroke(x, y, angle, length * 1.1, length * 0.035, green[1]);
-  dot(
-    x + Math.sin((angle * Math.PI) / 180) * length * 1.1,
-    y - Math.cos((angle * Math.PI) / 180) * length * 1.1,
-    n(length * 0.05),
-    gold[2],
-  );
+  const half = 4;
+  // From the edges inwards, so that the light middle lies on top
+  for (let i = half; i >= 0; i--)
+    for (const side of i ? [-1, 1] : [1]) {
+      const out = i / half;
+      stroke(
+        from,
+        angle + side * out * spread,
+        length * (1 - 0.2 * out * out),
+        length * 0.2,
+        mix(heart, edge, out),
+        side * out * length * 0.07,
+      );
+    }
 }
 
-// One bouquet, the same on both sides of the middle, as on a painted chest.
-// What lies behind is painted first.
-for (const s of [-1, 1]) {
-  const at = (dx: number) => 500 + s * dx;
-  twig(at(70), 130, s * 22, 100, gold[2]);
-  twig(at(250), 130, s * 14, 92, sky[2]);
-  twig(at(390), 200, s * 58, 84, gold[2]);
-  leaf(at(90), 150, s * 48, 150, s * 34);
-  leaf(at(60), 300, s * 118, 150, s * -30);
-  leaf(at(300), 170, s * 40, 120, s * 40);
-  leaf(at(310), 280, s * 112, 170, s * -36);
-  bud(at(168), 82, s * 20, 58, gold);
-  bud(at(425), 240, s * 82, 62, sky);
-  berries(at(165), 318, 13);
-  flower(at(250), 215, 92, gold, 11);
-  flower(at(372), 150, 46, sky, 9);
+function flower(
+  [x, y]: Point,
+  r: number,
+  petals: number,
+  turn: number,
+  edge: string,
+  main: string,
+  heart: string,
+) {
+  const step = 360 / petals;
+  for (let i = 0; i < petals; i++)
+    petal(
+      [x, y],
+      turn + i * step,
+      r * (1 - 0.06 * (i % 2)),
+      step * 0.36,
+      edge,
+      main,
+    );
+  for (let i = 0; i < petals; i++)
+    petal([x, y], turn + (i + 0.5) * step, r * 0.6, step * 0.28, edge, heart);
+  dot([x, y], r * 0.17, mix(edge, '#000000', 0.35));
+  for (let i = 0; i < petals * 2; i++) {
+    const a = rad((i * step) / 2 + turn);
+    const far = r * (i % 2 ? 0.27 : 0.21);
+    dot([x + Math.sin(a) * far, y - Math.cos(a) * far], r * 0.022, honey);
+  }
+  dot([x, y], r * 0.07, honey);
 }
-bud(500, 72, 0, 62, sky);
-leaf(500, 350, 150, 110, 24);
-leaf(500, 350, -150, 110, -24);
-flower(500, 215, 132, red, 14);
+
+/** A feathery leaf: separate strokes on both sides of a curved vein. */
+function leaf(curve: Curve, size: number, dark = leafDeep, light = leafPale) {
+  const parts = 13;
+  stem(curve, size * 0.06, light);
+  for (let i = 0; i < parts; i++) {
+    const t = i / (parts - 1);
+    const { point, angle } = along(curve, 0.08 + t * 0.9);
+    const length = size * (0.22 + 0.5 * Math.sin(Math.PI * (0.12 + t * 0.78)));
+    for (const side of [-1, 1])
+      stroke(
+        point,
+        angle + side * (58 - t * 30),
+        length,
+        size * 0.105,
+        mix(dark, light, side < 0 ? t * 0.45 : 0.25 + t * 0.75),
+        side * -length * 0.1,
+      );
+  }
+}
+
+/** Buds or berries on fine stalks, scattered along a twig. */
+function spray(
+  curve: Curve,
+  count: number,
+  size: number,
+  paint: string,
+  light: string,
+) {
+  stem(curve, size * 0.35, leafPale);
+  for (let i = 0; i < count; i++) {
+    const t = 0.25 + (0.75 * i) / (count - 1);
+    const { point, angle } = along(curve, t);
+    const a = angle + (i === count - 1 ? 0 : i % 2 ? 46 : -46);
+    const far = size * (3 - t);
+    const end: Point = [
+      point[0] + Math.sin(rad(a)) * far,
+      point[1] - Math.cos(rad(a)) * far,
+    ];
+    stem([point, point, end, end], size * 0.24, leafPale);
+    dot(end, size * (1 - 0.35 * t), paint);
+    dot([end[0] - size * 0.22, end[1] - size * 0.24], size * 0.2, light);
+  }
+}
+
+function bud(
+  from: Point,
+  angle: number,
+  r: number,
+  edge: string,
+  main: string,
+) {
+  petal(from, angle, r, 26, edge, main);
+  for (const side of [-1, 1])
+    stroke(
+      from,
+      angle + side * 52,
+      r * 0.55,
+      r * 0.14,
+      leafDeep,
+      side * -r * 0.08,
+    );
+}
+
+// One branch that runs across the page; everything grows from it
+const middle: Curve = [
+  [405, 250],
+  [520, 150],
+  [660, 130],
+  [800, 205],
+];
+const end: Curve = [
+  [800, 205],
+  [900, 300],
+  [1050, 290],
+  [1140, 130],
+];
+const start: Curve = [
+  [405, 250],
+  [330, 200],
+  [240, 190],
+  [130, 118],
+];
+const on = (curve: Curve, t: number) => along(curve, t).point;
+
+stem(start, 8, leafDeep);
+stem(middle, 8, leafDeep);
+stem(end, 7, leafDeep);
+const high: Curve = [on(middle, 0.55), [650, 90], [720, 40], [800, 42]];
+stem(high, 5, leafDeep);
+
+leaf(
+  [
+    [340, 320],
+    [270, 390],
+    [170, 410],
+    [60, 375],
+  ],
+  100,
+);
+leaf(
+  [
+    [320, 270],
+    [230, 270],
+    [140, 260],
+    [40, 285],
+  ],
+  80,
+);
+leaf(
+  [
+    [480, 310],
+    [540, 390],
+    [640, 415],
+    [750, 385],
+  ],
+  104,
+);
+leaf([on(middle, 0.42), [530, 120], [560, 60], [630, 22]], 78);
+leaf([on(end, 0.18), [870, 340], [960, 395], [1070, 375]], 92);
+leaf([on(end, 0.62), [1000, 180], [985, 120], [1000, 55]], 66);
+leaf([on(end, 0.72), [1100, 230], [1140, 235], [1190, 215]], 46);
+
+spray(
+  [
+    [430, 180],
+    [410, 110],
+    [430, 60],
+    [480, 25],
+  ],
+  7,
+  9,
+  vermilion,
+  cream,
+);
+spray(
+  [
+    [770, 260],
+    [750, 300],
+    [770, 340],
+    [830, 365],
+  ],
+  6,
+  9,
+  vermilion,
+  cream,
+);
+spray([on(start, 0.55), [270, 120], [290, 70], [340, 40]], 6, 7, honey, cream);
+spray(
+  [
+    [840, 160],
+    [870, 110],
+    [900, 70],
+    [895, 25],
+  ],
+  6,
+  7,
+  honey,
+  cream,
+);
+
+bud(on(start, 1), -58, 66, crimson, coral);
+bud(on(high, 1), 86, 52, amber, cream);
+bud(on(end, 1), 28, 62, crimson, coral);
+
+flower(on(end, 0), 94, 8, 12, amber, honey, cream);
+flower(on(end, 0.48), 56, 7, 0, crimson, coral, cream);
+flower(on(start, 0), 138, 9, 8, crimson, vermilion, coral);
 
 export const petrykivka = strokes;
