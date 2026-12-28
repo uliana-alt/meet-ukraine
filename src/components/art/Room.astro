@@ -13,30 +13,32 @@ const { locale } = Astro.props;
 const t = useTranslations(locale);
 const say = await getPronouncer(locale);
 const pages = await getCards(locale);
-/** Where the button of each thing stands, in percent of the drawing, and the cards it leads to. */
+/** The place of each thing in percent of the drawing (left, top, width, height), and the cards it leads to. */
 const things = [
-  { key: 'lamp', x: 69.5, y: 55, cards: ['kerosene-lamp'] },
-  { key: 'moon', x: 11.7, y: 33, cards: ['moon-route'] },
-  { key: 'helicopter', x: 25.2, y: 42.5, cards: ['helicopter'] },
-  { key: 'computer', x: 46, y: 41.5, cards: ['pointer', 'hard-disk-head'] },
+  { key: 'lamp', box: [63, 20, 12, 31], cards: ['kerosene-lamp'] },
+  { key: 'moon', box: [6.8, 12, 9.8, 16], cards: ['moon-route'] },
+  { key: 'helicopter', box: [18.9, 22.5, 13, 15], cards: ['helicopter'] },
+  {
+    key: 'computer',
+    box: [34, 40, 24.5, 41.5],
+    cards: ['pointer', 'hard-disk-head'],
+  },
   {
     key: 'phone',
-    x: 74,
-    y: 73,
+    box: [60.7, 65.5, 7.6, 16.5],
     cards: ['snapchat-masks', 'digital-passport'],
   },
-  { key: 'letter', x: 24, y: 88, cards: ['postal-code'] },
+  { key: 'letter', box: [17, 67.5, 14.5, 15.5], cards: ['postal-code'] },
   {
     key: 'medicine',
-    x: 87,
-    y: 43,
+    box: [80.7, 16.5, 14.6, 31],
     cards: ['streptomycin', 'cholera-vaccine'],
   },
-].map(({ key, x, y, cards }) => ({
+].map(({ key, box: [left, top, width, height], cards }) => ({
   key,
   // A card that is not in this language yet is left out.
   links: cards.flatMap((slug) => pages.filter((page) => page.slug === slug)),
-  at: `--x: ${x}%; --y: ${y}%`,
+  at: `left: ${left}%; top: ${top}%; width: ${width}%; height: ${height}%`,
   name: t(`room.${key}` as UiKey),
   saysHtml: say.inText(t(`room.${key}Says` as UiKey)),
 }));
@@ -109,37 +111,48 @@ const things = [
           d="M633 437L631 423L642 431ZM657 437L659 423L648 431Z"
         />
       </svg>
-      {things.map(({ key, at, name }, i) => (
-        <label style={at}>
-          <input
-            type="radio"
-            name="thing"
-            value={key}
-            data-thing={i}
-            checked={i === 0}
-          />
-          <span class="name">{name}</span>
-        </label>
-      ))}
+      {/* Pressing a thing chooses it too. The buttons beside the drawing do the same with a keyboard. */}
+      <div class="spots" aria-hidden="true">
+        {things.map(({ key, at }) => (
+          <label for={`thing-${key}`} style={at} />
+        ))}
+      </div>
     </div>
-    <div class="stories">
-      {things.map(({ name, saysHtml, links }) => (
-        <div class="story">
-          <h3>{name}</h3>
-          <p set:html={saysHtml} />
-          {links.length > 0 && (
-            <ul role="list">
-              {links.map(({ slug, text }) => (
-                <li>
-                  <a href={getRelativeLocaleUrl(locale, `cards/${slug}`)}>
-                    {t('room.read')}: {text.data.title}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          )}
-        </div>
-      ))}
+    <div class="side">
+      <div class="names">
+        {things.map(({ key, name }, i) => (
+          <label>
+            <input
+              type="radio"
+              id={`thing-${key}`}
+              name="thing"
+              value={key}
+              data-thing={i}
+              checked={i === 0}
+            />
+            {name}
+          </label>
+        ))}
+      </div>
+      <div class="stories">
+        {things.map(({ name, saysHtml, links }) => (
+          <div class="story">
+            <h3>{name}</h3>
+            <p set:html={saysHtml} />
+            {links.length > 0 && (
+              <ul role="list">
+                {links.map(({ slug, text }) => (
+                  <li>
+                    <a href={getRelativeLocaleUrl(locale, `cards/${slug}`)}>
+                      {t('room.read')}: {text.data.title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        ))}
+      </div>
     </div>
   </fieldset>
 </div>
@@ -165,6 +178,7 @@ const things = [
 
   .scene {
     position: relative;
+    align-self: start;
   }
 
   svg {
@@ -239,90 +253,69 @@ const things = [
   }
 
   /* The room does not turn around in right-to-left languages */
-  label {
+  .spots label {
     position: absolute;
-    top: var(--y);
-    left: var(--x);
+    border: 0.25rem solid transparent;
+    border-radius: 0.75rem;
+    cursor: pointer;
+  }
+
+  .spots label:hover {
+    border-color: #fff;
+    outline: 0.15rem solid var(--night);
+  }
+
+  fieldset:has([data-thing='0']:checked) .spots label:nth-child(1),
+  fieldset:has([data-thing='1']:checked) .spots label:nth-child(2),
+  fieldset:has([data-thing='2']:checked) .spots label:nth-child(3),
+  fieldset:has([data-thing='3']:checked) .spots label:nth-child(4),
+  fieldset:has([data-thing='4']:checked) .spots label:nth-child(5),
+  fieldset:has([data-thing='5']:checked) .spots label:nth-child(6),
+  fieldset:has([data-thing='6']:checked) .spots label:nth-child(7) {
+    border-color: var(--sun);
+    outline: 0.15rem solid var(--night);
+  }
+
+  .names {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-block-start: 1rem;
+  }
+
+  .names label {
     display: flex;
     align-items: center;
-    justify-content: center;
-    min-inline-size: 2.75rem;
     min-block-size: 2.75rem;
-    translate: -50% -50%;
-    cursor: pointer;
-  }
-
-  input {
-    appearance: none;
-    flex: none;
-    inline-size: 1.5rem;
-    block-size: 1.5rem;
-    margin: 0;
-    border: 0.2rem solid var(--night);
-    border-radius: 50%;
+    padding: 0.3rem 1rem;
+    border: 0.125rem solid var(--night);
+    border-radius: 2rem;
     background: #fff;
+    color: var(--night);
+    font-size: 1.0625rem;
+    line-height: 1.1;
     cursor: pointer;
   }
 
-  /* The chosen thing: yellow with a dot in the middle */
-  input:checked {
-    background: radial-gradient(var(--night) 38%, var(--sun) 42%);
+  .names label:hover {
+    background: #f3e3c8;
   }
 
-  input:focus-visible {
+  .names label:has(:checked) {
+    background: var(--sun);
+    box-shadow: inset 0 0 0 0.125rem var(--night);
+  }
+
+  .names label:has(:focus-visible) {
     outline: 0.25rem solid #b3261e;
     outline-offset: 0.15rem;
   }
 
-  @container (inline-size < 46rem) {
-    input:checked {
-      scale: 1.35;
-    }
-  }
-
-  /* On a phone there is room for the rings alone; the name appears below */
-  .name {
+  /* The colour of the button shows the choice */
+  input {
     position: absolute;
-    overflow: hidden;
-    inline-size: 1px;
-    block-size: 1px;
-    clip-path: inset(50%);
-  }
-
-  @container (inline-size >= 46rem) {
-    label {
-      gap: 0.5rem;
-      min-block-size: 2.5rem;
-      padding: 0.3rem 0.9rem 0.3rem 0.5rem;
-      border: 0.15rem solid var(--night);
-      border-radius: 2rem;
-      background: #fff;
-      color: var(--night);
-      font-size: 1.0625rem;
-      line-height: 1.1;
-      white-space: nowrap;
-    }
-
-    label:hover {
-      background: #dceaf7;
-    }
-
-    label:has(:checked) {
-      background: var(--sun);
-      font-weight: 700;
-    }
-
-    input {
-      inline-size: 1.25rem;
-      block-size: 1.25rem;
-    }
-
-    .name {
-      position: static;
-      inline-size: auto;
-      block-size: auto;
-      clip-path: none;
-    }
+    opacity: 0;
+    pointer-events: none;
   }
 
   /* All the stories share one place, so the page keeps its height */
@@ -342,9 +335,12 @@ const things = [
       grid-column: 1 / -1;
     }
 
+    .names {
+      margin-block-start: 0;
+    }
+
     .stories {
-      align-self: center;
-      margin: 0;
+      margin-block-start: 2rem;
     }
   }
 
