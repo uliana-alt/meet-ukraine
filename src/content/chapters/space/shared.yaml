@@ -9,7 +9,7 @@ sections:
     facts: [energia-height, zenit-height, antares-height, vega-height]
   - album: [churiumov, herasymenko]
   - art: sprout
-    album: [kadeniuk-plants]
+    album: [kadeniuk, kadeniuk-plants]
   - album: [popovych-orbit]
 sources:
   - title: 'Sputnik 1'
