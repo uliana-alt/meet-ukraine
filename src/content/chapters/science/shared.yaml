@@ -7,8 +7,7 @@ sections:
     album: [mechnikov]
   - album: [khavkin-calcutta]
   - album: [waksman]
-  - art: voronoi
-    album: [heorhii-voronyi, yurii-voronyi]
+  - album: [heorhii-voronyi, yurii-voronyi]
   - album: [filatov, amosov]
   - {}
 sources:

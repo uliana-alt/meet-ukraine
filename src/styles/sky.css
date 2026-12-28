@@ -993,94 +993,17 @@
     fill: var(--sun);
   }
 
-  & .art-voronoi {
-    display: block;
-    inline-size: min(100% - 2 * var(--edge), 30rem, 62svh);
-    margin: 0 auto var(--space-l);
-  }
-
-  & .art-voronoi .hint {
-    margin-block: 0 0.75rem;
-    font-size: 1.125rem;
-    line-height: 1.35;
-  }
-
-  & :is(.art-voronoi, .art-island):not([data-ready]) [data-live] {
+  & .art-island:not([data-ready]) [data-live] {
     visibility: hidden;
   }
 
-  & .art-voronoi .town {
-    position: relative;
-    touch-action: none;
-    cursor: pointer;
-  }
-
-  & .art-voronoi svg {
-    display: block;
-    inline-size: 100%;
-    border: 2px solid #fff;
-  }
-
-  & .art-voronoi .cell {
-    fill: transparent;
-    stroke: #fff;
-    stroke-width: 1.5;
-  }
-
-  & .art-voronoi .near {
-    fill: var(--night);
-  }
-
-  & .art-voronoi .hospitals {
-    fill: #fff;
-  }
-
-  & .art-voronoi .way {
-    stroke: var(--sun);
-    stroke-width: 3;
-    stroke-dasharray: 6 5;
-  }
-
-  & .art-voronoi .you {
-    position: absolute;
-    inline-size: 2.75rem;
-    block-size: 2.75rem;
-    padding: 0;
-    border: 0;
-    background: radial-gradient(
-      circle,
-      var(--sun) 0 0.6rem,
-      rgb(255 180 45 / 0.35) 0.65rem 1.2rem,
-      transparent 1.25rem
-    );
-    translate: -50% -50%;
-    cursor: grab;
-    touch-action: none;
-  }
-
-  & .art-voronoi .you span {
-    position: absolute;
-    inset-block-end: 100%;
-    inset-inline-start: 50%;
-    padding: 0.1rem 0.6rem;
-    border-radius: 1rem;
-    background: var(--sun);
-    color: var(--night);
-    font-family: var(--font-body, inherit);
-    font-size: 1rem;
-    font-weight: 700;
-    white-space: nowrap;
-    translate: -50% 0;
-  }
-
-  & :is(.art-voronoi, .art-island) .actions {
+  & .art-island .actions {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
-    margin-block-start: 1rem;
   }
 
-  & :is(.art-voronoi, .art-island) .actions button {
+  & .art-island .actions button {
     min-block-size: 2.75rem;
     padding: 0.4rem 1.1rem;
     border: 2px solid var(--sun);
@@ -1091,16 +1014,6 @@
     font-size: 1.0625rem;
     font-weight: 700;
     cursor: pointer;
-  }
-
-  & :is(.art-voronoi, .art-island) .actions [data-reset] {
-    background: transparent;
-    color: #fff;
-  }
-
-  & :is(.art-voronoi, .art-island) .actions button:disabled {
-    opacity: 0.55;
-    cursor: default;
   }
 
   & :is(.art-island, .art-route) {
@@ -2694,19 +2607,10 @@
     & .part[data-pinned] > .art {
       position: sticky;
       inset-block-start: 5svh;
-      grid-area: 1 / 1 / span 20;
+      grid-area: 1 / 1 / span 12;
       align-self: start;
       block-size: 90svh;
       margin: 0;
-    }
-
-    /* Drawings placed in the text stay with it */
-    & .part[data-pinned] > :is(.art-island, .art-route) {
-      position: static;
-      grid-area: auto / 2;
-      inline-size: 100%;
-      block-size: auto;
-      margin: 0 0 var(--space-l);
     }
 
     & .part[data-pinned] > .wrap {

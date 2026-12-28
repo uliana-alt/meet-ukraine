@@ -1,24 +1,10 @@
 /** A Voronoi diagram: every point of the map belongs to the nearest site. */
-export type Point = [number, number];
+type Point = [number, number];
 
-export const size = { width: 400, height: 520 };
-
-export const sites: Point[] = [
-  [70, 60],
-  [205, 95],
-  [335, 50],
-  [120, 190],
-  [285, 205],
-  [55, 310],
-  [190, 320],
-  [345, 330],
-  [105, 445],
-  [255, 455],
-  [370, 480],
-];
-
-/** Where the reader stands at first. */
-export const start: Point = [240, 390];
+interface Size {
+  width: number;
+  height: number;
+}
 
 const near = ([ax, ay]: Point, [bx, by]: Point) =>
   (ax - bx) ** 2 + (ay - by) ** 2;
@@ -41,16 +27,8 @@ function clip(shape: Point[], site: Point, other: Point): Point[] {
 const path = (points: Point[]) =>
   `M${points.map((p) => p.map((n) => n.toFixed(1)).join(' ')).join('L')}`;
 
-/** The number of the site nearest to a point. */
-export const nearestTo = (at: Point, all: Point[]) =>
-  all.reduce(
-    (best, site, i) =>
-      near(at, site) < near(at, all[best] ?? site) ? i : best,
-    0,
-  );
-
 /** The corners of each site's cell. */
-const cells = (all: Point[], { width, height }: typeof size) =>
+const cells = (all: Point[], { width, height }: Size) =>
   all.map((site) =>
     all
       .filter((other) => other !== site)
@@ -66,7 +44,7 @@ const cells = (all: Point[], { width, height }: typeof size) =>
   );
 
 /** The outline of each site's cell. */
-export const cellPaths = (all: Point[], area = size) =>
+const cellPaths = (all: Point[], area: Size) =>
   cells(all, area).map((shape) => `${path(shape)}Z`);
 
 /* An island for a game: scattered points, a zone for each, a kind of land for each zone. */
