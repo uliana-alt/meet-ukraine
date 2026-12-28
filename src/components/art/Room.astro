@@ -13,32 +13,57 @@ const { locale } = Astro.props;
 const t = useTranslations(locale);
 const say = await getPronouncer(locale);
 const pages = await getCards(locale);
-/** The place of each thing in percent of the drawing (left, top, width, height), and the cards it leads to. */
+/** The place of each thing in percent of the drawing (left, top, width, height), its plus (from the left, from the top), and the cards it leads to. */
 const things = [
-  { key: 'lamp', box: [63, 20, 12, 31], cards: ['kerosene-lamp'] },
-  { key: 'moon', box: [6.8, 12, 9.8, 16], cards: ['moon-route'] },
-  { key: 'helicopter', box: [18.9, 22.5, 13, 15], cards: ['helicopter'] },
+  {
+    key: 'lamp',
+    box: [63, 20, 12, 31],
+    plus: [73.5, 25],
+    cards: ['kerosene-lamp'],
+  },
+  {
+    key: 'moon',
+    box: [6.8, 12, 9.8, 16],
+    plus: [16, 14],
+    cards: ['moon-route'],
+  },
+  {
+    key: 'helicopter',
+    box: [18.9, 22.5, 13, 15],
+    plus: [28, 39.5],
+    cards: ['helicopter'],
+  },
   {
     key: 'computer',
     box: [34, 40, 24.5, 41.5],
+    plus: [57.5, 42],
     cards: ['pointer', 'hard-disk-head'],
   },
   {
     key: 'phone',
     box: [60.7, 65.5, 7.6, 16.5],
+    plus: [69, 66],
     cards: ['snapchat-masks', 'digital-passport'],
   },
-  { key: 'letter', box: [17, 67.5, 14.5, 15.5], cards: ['postal-code'] },
+  {
+    key: 'letter',
+    box: [17, 67.5, 14.5, 15.5],
+    plus: [31, 67.5],
+    cards: ['postal-code'],
+  },
   {
     key: 'medicine',
     box: [80.7, 16.5, 14.6, 31],
+    plus: [93.5, 19],
     cards: ['streptomycin', 'cholera-vaccine'],
   },
-].map(({ key, box: [left, top, width, height], cards }) => ({
+].map(({ key, box: [left, top, width, height], plus: [x, y], cards }) => ({
   key,
   // A card that is not in this language yet is left out.
   links: cards.flatMap((slug) => pages.filter((page) => page.slug === slug)),
   at: `left: ${left}%; top: ${top}%; width: ${width}%; height: ${height}%`,
+  // The plus is placed within the box of its thing, so that both can be pressed.
+  plusAt: `left: ${((x - left) / width) * 100}%; top: ${((y - top) / height) * 100}%`,
   name: t(`room.${key}` as UiKey),
   saysHtml: say.inText(t(`room.${key}Says` as UiKey)),
 }));
@@ -111,48 +136,39 @@ const things = [
           d="M633 437L631 423L642 431ZM657 437L659 423L648 431Z"
         />
       </svg>
-      {/* Pressing a thing chooses it too. The buttons beside the drawing do the same with a keyboard. */}
-      <div class="spots" aria-hidden="true">
-        {things.map(({ key, at }) => (
-          <label for={`thing-${key}`} style={at} />
-        ))}
-      </div>
+      {/* The thing and its plus are one button */}
+      {things.map(({ key, name, at, plusAt }, i) => (
+        <label style={at}>
+          <input
+            type="radio"
+            name="thing"
+            value={key}
+            data-thing={i}
+            checked={i === 0}
+            style={plusAt}
+          />
+          <span class="visually-hidden">{name}</span>
+        </label>
+      ))}
     </div>
-    <div class="side">
-      <div class="names">
-        {things.map(({ key, name }, i) => (
-          <label>
-            <input
-              type="radio"
-              id={`thing-${key}`}
-              name="thing"
-              value={key}
-              data-thing={i}
-              checked={i === 0}
-            />
-            {name}
-          </label>
-        ))}
-      </div>
-      <div class="stories">
-        {things.map(({ name, saysHtml, links }) => (
-          <div class="story">
-            <h3>{name}</h3>
-            <p set:html={saysHtml} />
-            {links.length > 0 && (
-              <ul role="list">
-                {links.map(({ slug, text }) => (
-                  <li>
-                    <a href={getRelativeLocaleUrl(locale, `cards/${slug}`)}>
-                      {t('room.read')}: {text.data.title}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            )}
-          </div>
-        ))}
-      </div>
+    <div class="stories">
+      {things.map(({ name, saysHtml, links }) => (
+        <div class="story">
+          <h3>{name}</h3>
+          <p set:html={saysHtml} />
+          {links.length > 0 && (
+            <ul role="list">
+              {links.map(({ slug, text }) => (
+                <li>
+                  <a href={getRelativeLocaleUrl(locale, `cards/${slug}`)}>
+                    {t('room.read')}: {text.data.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      ))}
     </div>
   </fieldset>
 </div>
@@ -253,69 +269,74 @@ const things = [
   }
 
   /* The room does not turn around in right-to-left languages */
-  .spots label {
+  label {
     position: absolute;
-    border: 0.25rem solid transparent;
-    border-radius: 0.75rem;
     cursor: pointer;
   }
 
-  .spots label:hover {
-    border-color: #fff;
-    outline: 0.15rem solid var(--night);
-  }
-
-  fieldset:has([data-thing='0']:checked) .spots label:nth-child(1),
-  fieldset:has([data-thing='1']:checked) .spots label:nth-child(2),
-  fieldset:has([data-thing='2']:checked) .spots label:nth-child(3),
-  fieldset:has([data-thing='3']:checked) .spots label:nth-child(4),
-  fieldset:has([data-thing='4']:checked) .spots label:nth-child(5),
-  fieldset:has([data-thing='5']:checked) .spots label:nth-child(6),
-  fieldset:has([data-thing='6']:checked) .spots label:nth-child(7) {
-    border-color: var(--sun);
-    outline: 0.15rem solid var(--night);
-  }
-
-  .names {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-block-start: 1rem;
-  }
-
-  .names label {
-    display: flex;
-    align-items: center;
-    min-block-size: 2.75rem;
-    padding: 0.3rem 1rem;
-    border: 0.125rem solid var(--night);
-    border-radius: 2rem;
-    background: #fff;
-    color: var(--night);
-    font-size: 1.0625rem;
-    line-height: 1.1;
-    cursor: pointer;
-  }
-
-  .names label:hover {
-    background: #f3e3c8;
-  }
-
-  .names label:has(:checked) {
-    background: var(--sun);
-    box-shadow: inset 0 0 0 0.125rem var(--night);
-  }
-
-  .names label:has(:focus-visible) {
-    outline: 0.25rem solid #b3261e;
-    outline-offset: 0.15rem;
-  }
-
-  /* The colour of the button shows the choice */
+  /* A plus says that there is more to open */
   input {
+    --plus:
+      linear-gradient(var(--night) 0 0) center / 50% 14% no-repeat,
+      linear-gradient(var(--night) 0 0) center / 14% 50% no-repeat;
+
+    appearance: none;
     position: absolute;
-    opacity: 0;
-    pointer-events: none;
+    inline-size: clamp(1.75rem, 3.4cqi, 2.5rem);
+    block-size: clamp(1.75rem, 3.4cqi, 2.5rem);
+    margin: 0;
+    border: 0.15rem solid var(--night);
+    border-radius: 50%;
+    outline: 0.15rem solid #fff;
+    background: var(--plus), #fff;
+    translate: -50% -50%;
+    cursor: pointer;
+    transition: scale 0.15s;
+  }
+
+  label:hover input {
+    background: var(--plus), var(--sun);
+    scale: 1.2;
+  }
+
+  /* The open one is large and yellow, with a dot instead of the plus */
+  label input:checked {
+    background: radial-gradient(var(--night) 30%, var(--sun) 34%);
+    scale: 1.3;
+  }
+
+  input:focus-visible {
+    outline: 0.25rem solid #b3261e;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      /* The pluses beat a few times while the room scrolls into view */
+      input:not(:checked) {
+        animation: beat linear;
+        animation-timeline: view();
+        animation-range: entry 50% cover 50%;
+      }
+
+      label:hover input {
+        animation: none;
+      }
+    }
+  }
+
+  @keyframes beat {
+    0%,
+    33%,
+    66%,
+    100% {
+      scale: 1;
+    }
+
+    16%,
+    50%,
+    83% {
+      scale: 1.3;
+    }
   }
 
   /* All the stories share one place, so the page keeps its height */
@@ -335,12 +356,9 @@ const things = [
       grid-column: 1 / -1;
     }
 
-    .names {
-      margin-block-start: 0;
-    }
-
     .stories {
-      margin-block-start: 2rem;
+      align-self: center;
+      margin: 0;
     }
   }
 
