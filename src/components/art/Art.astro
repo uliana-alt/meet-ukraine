@@ -1,6 +1,7 @@
 ---
 import { getFact } from '../../content';
 import CityMap from '../map/CityMap.astro';
+import Room from './Room.astro';
 import type { ArtName } from '../../content/schemas';
 import { useTranslations, type UiKey } from '../../i18n';
 import { formatFactValue } from '../../i18n/format';
@@ -83,6 +84,22 @@ const exports: { key: UiKey; says: UiKey; share: number; place: number }[] = [
   { key: 'exports.wheat', says: 'exports.wheatShare', share: 9, place: 5 },
 ];
 const percent = new Intl.NumberFormat(locale, { style: 'percent' });
+
+/** The Ukrainian year, and the year of the better-known relative. */
+const ahead: { key: UiKey; says: UiKey; from: number; to: number }[] = [
+  { key: 'ahead.lamp', says: 'ahead.lampSays', from: 1853, to: 1879 },
+  { key: 'ahead.rays', says: 'ahead.raysSays', from: 1881, to: 1895 },
+  { key: 'ahead.postcode', says: 'ahead.postcodeSays', from: 1932, to: 1963 },
+  { key: 'ahead.kidney', says: 'ahead.kidneySays', from: 1933, to: 1954 },
+  { key: 'ahead.pointer', says: 'ahead.pointerSays', from: 1955, to: 1957 },
+];
+/** The line of years in that drawing. */
+const aheadYears = { from: 1850, to: 1970 };
+const aheadAt = (year: number) =>
+  (
+    ((year - aheadYears.from) / (aheadYears.to - aheadYears.from)) *
+    100
+  ).toFixed(2);
 
 /** Ukraine's places in the Global Innovation Index 2026, beside countries readers know. */
 const rankings: {
@@ -1290,6 +1307,28 @@ const field = Array.from({ length: 60 }, (_, i) => {
 )}
 
 {name === 'cities' && <CityMap locale={locale} />}
+
+{name === 'room' && <Room locale={locale} />}
+
+{name === 'ahead' && (
+  <ul class="art art-ahead" role="list" data-scroll>
+    {ahead.map(({ key, says, from, to }) => (
+      <li>
+        <h3>{t(key)}</h3>
+        <p>{t(says)}</p>
+        <div
+          class="line"
+          aria-hidden="true"
+          style={`--from: ${aheadAt(from)}%; --to: ${aheadAt(to)}%`}
+        >
+          <span class="bar" />
+          <b>{from}</b>
+          <i>{to}</i>
+        </div>
+      </li>
+    ))}
+  </ul>
+)}
 
 {name === 'rankings' && (
   <div class="art art-rankings">

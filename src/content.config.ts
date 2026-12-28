@@ -2,6 +2,7 @@
  * Every item is a folder, `src/content/<type>/<slug>/`, holding `shared.yaml`
  * (the same for all languages) and one text file per language, such as `en.md`.
  */
+import { iconNames } from './components/art/icons';
 import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
@@ -100,6 +101,15 @@ export const collections = {
       facts: z.array(reference('facts')).min(1),
       /** A drawing between the intro and the text. */
       art: z.enum(artNames).optional(),
+      /** One for each `##`, if given: a drawing, and a small one for each `###`. */
+      sections: z
+        .array(
+          z.strictObject({
+            art: z.enum(artNames).optional(),
+            tiles: z.array(z.enum(iconNames)).default([]),
+          }),
+        )
+        .optional(),
       sources: z.array(sourceSchema).default([]),
       read: readSchema,
     }),

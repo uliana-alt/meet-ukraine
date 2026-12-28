@@ -26,6 +26,13 @@ export interface PreviewPage {
 
 const list = 'src/previews/pages.json';
 
+/** Interactive drawings do not fit a sharing picture, so another stands in. */
+const standIns: Partial<Record<ArtName, ArtName>> = {
+  room: 'lamp',
+  rankings: 'mriya',
+};
+const pictureFor = (art?: ArtName) => art && (standIns[art] ?? art);
+
 /** What an image shows. When this changes, the image is out of date. */
 export const contentOf = ({ title, label, art, map }: PreviewPage) =>
   [title, label, art, map && 'map'].filter(Boolean).join(' | ');
@@ -72,7 +79,7 @@ export async function getPreviewPages(): Promise<PreviewPage[]> {
       for (const { slug, text, shared } of await getGuides(locale))
         add(`guides/${slug}`, {
           title: text.data.title,
-          art: shared.data.art,
+          art: pictureFor(shared.data.art),
         });
       if ((await getPlaces(locale)).length > 0)
         add('map', { title: t('map.title'), map: true });

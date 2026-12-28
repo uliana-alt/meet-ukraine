@@ -223,7 +223,9 @@ export async function getFact(slug: string, locale: string) {
 
 /** Splits a chapter's HTML into its introduction and its `##` sections. */
 export function splitSections(html: string) {
-  const [lead = '', ...sections] = html.split(/(?=<h2[ >])/);
+  const sections = html.split(/(?=<h2[ >])/);
+  // Text before the first heading, if there is any.
+  const lead = /^\s*<h2[ >]/.test(html) ? '' : (sections.shift() ?? '');
   return { lead, sections };
 }
 

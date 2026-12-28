@@ -57,6 +57,7 @@ Every item is a folder, `src/content/<type>/<slug>/`, with one `shared.yaml` for
   A chapter's text has one `## Heading` for each section listed in its `shared.yaml`, which sets that section's facts and its optional photo or drawing (`src/components/art`)
   A section can also list `apps`, which shows links to their website and stores. Addresses are in `src/content/apps.ts`
 - `photos`: `en.yaml`, `uk.yaml` with alt text and an optional caption
+- `guides`: answers to what people search for. With `sections` in `shared.yaml` (one for each `##`), every `###` becomes a tile with a small drawing from `src/components/art/icons.ts`, and a section can have an `art` of its own. See `ukrainian-inventions`
 - `records`: the homepage block of firsts and superlatives. `en.yaml`, `uk.yaml` with a title and a detail. The figure, sources and check come from the `fact` named in `shared.yaml`
 - `sources` of a chapter, card or guide lists everything the text relies on. `read` below it names up to five worth reading, by language: these are shown under “Find out more”, and the rest is folded. A page with more than five sources needs it
 - `facts`: `en.yaml`, `uk.yaml` with a label. The value and its sources are in `shared.yaml`

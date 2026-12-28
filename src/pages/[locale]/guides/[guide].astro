@@ -2,7 +2,8 @@
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import Art from '../../../components/art/Art.astro';
 import SourceList from '../../../components/SourceList.astro';
-import { getGuides, getPronouncer } from '../../../content';
+import { icons } from '../../../components/art/icons';
+import { getGuides, getPronouncer, splitSections } from '../../../content';
 import { markDifferences } from '../../../content/differences';
 import { localePaths, useTranslations } from '../../../i18n';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
@@ -28,6 +29,26 @@ const say = await getPronouncer(locale);
 // In page order, because only the first appearance gets a pronunciation.
 const introHtml = say.inText(intro);
 const bodyHtml = markDifferences(say.inHtml(guide.text.rendered?.html ?? ''));
+// A guide with `sections` shows each `###` as a tile with its own drawing.
+const plan = guide.shared.data.sections;
+const { lead, sections: parts } = splitSections(bodyHtml);
+if (plan && plan.length !== parts.length)
+  throw new Error(
+    `${guide.slug}/${locale}: ${parts.length} headings, but ${plan.length} sections in shared.yaml`,
+  );
+const sections = (plan ?? []).map(({ art, tiles }, index) => {
+  const [head = '', ...items] = (parts[index] ?? '').split(/(?=<h3[ >])/);
+  if (items.length !== tiles.length)
+    throw new Error(
+      `${guide.slug}/${locale}: section ${index + 1} has ${items.length} subheadings, but ${tiles.length} tiles in shared.yaml`,
+    );
+  return {
+    head,
+    art,
+    columns: items.length % 3 === 0 ? 3 : 2,
+    tiles: items.map((html, i) => ({ html, icon: icons[tiles[i]!] })),
+  };
+});
 ---
 
 <BaseLayout
@@ -46,7 +67,31 @@ const bodyHtml = markDifferences(say.inHtml(guide.text.rendered?.html ?? ''));
     {guide.shared.data.art && (
       <Art name={guide.shared.data.art} locale={locale} />
     )}
-    <Fragment set:html={bodyHtml} />
+    {plan ? (
+      <>
+        <Fragment set:html={lead} />
+        {sections.map(({ head, art, columns, tiles }) => (
+          <>
+            <Fragment set:html={head} />
+            {art && <Art name={art} locale={locale} />}
+            <ul class="tiles" role="list" style={`--columns: ${columns}`}>
+              {tiles.map(({ html, icon }) => (
+                <li>
+                  <svg
+                    viewBox="0 0 120 120"
+                    aria-hidden="true"
+                    set:html={icon}
+                  />
+                  <Fragment set:html={html} />
+                </li>
+              ))}
+            </ul>
+          </>
+        ))}
+      </>
+    ) : (
+      <Fragment set:html={bodyHtml} />
+    )}
     <SourceList
       sources={guide.shared.data.sources}
       facts={facts}

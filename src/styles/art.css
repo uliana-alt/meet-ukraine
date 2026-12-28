@@ -462,6 +462,63 @@
   font-weight: 700;
 }
 
+/* How many years earlier: each bar is drawn on the same line of years */
+.art-ahead {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.art-ahead li {
+  margin-block: 0 2rem;
+}
+
+.art-ahead h3 {
+  margin: 0;
+  font-size: 1.6rem;
+  line-height: 1.15;
+}
+
+.art-ahead p {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+/* Years run from left to right in every language */
+.art-ahead .line {
+  position: relative;
+  block-size: 3.25rem;
+  margin-inline: 2.75rem;
+  background: linear-gradient(var(--ink), var(--ink)) 0 0.85rem / 100% 2px
+    no-repeat;
+  direction: ltr;
+}
+
+.art-ahead .bar {
+  position: absolute;
+  top: 0.35rem;
+  left: var(--from);
+  width: calc((var(--to) - var(--from)) * clamp(0, var(--p) * 2.5, 1));
+  height: 1.05rem;
+  border-radius: 1rem;
+  background: var(--day);
+}
+
+.art-ahead :is(b, i) {
+  position: absolute;
+  top: 1.6rem;
+  font-size: 1.0625rem;
+  font-style: normal;
+}
+
+.art-ahead b {
+  right: calc(100% - var(--from));
+}
+
+.art-ahead i {
+  left: calc(var(--to) + 0.4rem);
+}
+
 /* A line of time to scale. Ukrainian cities stand on one side, others on the other. */
 .art-ages {
   --line: 0.5rem;

@@ -1466,6 +1466,79 @@
       text-align: end;
     }
 
+    /* Tiles need the width of the page; the text keeps its measure */
+    &:has(> .tiles) {
+      max-inline-size: var(--page);
+      padding-inline: var(--edge);
+    }
+
+    &:has(> .tiles) > p {
+      max-inline-size: var(--text);
+    }
+
+    /* Tiles, each with a small drawing: see components/art/icons.ts */
+    & .tiles {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+      gap: 1rem;
+      margin-block: 1.5rem 3rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    & .tiles li {
+      margin: 0;
+      padding: 1.5rem;
+      border-radius: 1rem;
+      background: linear-gradient(var(--night), var(--day));
+      color: #fff;
+    }
+
+    & .tiles svg {
+      inline-size: 7rem;
+      block-size: 7rem;
+      fill: none;
+      stroke: currentcolor;
+      stroke-width: 4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    & .tiles svg .a {
+      stroke: var(--sun);
+    }
+
+    & .tiles svg .f {
+      fill: currentcolor;
+      stroke: none;
+    }
+
+    & .tiles svg .a.f {
+      fill: var(--sun);
+    }
+
+    & .tiles h3 {
+      margin-block: 0.75rem 0.4rem;
+      font-size: 1.6rem;
+      line-height: 1.15;
+    }
+
+    & .tiles p {
+      margin: 0;
+      font-size: 1.125rem;
+      line-height: 1.45;
+    }
+
+    & .tiles a {
+      color: inherit;
+    }
+
+    @media (min-width: 60rem) {
+      & .tiles {
+        grid-template-columns: repeat(var(--columns), 1fr);
+      }
+    }
+
     /* Cards that lead to a hashtag. They load nothing from the networks. */
     & > .networks {
       display: grid;

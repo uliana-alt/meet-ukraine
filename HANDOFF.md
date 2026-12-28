@@ -132,6 +132,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 **Homepage records**
 
+- [ ] Look at the rebuilt homepage and at `ukrainian-inventions` (28 December 2026), Ukrainian first. The empty `engineering` chapter is not on the homepage: a chapter appears there once it has an `art`
 - [ ] Check the 11 records on the homepage (`src/content/records/`). None is published until its fact is marked as verified. Sunflower oil is given with its years, 2005/06 to 2024/25, because Ukraine lost first place in 2025/26. Left out on purpose: the An-2 as the most-built biplane (doubtful)
 
 **Map and pronunciations**

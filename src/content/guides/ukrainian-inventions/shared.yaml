@@ -1,4 +1,21 @@
 order: 2
+art: room
+sections:
+  - tiles:
+      [
+        kerosene,
+        postcode,
+        kidneys,
+        reference,
+        orbit-weld,
+        tissue,
+        mask,
+        branches,
+        passport,
+      ]
+  - tiles: [helicopter, syringe, dish, hard-disk]
+  - art: ahead
+    tiles: [ray-tube, moon-route, light-disc]
 facts:
   - kerosene-lamp
   - postal-codes
@@ -13,7 +30,6 @@ facts:
   - streptomycin-found
   - xray-america
   - kondratyuk-book
-  - orlyk-treaty
 sources:
   - title: 'CD archetype: Viacheslav Petrov'
     publisher: 'Nashi, Engineering Week'
