@@ -1,0 +1,8 @@
+kind: photo
+file: ./photo.jpg
+author: 'Los Angeles Times'
+source: Wikimedia Commons
+sourceUrl: 'https://commons.wikimedia.org/wiki/File:Alexander_Archipenko.jpg'
+licence: CC BY 4.0
+licenceUrl: https://creativecommons.org/licenses/by/4.0/
+maxWidth: 480

@@ -2,16 +2,12 @@ order: 7
 core: false
 art: whitewash
 sections:
-  - facts: [petrykivka-unesco]
-  - art: cushion
-    facts: [verbivka-exhibition]
-  - art: patchwork
-    facts: [delaunay-blanket]
-  - art: hollow
-    facts: [archipentura-patent]
-  - art: banknote
-    facts: [first-karbovanets]
-  - art: piglets
+  - album: [petrykivka-plate, petrykivka-brushes, bilokur]
+  - album: [malevych, malevych-suprematism]
+  - album: [sonia-delaunay, sonia-delaunay-madrid]
+  - album: [archipenko]
+  - album: [narbut, karbovanets-1917]
+  - album: [prymachenko-stamp]
 sources:
   - title: '«Петриківська весна». Розповідь про таємниці петриківського розпису, який відзначений ЮНЕСКО'
     publisher: 'Радіо Свобода'

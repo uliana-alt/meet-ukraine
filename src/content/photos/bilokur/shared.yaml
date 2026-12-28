@@ -1,0 +1,8 @@
+kind: photo
+file: ./photo.jpg
+author: 'Я. Паволоцький'
+source: Wikimedia Commons
+sourceUrl: 'https://commons.wikimedia.org/wiki/File:Білокур_Катерина_Василівна_художник_1954.jpg'
+licence: CC BY 4.0
+licenceUrl: https://creativecommons.org/licenses/by/4.0/
+maxWidth: 480
