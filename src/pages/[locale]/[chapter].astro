@@ -37,10 +37,10 @@ const { locale } = Astro.params;
 const { chapter, next } = Astro.props;
 const t = useTranslations(locale);
 const { title, description, intro, search, status } = chapter.text.data;
-const { art, cover, leadArt, leadPhoto, read, sections, sources } =
+const { art, cover, gallery, leadArt, leadPhoto, read, sections, sources } =
   chapter.shared.data;
 // This drawing has words in it, so it follows the title instead of lying behind it.
-const artUnderTitle = art === 'phone' || art === 'petrykivka';
+const artUnderTitle = art === 'phone';
 const html = splitSections(chapter.text.rendered?.html ?? '');
 const cards = (await getCards(locale)).filter(
   ({ shared }) => shared.data.after?.id === chapter.slug,
@@ -76,11 +76,19 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
   <article class="chapter" data-chapter={chapter.slug}>
     <div class="opener">
       {cover && <Photo slug={cover.id} locale={locale} priority />}
-      {art && !artUnderTitle && <Art name={art} locale={locale} />}
+      {art && !artUnderTitle && gallery.length === 0 && (
+        <Art name={art} locale={locale} />
+      )}
       <div class="wrap">
         <h1 style={`--letters: ${longestWord}`}>{title}</h1>
         {art && artUnderTitle && <Art name={art} locale={locale} />}
-        {art === 'petrykivka' && <p class="art-note">{t('petrykivka.note')}</p>}
+        {gallery.length > 0 && (
+          <div class="gallery">
+            {gallery.map(({ id }) => (
+              <Photo slug={id} locale={locale} priority />
+            ))}
+          </div>
+        )}
         <Intro html={introHtml} />
         {leadPhoto && <Album slugs={[leadPhoto.id]} locale={locale} />}
         {leadArt ? (

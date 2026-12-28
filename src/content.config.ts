@@ -49,6 +49,8 @@ export const collections = {
       art: z.enum(artNames).optional(),
       /** A photo between the intro and the first words of a chapter. */
       leadPhoto: reference('photos').optional(),
+      /** Works of art that hang side by side under the title, instead of the drawing. */
+      gallery: z.array(reference('photos')).default([]),
       /** A drawing beside the story that comes before the first heading. */
       leadArt: z.enum(artNames).optional(),
       /** One per `## Heading` in the text files, in the same order. */

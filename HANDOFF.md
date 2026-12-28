@@ -129,8 +129,8 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 **To publish the `art` chapter**
 
-- [ ] When the Ukrainian `art` is approved, remove the drawings it no longer uses if nothing else does: `cushion`, `patchwork`, `hollow`, `banknote`, `piglets`
-- [ ] Works by Archipenko (died 1964) and Delaunay (died 1979) are still under copyright in Europe, so `art` shows their portraits, not their works
+- [ ] When the Ukrainian `art` is approved, remove the drawings it no longer uses if nothing else does: `cushion`, `patchwork`, `banknote`, `piglets`
+- [ ] Works by Archipenko (died 1964) and Delaunay (died 1979) are still under copyright in Europe, so `art` shows their portraits, not their works. A photo of the Matra painted by Delaunay is on Wikimedia Commons (CC BY-SA 3.0), but that licence covers only the photo, not her design, so the page links to it
 - [ ] Read `art` in both languages (`src/content/chapters/art/`) and correct what sounds wrong or flat
 - [ ] Check the facts with `../meet-ukraine-sources/art.md`. Its first section lists what to check first
 - [ ] Approve the Ukrainian wording of the Douglas, Archipenko, Hamilton and Delaunay quotes, which are our translations

@@ -81,7 +81,7 @@
     align-content: start;
     inline-size: 100%;
     max-inline-size: var(--page);
-    padding: 12svh var(--edge) 6svh;
+    padding: 12svh var(--edge) 1rem;
   }
 
   & .opener h1 {
@@ -591,6 +591,7 @@
     color: var(--ink);
 
     &:nth-of-type(1) {
+      --from: var(--day);
       --sky: var(--dawn);
     }
 
@@ -768,6 +769,15 @@
     & > * {
       max-inline-size: var(--text);
     }
+  }
+
+  /* The first heading stays close to the text above it */
+  & .chapter .opener + .part {
+    --fade: 3rem;
+  }
+
+  & .opener .album:last-child {
+    margin-block-end: 0.5rem;
   }
 
   /* A drawing that ends a section: the section's own padding is enough below it */
@@ -1628,32 +1638,123 @@
   }
 
   /* In the flow, under the title, however many lines the title takes */
-  & .opener :is(.art-phone, .art-petrykivka) {
+  & .opener .art-phone {
     justify-self: center;
     inline-size: 100%;
     block-size: auto;
     max-block-size: 48svh;
     margin-block: 2.5rem 22svh;
 
-    & + .intro,
-    & + .art-note + .intro {
+    & + .intro {
       margin-block-start: 0;
     }
   }
 
-  & .opener .art-petrykivka {
-    margin-block-end: 1rem;
+  /* Works of art side by side under the title, all of one height, as on a gallery wall */
+  & .opener .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    align-items: start;
+    max-inline-size: none;
+    margin-block: 2.5rem 3rem;
+
+    & figure {
+      flex: var(--own-ratio) 1 calc(var(--own-ratio) * 7rem);
+      min-inline-size: 0;
+      margin: 0;
+    }
+
+    & img {
+      inline-size: 100%;
+      block-size: auto;
+    }
+
+    & figure:not([data-photo='petrykivka-plate']) img {
+      border: 0.35rem solid #fff;
+      box-shadow: 0 1rem 2rem rgb(0 0 0 / 45%);
+    }
+
+    /* The plate is cut out of its white background. On a phone it stands alone, first */
+    & [data-photo='petrykivka-plate'] {
+      flex-basis: 100%;
+      order: -1;
+
+      & img {
+        inline-size: min(100%, 21rem);
+        margin-inline: auto;
+        clip-path: ellipse(40.5% 43.8% at 50.4% 48.3%);
+      }
+
+      & figcaption {
+        text-align: center;
+      }
+    }
+
+    & figcaption {
+      margin-block-start: 0.6rem;
+      font-size: 1rem;
+      line-height: 1.3;
+    }
+
+    @media (min-width: 48rem) {
+      flex-wrap: nowrap;
+      margin-inline: calc(50% - 50vw + 2rem);
+
+      & figure,
+      & [data-photo='petrykivka-plate'] {
+        flex-basis: 0;
+        order: 0;
+      }
+
+      & [data-photo='petrykivka-plate'] img {
+        inline-size: 100%;
+        scale: 1.22;
+      }
+    }
   }
 
-  & .opener .art-note {
-    inline-size: fit-content;
-    margin: 0 auto 22svh;
-    padding: 0.5rem 1.25rem;
-    border-radius: 2rem;
-    background: var(--night);
-    color: #fff;
-    font-size: 1.125rem;
-    text-align: center;
+  /* A gallery needs a dark wall, so the sky stays deep and its text is white */
+  & [data-chapter='art'] .opener {
+    background: linear-gradient(var(--night), var(--day));
+
+    & .wrap,
+    & .wrap > p,
+    & .album,
+    & .album :is(figcaption, figcaption *) {
+      color: #fff;
+    }
+  }
+
+  & .art-petrykivka-map {
+    max-inline-size: 44rem;
+    margin: 0 auto var(--space-l);
+
+    & path {
+      fill: var(--day);
+    }
+
+    & circle {
+      fill: #fff;
+    }
+
+    & text {
+      fill: #fff;
+      font-family: var(--font-body);
+      font-size: 40px;
+    }
+
+    & .petrykivka {
+      & circle,
+      & text {
+        fill: var(--sun);
+      }
+
+      & text {
+        font-size: 56px;
+        font-weight: 700;
+      }
+    }
   }
 
   & .art-phone {

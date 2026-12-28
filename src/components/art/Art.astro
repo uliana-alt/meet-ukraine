@@ -1,7 +1,9 @@
 ---
-import { petrykivka } from './petrykivka';
+import plate from './plate.jpg';
 import { getFact } from '../../content';
 import CityMap from '../map/CityMap.astro';
+import { outline, project, size } from '../map/ukraine';
+import { getPlaces } from '../../content';
 import IslandMap from './IslandMap.astro';
 import RouteMap from './RouteMap.astro';
 import Referendum from './Referendum.astro';
@@ -526,6 +528,17 @@ const field = Array.from({ length: 60 }, (_, i) => {
     at: ((i * 23) % 60) / 70 - 0.2,
   };
 });
+/** Where Petrykivka is, with the two cities that help to find it. */
+const villageMap =
+  name === 'petrykivka-map'
+    ? (await getPlaces(locale))
+        .filter(({ slug }) => ['kyiv', 'dnipro', 'petrykivka'].includes(slug))
+        .map(({ slug, name, latitude, longitude }) => ({
+          slug,
+          name,
+          ...project(latitude, longitude),
+        }))
+    : [];
 ---
 
 {name === 'mriya' && (
@@ -1933,16 +1946,13 @@ const field = Array.from({ length: 60 }, (_, i) => {
   </svg>
 )}
 
+{/* A real painted plate, cut out of the photo that the chapter shows with its credit */}
 {name === 'petrykivka' && (
-  <svg
-    class="art art-opener art-petrykivka"
-    viewBox="0 0 1200 440"
-    role="img"
-    aria-label={t('petrykivka.label')}
-  >
-    {petrykivka.map(({ d, fill }) => (
-      <path d={d} fill={fill} />
-    ))}
+  <svg class="art art-petrykivka" viewBox="0 0 820 816" aria-hidden="true">
+    <clipPath id="plate">
+      <ellipse cx="410" cy="408" rx="403" ry="397" />
+    </clipPath>
+    <image href={plate.src} width="820" height="816" clip-path="url(#plate)" />
   </svg>
 )}
 
@@ -2000,20 +2010,82 @@ const field = Array.from({ length: 60 }, (_, i) => {
   </svg>
 )}
 
+{villageMap.length > 0 && (
+  <svg
+    class="art art-petrykivka-map"
+    viewBox={`0 0 ${size.width} ${size.height}`}
+    role="img"
+    aria-label={t('petrykivka.map')}
+  >
+    <path d={outline} />
+    {villageMap.map(({ slug, name, x, y }) => (
+      <g class={slug} transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`}>
+        <circle r={slug === 'petrykivka' ? 17 : 10} />
+        <text
+          x={slug === 'petrykivka' ? -30 : 22}
+          y={slug === 'dnipro' ? 34 : 14}
+          text-anchor={slug === 'petrykivka' ? 'end' : 'start'}
+        >
+          {name}
+        </text>
+      </g>
+    ))}
+  </svg>
+)}
 {name === 'hollow' && (
   <svg
     class="art art-hollow"
-    viewBox="0 0 300 460"
-    aria-hidden="true"
-    data-scroll
+    viewBox="0 0 760 490"
+    role="img"
+    aria-label={t('hollow.label')}
   >
-    <circle class="light" cx="150" cy="170" r="54" />
-    <path
-      class="bronze"
-      fill-rule="evenodd"
-      d="M150 20C196 20 214 54 200 88C246 110 250 176 214 222C236 280 250 344 268 420H206C200 360 184 310 158 276C140 324 112 372 92 420H32C62 350 88 290 92 226C52 180 56 112 102 88C86 54 104 20 150 20ZM150 42C126 42 122 66 134 82C142 92 158 92 166 82C178 66 174 42 150 42ZM150 112C108 116 104 180 150 220C196 180 192 116 150 112Z"
-    />
-    <path class="plinth" d="M14 420H286V446H14Z" />
+    <mask
+      id="hollows"
+      maskUnits="userSpaceOnUse"
+      x="0"
+      y="0"
+      width="270"
+      height="430"
+    >
+      <path fill="#fff" d="M0 0H270V430H0Z" />
+      <ellipse transform="rotate(14 146 46)" cx="145" cy="46" rx="14" ry="23" />
+      <path d="M142 114C112 114 98 126 104 146C110 166 130 176 138 194C146 174 166 160 168 138C170 122 160 114 142 114Z" />
+    </mask>
+    {/* The same woman twice: solid, then with openings that show what is behind */}
+    {[65, 435].map((x, i) => (
+      <g transform={`translate(${x} 14)`}>
+        <circle class="sun" cx="135" cy="150" r="136" />
+        <g mask={i ? 'url(#hollows)' : undefined}>
+          <path
+            class="light"
+            d="M136 80C136 96 124 101 104 105C82 110 76 128 84 150C92 172 112 184 118 202C98 224 90 250 88 280C84 332 66 376 36 414H112C132 382 146 348 152 314C160 352 172 386 186 414H234C210 374 198 328 196 284C194 248 182 222 162 200C164 182 184 162 186 136C188 114 176 104 160 100C152 97 151 88 154 78Z"
+          />
+          <path
+            class="middle"
+            d="M146 80C146 110 116 140 134 200C150 230 120 300 82 414H112C132 382 146 348 152 314C160 352 172 386 186 414H234C210 374 198 328 196 284C194 248 182 222 162 200C164 182 184 162 186 136C188 114 176 104 160 100C152 97 151 88 154 78Z"
+          />
+          <path
+            class="dark"
+            d="M160 100C150 130 172 150 150 200C176 240 166 330 204 414H234C210 374 198 328 196 284C194 248 182 222 162 200C164 182 184 162 186 136C188 114 176 104 160 100Z"
+          />
+          <g transform="rotate(14 146 46)">
+            <ellipse cx="146" cy="46" rx="26" ry="36" class="light" />
+            <path
+              class="middle"
+              d="M146 10C166 10 172 30 172 46S164 82 146 82C156 62 134 34 146 10Z"
+            />
+            <path
+              class="dark"
+              d="M150 10.500C168 12 172 32 172 46S164 80 150 81.500C172 60 160 32 150 10.500Z"
+            />
+          </g>
+        </g>
+        <path class="plinth" d="M10 414H260V426H10Z" />
+        <text x="135" y="462" text-anchor="middle">
+          {t(i ? 'hollow.after' : 'hollow.before')}
+        </text>
+      </g>
+    ))}
   </svg>
 )}
 

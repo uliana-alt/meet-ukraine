@@ -1,9 +1,16 @@
 order: 7
 core: false
 art: petrykivka
+leadPhoto: painted-house
+gallery:
+  - narbut-eneida
+  - ekster-construction
+  - petrykivka-plate
+  - malevych-supremus
+  - murashko-flowers
 sections:
-  - album: [petrykivka-plate, petrykivka-brushes, bilokur]
-  - album: [malevych, malevych-suprematism]
+  - album: [petrykivka-box, petrykivka-brushes, bilokur]
+  - album: [malevych, black-square, malevych-suprematism]
   - album: [sonia-delaunay, sonia-delaunay-madrid]
   - album: [archipenko]
   - album: [narbut, karbovanets-1917]
@@ -105,6 +112,14 @@ sources:
     publisher: 'The Hepworth Wakefield'
     url: https://hepworthwakefield.org/our-art-artists/collections/highlights/pierced_hemisphere_i/
     accessed: 2026-12-27
+  - title: 'Five ways to look at Malevich’s Black Square'
+    publisher: 'Tate'
+    url: https://www.tate.org.uk/art/artists/kazimir-malevich-1561/five-ways-look-malevichs-black-square
+    accessed: 2026-12-28
+  - title: 'Malevich Introduces Suprematism'
+    publisher: 'EBSCO'
+    url: https://www.ebsco.com/research-starters/visual-arts/malevich-introduces-suprematism
+    accessed: 2026-12-28
 read:
   en:
     - 'https://www.mdpi.com/2076-0752/11/6/110'

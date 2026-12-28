@@ -19,12 +19,15 @@ if (photo.kind === 'placeholder' && !siteConfig.includeDrafts)
 const named = photo.kind === 'photo' ? photo.author : '';
 const author = named === 'unknown' ? t('photo.unknownAuthor') : named;
 /** The words around the source, which is a link. */
-const [creditStart, creditEnd] = t('photo.credit')
+const [creditStart, creditEnd] = t(
+  photo.kind === 'photo' && photo.artwork ? 'photo.sourceOnly' : 'photo.credit',
+)
   .replace('{author}', author)
   .split('{source}');
 ---
 
 <figure
+  data-photo={slug}
   style={
     photo.kind === 'photo' &&
     `--own-width: ${Math.min(photo.file.width, photo.maxWidth ?? Infinity)}px; --own-ratio: ${photo.file.width / photo.file.height}`
@@ -55,13 +58,17 @@ const [creditStart, creditEnd] = t('photo.credit')
       <small>
         {creditStart}
         {photo.sourceUrl ? (
-          <a href={photo.sourceUrl}>{photo.source}</a>
+          <a href={photo.sourceUrl} rel="nofollow">
+            {photo.source}
+          </a>
         ) : (
           photo.source
         )}
         {creditEnd}{' '}
         {photo.licenceUrl ? (
-          <a href={photo.licenceUrl}>{photo.licence}</a>
+          <a href={photo.licenceUrl} rel="nofollow">
+            {photo.licence}
+          </a>
         ) : (
           photo.licence
         )}

@@ -1135,17 +1135,33 @@
 }
 
 /* A light passes behind the figure and shows through it */
-.art-hollow .light {
-  fill: var(--sun);
-  translate: calc((var(--p) - 0.5) * 260px) 0;
-}
+.art-hollow {
+  & .sun {
+    fill: #ffc65a;
+  }
 
-.art-hollow .bronze {
-  fill: #8a5a2b;
-}
+  & .light {
+    fill: #e8b27d;
+  }
 
-.art-hollow .plinth {
-  fill: var(--haze);
+  & .middle {
+    fill: #bd713e;
+  }
+
+  & .dark {
+    fill: #743a1c;
+  }
+
+  & .plinth {
+    fill: var(--haze);
+  }
+
+  & text {
+    fill: #fff;
+    font-family: var(--font-body);
+    font-size: 26px;
+    font-weight: 700;
+  }
 }
 
 /* Leaves room for the corners while the note turns */

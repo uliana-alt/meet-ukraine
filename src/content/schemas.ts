@@ -68,6 +68,7 @@ export const artNames = [
   'stitches',
   'keys',
   'petrykivka',
+  'petrykivka-map',
   'cushion',
   'patchwork',
   'hollow',
@@ -228,6 +229,8 @@ export const photoSchema = <Image extends z.ZodType>(image: Image) =>
       maxWidth: z.int().positive().optional(),
       /** Changes made to the original, which some licences require us to state. */
       changes: text.optional(),
+      /** A work of art whose caption names its maker, so the credit gives only the source. */
+      artwork: z.boolean().default(false),
     }),
     /** Stands in for a photo that is not chosen yet. Cannot be published. */
     z.strictObject({

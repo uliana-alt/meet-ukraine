@@ -1,8 +1,8 @@
 kind: photo
 file: ./photo.jpg
-author: 'Zharko140'
+author: 'Наталія Статива-Жарко'
 source: Wikimedia Commons
 sourceUrl: 'https://commons.wikimedia.org/wiki/File:Таріль_дерев%27яна_%22Серпень%22.jpg'
 licence: CC BY-SA 3.0
 licenceUrl: https://creativecommons.org/licenses/by-sa/3.0/
-maxWidth: 560
+artwork: true
