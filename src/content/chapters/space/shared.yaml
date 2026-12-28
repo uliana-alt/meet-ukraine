@@ -3,7 +3,7 @@ core: true
 art: vostok
 sections:
   - art: moon
-    album: [kondratiuk]
+    album: [kondratiuk, kondratiuk-book]
   - art: sputnik
     album: [korolov-glider]
   - art: rockets
@@ -13,6 +13,14 @@ sections:
     album: [kadeniuk-plants]
   - album: [popovych-orbit]
 sources:
+  - title: 'Завоювання міжплянетних просторів. Нью-Йорк, 1972'
+    publisher: 'Diasporiana'
+    url: https://diasporiana.org.ua/tehnichni-nauki/1581-kondratyuk-yu-zavoyuvannya-mizhplyanetnih-prostoriv/
+    accessed: 2026-12-28
+  - title: 'The Conquest of Interplanetary Spaces'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/The_Conquest_of_Interplanetary_Spaces
+    accessed: 2026-12-28
   - title: 'Yuriy Drohobych'
     publisher: 'Wikipedia'
     url: https://en.wikipedia.org/wiki/Yuriy_Drohobych
