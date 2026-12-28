@@ -797,10 +797,17 @@
   &
     :is(.part, .guide-page, .card-page)
     table:has(td:nth-child(2)[style*='left']) {
+    /* It takes the width of the page, not of a line of text */
+    inline-size: 100%;
+    max-inline-size: none;
+
+    @media (max-width: 40rem) {
+      hyphens: auto;
+    }
+
     & :is(th, td) {
       text-align: start;
       vertical-align: top;
-      hyphens: auto;
     }
 
     & th:not(:first-child) {
@@ -1207,12 +1214,132 @@
     margin-block-end: var(--space-l);
   }
 
-  & .art-council :is(.cossack, .earth) {
-    fill: var(--night);
-  }
+  & .art-council {
+    & .wall {
+      fill: #c08a52;
+    }
 
-  & .art-council .chosen {
-    fill: var(--sun);
+    & .odd {
+      fill: #ad7842;
+    }
+
+    & .far {
+      fill: #8a5a2e;
+    }
+
+    & .roof {
+      fill: #6b4424;
+    }
+
+    & .ground {
+      fill: #fff;
+    }
+
+    & .coat {
+      fill: var(--night);
+    }
+
+    & .coat-blue {
+      fill: var(--day);
+    }
+
+    & .trousers {
+      fill: #2b5291;
+    }
+
+    & .shirt {
+      fill: #b3261e;
+    }
+
+    & :is(.sash, .red) {
+      fill: #b3261e;
+    }
+
+    & .gold {
+      fill: var(--sun);
+    }
+
+    & .lock {
+      fill: #2c211c;
+    }
+
+    & .boot {
+      fill: #5a2a1c;
+    }
+
+    & .fur {
+      fill: #2c211c;
+    }
+
+    & :is(.skin, .hand-dot) {
+      fill: #f1c7a3;
+    }
+
+    & .mace {
+      fill: var(--sun);
+    }
+
+    & .earth {
+      fill: #2c1a10;
+    }
+
+    &
+      :is(
+        .arm,
+        .arm-blue,
+        .sleeve,
+        .hand,
+        .staff,
+        .stitch,
+        .moustache,
+        .beard
+      ) {
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    & .arm {
+      stroke: var(--night);
+      stroke-width: 28;
+    }
+
+    & .arm-blue {
+      stroke: var(--day);
+      stroke-width: 26;
+    }
+
+    & .sleeve {
+      stroke: #b3261e;
+      stroke-width: 28;
+    }
+
+    & .hand {
+      stroke: #f1c7a3;
+      stroke-width: 20;
+    }
+
+    & .staff {
+      stroke: #6b4424;
+      stroke-width: 8;
+    }
+
+    & .stitch {
+      stroke: var(--sun);
+      stroke-width: 8;
+      stroke-dasharray: 5 9;
+      stroke-linecap: butt;
+    }
+
+    & .moustache {
+      stroke: #2c211c;
+      stroke-width: 8;
+    }
+
+    & .beard {
+      stroke: #e8e8e8;
+      stroke-width: 9;
+    }
   }
 
   /* A photo inside a chapter keeps to the column of the text */

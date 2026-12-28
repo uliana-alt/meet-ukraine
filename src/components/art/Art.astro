@@ -218,19 +218,6 @@ const ages: {
 /** Where a year stands on the line, as a share of it. */
 const yearAt = (year: number) => ((year + 200) / 2230).toFixed(4);
 
-/** The Sich council seen from above: circles of people round the one they choose. */
-const council = [62, 82, 102, 122, 142].flatMap((radius, ring) => {
-  const count = Math.round(radius / 2.9);
-  return Array.from({ length: count }, (_, i) => {
-    const angle = ((i + ring / 2) / count) * 2 * Math.PI;
-    return {
-      x: (160 + radius * Math.cos(angle)).toFixed(1),
-      y: (160 + radius * Math.sin(angle)).toFixed(1),
-      at: (ring * 0.15 + ((i * 7) % count) / count / 8).toFixed(3),
-    };
-  });
-});
-
 const t = useTranslations(locale);
 
 /** Longitude and latitude to drawing units. */
@@ -1131,15 +1118,121 @@ const field = Array.from({ length: 60 }, (_, i) => {
 {name === 'council' && (
   <svg
     class="art art-council"
-    viewBox="0 0 320 320"
+    viewBox="0 0 560 600"
     aria-hidden="true"
     data-scroll
   >
-    {council.map(({ x, y, at }) => (
-      <circle class="cossack" cx={x} cy={y} r="5" style={`--at: ${at}`} />
+    {/* The palisade and a watchtower of the Sich */}
+    <path
+      class="wall far"
+      d="M404 372V130H396V112H532V130H524V372H498V130H430V372Z"
+    />
+    <path class="roof" d="M382 114L464 40L546 114Z" />
+    <path class="wall far" d="M396 176H532V192H396Z" />
+    {Array.from({ length: 16 }, (_, i) => (
+      <path
+        class:list={['wall', { odd: i % 2 }]}
+        d={`M${i * 35} 470V${268 + ((i * 7) % 5) * 4}l17.500 -26l17.500 26V470Z`}
+      />
     ))}
-    <circle class="chosen" cx="160" cy="160" r="8" />
-    <path class="earth" d="M152 157C155 149 165 149 168 157Q160 161 152 157Z" />
+    {/* Snow: the elections were on 1 January */}
+    <path class="ground" d="M0 462Q280 436 560 462V600H0Z" />
+
+    {/* A Cossack who waves his hat and shouts “Glory!” */}
+    <g class="cheering">
+      <path
+        class="boot"
+        d="M78 536H112V572H66Q66 556 78 552ZM128 536H162V552Q174 556 174 572H128Z"
+      />
+      <path class="coat-blue" d="M84 330Q120 312 156 330L178 540H62Z" />
+      <path class="sash" d="M80 414H161L163 434H77Z" />
+      <path class="arm-blue" d="M92 344L52 262L60 196" />
+      <path class="hand" d="M60 196V184" />
+      <g class="hat" transform="rotate(-24 62 160)">
+        <path class="red" d="M36 158Q42 118 66 112Q88 122 92 158Z" />
+        <path class="fur" d="M30 150H98V176H30Z" />
+      </g>
+      <path class="arm-blue" d="M148 344L172 398L150 424" />
+      <circle class="skin" cx="120" cy="284" r="32" />
+      <path
+        class="lock"
+        transform="translate(-160 -2)"
+        d="M270 255Q300 230 322 260Q336 284 322 314Q321 288 308 274Q294 262 270 255Z"
+      />
+      <path
+        class="moustache"
+        d="M120 296Q106 294 98 316M120 296Q134 294 142 316"
+      />
+    </g>
+
+    {/* An old Cossack puts the earth on the chosen man's head */}
+    <g class="elder">
+      <path
+        class="boot"
+        d="M400 536H434V572H388Q388 556 400 552ZM450 536H484V552Q496 556 496 572H450Z"
+      />
+      <path class="coat" d="M404 316Q442 296 480 316L506 540H380Z" />
+      <path class="sash" d="M396 410H488L491 430H393Z" />
+      <path class="arm" d="M470 334L496 396L476 430" />
+      <circle class="skin" cx="438" cy="268" r="32" />
+      <path
+        class="beard"
+        d="M438 280Q420 278 410 312M438 280Q454 278 464 312"
+      />
+      <path class="red" d="M408 240Q414 196 440 188Q466 198 470 240Z" />
+      <path class="fur" d="M400 232H478V258H400Z" />
+      <path class="arm" d="M414 336L356 262L312 208" />
+      <path class="hand" d="M312 208L296 196" />
+    </g>
+
+    {/* The chosen otaman, bareheaded, with the mace */}
+    <g class="chosen">
+      <path
+        class="boot"
+        d="M232 536H268V572H218Q218 556 232 552ZM292 536H328V552Q342 556 342 572H292Z"
+      />
+      <path
+        class="trousers"
+        d="M236 430H324Q364 500 336 548H288L280 480L272 548H224Q196 500 236 430Z"
+      />
+      <path class="shirt" d="M238 338Q280 318 322 338L330 440H230Z" />
+      <path class="stitch" d="M280 336V416" />
+      <path class="sash gold" d="M228 424H332V448H228Z" />
+      <path class="sash gold" d="M314 440H330L336 500H316Z" />
+      <path class="sleeve" d="M248 354L212 404L222 440" />
+      <path class="sleeve" d="M312 354L344 404L318 430" />
+      <path class="staff" d="M214 476L236 384" />
+      <circle class="mace" cx="240" cy="368" r="20" />
+      <circle class="hand-dot" cx="222" cy="442" r="11" />
+      <circle class="skin" cx="280" cy="286" r="34" />
+      <path
+        class="lock"
+        d="M270 255Q300 230 322 260Q336 284 322 314Q321 288 308 274Q294 262 270 255Z"
+      />
+      <path
+        class="moustache"
+        d="M280 300Q264 298 254 324M280 300Q296 298 306 324"
+      />
+    </g>
+
+    {/* The handful of earth */}
+    <g class="earth">
+      <path d="M284 192Q296 182 310 194Q300 206 286 204Z" />
+      {[
+        [288, 210],
+        [280, 218],
+        [294, 220],
+        [272, 226],
+        [286, 230],
+        [300, 230],
+        [278, 238],
+        [292, 240],
+        [266, 240],
+        [284, 247],
+      ].map(([x, y], i) => (
+        <circle cx={x} cy={y} r={i % 3 ? 3.5 : 5} style={`--at: ${i * 0.05}`} />
+      ))}
+    </g>
   </svg>
 )}
 

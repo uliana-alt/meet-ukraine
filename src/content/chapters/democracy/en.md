@@ -20,7 +20,7 @@ That morning, viewers who could hear heard the official version. **Those who cou
 
 Where did Ukrainians get this habit of holding power to account? Start with the land.
 
-In a Ukrainian village, a family farmed its own holding. The custom of the Russian commune, which shared the land out afresh among its households from time to time, was not part of Ukrainian tradition. And after peasants joined the Cossacks in 1648, serfdom was abolished in the Cossack state. People who run their own field want a say in running their town and their country too. That is why Ukrainians say democracy is in their blood.
+In a Ukrainian village, a family farmed its own holding. And after peasants joined the Cossacks in 1648, serfdom was abolished in the Cossack state. People who run their own field want a say in running their town and their country too. That is why Ukrainians say democracy is in their blood.
 
 The dates bear it out. In 1068 the people of Kyiv met at a viche, a public assembly, threw out Prince Iziaslav and put another man on the throne. Later, one Ukrainian town after another received Magdeburg law, the right to its own council and its own court. Lviv got it in 1356, Kyiv at the end of the 15th century. **Here is how those years look beside the dates of other countries.**
 

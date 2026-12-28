@@ -181,13 +181,17 @@
   fill-opacity: 0.3;
 }
 
-:is(.art-council .cossack, .art-tents g) {
+.art-tents g {
   opacity: clamp(0, calc((var(--p) - var(--at)) * 8), 1);
 }
 
-/* The handful of earth comes last */
-.art-council .earth {
-  opacity: clamp(0, calc((var(--p) - 0.8) * 10), 1);
+/* The earth falls grain by grain */
+.art-council .earth circle {
+  opacity: clamp(0, calc((var(--p) - var(--at)) * 10 + 0.5), 1);
+}
+
+.art-council .hat {
+  translate: 0 calc(sin(var(--p) * 1440deg) * 6px);
 }
 
 .art-bell .swing {
