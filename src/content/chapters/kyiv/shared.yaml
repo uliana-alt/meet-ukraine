@@ -3,6 +3,7 @@ core: false
 art: hill
 gallery: [kyiv-lavra-evening]
 leadPhoto: golden-gate
+leadArt: ages
 sections:
   - album: [zoloti-vorota-mosaic]
   - album: [sophia-cathedral, sophia-oranta]
@@ -119,6 +120,50 @@ sources:
     publisher: 'Телеграф'
     url: https://news.telegraf.com.ua/ukr/obshhestvo/2025-06-03/5910907-tudi-tak-prosto-ne-potrapiti-yak-viglyadae-budinok-iz-khimerami-u-kievi
     accessed: 2026-12-28
+  - title: 'Paris: population'
+    publisher: 'API Découpage administratif'
+    url: https://geo.api.gouv.fr/communes/75056?fields=nom,population
+    accessed: 2026-12-27
+  - title: 'Kyivan Rus’'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CY%5CKyivanRushDA.htm
+    accessed: 2026-12-27
+  - title: 'Lviv'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CL%5CV%5CLviv.htm
+    accessed: 2026-12-27
+  - title: 'Kharkiv'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CH%5CKharkiv.htm
+    accessed: 2026-12-27
+  - title: 'Хто насправді заснував Одесу'
+    publisher: 'Телеграф'
+    url: https://news.telegraf.com.ua/ukr/ukraina/2025-03-17/5902140-khto-naspravdi-zasnuvav-odesu-pravda-pro-pokhodzhennya-pivdennoi-perlini-ukraini
+    accessed: 2026-12-27
+  - title: 'Проєкт рішення про вік Дніпра: Стара Самар, 1524'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/news/28523255.html
+    accessed: 2026-12-27
+  - title: 'Paris'
+    publisher: 'Encyclopedia.com'
+    url: https://www.encyclopedia.com/places/britain-ireland-france-and-low-countries/french-political-geography/paris
+    accessed: 2026-12-27
+  - title: 'Roman Londinium – AD 47'
+    publisher: 'HeritageDaily'
+    url: https://www.heritagedaily.com/2023/02/londinium-ad-47/146190
+    accessed: 2026-12-27
+  - title: 'Happy Birthday, Los Angeles! But is the Story of the City’s Founding a Myth?'
+    publisher: 'PBS SoCal'
+    url: https://pbssocal.org/updaily/socal_focus/history/la-as-subject/birth-of-the-pueblo-of-los-angeles-los-pobladores-and-la-as-a-spanish-colonial-outpost.html
+    accessed: 2026-12-27
+  - title: 'From Terra Australis to Australia'
+    publisher: 'State Library of New South Wales'
+    url: https://www.sl.nsw.gov.au/stories/terra-australis-australia
+    accessed: 2026-12-27
+  - title: 'Residence Act: Primary Documents in American History'
+    publisher: 'Library of Congress'
+    url: https://guides.loc.gov/residence-act
+    accessed: 2026-12-27
 read:
   en:
     - 'https://www.gu.se/en/news/researchers-document-thousand-year-old-graffiti-in-kyiv'
