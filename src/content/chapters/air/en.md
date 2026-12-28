@@ -55,6 +55,7 @@ One November day in 1945 showed what it was good for. A storm was raging off the
 Of all the things his machines could do, this was the one Sikorsky valued most.
 
 > “If a man is in need of rescue, an airplane can come and throw flowers on him. But a direct lift aircraft could come in and save his life.”
+>
 > Igor Sikorsky
 
 ## The man who liked useful aircraft
@@ -66,6 +67,7 @@ Antonov brought with him an aircraft that seemed out of date from birth, a bipla
 So it was built, roughly eighteen thousand times. The An-2 did not need a runway, because any field would do. Antonov first pictured it as a flying ambulance, but it ended up doing every job that people needed done.
 
 > “An aircraft is, above all, for the person who works in the sky.”
+>
 > Oleh Antonov
 
 After that, Kyiv began to think on a larger scale. In 1965 the An-22 became the biggest aeroplane in the world, and a giant like that needed a new kind of tail, because none of the existing ones suited it. Antonov recalled that it came to him one night, when he had just painted a picture called The Storm. He woke up and sketched it with a few strokes of a felt-tip pen. Beauty mattered too: an ugly aircraft, he said, does not fly at all.

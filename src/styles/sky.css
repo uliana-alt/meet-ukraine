@@ -838,6 +838,14 @@
     line-height: 1.25;
   }
 
+  /* Who said it: the last paragraph of a quotation */
+  & :is(.part, .guide-page, article) blockquote p + p {
+    margin-block-start: 0.6rem;
+    font-family: var(--font-body);
+    font-size: 1.125rem;
+    text-align: end;
+  }
+
   & .part .plane {
     fill: currentcolor;
   }
@@ -1743,14 +1751,6 @@
       font-family: var(--font-heading);
       font-size: clamp(1.6rem, 3.2vw, 2.25rem);
       line-height: 1.25;
-    }
-
-    /* Who said it */
-    & blockquote p + p {
-      margin-block-start: 0.6rem;
-      font-family: var(--font-body);
-      font-size: 1.125rem;
-      text-align: end;
     }
 
     /* Tiles need the width of the page; the text keeps its measure */

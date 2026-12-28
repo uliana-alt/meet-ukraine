@@ -73,6 +73,7 @@ Two days later, at Kraków airport, three grey cases the size of suitcases came 
 What did not travel in the cases went over secure connections. By the summer more than ten million gigabytes had been moved to the cloud, from forty-two government bodies and twenty-four universities. Students sat their exams. Owners were still owners.
 
 > “You can't take out the cloud with a cruise missile.”
+>
 > Liam Maxwell
 
 Ukraine had got ready in advance: the law that allowed the move was passed a week before. **The state that had learned to be an app simply carried on.**

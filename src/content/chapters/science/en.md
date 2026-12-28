@@ -33,6 +33,7 @@ Then a thought struck him. What if these cells were **guards**? What if they att
 It was easy to test. In the garden stood a little tangerine tree, which a few days earlier had been decorated for the children as a Christmas tree. Mechnikov fetched some rose thorns from the garden and slipped them under the skin of the larvae.
 
 > “I was too excited to sleep that night.”
+>
 > Illia Mechnikov
 
 Very early the next morning he saw what he had been hoping for. The cells had surrounded the thorn on every side, just as white blood cells gather around a splinter in your finger. **He was watching a body defend itself.** In 1908 this brought him the Nobel Prize, which he shared with Paul Ehrlich.

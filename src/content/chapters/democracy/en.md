@@ -69,6 +69,7 @@ And if the hetman breaks the people's rights and liberties, his officers and cou
 
 > “At such reproaches the hetman must not take offence, nor seek revenge.”
 > (<span lang="uk">«На такі викази не має ясновельможний гетьман вражатися й чинити помсти»</span>)
+>
 > Pylyp Orlyk's treaty, article six, 1710
 
 **A ruler had promised, in writing, not to be offended by criticism.** The Constitution of the United States was still seventy-seven years away.
@@ -129,6 +130,7 @@ On 21 November 2013 the government halted its preparations for an agreement with
 
 > “We're meeting at 22:30 by the Independence monument. Dress warmly, bring umbrellas, tea, coffee, a good mood and friends.”
 > (<span lang="uk">«Зустрічаємося о 22:30 під монументом Незалежності. Одягайтеся тепло, беріть парасольки, чай, каву, гарний настрій і друзів»</span>)
+>
 > Mustafa Nayyem, 21 November 2013
 
 It reads like an invitation to a stroll. What followed was a protest that lasted ninety-four days.

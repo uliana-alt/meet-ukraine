@@ -62,6 +62,7 @@ But what struck visitors was something else. All around, serfdom was still the l
 In the summer of 1859 the poet Taras Shevchenko, himself born a serf, came to visit. He looked round the school, then threw his arms around the eldest of the owners, Kindrat Yakhnenko, and kissed him. There were tears in the poet's eyes.
 
 > “Father! Look what you've done here!” (<span lang="uk">«Батьку! Що ти тут наробив!»</span>)
+>
 > Taras Shevchenko to Kindrat Yakhnenko
 
 In the evenings he read his poems to the people of the works. One was about a woman reaping wheat in her master's field. She sits down to feed her baby, dozes off, and dreams that he has grown up free:

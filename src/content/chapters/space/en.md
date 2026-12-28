@@ -19,6 +19,7 @@ We will tell you how at the end. First, meet the people who made it possible to 
 While a world war thundered around him, and then a revolution, a young man from Poltava was filling a notebook with calculations. He had spent just forty days at university before he was called up to the army. When he did not know a scientific term he invented his own, and he honestly warned his readers about it. He called the manuscript “To Whomsoever Will Read in Order to Build”, and it begins like this:
 
 > “Above all, do not be frightened by the theme of this paper.”
+>
 > Yurii Kondratyuk
 
 The theme was how to fly to other worlds. The notebook describes rockets, bases near the Moon and enormous mirrors in orbit that would light up cities. It also contains one very practical idea. Why land the whole ship? **Let it stay in orbit, and send down only the part you need** to land and come back. He advised spreading large sheets of paper on the ship, so that the returning crew could spot it from a distance.
@@ -30,6 +31,7 @@ He earned his bread from grain, by building the stores that held it. One of them
 In 1962 NASA was deciding how to land people on the Moon. Its engineers had arrived on their own at the answer that was already in the notebook: the ship waits in orbit while a small craft goes down. The idea was championed by John Houbolt, and for a long time people did not want to listen to him. Some years later he read about Kondratyuk.
 
 > “My God, he went through the same thing I did.”
+>
 > John Houbolt
 
 In July 1969 two men walked on the Moon while a third circled above and waited for them. NASA's own published history of the decision names Kondratyuk among the people who saw this route first.
@@ -78,6 +80,7 @@ Leonid Kadeniuk was ten when the first human flew into space, and he decided tha
 
 > “I thought: I waited 20 years while I was training, so I can wait another 20 seconds.”
 > (<span lang="uk">«Думав, 20 років чекав, поки готувався, то тепер 20 секунд дочекаюся»</span>)
+>
 > Leonid Kadeniuk
 
 In orbit he looked after a garden. He grew turnips, soya and moss to find out how plants behave in a place with no up and no down. Back on Earth, **about forty thousand schoolchildren from Ukraine and the United States** joined the experiment and grew the same plants as he did.
@@ -96,4 +99,5 @@ Why am I not a falcon, why can't I fly? Generations of Ukrainians had sung those
 
 > “Here I am, a falcon, and here I am, flying!”
 > (<span lang="uk">«Ось я сокіл, і ось я літаю!»</span>)
+>
 > Pavlo Popovych
