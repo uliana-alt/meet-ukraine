@@ -12,6 +12,10 @@ sections:
     album: [kadeniuk-plants]
   - album: [popovych-orbit]
 sources:
+  - title: 'Sputnik 1'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/Sputnik_1
+    accessed: 2026-12-28
   - title: 'Sergei Korolev'
     publisher: 'Wikipedia'
     url: https://en.wikipedia.org/wiki/Sergei_Korolev
