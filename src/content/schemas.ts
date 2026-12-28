@@ -17,9 +17,6 @@ const partialDate = z.preprocess(
 /** Drawings in `src/components/art`. */
 export const artNames = [
   'kyiv',
-  'mosaic',
-  'slope',
-  'climb',
   'weld',
   'europe',
   'exports',
@@ -175,6 +172,8 @@ export const placeSchema = z.strictObject({
   label: z.enum(['above', 'below', 'before', 'after']),
   /** Only for the largest cities, which the overview shows on a map of their own. */
   population: z.int().positive().optional(),
+  /** The centre of a region: its dot on the map is larger than that of a village. */
+  regional: z.boolean().optional(),
 });
 
 /** `text` says what happened there, in one sentence. */
@@ -194,6 +193,8 @@ const pronunciations = z.array(
       /** The Ukrainian, with its stress marked. */
       ukrainian: text,
       say: text,
+      /** The translation, for words and for names that mean something. */
+      means: text.optional(),
     })
     .refine(
       ({ word, say }) => word.split(/[ -]/).length === say.split(' ').length,
@@ -203,6 +204,7 @@ const pronunciations = z.array(
 
 export const pronunciationSchema = z.strictObject({
   status: z.enum(['draft', 'ready']),
+  useful: pronunciations,
   places: pronunciations,
   people: pronunciations,
   words: pronunciations,

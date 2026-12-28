@@ -42,19 +42,6 @@ const maidan = [0, 1, 2].flatMap((row) => {
   }));
 });
 
-/** The arch of a metro mosaic: rings of small tiles. */
-const tiles = [150, 168, 186, 204].flatMap((radius, ring) =>
-  Array.from({ length: 26 + ring * 3 }, (_, i) => {
-    const angle = Math.PI * (1 + (i + 0.5) / (26 + ring * 3));
-    return {
-      x: (220 + radius * Math.cos(angle)).toFixed(1),
-      y: (230 + radius * Math.sin(angle)).toFixed(1),
-      turn: ((angle * 180) / Math.PI).toFixed(1),
-      tone: (i + ring * 2) % 4,
-    };
-  }),
-);
-
 const compared = ['FR', 'DE', 'GB', 'IT', 'PL', 'texas'] as const;
 const region = new Intl.DisplayNames([locale], { type: 'region' });
 
@@ -1756,93 +1743,6 @@ const villagePoints = villageMap
     ].map(([x, y, w]) => (
       <path class="glint" d={`M${x - w / 2} ${y}h${w}`} />
     ))}
-  </svg>
-)}
-
-{name === 'mosaic' && (
-  <svg
-    class="art art-mosaic"
-    viewBox="0 0 440 260"
-    aria-hidden="true"
-    data-scroll
-  >
-    {tiles.map(({ x, y, turn, tone }) => (
-      <rect
-        class={`tile tone-${tone}`}
-        x="-7"
-        y="-7"
-        width="14"
-        height="14"
-        transform={`translate(${x} ${y}) rotate(${turn})`}
-      />
-    ))}
-    <path
-      class="prince"
-      d="M178 230V170Q178 140 205 134V128H235V134Q262 140 262 170V230Z"
-    />
-    <circle class="halo" cx="220" cy="104" r="34" />
-    <circle class="face" cx="220" cy="106" r="20" />
-    <path class="eyes" d="M212 106v1M228 106v1" />
-    <path class="crown" d="M200 94V78L210 86L220 74L230 86L240 78V94Z" />
-    <path class="paper" d="M0 0H440V260H0Z" />
-  </svg>
-)}
-
-{name === 'slope' && (
-  <svg
-    class="art art-slope"
-    viewBox="-100 0 840 420"
-    aria-hidden="true"
-    data-scroll
-  >
-    <path
-      class="piles"
-      d="M236 250V390M286 270V390M336 300V400M386 330V405M436 350V410"
-    />
-    <path class="house" d="M210 70H470V350H400L210 190Z" />
-    <path class="land" d="M-100 190H210L400 350H740V420H-100Z" />
-    {[0, 1, 2, 3, 4, 5].flatMap((floor) =>
-      [0, 1, 2, 3, 4]
-        .filter((i) => floor < 3 || i * 48 + 226 > 210 + (floor - 2) * 62)
-        .map((i) => (
-          <rect
-            class="window"
-            style={`--at: ${(floor / 7).toFixed(3)}`}
-            x={i * 48 + 226}
-            y={84 + floor * 44}
-            width="24"
-            height="28"
-          />
-        )),
-    )}
-    <path
-      class="frogs"
-      d="M222 70q0-14 12-14t12 14ZM328 70q0-14 12-14t12 14ZM434 70q0-14 12-14t12 14Z"
-    />
-  </svg>
-)}
-
-{name === 'climb' && (
-  <svg
-    class="art art-climb"
-    viewBox="0 0 820 340"
-    aria-hidden="true"
-    data-scroll
-  >
-    <path class="land" d="M0 330L820 100V340H0Z" />
-    <path class="wire" d="M0 226L820 -4" />
-    <g transform="rotate(-15.7 0 330)">
-      <g class="tram">
-        <path class="pole" d="M70 262L92 228" />
-        <path class="car" d="M0 262H140V318H0Z" />
-        <path
-          class="glass"
-          d="M10 272h22v20H10ZM42 272h22v20H42ZM74 272h22v20H74ZM106 272h22v20H106Z"
-        />
-        <circle cx="34" cy="321" r="9" />
-        <circle cx="106" cy="321" r="9" />
-      </g>
-    </g>
   </svg>
 )}
 

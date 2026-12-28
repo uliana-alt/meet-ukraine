@@ -289,7 +289,7 @@ export async function getPronunciation(locale: string) {
 export async function getPronouncer(locale: string) {
   const list = await getPronunciation(locale);
   return createPronouncer(
-    list ? [...list.people, ...list.places, ...list.words] : [],
+    list ? [...list.people, ...list.places, ...list.words, ...list.useful] : [],
   );
 }
 

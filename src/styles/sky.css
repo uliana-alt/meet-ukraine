@@ -568,11 +568,6 @@
     padding-block-end: 0;
   }
 
-  /* Keeps the text below the drawing on wide screens */
-  & .art-mosaic {
-    max-block-size: 70svh;
-  }
-
   /* The Art chapter: a sunny yard, a studio in Paris, a dark gallery, a yellow banknote and a morning */
   & [data-chapter='art'] .part {
     color: var(--ink);
@@ -2366,6 +2361,11 @@
       margin: 0;
       font-size: 1.25rem;
     }
+
+    & .means {
+      font-size: 1.0625rem;
+      font-style: italic;
+    }
   }
 
   & .map {
@@ -2394,11 +2394,26 @@
       top: var(--y);
     }
 
-    /* Narrow screens show only the dots. Every place is in the list below. */
+    & .small {
+      --dot: 0.6rem;
+    }
+
+    & .medium {
+      --dot: 0.9rem;
+    }
+
+    & .large {
+      --dot: 1.25rem;
+    }
+
+    & .capital {
+      --dot: 1.6rem;
+    }
+
     & li::before {
       position: absolute;
-      inline-size: 0.7rem;
-      block-size: 0.7rem;
+      inline-size: var(--dot);
+      block-size: var(--dot);
       border-radius: 50%;
       background: var(--day);
       translate: -50% -50%;
@@ -2406,9 +2421,10 @@
     }
 
     & a {
-      display: none;
+      --gap: calc(var(--dot) / 2);
+
       position: absolute;
-      padding: 0.3rem 0;
+      padding: 0.3rem;
       color: var(--ink);
       font-size: 1.0625rem;
       line-height: 1.1;
@@ -2420,29 +2436,60 @@
       }
     }
 
-    @media (width >= 60rem) {
-      & a {
-        display: block;
+    & .large a {
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    & .capital a {
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    & .above a {
+      bottom: var(--gap);
+      translate: -50%;
+    }
+
+    & .below a {
+      top: var(--gap);
+      translate: -50%;
+    }
+
+    & .before a {
+      right: var(--gap);
+      translate: 0 -50%;
+    }
+
+    & .after a {
+      left: var(--gap);
+      translate: 0 -50%;
+    }
+
+    /* Narrow screens name only the large cities. Every place is in the list below. */
+    @media (width < 60rem) {
+      & .small {
+        --dot: 0.4rem;
       }
 
-      & .above a {
-        bottom: 0.3rem;
-        translate: -50%;
+      & .medium {
+        --dot: 0.55rem;
       }
 
-      & .below a {
-        top: 0.3rem;
-        translate: -50%;
+      & .large {
+        --dot: 0.8rem;
       }
 
-      & .before a {
-        right: 0.75rem;
-        translate: 0 -50%;
+      & .capital {
+        --dot: 1rem;
       }
 
-      & .after a {
-        left: 0.75rem;
-        translate: 0 -50%;
+      & :is(.small, .medium) a {
+        display: none;
+      }
+
+      & :is(.large, .capital) a {
+        font-size: 1rem;
       }
     }
   }

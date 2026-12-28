@@ -21,7 +21,7 @@ export async function getStaticPaths() {
 const { locale } = Astro.params;
 const { list, available } = Astro.props;
 const t = useTranslations(locale);
-const groups = ['places', 'people', 'words'] as const;
+const groups = ['useful', 'words', 'places', 'people'] as const;
 ---
 
 <BaseLayout
@@ -40,12 +40,13 @@ const groups = ['places', 'people', 'words'] as const;
       <section>
         <h2>{t(`pronunciation.${group}`)}</h2>
         <dl class="sounds">
-          {list[group].map(({ word, ukrainian, say }) => (
+          {list[group].map(({ word, ukrainian, say, means }) => (
             <div>
               <dt>
                 {word} <span lang="uk">{ukrainian}</span>
               </dt>
               <dd>{say}</dd>
+              {means && <dd class="means">{means}</dd>}
             </div>
           ))}
         </dl>

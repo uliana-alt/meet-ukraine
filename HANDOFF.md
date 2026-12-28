@@ -32,7 +32,7 @@ If two files disagree, `CLAUDE.md` wins.
 | `overview` chapter           | **Text done**, approved by the owner on 27 December 2026               |
 | `engineering` chapter        | Empty draft page. To be written later, when the owner says so          |
 | Homepage records             | 11 records, none verified yet                                          |
-| `kyiv` chapter               | Full draft in both languages. Needs the owner's edits and a fact check |
+| `kyiv` chapter               | **Text done**, approved by the owner on 28 December 2026               |
 | `art` chapter                | **Text done**, approved by the owner on 28 December 2026               |
 | `kyiv-or-kiev` guide         | **Text done**, approved by the owner on 27 December 2026               |
 | `ukrainian-inventions` guide | **Text done**, approved by the owner on 28 December 2026               |
@@ -117,7 +117,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 **To publish the `kyiv` chapter**
 
-- [ ] Read `kyiv` in both languages (`src/content/chapters/kyiv/`) and correct what sounds wrong or flat
+- [x] The owner approved the Ukrainian text of `kyiv` on 28 December 2026. Do not change it without asking
 - [ ] Check the facts with `../meet-ukraine-sources/kyiv.md`. Its first section lists what to check first
 
 **To publish the 13 new cards**
@@ -126,8 +126,6 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [ ] Check the facts with `../meet-ukraine-sources/cards.md`. Its first section lists what to check first. All 13 figures still say “Not checked yet”
 - [ ] `snapchat-masks`: how should we describe Viktor Shaburov? Forbes Ukraine calls him a Russian entrepreneur, Kyiv Post an entrepreneur from Odesa. The card says only “an entrepreneur”
 - [ ] Approve the Ukrainian wording of the translated quotes in `whatsapp`, `fiddler-on-the-roof`, `big-bang`, `apocalypse-now`, `snapchat-masks` and `horowitz-piano`
-
-**To publish the `kyiv` chapter**: on 28 December 2026 the Ukrainian text was rewritten and the drawings replaced by photos. The owner is reviewing it. When it is approved, remove the drawings `mosaic`, `slope`, `climb` and `weld` if nothing else uses them; `hill` stays for the homepage and the preview
 
 **To publish the `art` chapter**
 

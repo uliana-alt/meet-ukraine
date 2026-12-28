@@ -24,10 +24,20 @@ const { places, available } = Astro.props;
 const t = useTranslations(locale);
 const say = await getPronouncer(locale);
 const introHtml = say.inText(t('map.intro'));
+/** The larger the city, the larger its dot. */
+const rank = ({ population = 0, regional }: (typeof places)[number]) =>
+  population > 2_000_000
+    ? 'capital'
+    : population > 0
+      ? 'large'
+      : regional
+        ? 'medium'
+        : 'small';
 const items = places.map((place) => {
   const { x, y } = project(place.latitude, place.longitude);
   return {
     ...place,
+    rank: rank(place),
     position: `--x: ${((x / size.width) * 100).toFixed(2)}%; --y: ${((y / size.height) * 100).toFixed(2)}%`,
     textHtml: say.inText(place.text),
   };
@@ -52,8 +62,8 @@ const items = places.map((place) => {
         <path d={outline} />
       </svg>
       <ul role="list">
-        {items.map(({ slug, name, label, position }) => (
-          <li class={label} style={position}>
+        {items.map(({ slug, name, label, position, rank }) => (
+          <li class={`${label} ${rank}`} style={position}>
             <a href={`#${slug}`}>{name}</a>
           </li>
         ))}

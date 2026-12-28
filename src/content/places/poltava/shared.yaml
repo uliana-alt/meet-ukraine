@@ -1,5 +1,6 @@
 latitude: 49.59
 longitude: 34.55
 label: above
+regional: true
 chapters: [space, art]
 cards: []

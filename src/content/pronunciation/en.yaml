@@ -2,6 +2,103 @@
 # The capitals show the stress. Each part of `word` needs a part of `say`.
 # The first time a word appears on a page, its pronunciation is added after it.
 status: draft
+# Useful in any conversation, in the order people need them.
+useful:
+  - { word: 'Pryvit', ukrainian: 'Приві́т', say: 'prih-VEET', means: 'Hi' }
+  - {
+      word: 'Dobryi den',
+      ukrainian: 'До́брий день',
+      say: 'DOH-brih DEN',
+      means: 'Hello, good day',
+    }
+  - {
+      word: 'Dobroho ranku',
+      ukrainian: 'До́брого ра́нку',
+      say: 'DOH-bro-ho RAHN-koo',
+      means: 'Good morning',
+    }
+  - {
+      word: 'Dobryi vechir',
+      ukrainian: 'До́брий ве́чір',
+      say: 'DOH-brih VEH-cheer',
+      means: 'Good evening',
+    }
+  - {
+      word: 'Laskavo prosymo',
+      ukrainian: 'Ласка́во про́симо',
+      say: 'lahs-KAH-vo PROH-sih-mo',
+      means: 'Welcome',
+    }
+  - {
+      word: 'Yak spravy',
+      ukrainian: 'Як спра́ви?',
+      say: 'YAHK SPRAH-vih',
+      means: 'How are you?',
+    }
+  - { word: 'Dobre', ukrainian: 'До́бре', say: 'DOH-breh', means: 'Good, fine' }
+  - {
+      word: 'Mene zvaty',
+      ukrainian: 'Мене́ зва́ти',
+      say: 'meh-NEH ZVAH-tih',
+      means: 'My name is',
+    }
+  - {
+      word: 'Diakuiu',
+      ukrainian: 'Дя́кую',
+      say: 'DYAH-koo-yoo',
+      means: 'Thank you',
+    }
+  - {
+      word: 'Bud laska',
+      ukrainian: 'Будь ла́ска',
+      say: 'bood LAHS-kah',
+      means: 'Please, and also “you’re welcome”',
+    }
+  - {
+      word: 'Vybachte',
+      ukrainian: 'Ви́бачте',
+      say: 'VIH-bahch-teh',
+      means: 'Sorry, excuse me',
+    }
+  - { word: 'Tak', ukrainian: 'Так', say: 'TAHK', means: 'Yes' }
+  - { word: 'Ni', ukrainian: 'Ні', say: 'NEE', means: 'No' }
+  - {
+      word: 'Smachnoho',
+      ukrainian: 'Смачно́го',
+      say: 'smahch-NOH-ho',
+      means: 'Enjoy your meal',
+    }
+  - { word: 'Budmo', ukrainian: 'Бу́дьмо', say: 'BOOD-mo', means: 'Cheers' }
+  - {
+      word: 'Ya tebe liubliu',
+      ukrainian: 'Я тебе́ люблю́',
+      say: 'YAH teh-BEH lyoob-LYOO',
+      means: 'I love you',
+    }
+  - {
+      word: 'Slava Ukraini',
+      ukrainian: 'Сла́ва Украї́ні',
+      say: 'SLAH-vah oo-krah-YEE-nee',
+      means: 'Glory to Ukraine',
+    }
+  - {
+      word: 'Heroiam slava',
+      ukrainian: 'Геро́ям сла́ва',
+      say: 'heh-ROH-yahm SLAH-vah',
+      means: 'Glory to the heroes, the answer to “Slava Ukraini”',
+    }
+  - {
+      word: 'Do pobachennia',
+      ukrainian: 'До поба́чення',
+      say: 'doh poh-BAH-chen-nyah',
+      means: 'Goodbye',
+    }
+  - {
+      word: 'Buvai',
+      ukrainian: 'Бува́й',
+      say: 'boo-VY',
+      means: 'Bye, to a friend',
+    }
 places:
   - { word: 'Arsenalna', ukrainian: 'Арсена́льна', say: 'ar-seh-NAHL-nah' }
   - { word: 'Baseina', ukrainian: 'Басе́йна', say: 'bah-SAY-nah' }
@@ -20,7 +117,12 @@ places:
   - { word: 'Chernihiv', ukrainian: 'Черні́гів', say: 'cher-NEE-heev' }
   - { word: 'Chernivtsi', ukrainian: 'Чернівці́', say: 'cher-neev-TSEE' }
   - { word: 'Chornobyl', ukrainian: 'Чорно́биль', say: 'chor-NOH-bil' }
-  - { word: 'Derzhprom', ukrainian: 'Держпро́м', say: 'derzh-PROM' }
+  - {
+      word: 'Derzhprom',
+      ukrainian: 'Держпро́м',
+      say: 'derzh-PROM',
+      means: 'State Industry Building',
+    }
   - { word: 'Dnipro', ukrainian: 'Дніпро́', say: 'dnee-PROH' }
   - { word: 'Fastiv', ukrainian: 'Фа́стів', say: 'FAHS-teev' }
   - { word: 'Feodosia', ukrainian: 'Феодо́сія', say: 'feh-oh-DOH-see-yah' }
@@ -37,7 +139,12 @@ places:
   - { word: 'Kherson', ukrainian: 'Херсо́н', say: 'kher-SON' }
   - { word: 'Khreshchatyk', ukrainian: 'Хреща́тик', say: 'khreh-SHCHAH-tik' }
   - { word: 'Kolomyia', ukrainian: 'Коломи́я', say: 'ko-lo-MIH-yah' }
-  - { word: 'Kontraktova', ukrainian: 'Контракто́ва', say: 'kon-trahk-TOH-vah' }
+  - {
+      word: 'Kontraktova',
+      ukrainian: 'Контракто́ва',
+      say: 'kon-trahk-TOH-vah',
+      means: 'Contracts Square, once a place of trade fairs',
+    }
   - { word: 'Korolivka', ukrainian: 'Королі́вка', say: 'ko-ro-LEEV-kah' }
   - { word: 'Kyiv', ukrainian: 'Ки́їв', say: 'KEE-iv' }
   - { word: 'Lviv', ukrainian: 'Львів', say: 'LVEEV' }
@@ -45,6 +152,7 @@ places:
       word: 'Maidan Nezalezhnosti',
       ukrainian: 'Майда́н Незале́жності',
       say: 'my-DAHN neh-zah-LEHZH-nos-tee',
+      means: 'Independence Square',
     }
   - { word: 'Mezhyrich', ukrainian: 'Межи́річ', say: 'meh-ZHIH-reech' }
   - { word: 'Mliiv', ukrainian: 'Млі́їв', say: 'MLEE-yeev' }
@@ -67,7 +175,12 @@ places:
   - { word: 'Podil', ukrainian: 'Поді́л', say: 'poh-DEEL' }
   - { word: 'Podillia', ukrainian: 'Поді́лля', say: 'poh-DEEL-lyah' }
   - { word: 'Poltava', ukrainian: 'Полта́ва', say: 'pol-TAH-vah' }
-  - { word: 'Poshtova', ukrainian: 'Пошто́ва', say: 'posh-TOH-vah' }
+  - {
+      word: 'Poshtova',
+      ukrainian: 'Пошто́ва',
+      say: 'posh-TOH-vah',
+      means: 'Post Square',
+    }
   - { word: 'Rakhiv', ukrainian: 'Ра́хів', say: 'RAH-kheev' }
   - { word: 'Rivne', ukrainian: 'Рі́вне', say: 'REEV-neh' }
   - { word: 'Sevastopol', ukrainian: 'Севасто́поль', say: 'seh-vah-STOH-pol' }
@@ -76,7 +189,12 @@ places:
       ukrainian: 'Щекави́ця',
       say: 'shcheh-kah-VIH-tsyah',
     }
-  - { word: 'Sich', ukrainian: 'Січ', say: 'SEECH' }
+  - {
+      word: 'Sich',
+      ukrainian: 'Січ',
+      say: 'SEECH',
+      means: 'a Cossack fortress',
+    }
   - { word: 'Solomianka', ukrainian: 'Соло́мʼянка', say: 'so-LOH-myahn-kah' }
   - {
       word: 'Stara Nekrasivka',
@@ -97,6 +215,7 @@ places:
       word: 'Zoloti Vorota',
       ukrainian: 'Золоті́ воро́та',
       say: 'zo-lo-TEE vo-ROH-tah',
+      means: 'Golden Gate',
     }
 people:
   - {
@@ -411,41 +530,161 @@ people:
       say: 'bo-RIHS zheh-ZHEH-reen',
     }
 words:
-  - { word: 'borshch', ukrainian: 'борщ', say: 'BORSHCH' }
-  - { word: 'chornozem', ukrainian: 'чорно́зем', say: 'chor-NO-zem' }
-  - { word: 'chumak', ukrainian: 'чума́к', say: 'choo-MAHK' }
-  - { word: 'chumaks', ukrainian: 'чумаки́', say: 'choo-MAHKS' }
-  - { word: 'Diakuiu', ukrainian: 'Дя́кую', say: 'DYAH-koo-yoo' }
-  - { word: 'Diia', ukrainian: 'Ді́я', say: 'DEE-yah' }
-  - { word: 'Halychanka', ukrainian: 'Галича́нка', say: 'hah-lih-CHAHN-kah' }
-  - { word: 'hetman', ukrainian: 'ге́тьман', say: 'HET-mahn' }
-  - { word: 'hopak', ukrainian: 'гопа́к', say: 'ho-PAHK' }
-  - { word: 'hryvnia', ukrainian: 'гри́вня', say: 'HRIHV-nyah' }
-  - { word: 'hryvnias', ukrainian: 'гри́вні', say: 'HRIHV-nyahz' }
+  - {
+      word: 'borshch',
+      ukrainian: 'борщ',
+      say: 'BORSHCH',
+      means: 'beetroot soup',
+    }
+  - {
+      word: 'chornozem',
+      ukrainian: 'чорно́зем',
+      say: 'chor-NO-zem',
+      means: 'black earth',
+    }
+  - {
+      word: 'chumak',
+      ukrainian: 'чума́к',
+      say: 'choo-MAHK',
+      means: 'a trader who carried salt and grain by ox cart',
+    }
+  - {
+      word: 'chumaks',
+      ukrainian: 'чумаки́',
+      say: 'choo-MAHKS',
+      means: 'traders who carried salt and grain by ox cart',
+    }
+  - { word: 'Diia', ukrainian: 'Ді́я', say: 'DEE-yah', means: 'action' }
+  - {
+      word: 'Halychanka',
+      ukrainian: 'Галича́нка',
+      say: 'hah-lih-CHAHN-kah',
+      means: 'a woman from Halychyna, in the west of Ukraine',
+    }
+  - {
+      word: 'hetman',
+      ukrainian: 'ге́тьман',
+      say: 'HET-mahn',
+      means: 'the elected leader of the Cossacks',
+    }
+  - {
+      word: 'hopak',
+      ukrainian: 'гопа́к',
+      say: 'ho-PAHK',
+      means: 'a fast Cossack dance with high leaps',
+    }
+  - {
+      word: 'hryvnia',
+      ukrainian: 'гри́вня',
+      say: 'HRIHV-nyah',
+      means: 'the money of Ukraine',
+    }
+  - {
+      word: 'hryvnias',
+      ukrainian: 'гри́вні',
+      say: 'HRIHV-nyahz',
+      means: 'more than one hryvnia',
+    }
   - {
       word: 'Ilya Muromets',
       ukrainian: 'Ілля́ Му́ромець',
       say: 'eel-LYAH MOO-ro-mets',
+      means: 'a mighty hero of old tales',
     }
-  - { word: 'karbovanets', ukrainian: 'карбо́ванець', say: 'kar-BOH-vah-nets' }
-  - { word: 'karbovantsi', ukrainian: 'карбо́ванці', say: 'kar-BOH-vahn-tsee' }
-  - { word: 'Kobzar', ukrainian: 'Кобза́р', say: 'kob-ZAR' }
-  - { word: 'kotiachka', ukrainian: 'котя́чка', say: 'ko-TYAHCH-kah' }
-  - { word: 'Lavra', ukrainian: 'Ла́вра', say: 'LAHV-rah' }
-  - { word: 'Liudmyla', ukrainian: 'Людми́ла', say: 'lyood-MIH-lah' }
-  - { word: 'Mohyla', ukrainian: 'Моги́ла', say: 'mo-HIH-lah' }
-  - { word: 'Mriya', ukrainian: 'Мрі́я', say: 'MREE-yah' }
+  - {
+      word: 'karbovanets',
+      ukrainian: 'карбо́ванець',
+      say: 'kar-BOH-vah-nets',
+      means: 'an old Ukrainian banknote or coin',
+    }
+  - {
+      word: 'karbovantsi',
+      ukrainian: 'карбо́ванці',
+      say: 'kar-BOH-vahn-tsee',
+      means: 'more than one karbovanets',
+    }
+  - {
+      word: 'Kobzar',
+      ukrainian: 'Кобза́р',
+      say: 'kob-ZAR',
+      means: 'a wandering singer who plays the kobza, a kind of lute',
+    }
+  - {
+      word: 'kotiachka',
+      ukrainian: 'котя́чка',
+      say: 'ko-TYAHCH-kah',
+      means: 'a painter’s brush made of cat hair',
+    }
+  - {
+      word: 'Lavra',
+      ukrainian: 'Ла́вра',
+      say: 'LAHV-rah',
+      means: 'a large and important monastery',
+    }
+  - {
+      word: 'Liudmyla',
+      ukrainian: 'Людми́ла',
+      say: 'lyood-MIH-lah',
+      means: 'a woman’s name',
+    }
+  - {
+      word: 'Mohyla',
+      ukrainian: 'Моги́ла',
+      say: 'mo-HIH-lah',
+      means: 'a surname that also means a burial mound',
+    }
+  - { word: 'Mriya', ukrainian: 'Мрі́я', say: 'MREE-yah', means: 'a dream' }
   - {
       word: 'Mykhailivskyi',
       ukrainian: 'Миха́йлівський',
       say: 'mih-KHY-leev-skee',
+      means: 'of Saint Michael',
     }
-  - { word: 'Myronivska', ukrainian: 'Миро́нівська', say: 'mih-ROH-neev-skah' }
-  - { word: 'otaman', ukrainian: 'ота́ман', say: 'oh-TAH-mahn' }
-  - { word: 'Prozorro', ukrainian: 'Прозо́рро', say: 'pro-ZOR-ro' }
-  - { word: 'Pryvit', ukrainian: 'Приві́т', say: 'prih-VEET' }
-  - { word: 'pysanka', ukrainian: 'пи́санка', say: 'PIH-sahn-kah' }
-  - { word: 'Ruslan', ukrainian: 'Русла́н', say: 'roos-LAHN' }
-  - { word: 'Shchedryk', ukrainian: 'Ще́дрик', say: 'SHCHEH-drik' }
-  - { word: 'Symyrenka', ukrainian: 'Симире́нка', say: 'sih-mih-REN-kah' }
-  - { word: 'trembita', ukrainian: 'трембі́та', say: 'trem-BEE-tah' }
+  - {
+      word: 'Myronivska',
+      ukrainian: 'Миро́нівська',
+      say: 'mih-ROH-neev-skah',
+      means: 'from Myronivka, a town near Kyiv',
+    }
+  - {
+      word: 'otaman',
+      ukrainian: 'ота́ман',
+      say: 'oh-TAH-mahn',
+      means: 'a Cossack commander',
+    }
+  - {
+      word: 'Prozorro',
+      ukrainian: 'Прозо́рро',
+      say: 'pro-ZOR-ro',
+      means: 'from the word for “transparent”',
+    }
+  - {
+      word: 'pysanka',
+      ukrainian: 'пи́санка',
+      say: 'PIH-sahn-kah',
+      means: 'an egg decorated with patterns',
+    }
+  - {
+      word: 'Ruslan',
+      ukrainian: 'Русла́н',
+      say: 'roos-LAHN',
+      means: 'a man’s name',
+    }
+  - {
+      word: 'Shchedryk',
+      ukrainian: 'Ще́дрик',
+      say: 'SHCHEH-drik',
+      means: 'from the word for “generous”',
+    }
+  - {
+      word: 'Symyrenka',
+      ukrainian: 'Симире́нка',
+      say: 'sih-mih-REN-kah',
+      means: 'an apple named after the Symyrenko family',
+    }
+  - {
+      word: 'trembita',
+      ukrainian: 'трембі́та',
+      say: 'trem-BEE-tah',
+      means: 'a very long wooden horn from the Carpathians',
+    }
