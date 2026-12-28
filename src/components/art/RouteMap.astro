@@ -1,0 +1,37 @@
+---
+/** A robot crosses a room along the borders between zones, midway between the things in it. */
+import { useTranslations } from '../../i18n';
+import { room, roomSize } from './voronoi';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+const { things, borders, route } = room();
+---
+
+<svg
+  class="art art-route"
+  viewBox={`0 0 ${roomSize.width} ${roomSize.height}`}
+  role="img"
+  aria-label={t('route.label')}
+  data-scroll
+>
+  <rect class="floor" width={roomSize.width} height={roomSize.height}></rect>
+  <path class="borders" d={borders}></path>
+  <path class="way" d={route} pathLength="1"></path>
+  {things.map(([x, y], i) =>
+    i % 2 ? (
+      <circle class="thing" cx={x} cy={y} r="17" />
+    ) : (
+      <rect class="thing" x={x - 17} y={y - 14} width="34" height="28" rx="4" />
+    ),
+  )}
+  <g class="robot" style={`offset-path: path('${route}')`}>
+    <rect x="-13" y="-10" width="26" height="20" rx="6"></rect>
+    <circle cx="6" cy="-4" r="2.4"></circle>
+    <circle cx="6" cy="4" r="2.4"></circle>
+  </g>
+</svg>

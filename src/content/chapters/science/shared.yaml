@@ -12,6 +12,14 @@ sections:
   - album: [filatov, amosov]
   - {}
 sources:
+  - title: 'From the Devs: Improved Map Generation'
+    publisher: 'Civilization VII, Firaxis Games'
+    url: https://2k.com/games/civilization/civ-vii/game-guide/gameplay/map-generation/
+    accessed: 2026-12-28
+  - title: 'Robot Path Planning Using Generalized Voronoi Diagrams'
+    publisher: 'Columbia University'
+    url: https://www.cs.columbia.edu/~pblaer/projects/path_planner/voronoi.html
+    accessed: 2026-12-28
   - title: 'Walking-stalk skin flap'
     publisher: 'Wikipedia'
     url: https://en.wikipedia.org/wiki/Walking-stalk_skin_flap

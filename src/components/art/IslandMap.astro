@@ -1,0 +1,96 @@
+---
+/**
+ * A plane split into Voronoi zones, as makers of games do it: points, then zones,
+ * then an island. Without JavaScript it shows the finished island.
+ */
+import { useTranslations } from '../../i18n';
+import { island, islandSize, lands } from './voronoi';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+const zones = island(7);
+const steps = ['points', 'zones', 'island'] as const;
+---
+
+<island-map class="art art-island" data-step="island">
+  <div class="actions" data-live role="group" aria-label={t('island.steps')}>
+    {steps.map((step) => (
+      <button
+        type="button"
+        data-show={step}
+        aria-pressed={step === 'island' ? 'true' : 'false'}
+      >
+        {t(`island.${step}`)}
+      </button>
+    ))}
+    <button type="button" data-new>
+      {t('island.new')}
+    </button>
+  </div>
+  <svg
+    viewBox={`0 0 ${islandSize.width} ${islandSize.height}`}
+    role="img"
+    aria-label={t('island.label')}
+  >
+    <g class="zones">
+      {zones.map(({ d, land }, i) => (
+        <path class={`${land} tint-${i % 5}`} d={d} />
+      ))}
+    </g>
+    <g class="points">
+      {zones.map(({ at }) => (
+        <circle cx={at[0].toFixed(1)} cy={at[1].toFixed(1)} r="2.4" />
+      ))}
+    </g>
+  </svg>
+  <ul class="legend">
+    {lands.map((land) => (
+      <li class={land}>{t(`island.${land}`)}</li>
+    ))}
+  </ul>
+</island-map>
+
+<script>
+  import { island } from './voronoi';
+
+  customElements.define(
+    'island-map',
+    class extends HTMLElement {
+      connectedCallback() {
+        const buttons = [
+          ...this.querySelectorAll<HTMLButtonElement>('[data-show]'),
+        ];
+        const show = (step = 'island') => {
+          this.dataset['step'] = step;
+          buttons.forEach((button) =>
+            button.setAttribute(
+              'aria-pressed',
+              String(button.dataset['show'] === step),
+            ),
+          );
+        };
+        buttons.forEach((button) =>
+          button.addEventListener('click', () => show(button.dataset['show'])),
+        );
+        let seed = 7;
+        this.querySelector('[data-new]')?.addEventListener('click', () => {
+          const zones = island(++seed);
+          const paths = this.querySelectorAll('.zones path');
+          const points = this.querySelectorAll('.points circle');
+          zones.forEach(({ d, land, at }, i) => {
+            paths[i]?.setAttribute('d', d);
+            paths[i]?.setAttribute('class', `${land} tint-${i % 5}`);
+            points[i]?.setAttribute('cx', at[0].toFixed(1));
+            points[i]?.setAttribute('cy', at[1].toFixed(1));
+          });
+          show();
+        });
+        this.dataset['ready'] = '';
+      }
+    },
+  );
+</script>

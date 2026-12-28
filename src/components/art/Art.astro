@@ -1,7 +1,9 @@
 ---
 import { getFact } from '../../content';
 import CityMap from '../map/CityMap.astro';
+import IslandMap from './IslandMap.astro';
 import NearestMap from './NearestMap.astro';
+import RouteMap from './RouteMap.astro';
 import Referendum from './Referendum.astro';
 import Room from './Room.astro';
 import type { ArtName } from '../../content/schemas';
@@ -783,6 +785,8 @@ const field = Array.from({ length: 60 }, (_, i) => {
 )}
 
 {name === 'voronoi' && <NearestMap locale={locale} />}
+{name === 'island' && <IslandMap locale={locale} />}
+{name === 'route' && <RouteMap locale={locale} />}
 
 {name === 'tubes' && (
   <svg

@@ -49,6 +49,8 @@ export const artNames = [
   'xray',
   'thorn',
   'voronoi',
+  'island',
+  'route',
   'tubes',
   'sunflower',
   'soil',

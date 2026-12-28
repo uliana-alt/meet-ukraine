@@ -1005,7 +1005,7 @@
     line-height: 1.35;
   }
 
-  & .art-voronoi:not([data-ready]) [data-live] {
+  & :is(.art-voronoi, .art-island):not([data-ready]) [data-live] {
     visibility: hidden;
   }
 
@@ -1073,14 +1073,14 @@
     translate: -50% 0;
   }
 
-  & .art-voronoi .actions {
+  & :is(.art-voronoi, .art-island) .actions {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
     margin-block-start: 1rem;
   }
 
-  & .art-voronoi .actions button {
+  & :is(.art-voronoi, .art-island) .actions button {
     min-block-size: 2.75rem;
     padding: 0.4rem 1.1rem;
     border: 2px solid var(--sun);
@@ -1093,14 +1093,160 @@
     cursor: pointer;
   }
 
-  & .art-voronoi .actions [data-reset] {
+  & :is(.art-voronoi, .art-island) .actions [data-reset] {
     background: transparent;
     color: #fff;
   }
 
-  & .art-voronoi .actions button:disabled {
+  & :is(.art-voronoi, .art-island) .actions button:disabled {
     opacity: 0.55;
     cursor: default;
+  }
+
+  & :is(.art-island, .art-route) {
+    display: block;
+    inline-size: min(100% - 2 * var(--edge), 44rem);
+    margin: var(--space-m, 1.5rem) auto var(--space-l);
+  }
+
+  & .art-island .actions {
+    margin-block: 0 1rem;
+  }
+
+  & .art-island .actions button:not([aria-pressed='true']) {
+    background: transparent;
+    color: #fff;
+  }
+
+  & .art-island svg,
+  & .art-route {
+    border: 2px solid #fff;
+  }
+
+  & .art-island svg {
+    display: block;
+    inline-size: 100%;
+    background: var(--night);
+  }
+
+  & .art-island .zones path {
+    fill: var(--land);
+    stroke: rgb(255 255 255 / 0.45);
+    stroke-width: 0.8;
+    transition: fill 0.4s;
+  }
+
+  & .art-island .points {
+    fill: #fff;
+  }
+
+  & .art-island[data-step='island'] .points {
+    display: none;
+  }
+
+  & .art-island[data-step='points'] .zones {
+    visibility: hidden;
+  }
+
+  & .art-island[data-step='zones'] .zones path {
+    fill: var(--tint);
+    stroke: #fff;
+  }
+
+  & .art-island .sea {
+    --land: #17457f;
+  }
+
+  & .art-island .sand {
+    --land: var(--wheat);
+  }
+
+  & .art-island .field {
+    --land: #a9c65a;
+  }
+
+  & .art-island .forest {
+    --land: #3f8a4c;
+  }
+
+  & .art-island .mountain {
+    --land: #e9edf2;
+  }
+
+  & .art-island .tint-0 {
+    --tint: #2f74cf;
+  }
+
+  & .art-island .tint-1 {
+    --tint: #b06a12;
+  }
+
+  & .art-island .tint-2 {
+    --tint: #1d7f78;
+  }
+
+  & .art-island .tint-3 {
+    --tint: #7a4fa3;
+  }
+
+  & .art-island .tint-4 {
+    --tint: #a83c55;
+  }
+
+  & .art-island .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    margin: 0.75rem 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 1.0625rem;
+  }
+
+  & .art-island:not([data-step='island']) .legend {
+    visibility: hidden;
+  }
+
+  & .art-island .legend li::before {
+    content: '';
+    display: inline-block;
+    inline-size: 0.9em;
+    block-size: 0.9em;
+    margin-inline-end: 0.4em;
+    border: 1px solid #fff;
+    background: var(--land);
+    vertical-align: -0.08em;
+  }
+
+  & .art-route .floor {
+    fill: var(--night);
+  }
+
+  & .art-route .borders {
+    fill: none;
+    stroke: rgb(255 255 255 / 0.5);
+    stroke-width: 1.5;
+    stroke-dasharray: 5 5;
+  }
+
+  & .art-route .way {
+    fill: none;
+    stroke: var(--sun);
+    stroke-width: 4;
+    stroke-linejoin: round;
+  }
+
+  & .art-route .thing {
+    fill: #7fa6dc;
+  }
+
+  & .art-route .robot {
+    offset-distance: calc(clamp(0, var(--p) * 1.4 - 0.2, 1) * 100%);
+    fill: #fff;
+  }
+
+  & .art-route .robot circle {
+    fill: var(--night);
   }
 
   & .art-thorn {
@@ -2548,10 +2694,19 @@
     & .part[data-pinned] > .art {
       position: sticky;
       inset-block-start: 5svh;
-      grid-area: 1 / 1 / span 12;
+      grid-area: 1 / 1 / span 20;
       align-self: start;
       block-size: 90svh;
       margin: 0;
+    }
+
+    /* Drawings placed in the text stay with it */
+    & .part[data-pinned] > :is(.art-island, .art-route) {
+      position: static;
+      grid-area: auto / 2;
+      inline-size: 100%;
+      block-size: auto;
+      margin: 0 0 var(--space-l);
     }
 
     & .part[data-pinned] > .wrap {
