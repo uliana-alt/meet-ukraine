@@ -33,7 +33,7 @@ If two files disagree, `CLAUDE.md` wins.
 | `engineering` chapter        | Empty draft page. To be written later, when the owner says so          |
 | Homepage records             | 11 records, none verified yet                                          |
 | `kyiv` chapter               | Full draft in both languages. Needs the owner's edits and a fact check |
-| `art` chapter                | Full draft in both languages. Needs the owner's edits and a fact check |
+| `art` chapter                | **Text done**, approved by the owner on 28 December 2026               |
 | `kyiv-or-kiev` guide         | **Text done**, approved by the owner on 27 December 2026               |
 | `ukrainian-inventions` guide | **Text done**, approved by the owner on 28 December 2026               |
 | 4 more guides                | Answers to what people search for. Drafts in both languages            |
@@ -127,11 +127,12 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [ ] `snapchat-masks`: how should we describe Viktor Shaburov? Forbes Ukraine calls him a Russian entrepreneur, Kyiv Post an entrepreneur from Odesa. The card says only “an entrepreneur”
 - [ ] Approve the Ukrainian wording of the translated quotes in `whatsapp`, `fiddler-on-the-roof`, `big-bang`, `apocalypse-now`, `snapchat-masks` and `horowitz-piano`
 
+**To publish the `kyiv` chapter**: on 28 December 2026 the Ukrainian text was rewritten and the drawings replaced by photos. The owner is reviewing it. When it is approved, remove the drawings `mosaic`, `slope`, `climb` and `weld` if nothing else uses them; `hill` stays for the homepage and the preview
+
 **To publish the `art` chapter**
 
-- [ ] When the Ukrainian `art` is approved, remove the drawings it no longer uses if nothing else does: `cushion`, `patchwork`, `banknote`, `piglets`
-- [ ] Works by Archipenko (died 1964) and Delaunay (died 1979) are still under copyright in Europe, so `art` shows their portraits, not their works. A photo of the Matra painted by Delaunay is on Wikimedia Commons (CC BY-SA 3.0), but that licence covers only the photo, not her design, so the page links to it
-- [ ] Read `art` in both languages (`src/content/chapters/art/`) and correct what sounds wrong or flat
+- [ ] Copyright, to settle before `art` is published. Archipenko died in 1964, Delaunay in 1979, Bilokur in 1961 and Prymachenko in 1997, so their works are protected in Ukraine and Europe. At the owner's request the page shows two early Archipenko sculptures from books of 1920 and 1921, which are free in the United States only: ask the Archipenko Foundation (archipenko.org) for permission. Prymachenko is shown on postage stamps and a street wall; a letter to her family would allow the paintings themselves. The Matra painted by Delaunay is only linked: its photo is free, her design is not. Exter (died 1949) is free
+- [x] The owner approved the Ukrainian `art` on 28 December 2026. Do not change it without asking. The English is an old draft and must be translated anew
 - [ ] Check the facts with `../meet-ukraine-sources/art.md`. Its first section lists what to check first
 - [ ] Approve the Ukrainian wording of the Douglas, Archipenko, Hamilton and Delaunay quotes, which are our translations
 

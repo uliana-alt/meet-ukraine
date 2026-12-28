@@ -9,12 +9,13 @@ gallery:
   - malevych-supremus
   - murashko-flowers
 sections:
-  - album: [petrykivka-box, petrykivka-brushes, bilokur]
+  - album:
+      [petrykivka-box, petrykivka-brushes, bilokur, petrusenko, bilokur-house]
   - album: [malevych, black-square, malevych-suprematism]
   - album: [sonia-delaunay, sonia-delaunay-madrid]
-  - album: [archipenko]
+  - album: [archipenko, archipenko-walking, archipenko-dance]
   - album: [narbut, karbovanets-1917]
-  - album: [prymachenko-stamp]
+  - album: [prymachenko-stamp, prymachenko-stamps-1999, prymachenko-wall]
 sources:
   - title: '«Петриківська весна». Розповідь про таємниці петриківського розпису, який відзначений ЮНЕСКО'
     publisher: 'Радіо Свобода'
@@ -84,6 +85,14 @@ sources:
     publisher: 'Освіта.UA'
     url: https://osvita.ua/school/biography/94307/
     accessed: 2026-12-27
+  - title: 'Катерина Білокур: доля, намальована пензлем'
+    publisher: 'Полтавщина'
+    url: https://poltava.to/news/6957/
+    accessed: 2026-12-28
+  - title: 'Катерина Білокур. Зачарована Попелюшка'
+    publisher: 'Дніпропетровська обласна універсальна наукова бібліотека'
+    url: https://libr.dp.ua/?do=ukrainica&id=41&idg=545&lng=1
+    accessed: 2026-12-28
   - title: 'Білокур Катерина Василівна'
     publisher: 'Енциклопедія Сучасної України'
     url: https://esu.com.ua/article-40828
@@ -115,6 +124,10 @@ sources:
   - title: 'Five ways to look at Malevich’s Black Square'
     publisher: 'Tate'
     url: https://www.tate.org.uk/art/artists/kazimir-malevich-1561/five-ways-look-malevichs-black-square
+    accessed: 2026-12-28
+  - title: 'Alexander Archipenko'
+    publisher: 'The Art Story'
+    url: https://www.theartstory.org/artist/archipenko-alexander
     accessed: 2026-12-28
   - title: 'Malevich Introduces Suprematism'
     publisher: 'EBSCO'

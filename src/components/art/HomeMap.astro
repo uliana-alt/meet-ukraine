@@ -1,5 +1,5 @@
 ---
-/** The map at the top of the homepage: Europe, with Ukraine lit up and the Mriya leaving Kyiv. */
+/** The map at the top of the homepage: Europe, with Ukraine lit up and the Mriya flying to Kyiv. */
 import { useTranslations } from '../../i18n';
 import type { UiKey } from '../../i18n';
 import { europe } from './europe';
@@ -41,8 +41,8 @@ const cities: { key: UiKey; x: number; y: number; dy: number }[] = [
       {t('europe.kyiv')}
     </text>
   </g>
-  <path class="route" d="M1021 -150L330 -700"></path>
-  <g transform="translate(330 -700) rotate(-51.5) scale(4.2)">
+  <path class="route" d="M330 -700L1021 -150"></path>
+  <g transform="translate(330 -700) rotate(128.5) scale(4.2)">
     <path class="plane" d={planePath('mriya')}></path>
   </g>
 </svg>

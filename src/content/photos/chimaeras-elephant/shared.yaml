@@ -1,0 +1,8 @@
+kind: photo
+file: ./photo.jpg
+author: 'Dima Sergiyenko'
+source: Wikimedia Commons
+sourceUrl: 'https://commons.wikimedia.org/wiki/File:Elephant_on_House_with_Chimaeras.JPG'
+licence: CC BY-SA 4.0
+licenceUrl: https://creativecommons.org/licenses/by-sa/4.0/
+maxWidth: 560

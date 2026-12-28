@@ -563,27 +563,8 @@
   }
 
   /* Keeps the text below the hill on wide screens */
-  & [data-chapter='kyiv'] .opener h1 + p {
-    margin-block-start: max(78svh, calc(46svh + 32vw));
-  }
-
   & .art-mosaic {
     max-block-size: 70svh;
-  }
-
-  &
-    :is(
-      .art-cushion,
-      .art-patchwork,
-      .art-hollow,
-      .art-banknote,
-      .art-piglets
-    ) {
-    max-block-size: 60svh;
-  }
-
-  & .art-piglets {
-    margin-block-end: var(--space-l);
   }
 
   /* The Art chapter: a sunny yard, a studio in Paris, a dark gallery, a yellow banknote and a morning */
@@ -628,6 +609,7 @@
     color: var(--ink);
 
     &:nth-of-type(1) {
+      --from: var(--day);
       --sky: var(--night);
       color: #fff;
     }
@@ -774,6 +756,11 @@
   /* The first heading stays close to the text above it */
   & .chapter .opener + .part {
     --fade: 3rem;
+  }
+
+  & .opener .album figure {
+    inline-size: min(100%, var(--own-width));
+    margin-inline: auto;
   }
 
   & .opener .album:last-child {
@@ -1715,7 +1702,7 @@
   }
 
   /* A gallery needs a dark wall, so the sky stays deep and its text is white */
-  & [data-chapter='art'] .opener {
+  & .opener:has(.gallery) {
     background: linear-gradient(var(--night), var(--day));
 
     & .wrap,
@@ -1726,7 +1713,7 @@
     }
   }
 
-  & .art-petrykivka-map {
+  & .art-village {
     max-inline-size: 44rem;
     margin: 0 auto var(--space-l);
 
@@ -1744,7 +1731,7 @@
       font-size: 40px;
     }
 
-    & .petrykivka {
+    & .village {
       & circle,
       & text {
         fill: var(--sun);

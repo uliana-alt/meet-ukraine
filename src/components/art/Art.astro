@@ -41,20 +41,6 @@ const maidan = [0, 1, 2].flatMap((row) => {
   }));
 });
 
-/** Scraps of cloth: position, size, colour and the tilt they fall from. */
-const scraps = Array.from({ length: 30 }, (_, i) => {
-  const column = i % 6;
-  const row = Math.floor(i / 6);
-  return {
-    x: column * 62 + 14,
-    y: row * 62 + 14,
-    cut: (i * 7) % 4,
-    tone: (i * 5 + row * 2) % 6,
-    tilt: ((i * 37) % 50) - 25,
-    at: (((i * 11) % 30) / 38).toFixed(3),
-  };
-});
-
 /** The arch of a metro mosaic: rings of small tiles. */
 const tiles = [150, 168, 186, 204].flatMap((radius, ring) =>
   Array.from({ length: 26 + ring * 3 }, (_, i) => {
@@ -528,17 +514,34 @@ const field = Array.from({ length: 60 }, (_, i) => {
     at: ((i * 23) % 60) / 70 - 0.2,
   };
 });
-/** Where Petrykivka is, with the two cities that help to find it. */
-const villageMap =
-  name === 'petrykivka-map'
-    ? (await getPlaces(locale))
-        .filter(({ slug }) => ['kyiv', 'dnipro', 'petrykivka'].includes(slug))
-        .map(({ slug, name, latitude, longitude }) => ({
-          slug,
-          name,
-          ...project(latitude, longitude),
-        }))
-    : [];
+/** Where a village is, with cities that help to find it. */
+const villageMaps: Record<string, { village: string; cities: string[] }> = {
+  'petrykivka-map': { village: 'petrykivka', cities: ['kyiv', 'dnipro'] },
+  'bilokur-map': { village: 'bohdanivka', cities: ['kyiv', 'poltava'] },
+};
+const villageMap = villageMaps[name];
+/** Bohdanivka is not on the map of places, so its position stands here. */
+const bohdanivka = {
+  slug: 'bohdanivka',
+  name: t('bilokur.village'),
+  latitude: 50.218,
+  longitude: 32.013,
+};
+const villagePoints = villageMap
+  ? [...(await getPlaces(locale)), bohdanivka]
+      .filter(({ slug }) =>
+        [villageMap.village, ...villageMap.cities].includes(slug),
+      )
+      .map(({ slug, name, latitude, longitude }) => ({
+        name,
+        ...project(latitude, longitude),
+        village: slug === villageMap.village,
+        // The names of these two would run into each other on the right.
+        before: slug !== 'dnipro' && slug !== 'poltava',
+        below: slug === 'dnipro',
+        under: slug === 'bohdanivka',
+      }))
+  : [];
 ---
 
 {name === 'mriya' && (
@@ -1956,216 +1959,27 @@ const villageMap =
   </svg>
 )}
 
-{name === 'cushion' && (
+{villageMap && (
   <svg
-    class="art art-cushion"
-    viewBox="0 0 420 380"
-    aria-hidden="true"
-    data-scroll
-  >
-    <path
-      class="cloth"
-      d="M30 30Q210 58 390 30Q362 190 390 350Q210 322 30 350Q58 190 30 30Z"
-    />
-    <g class="shapes">
-      <path class="bar dark" d="M112 108L246 78L254 112L120 142Z" />
-      <path class="bar sun" d="M206 150L322 124L328 150L212 176Z" />
-      <path class="bar day" d="M110 178L176 163L198 262L132 277Z" />
-      <path class="bar clay" d="M226 204L300 187L306 214L232 231Z" />
-      <path class="bar dark" d="M222 262L330 238L333 250L225 274Z" />
-      <path class="bar sun" d="M286 88L312 82L318 108L292 114Z" />
-    </g>
-    <path
-      class="seam"
-      d="M44 45Q210 70 376 45Q350 190 376 335Q210 310 44 335Q70 190 44 45Z"
-    />
-  </svg>
-)}
-
-{name === 'patchwork' && (
-  <svg
-    class="art art-patchwork"
-    viewBox="0 0 400 338"
-    aria-hidden="true"
-    data-scroll
-  >
-    {scraps.map(({ x, y, cut, tone, tilt, at }) => (
-      <g transform={`translate(${x} ${y})`}>
-        <g class="scrap" style={`--at: ${at}; --tilt: ${tilt}deg`}>
-          <path class={`tone-${tone}`} d="M0 0H62V62H0Z" />
-          <path
-            class={`tone-${(tone + 2) % 6}`}
-            d={
-              [
-                'M0 0H62L0 62Z',
-                'M0 0H30V62H0Z',
-                'M62 0V62H0Z',
-                'M0 34H62V62H0Z',
-              ][cut]
-            }
-          />
-        </g>
-      </g>
-    ))}
-  </svg>
-)}
-
-{villageMap.length > 0 && (
-  <svg
-    class="art art-petrykivka-map"
+    class="art art-village"
     viewBox={`0 0 ${size.width} ${size.height}`}
     role="img"
-    aria-label={t('petrykivka.map')}
+    aria-label={t(name === 'bilokur-map' ? 'bilokur.map' : 'petrykivka.map')}
   >
     <path d={outline} />
-    {villageMap.map(({ slug, name, x, y }) => (
-      <g class={slug} transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`}>
-        <circle r={slug === 'petrykivka' ? 17 : 10} />
+    {villagePoints.map(({ name, x, y, village, before, below, under }) => (
+      <g
+        class:list={{ village }}
+        transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`}
+      >
+        <circle r={village ? 17 : 10} />
         <text
-          x={slug === 'petrykivka' ? -30 : 22}
-          y={slug === 'dnipro' ? 34 : 14}
-          text-anchor={slug === 'petrykivka' ? 'end' : 'start'}
+          x={under ? 24 : before ? -28 : 28}
+          y={under ? 72 : below ? 34 : 14}
+          text-anchor={before ? 'end' : 'start'}
         >
           {name}
         </text>
-      </g>
-    ))}
-  </svg>
-)}
-{name === 'hollow' && (
-  <svg
-    class="art art-hollow"
-    viewBox="0 0 760 490"
-    role="img"
-    aria-label={t('hollow.label')}
-  >
-    <mask
-      id="hollows"
-      maskUnits="userSpaceOnUse"
-      x="0"
-      y="0"
-      width="270"
-      height="430"
-    >
-      <path fill="#fff" d="M0 0H270V430H0Z" />
-      <ellipse transform="rotate(14 146 46)" cx="145" cy="46" rx="14" ry="23" />
-      <path d="M142 114C112 114 98 126 104 146C110 166 130 176 138 194C146 174 166 160 168 138C170 122 160 114 142 114Z" />
-    </mask>
-    {/* The same woman twice: solid, then with openings that show what is behind */}
-    {[65, 435].map((x, i) => (
-      <g transform={`translate(${x} 14)`}>
-        <circle class="sun" cx="135" cy="150" r="136" />
-        <g mask={i ? 'url(#hollows)' : undefined}>
-          <path
-            class="light"
-            d="M136 80C136 96 124 101 104 105C82 110 76 128 84 150C92 172 112 184 118 202C98 224 90 250 88 280C84 332 66 376 36 414H112C132 382 146 348 152 314C160 352 172 386 186 414H234C210 374 198 328 196 284C194 248 182 222 162 200C164 182 184 162 186 136C188 114 176 104 160 100C152 97 151 88 154 78Z"
-          />
-          <path
-            class="middle"
-            d="M146 80C146 110 116 140 134 200C150 230 120 300 82 414H112C132 382 146 348 152 314C160 352 172 386 186 414H234C210 374 198 328 196 284C194 248 182 222 162 200C164 182 184 162 186 136C188 114 176 104 160 100C152 97 151 88 154 78Z"
-          />
-          <path
-            class="dark"
-            d="M160 100C150 130 172 150 150 200C176 240 166 330 204 414H234C210 374 198 328 196 284C194 248 182 222 162 200C164 182 184 162 186 136C188 114 176 104 160 100Z"
-          />
-          <g transform="rotate(14 146 46)">
-            <ellipse cx="146" cy="46" rx="26" ry="36" class="light" />
-            <path
-              class="middle"
-              d="M146 10C166 10 172 30 172 46S164 82 146 82C156 62 134 34 146 10Z"
-            />
-            <path
-              class="dark"
-              d="M150 10.500C168 12 172 32 172 46S164 80 150 81.500C172 60 160 32 150 10.500Z"
-            />
-          </g>
-        </g>
-        <path class="plinth" d="M10 414H260V426H10Z" />
-        <text x="135" y="462" text-anchor="middle">
-          {t(i ? 'hollow.after' : 'hollow.before')}
-        </text>
-      </g>
-    ))}
-  </svg>
-)}
-
-{name === 'banknote' && (
-  <svg
-    class="art art-banknote"
-    viewBox="0 0 520 400"
-    aria-hidden="true"
-    data-scroll
-  >
-    <g class="note">
-      <path class="paper" d="M50 80H470V320H50Z" />
-      <path class="frame" d="M66 96H454V304H66Z" />
-      <path class="frame thin" d="M76 106H444V294H76Z" />
-      {[0, 1].map((side) => (
-        <g transform={`translate(${side ? 386 : 134} 200)`}>
-          {[0, 60, 120, 180, 240, 300].map((angle) => (
-            <path
-              class="ornament"
-              transform={`rotate(${angle})`}
-              d="M0 -10Q-20 -34 0 -52Q20 -34 0 -10Z"
-            />
-          ))}
-          <circle class="ornament" r="7" />
-        </g>
-      ))}
-      <path
-        class="trident"
-        d="M212 138V238H308V138Q284 156 284 188V210Q284 218 292 218H308M212 138Q236 156 236 188V210Q236 218 228 218H212M260 132Q246 160 251 188Q253 214 236 238M260 132Q274 160 269 188Q267 214 284 238M260 196V238M243 238Q246 256 260 270Q274 256 277 238"
-      />
-    </g>
-  </svg>
-)}
-
-{name === 'piglets' && (
-  <svg
-    class="art art-piglets"
-    viewBox="0 0 900 330"
-    aria-hidden="true"
-    data-scroll
-  >
-    <path class="stove" d="M40 300V130H90V20H190V130H270V300Z" />
-    <path class="mouth" d="M110 300V240Q155 190 200 240V300Z" />
-    {[
-      [72, 170],
-      [155, 165],
-      [238, 170],
-      [140, 80],
-    ].map(([x, y]) => (
-      <g transform={`translate(${x} ${y})`}>
-        {[0, 72, 144, 216, 288].map((angle) => (
-          <ellipse
-            class="bloom"
-            transform={`rotate(${angle})`}
-            cy="-12"
-            rx="7"
-            ry="11"
-          />
-        ))}
-        <circle class="heart" r="5" />
-      </g>
-    ))}
-    <path class="ground" d="M0 300H900V330H0Z" />
-    {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => (
-      <g
-        class="pig"
-        style={`--at: ${i ? (0.2 + i / 12).toFixed(3) : 0}`}
-        transform={
-          i
-            ? `translate(${476 + i * 46} 300) scale(0.32)`
-            : 'translate(390 300)'
-        }
-      >
-        <path class="leg" d="M-44 -34H-26V0H-44ZM26 -34H44V0H26Z" />
-        <ellipse class="body" cy="-58" rx="70" ry="42" />
-        <path class="body" d="M-84 -104L-52 -98L-66 -76Z" />
-        <circle class="body" cx="-66" cy="-70" r="28" />
-        <ellipse class="snout" cx="-92" cy="-64" rx="8" ry="11" />
-        <path class="tail" d="M68 -68q18 -4 14 -16t-14 -4t4 14" />
-        <circle class="eye" cx="-72" cy="-78" r="3.5" />
       </g>
     ))}
   </svg>

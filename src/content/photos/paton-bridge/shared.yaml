@@ -1,0 +1,8 @@
+kind: photo
+file: ./photo.jpg
+author: 'Роман Наумов'
+source: Wikimedia Commons
+sourceUrl: 'https://commons.wikimedia.org/wiki/File:Міст_Патона_з_панорамою_Лівого_берега.jpg'
+licence: CC BY-SA 4.0
+licenceUrl: https://creativecommons.org/licenses/by-sa/4.0/
+maxWidth: 860
