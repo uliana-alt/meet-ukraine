@@ -104,6 +104,12 @@ Wherever it landed, people came to look. In 2016, in the Australian city of Pert
 
 Mriya was destroyed in 2022, but destroying the largest aircraft in the world is not enough to take the dream away from Ukrainians.
 
+## The city that teaches people to fly
+
+An aircraft needs someone to fly it. In Kropyvnytskyi, in the very middle of Ukraine, a flight academy has been teaching people to do so since 1951. It has its own training aircraft, simulators and two airfields.
+
+**More than 110,000 specialists from 80 countries** have trained here, and foreigners still come: the academy has a preparatory department for them.
+
 ## Look up
 
 Helicopters still lift people from the sea, from cliffs and from rooftops. Ruslans still carry the loads that nobody else can take. If you live near a big airport, you may well have heard one before you saw it.

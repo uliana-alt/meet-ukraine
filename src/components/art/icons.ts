@@ -19,6 +19,11 @@ export const iconNames = [
   'ray-tube',
   'moon-route',
   'light-disc',
+  'bridge',
+  'rocket',
+  'heart',
+  'computer',
+  'sea-drone',
 ] as const;
 export type IconName = (typeof iconNames)[number];
 
@@ -53,4 +58,14 @@ export const icons: Record<IconName, string> = {
     '<circle cx="30" cy="92" r="20"/><circle class="a f" cx="90" cy="28" r="13"/><path d="M38 70C40 30 70 6 98 8C120 14 112 48 90 48C74 48 66 34 72 22" stroke-dasharray="7 6"/><path class="f" d="M50 34L62 32L56 43Z"/>',
   'light-disc':
     '<circle cx="54" cy="66" r="44"/><circle cx="54" cy="66" r="10"/><path d="M54 40A26 26 0 0 0 28 66M54 92A26 26 0 0 0 80 66"/><path class="a" d="M110 8L76 44"/><circle class="a f" cx="75" cy="45" r="5"/>',
+  bridge:
+    '<path d="M6 48H114M6 58H114M26 58V94M60 58V94M94 58V94M18 94H34M52 94H68M86 94H102"/><path class="a" d="M26 58C34 72 52 72 60 58C68 72 86 72 94 58"/><path d="M6 108C16 102 26 114 36 108S56 102 66 108S86 114 96 108S110 104 114 108"/>',
+  rocket:
+    '<path d="M60 8C76 24 78 46 76 78H44C42 46 44 24 60 8ZM44 58L28 80V92L45 84M76 58L92 80V92L75 84"/><circle cx="60" cy="42" r="8"/><path class="a f" d="M50 86H70L60 114Z"/>',
+  heart:
+    '<path d="M60 104C24 78 10 60 14 38C18 16 48 12 60 34C72 12 102 16 106 38C110 60 96 78 60 104Z"/><path class="a" d="M22 58H42L50 42L62 76L70 58H98"/>',
+  computer:
+    '<path d="M10 14H46V106H10ZM74 14H110V106H74ZM46 84H74M46 94H74M18 88H38M18 96H38M82 88H102M82 96H102"/><path d="M20 72V38C20 26 36 26 36 38V72ZM84 72V38C84 26 100 26 100 38V72Z"/><path class="a" d="M28 70V44M92 70V44M50 34L60 24L70 34M60 24V60"/>',
+  'sea-drone':
+    '<path d="M8 66H112L96 88H28ZM40 66L48 52H74L80 66M58 52V28"/><circle class="a f" cx="58" cy="24" r="6"/><path class="a" d="M42 26C42 6 74 6 74 26"/><path d="M6 104C16 98 26 110 36 104S56 98 66 104S86 110 96 104S110 100 114 104"/>',
 };

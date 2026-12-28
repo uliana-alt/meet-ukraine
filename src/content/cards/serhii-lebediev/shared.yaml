@@ -1,0 +1,18 @@
+after: engineering
+kind: person
+tags: [engineering]
+art: computer
+facts: [mesm-start, mesm-tubes]
+sources:
+  - title: 'МЕОМ: перший компʼютер континентальної Європи'
+    publisher: 'UA Computing'
+    url: https://uacomputing.com/stories/mesm/
+    accessed: 2026-12-28
+  - title: 'MESM'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/MESM
+    accessed: 2026-12-28
+  - title: 'Історія української науковиці Катерини Ющенко'
+    publisher: 'DOU'
+    url: https://dou.ua/lenta/interviews/about-kateryna-yushchenko/
+    accessed: 2026-12-25

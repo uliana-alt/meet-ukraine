@@ -1470,67 +1470,6 @@
       max-inline-size: var(--text);
     }
 
-    /* Tiles, each with a small drawing: see components/art/icons.ts */
-    & .tiles {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
-      gap: 1rem;
-      margin-block: 1.5rem 3rem;
-      padding: 0;
-      list-style: none;
-    }
-
-    & .tiles li {
-      margin: 0;
-      padding: 1.5rem;
-      border-radius: 1rem;
-      background: linear-gradient(var(--night), var(--day));
-      color: #fff;
-    }
-
-    & .tiles svg {
-      inline-size: 7rem;
-      block-size: 7rem;
-    }
-
-    & .tiles h3 {
-      margin-block: 0.75rem 0.4rem;
-      font-size: 1.6rem;
-      line-height: 1.15;
-    }
-
-    & .tiles p {
-      margin: 0;
-      font-size: 1.125rem;
-      line-height: 1.45;
-    }
-
-    & .tiles a {
-      color: inherit;
-    }
-
-    /* The whole tile is the link to its story */
-    & .tiles li {
-      position: relative;
-    }
-
-    & .tiles h3 a::after {
-      position: absolute;
-      inset: 0;
-      content: '';
-    }
-
-    & .tiles li:has(a:focus-visible) {
-      outline: 0.2rem solid var(--ink);
-      outline-offset: 0.2rem;
-    }
-
-    @media (min-width: 60rem) {
-      & .tiles {
-        grid-template-columns: repeat(var(--columns), 1fr);
-      }
-    }
-
     /* Cards that lead to a hashtag. They load nothing from the networks. */
     & > .networks {
       display: grid;
@@ -1596,6 +1535,89 @@
     & > :is(ul, ol) {
       font-size: 1.25rem;
       line-height: 1.6;
+    }
+  }
+
+  /* On guides, and at the end of a chapter */
+  & :is(.guide-page, .more) {
+    /* Tiles, each with a small drawing: see components/art/icons.ts */
+    & .tiles {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+      gap: 1rem;
+      margin-block: 1.5rem 3rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    & .tiles li {
+      margin: 0;
+      padding: 1.5rem;
+      border-radius: 1rem;
+      background: linear-gradient(var(--night), var(--day));
+      color: #fff;
+    }
+
+    & .tiles svg {
+      inline-size: 7rem;
+      block-size: 7rem;
+    }
+
+    & .tiles :is(h2, h3) {
+      margin-block: 0.75rem 0.4rem;
+      font-size: 1.6rem;
+      line-height: 1.15;
+    }
+
+    & .tiles p {
+      margin: 0;
+      font-size: 1.125rem;
+      line-height: 1.45;
+    }
+
+    & .tiles a {
+      color: inherit;
+    }
+
+    /* The whole tile is the link to its story */
+    & .tiles li {
+      position: relative;
+    }
+
+    & .tiles :is(h2, h3) a::after {
+      position: absolute;
+      inset: 0;
+      content: '';
+    }
+
+    & .tiles li:has(a:focus-visible) {
+      outline: 0.2rem solid var(--ink);
+      outline-offset: 0.2rem;
+    }
+
+    @media (min-width: 60rem) {
+      & .tiles {
+        grid-template-columns: repeat(var(--columns), 1fr);
+      }
+    }
+  }
+
+  & .more {
+    max-inline-size: var(--page);
+    padding: 3rem var(--edge) 0;
+    --columns: 3;
+  }
+
+  /* A chapter without a drawing needs no sky to look at */
+  & .opener:not(.home, :has(svg, img)) {
+    min-block-size: auto;
+
+    & h1 + p {
+      margin-block-start: 2rem;
+    }
+
+    & p {
+      color: #fff;
     }
   }
 

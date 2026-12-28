@@ -38,6 +38,11 @@ const html = splitSections(chapter.text.rendered?.html ?? '');
 const cards = (await getCards(locale)).filter(
   ({ shared }) => shared.data.after?.id === chapter.slug,
 );
+const stories = cards.filter(({ shared }) => shared.data.kind === 'famous');
+// People and longer stories stand together as small tiles.
+const more = ['person', 'story'].flatMap((kind) =>
+  cards.filter(({ shared }) => shared.data.kind === kind),
+);
 const say = await getPronouncer(locale);
 // In page order, because only the first appearance gets a pronunciation.
 const introHtml = say.inText(intro);
@@ -104,9 +109,26 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
       />
     </div>
   </article>
-  {cards.map((card) => (
+  {stories.map((card) => (
     <CardTeaser card={card} locale={locale} />
   ))}
+  {more.length > 0 && (
+    <section class="wrap more">
+      <ul class="tiles" role="list">
+        {more.map(({ slug, text, shared }) => (
+          <li>
+            {shared.data.art && <Art name={shared.data.art} locale={locale} />}
+            <h2>
+              <a href={getRelativeLocaleUrl(locale, `cards/${slug}`)}>
+                {text.data.title}
+              </a>
+            </h2>
+            <p>{text.data.description}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
   <nav class="wrap onward" aria-label={t('chapter.label')}>
     {next && (
       <p>

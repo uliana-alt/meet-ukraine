@@ -2,3 +2,45 @@ order: 10
 core: false
 sections:
   - {}
+  - art: weld
+  - art: phone
+    apps: [gitlab, grammarly, diia]
+  - {}
+  - {}
+sources:
+  - title: 'Кучма Леонід Данилович'
+    publisher: 'Енциклопедія Сучасної України'
+    url: https://www.esu.com.ua/pdf/file/52465.pdf
+    accessed: 2026-12-28
+  - title: 'Леонід Кучма'
+    publisher: 'Знаки'
+    url: https://znaki.fm/uk/persons/leonid-kuchma/
+    accessed: 2026-12-28
+  - title: 'Їм відомий шлях до зірок'
+    publisher: 'Урядовий курʼєр'
+    url: https://ukurier.gov.ua/uk/articles/yim-vidomij-shlyah-do-zirok/
+    accessed: 2026-12-28
+  - title: 'Код економіки: дослідження впливу ІТ на галузі країни'
+    publisher: 'IT Ukraine Association'
+    url: https://itukraine.org.ua/asotsiatsiya-it-ukraine-predstavila-kod-ekonomiki-kompleksne-doslidzhennya-vplivu-it-na-galuzi-krayini/
+    accessed: 2026-12-28
+  - title: 'Які комплектуючі для європейських авто виробляються в Україні: карта'
+    publisher: '24 Канал'
+    url: https://auto.24tv.ua/komplektuiuchi_dlia_avto_yevropy_vyrobliaiut_ukraini_karta_n31827
+    accessed: 2026-12-28
+  - title: 'Зроблено в Україні: які міжнародні бренди виробляють свій товар на українських потужностях'
+    publisher: 'RAU'
+    url: https://rau.ua/news/ukraini-brendi-virobljajut/
+    accessed: 2026-12-28
+  - title: 'Nestlé запустила першу виробничу лінію на новій фабриці на Волині'
+    publisher: 'Економічна правда'
+    url: https://epravda.com.ua/projects/nestle-zapustila-815344/
+    accessed: 2026-12-28
+read:
+  en:
+    - 'https://ukurier.gov.ua/uk/articles/yim-vidomij-shlyah-do-zirok/'
+  uk:
+    - 'https://itukraine.org.ua/asotsiatsiya-it-ukraine-predstavila-kod-ekonomiki-kompleksne-doslidzhennya-vplivu-it-na-galuzi-krayini/'
+    - 'https://auto.24tv.ua/komplektuiuchi_dlia_avto_yevropy_vyrobliaiut_ukraini_karta_n31827'
+    - 'https://epravda.com.ua/projects/nestle-zapustila-815344/'
+    - 'https://ukurier.gov.ua/uk/articles/yim-vidomij-shlyah-do-zirok/'

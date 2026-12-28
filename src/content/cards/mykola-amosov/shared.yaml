@@ -1,0 +1,13 @@
+after: engineering
+kind: person
+tags: [science]
+art: heart
+sources:
+  - title: 'Амосов Микола Михайлович'
+    publisher: 'Енциклопедія Сучасної України'
+    url: https://esu.com.ua/article-44017
+    accessed: 2026-12-28
+  - title: 'Біокібернетика Миколи Амосова'
+    publisher: 'UA Computing'
+    url: https://uacomputing.com/stories/nikolay-amosovs-bio-cybernetics/
+    accessed: 2026-12-25

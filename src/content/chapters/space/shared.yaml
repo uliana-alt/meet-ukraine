@@ -147,6 +147,10 @@ sources:
     publisher: 'NASA'
     url: https://ntrs.nasa.gov/citations/20240007238
     accessed: 2026-12-27
+  - title: 'Їм відомий шлях до зірок'
+    publisher: 'Урядовий курʼєр'
+    url: https://ukurier.gov.ua/uk/articles/yim-vidomij-shlyah-do-zirok/
+    accessed: 2026-12-28
 read:
   en:
     - 'https://www.nasa.gov/wp-content/uploads/2023/04/sp-4504-enchanted-rendezvous.pdf'

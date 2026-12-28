@@ -1,0 +1,22 @@
+after: engineering
+kind: person
+tags: [engineering]
+art: helicopter
+facts: [sikorsky-vs300]
+sources:
+  - title: 'Igor Sikorsky'
+    publisher: 'Igor I. Sikorsky Historical Archives'
+    url: https://sikorskyarchives.com/home/igor-sikorsky/
+    accessed: 2026-12-28
+  - title: 'Ігор Сікорський'
+    publisher: 'Parafia'
+    url: https://parafia.org.ua/person/sikorskyj-ihor/
+    accessed: 2026-12-25
+  - title: 'Igor Sikorsky and Sergei Rachmaninoff'
+    publisher: 'Igor I. Sikorsky Historical Archives'
+    url: https://sikorskyarchives.com/igor-sikorsky-sergei-rachmaninoff/
+    accessed: 2026-12-25
+  - title: 'First helicopter hoist rescue'
+    publisher: 'Guinness World Records'
+    url: https://www.guinnessworldrecords.com/world-records/761154-first-helicopter-hoist-rescue
+    accessed: 2026-12-28

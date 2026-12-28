@@ -1,0 +1,42 @@
+after: engineering
+kind: story
+tags: [engineering]
+art: sea-drone
+sources:
+  - title: 'За допомогою морського дрона Magura V5 вперше знищили гелікоптер Мі-8'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/news-hur-magura-v5-znyshchennya-helikopter-mi-8/33258967.html
+    accessed: 2026-12-28
+  - title: 'СБУ продемонструвала нове покоління морських дронів Sea Baby'
+    publisher: 'Інтерфакс-Україна'
+    url: https://interfax.com.ua/news/general/1114579.html
+    accessed: 2026-12-28
+  - title: 'Наземні роботи понад 200 тисяч разів замінили військових на фронті'
+    publisher: 'ТСН'
+    url: https://tsn.ua/ato/nazemni-roboty-ponad-200-tysiach-raziv-zaminyly-viyskovykh-na-fronti-shcho-yim-doruchaiut-3238839.html
+    accessed: 2026-12-28
+  - title: 'Українська система «Дельта» пройшла тести НАТО'
+    publisher: 'Тексти'
+    url: https://texty.org.ua/fragments/110137/ukrayinska-systema-delta-projshla-testy-nato-vazhlyvi-podrobyci/
+    accessed: 2026-12-28
+  - title: 'Brave1: Ukraine’s defense tech cluster'
+    publisher: 'Міністерство оборони України'
+    url: https://mod.gov.ua/en/explainers/brave1-ukraine-defense-tech-cluster
+    accessed: 2026-12-28
+  - title: 'Перший український бойовий дрон серійно виготовлятиметься у країні НАТО'
+    publisher: 'dev.ua'
+    url: https://dev.ua/news/ukraina-ta-velyka-brytaniia-spilne-vyrobliatymut-drony-perekhopliuvachi-1761465089
+    accessed: 2026-12-28
+  - title: 'Українські дрони middle strike та deep strike вироблятимуть у Британії'
+    publisher: 'Українська правда'
+    url: https://www.pravda.com.ua/news/2026/11/21/8063992/
+    accessed: 2026-12-28
+read:
+  en:
+    - 'https://mod.gov.ua/en/explainers/brave1-ukraine-defense-tech-cluster'
+  uk:
+    - 'https://www.radiosvoboda.org/a/news-hur-magura-v5-znyshchennya-helikopter-mi-8/33258967.html'
+    - 'https://interfax.com.ua/news/general/1114579.html'
+    - 'https://tsn.ua/ato/nazemni-roboty-ponad-200-tysiach-raziv-zaminyly-viyskovykh-na-fronti-shcho-yim-doruchaiut-3238839.html'
+    - 'https://texty.org.ua/fragments/110137/ukrayinska-systema-delta-projshla-testy-nato-vazhlyvi-podrobyci/'
+    - 'https://mod.gov.ua/en/explainers/brave1-ukraine-defense-tech-cluster'

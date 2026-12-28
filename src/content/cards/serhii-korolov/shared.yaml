@@ -1,0 +1,22 @@
+after: engineering
+kind: person
+tags: [engineering]
+art: rocket
+facts: [sputnik-launch]
+sources:
+  - title: 'Корольов Сергій Павлович'
+    publisher: 'Енциклопедія Сучасної України'
+    url: https://esu.com.ua/article-5104
+    accessed: 2026-12-25
+  - title: 'Корольов Сергій Павлович'
+    publisher: 'Енциклопедія історії України'
+    url: https://www.history.org.ua/?termin=Korolov_S
+    accessed: 2026-12-25
+  - title: 'Людина Всесвіту. С. Корольов'
+    publisher: 'Управління культури Житомирської ОДА'
+    url: https://www.libertyspace.org.ua/wp-content/uploads/2020/05/liudyna-vsesvitu.-s.-korolov.pdf
+    accessed: 2026-12-25
+  - title: 'Перша пісня, яка лунала в космосі'
+    publisher: 'Накипіло'
+    url: https://nakypilo.ua/novyny/dyvlius-ya-na-nebo-ta-y-dumku-hadaiu-persha-pisnia-yaka-lunala-v-kosmosi/
+    accessed: 2026-12-25

@@ -74,7 +74,7 @@ export async function getPreviewPages(): Promise<PreviewPage[]> {
       for (const { slug, text, shared } of await getCards(locale))
         add(`cards/${slug}`, {
           title: text.data.title,
-          label: t('card.label'),
+          label: t(`card.${shared.data.kind}`),
           art: shared.data.art,
         });
       for (const { slug, text, shared } of await getGuides(locale))

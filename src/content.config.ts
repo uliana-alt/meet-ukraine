@@ -75,6 +75,8 @@ export const collections = {
     schema: z.strictObject({
       /** The chapter this card follows. Leave it out for a card that only a guide leads to. */
       after: reference('chapters').optional(),
+      /** What the page is about. Only `famous` ones join the homepage. */
+      kind: z.enum(['famous', 'person', 'story']).default('famous'),
       /** The guide that leads to this card. The card links back to it. */
       guide: reference('guides').optional(),
       /** Its place among the cards the homepage shows first. The others are folded. */

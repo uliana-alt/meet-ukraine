@@ -177,11 +177,13 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 **Asked for by the owner on 28 December 2026.** Ukrainian only for now.
 
 - [x] A page for each invention: cards with `guide: ukrainian-inventions`
-- [ ] `space`: add the Pivdenne design office in Dnipro, over 1,100 spacecraft launched and over 400 of its own satellites (the owner's figures, check them)
-- [ ] `air`: the flight academy in Kropyvnytskyi, where foreigners still come to learn
-- [ ] `engineering`: begin with a president who was an engineer (Leonid Kuchma), the strength of Ukrainian engineering then and now, software, other inventions, and international companies that make things in Ukraine
-- [ ] Separate pages: Ihor Sikorsky, Yevhen Paton, Serhii Korolov, Mykola Amosov, Serhii Lebediev and the MESM computer
-- [ ] A separate page on defence tech: sea drones (Magura V5, Sea Baby), long-range and FPV drones, ground robots, DELTA and machine vision, electronic warfare, Brave1
+- [x] `space`: add the Pivdenne design office in Dnipro, over 1,100 spacecraft launched and over 400 of its own satellites (the owner's figures, check them)
+- [x] `air`: the flight academy in Kropyvnytskyi, where foreigners still come to learn
+- [x] `engineering`: begin with a president who was an engineer (Leonid Kuchma), the strength of Ukrainian engineering then and now, software, other inventions, and international companies that make things in Ukraine
+- [x] Separate pages: Ihor Sikorsky, Yevhen Paton, Serhii Korolov, Mykola Amosov, Serhii Lebediev and the MESM computer
+- [x] A separate page on defence tech: sea drones (Magura V5, Sea Baby), long-range and FPV drones, ground robots, DELTA and machine vision, electronic warfare, Brave1
+
+All of these are first drafts for the owner to read, with sources in `../meet-ukraine-sources/engineering.md`. `engineering` has no `art` in `shared.yaml` yet, so it is not on the homepage. The five people and defence tech are cards with `after: engineering` and `kind: person` or `story`. Specific drones, ground robots and electronic warfare from the owner's list still need checking.
 
 **Seven new pages, approved by the owner on 27 December 2026, but not to be started yet.** The order is: the review of every page (myth-busting out, new facts in), then the owner's own review of the pages, then the new pages, so that all the writing rules are settled first. The pages: the Ukrainian language, Christmas, symbols, how old Ukraine is, famous people born in Ukraine, names, folklore. “How old is Ukraine?” is a full chapter (`history`), which answers the question directly near the top; the others are guides unless the owner says otherwise. The evidence and the dates are in `../meet-ukraine-launch/search-plan.md`.
 

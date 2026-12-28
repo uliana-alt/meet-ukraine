@@ -23,7 +23,7 @@ const { title, description } = card.text.data;
   )}
   {card.shared.data.art && <Art name={card.shared.data.art} locale={locale} />}
   <div>
-    <p>{t('card.label')}</p>
+    <p>{t(`card.${card.shared.data.kind}`)}</p>
     <h2>
       <a href={getRelativeLocaleUrl(locale, `cards/${card.slug}`)}>{title}</a>
     </h2>
