@@ -1316,7 +1316,10 @@
     /* The line of years needs the whole width */
     &:has(.art-ages) {
       grid-template-columns: minmax(0, 1fr);
-      color: #fff;
+
+      & p {
+        color: #fff;
+      }
     }
   }
 
