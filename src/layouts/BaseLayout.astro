@@ -155,7 +155,11 @@ const structuredData = {
       {t('a11y.skipToContent')}
     </a>
     <header class="site">
-      <a href={getRelativeLocaleUrl(locale)}>{siteConfig.name}</a>
+      {path !== '' && (
+        <a class="home" href={getRelativeLocaleUrl(locale)}>
+          {t('nav.home')}
+        </a>
+      )}
       <LanguageSwitcher locale={locale} path={path} available={available} />
     </header>
     <main id="content" tabindex="-1">

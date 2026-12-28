@@ -21,6 +21,11 @@
 }
 
 :root {
+  /* The languages stay on the far side when there is no link home */
+  & header.site > :last-child {
+    margin-inline-start: auto;
+  }
+
   & header.site {
     padding-inline: var(--bar);
     background: var(--night);
