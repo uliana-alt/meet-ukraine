@@ -3,9 +3,8 @@ core: true
 art: mriya
 leadPhoto: white-house
 sections:
-  - album: [sikorsky]
+  - album: [sikorsky, sikorsky-grand]
   - art: flight
-    album: [sikorsky-grand]
   - album: [sikorsky-vs300]
   - album: [antonov-stamp, an2, ruslan-ramp]
   - art: scale
