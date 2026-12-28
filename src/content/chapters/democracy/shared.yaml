@@ -7,7 +7,7 @@ sections:
   - art: council
   - photo: orlyk-manuscript
     facts: [orlyk-treaty]
-  - {}
+  - photo: karbovanets-1917
   - art: tents
     facts: [granite-students, independence-yes, independence-crimea]
   - facts: [orange-revote]
@@ -165,6 +165,10 @@ sources:
   - title: 'Stadtrecht'
     publisher: 'Wien Geschichte Wiki, Stadt Wien'
     url: https://www.geschichtewiki.wien.gv.at/Stadtrecht
+    accessed: 2026-12-28
+  - title: 'Державний кредитовий білет 100 карбованців'
+    publisher: 'Національний музей історії України'
+    url: https://kyiv.ua.museum-digital.org/object/12779
     accessed: 2026-12-28
   - title: 'Віче'
     publisher: 'Енциклопедія історії України'

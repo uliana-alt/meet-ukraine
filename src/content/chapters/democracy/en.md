@@ -24,18 +24,19 @@ In a Ukrainian village, a family farmed its own holding. And after peasants join
 
 The dates bear it out. In 1068 the people of Kyiv met at a viche, a public assembly, threw out Prince Iziaslav and put another man on the throne. Later, one Ukrainian town after another received Magdeburg law, the right to its own council and its own court. It was born in the German city of Magdeburg and spread across Central and Eastern Europe. London, Vienna and New York gained self-government through charters of their own. **Here is when some famous cities won the right to run their own affairs.**
 
-| Year                        | City      | What it received                      |
-| :-------------------------- | :-------- | :------------------------------------ |
-| 1215                        | London    | The right to elect a mayor every year |
-| 1221                        | Vienna    | Its first city charter                |
-| 1257                        | Kraków    | Magdeburg law                         |
-| **1356**                    | **Lviv**  | **Magdeburg law**                     |
-| 1387                        | Vilnius   | Magdeburg law                         |
-| **1432**                    | **Lutsk** | **Magdeburg law**                     |
-| **End of the 15th century** | **Kyiv**  | **Magdeburg law**                     |
-| 1653                        | New York  | Its first city government             |
+| Year                        | City        | What it received                                  |
+| :-------------------------- | :---------- | :------------------------------------------------ |
+| 1215                        | London      | The right to elect a mayor every year             |
+| 1221                        | Vienna      | Its first city charter                            |
+| 1257                        | Kraków      | Magdeburg law                                     |
+| **1356**                    | **Lviv**    | **Magdeburg law**                                 |
+| 1387                        | Vilnius     | Magdeburg law                                     |
+| **1432**                    | **Lutsk**   | **Magdeburg law**                                 |
+| **End of the 15th century** | **Kyiv**    | **Magdeburg law**                                 |
+| 1653                        | New York    | Its first city government                         |
+| **1752**                    | **Poltava** | **Magdeburg law, from Hetman Kyrylo Rozumovskyi** |
 
-By the early 1640s most towns of Ukraine west of the Dnipro lived by Magdeburg law, and in 1752 Hetman Kyrylo Rozumovskyi granted it to Poltava.
+By the early 1640s most towns of Ukraine west of the Dnipro lived by Magdeburg law.
 
 **Each nation took its own road to freedom. Here are a few steps along the way.**
 
@@ -92,11 +93,11 @@ On 5 January 1918 the Ukrainian People's Republic put its first banknote into ci
 
 It was printed in a hurry. The back came out upside down, and the yellow paper earned the notes a nickname: fried eggs.
 
-That same month the republic declared independence. On the very same day its parliament passed a law allowing Russians, Jews and Poles to run their own national affairs. The government had three separate ministers, for Russian, Polish and Jewish affairs. The last of them was named Moshe Zilberfarb.
+That same month the republic declared independence. On the very same day its parliament passed a law allowing Russians, Jews and Poles to run their own national affairs. The government had three separate ministers, for Russian, Polish and Jewish affairs.
 
 A young state could have begun with anything. **This one began by greeting everybody.**
 
-## Granite
+## The Revolution on Granite
 
 Ten in the morning, 2 October 1990. Students are arriving on Kyiv's main square in small groups, some from their universities, some straight off the train. They pull sleeping bags out of their rucksacks, spread them on the granite slabs and announce a hunger strike. There are a hundred and eight of them. The square is named after the October Revolution, Lenin stands over it, and all around is the Soviet Union.
 

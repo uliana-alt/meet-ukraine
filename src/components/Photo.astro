@@ -26,6 +26,7 @@ if (photo.kind === 'placeholder' && !siteConfig.includeDrafts)
       formats={['avif', 'webp']}
       widths={[480, 960, 1600, 2400]}
       sizes="100vw"
+      style={`--own-width: ${photo.file.width}px`}
       loading={priority ? 'eager' : 'lazy'}
       fetchpriority={priority ? 'high' : 'auto'}
     />

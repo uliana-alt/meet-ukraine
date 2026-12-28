@@ -1357,7 +1357,8 @@
 
     & img {
       inline-size: 100%;
-      max-inline-size: 56rem;
+      /* Never wider than the file itself, or it blurs */
+      max-inline-size: min(56rem, var(--own-width, 56rem));
       block-size: auto;
     }
   }
