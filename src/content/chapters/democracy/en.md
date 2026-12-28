@@ -135,14 +135,15 @@ On 3 December the Supreme Court ordered the vote to be held again. On 26 Decembe
 
 On 21 November 2013 the government halted its preparations for an agreement with the European Union. That evening a journalist, Mustafa Nayyem, wrote on Facebook:
 
-> “We're meeting at 22:30 by the Independence monument. Dress warmly, bring umbrellas, tea, coffee, a good mood and friends.”
-> (<span lang="uk">«Зустрічаємося о 22:30 під монументом Незалежності. Одягайтеся тепло, беріть парасольки, чай, каву, гарний настрій і друзів»</span>)
->
-> Mustafa Nayyem, 21 November 2013
+<blockquote class="post" cite="https://www.facebook.com/Mustafanayyem/posts/10201178184682761">
+<p class="by"><strong>Mustafa Nayyem</strong> <span>21 November 2013</span></p>
+<p>We're meeting at 22:30 by the Independence monument. Dress warmly, bring umbrellas, tea, coffee, a good mood and friends.</p>
+<p><a href="https://www.facebook.com/Mustafanayyem/posts/10201178184682761">Open the post on Facebook (in Russian)</a></p>
+</blockquote>
 
 It reads like an invitation to a stroll. What followed was a protest that lasted ninety-four days.
 
-On 7 December a piano appeared in front of the line of police guarding the president's offices. It had been bought second-hand and painted blue and yellow overnight in a garage, and the police had been told it was on its way to somebody's home. Markiian Matsekh, aged twenty-two, took off his jacket, sat down facing the riot shields and played Chopin. In the cold his fingers would hardly move, so the concert lasted a minute and a half. The photograph went round the world. Soon there were pianos on Khreshchatyk too, and ten years later passers-by were still playing the street pianos of central Kyiv.
+On 7 December a piano appeared in front of the line of police guarding the president's offices. It had been bought second-hand and painted overnight in a garage in blue and yellow, the colours of the Ukrainian flag, and the police had been told it was on its way to somebody's home. Markiian Matsekh, aged twenty-two, took off his jacket, sat down facing the riot shields and played Chopin. In the cold his fingers would hardly move, so the concert lasted a minute and a half. The photograph went round the world. Soon there were pianos on Khreshchatyk too, and ten years later passers-by were still playing the street pianos of central Kyiv.
 
 On the night of 10 to 11 December, security forces surrounded the square. Only a few hundred people were left on it. Then, above the city, the bells of St Michael's Golden-Domed Cathedral began to ring. Ivan Sydor, a young bell-ringer, was using the biggest ones, because they carry furthest. He rang for more than four hours, until his hands bled.
 
@@ -150,9 +151,9 @@ The last time these bells sounded the alarm, people say, was in 1240, when the M
 
 **And Kyiv woke up.** From every end of the city people set out for the centre on foot, in the middle of a winter's night. Within an hour there were thousands of them. The security forces pulled back.
 
-The Maidan lived like a small town, with a kitchen, a library and even an open university. That same winter, these people were shot at. The country named the hundred and seven who died the Heroes of the Heavenly Hundred, and remembers each of them by name. The Maidan did not give way, and on 22 February 2014 Ukraine learned that the president had fled.
+The Maidan lived like a small town, with a kitchen, a library and even a university, with lectures for the protesters right there on the square. That same winter, these people were shot at. The country named the hundred and seven who died the Heroes of the Heavenly Hundred, and remembers each of them by name. The Maidan did not give way, and on 22 February 2014 Ukraine learned that the president had fled.
 
-Ukrainians call that winter the Revolution of Dignity.
+Ukrainians call that winter the Revolution of Dignity. A documentary about it, [Winter on Fire](https://www.netflix.com/title/80031666), is on Netflix.
 
 ## Knowing how to lose
 

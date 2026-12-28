@@ -10,8 +10,10 @@ sections:
   - photo: karbovanets-1917
   - art: tents
     facts: [granite-students, independence-yes, independence-crimea]
-  - facts: [orange-revote]
-  - art: bell
+  - photo: orange-maidan
+    facts: [orange-revote]
+  - photo: dignity-khreshchatyk
+    art: bell
   - facts: [debate-crowd]
 sources:
   - title: 'Ведуча сурдоперекладу УТ-1 Наталя Дмитрук розповіла 100-тисячній аудиторії глухих українців про фальсифікацію виборів'
