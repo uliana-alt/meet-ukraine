@@ -1471,6 +1471,22 @@
       padding-inline: var(--edge);
     }
 
+    /* These headings open a whole group of stories, so they stand out more */
+    &:has(> .tiles) > h2 {
+      margin-block: 4.5rem 1.5rem;
+      font-size: clamp(2.25rem, 4.5vw, 3.25rem);
+      line-height: 1.1;
+
+      &::before {
+        display: block;
+        inline-size: 5rem;
+        block-size: 0.5rem;
+        margin-block-end: 1.25rem;
+        background: var(--sun);
+        content: '';
+      }
+    }
+
     &:has(> .tiles) > p {
       max-inline-size: var(--text);
     }
