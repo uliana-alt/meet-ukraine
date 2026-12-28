@@ -1491,24 +1491,6 @@
     & .tiles svg {
       inline-size: 7rem;
       block-size: 7rem;
-      fill: none;
-      stroke: currentcolor;
-      stroke-width: 4;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    & .tiles svg .a {
-      stroke: var(--sun);
-    }
-
-    & .tiles svg .f {
-      fill: currentcolor;
-      stroke: none;
-    }
-
-    & .tiles svg .a.f {
-      fill: var(--sun);
     }
 
     & .tiles h3 {
@@ -1525,6 +1507,22 @@
 
     & .tiles a {
       color: inherit;
+    }
+
+    /* The whole tile is the link to its story */
+    & .tiles li {
+      position: relative;
+    }
+
+    & .tiles h3 a::after {
+      position: absolute;
+      inset: 0;
+      content: '';
+    }
+
+    & .tiles li:has(a:focus-visible) {
+      outline: 0.2rem solid var(--ink);
+      outline-offset: 0.2rem;
     }
 
     @media (min-width: 60rem) {

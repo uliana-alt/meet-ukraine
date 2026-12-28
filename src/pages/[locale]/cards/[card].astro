@@ -6,7 +6,7 @@ import CardTags from '../../../components/CardTags.astro';
 import FactList from '../../../components/FactList.astro';
 import Photo from '../../../components/Photo.astro';
 import SourceList from '../../../components/SourceList.astro';
-import { getCards, getPronouncer } from '../../../content';
+import { getCards, getGuides, getPronouncer } from '../../../content';
 import { localePaths, useTranslations } from '../../../i18n';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 
@@ -27,6 +27,9 @@ const { card } = Astro.props;
 const t = useTranslations(locale);
 const { title, description, intro, search, status } = card.text.data;
 const { apps, art, photo, read, sources } = card.shared.data;
+const guide = (await getGuides(locale)).find(
+  ({ slug }) => slug === card.shared.data.guide?.id,
+);
 const facts = card.shared.data.facts.map(({ id }) => id);
 const say = await getPronouncer(locale);
 // In page order, because only the first appearance gets a pronunciation.
@@ -62,6 +65,13 @@ const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
     </div>
   </article>
   <nav class="wrap" aria-label={t('chapter.label')}>
+    {guide && (
+      <p>
+        <a href={getRelativeLocaleUrl(locale, `guides/${guide.slug}`)}>
+          {guide.text.data.title}
+        </a>
+      </p>
+    )}
     <p>
       <a href={getRelativeLocaleUrl(locale)}>{t('chapter.all')}</a>
     </p>

@@ -174,6 +174,15 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 **Comparisons with what readers know are on every page that needs one** (27 December 2026). The evidence is in `../meet-ukraine-sources/additions/comparisons.md`. The Ukrainian texts have been reread for sentences that do not connect, and the same places were changed in English. The owner is now reviewing the pages. The opener of `overview` was redesigned (map beside the title). It was then rewritten in Ukrainian as one short overview of the whole country (map of Europe, table, the breadbasket, map of five cities, a map of Rus, a timeline of city ages, what Ukrainians can do). The English follows only when the owner has approved the Ukrainian: the English text there now is a first draft with the same sections. Still to do: reread the English texts in full. **Rankings:** the owner sent Ukraine's places in the Global Innovation Index and asked for a page of their own: the guide `ukraine-in-rankings`, a draft in both languages. The checked table is in `../meet-ukraine-sources/additions/rankings-gii-2026.md`. The index is new every year, so the page needs updating each autumn. **The owner will have the `land` (Chornozem) chapter rewritten** (27 December 2026): export figures already checked for it are at the end of `../meet-ukraine-sources/additions/chapters-overview.md`.
 
+**Asked for by the owner on 28 December 2026.** Ukrainian only for now.
+
+- [x] A page for each invention: cards with `guide: ukrainian-inventions`
+- [ ] `space`: add the Pivdenne design office in Dnipro, over 1,100 spacecraft launched and over 400 of its own satellites (the owner's figures, check them)
+- [ ] `air`: the flight academy in Kropyvnytskyi, where foreigners still come to learn
+- [ ] `engineering`: begin with a president who was an engineer (Leonid Kuchma), the strength of Ukrainian engineering then and now, software, other inventions, and international companies that make things in Ukraine
+- [ ] Separate pages: Ihor Sikorsky, Yevhen Paton, Serhii Korolov, Mykola Amosov, Serhii Lebediev and the MESM computer
+- [ ] A separate page on defence tech: sea drones (Magura V5, Sea Baby), long-range and FPV drones, ground robots, DELTA and machine vision, electronic warfare, Brave1
+
 **Seven new pages, approved by the owner on 27 December 2026, but not to be started yet.** The order is: the review of every page (myth-busting out, new facts in), then the owner's own review of the pages, then the new pages, so that all the writing rules are settled first. The pages: the Ukrainian language, Christmas, symbols, how old Ukraine is, famous people born in Ukraine, names, folklore. “How old is Ukraine?” is a full chapter (`history`), which answers the question directly near the top; the others are guides unless the owner says otherwise. The evidence and the dates are in `../meet-ukraine-launch/search-plan.md`.
 
 1. The owner's list above.

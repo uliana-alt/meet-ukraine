@@ -81,7 +81,7 @@ async function loadModel(): Promise<ContentModel> {
         {
           name: `cards/${id}`,
           core: false,
-          after: data.after.id,
+          after: data.after?.id,
           photos: data.photo ? [data.photo.id] : [],
           facts: ids(data.facts),
           texts: cardTexts[id] ?? {},

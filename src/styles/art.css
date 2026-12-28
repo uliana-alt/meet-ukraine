@@ -320,6 +320,28 @@
   }
 }
 
+/* Small drawings from icons.ts, in tiles and large on a page of their own */
+:is(.tiles svg, .art-icon) {
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+:is(.tiles svg, .art-icon) .a {
+  stroke: var(--sun);
+}
+
+:is(.tiles svg, .art-icon) .f {
+  fill: currentcolor;
+  stroke: none;
+}
+
+:is(.tiles svg, .art-icon) .a.f {
+  fill: var(--sun);
+}
+
 /* The outline of Ukraine alone */
 .art-country path {
   fill: var(--sun);

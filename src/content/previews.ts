@@ -11,6 +11,7 @@ import {
   getPlaces,
   getPronunciation,
 } from './index';
+import type { IconName } from '../components/art/icons';
 import type { ArtName } from './schemas';
 
 export interface PreviewPage {
@@ -19,7 +20,7 @@ export interface PreviewPage {
   locale: string;
   title: string;
   label?: string;
-  art?: ArtName;
+  art?: ArtName | IconName;
   /** Shows the outline of Ukraine instead of a drawing. */
   map?: boolean;
 }

@@ -36,7 +36,7 @@ const { title, description, intro, search, status } = chapter.text.data;
 const { art, cover, read, sections, sources } = chapter.shared.data;
 const html = splitSections(chapter.text.rendered?.html ?? '');
 const cards = (await getCards(locale)).filter(
-  ({ shared }) => shared.data.after.id === chapter.slug,
+  ({ shared }) => shared.data.after?.id === chapter.slug,
 );
 const say = await getPronouncer(locale);
 // In page order, because only the first appearance gets a pronunciation.

@@ -6,6 +6,7 @@ import type { ArtName } from '../../content/schemas';
 import { useTranslations, type UiKey } from '../../i18n';
 import { formatFactValue } from '../../i18n/format';
 import { europe } from './europe';
+import { icons, type IconName } from './icons';
 import { rus } from './rus';
 import { bellTower, cathedral, church, glints, trees } from './lavra';
 import { areas, outlines } from './outlines';
@@ -14,7 +15,7 @@ import { rocketPaths, type RocketName } from './rockets';
 import { cells, size as city, walkPath } from './voronoi';
 
 interface Props {
-  name: ArtName;
+  name: ArtName | IconName;
   locale: string;
 }
 
@@ -1285,6 +1286,15 @@ const field = Array.from({ length: 60 }, (_, i) => {
       </g>
     ))}
   </svg>
+)}
+
+{name in icons && (
+  <svg
+    class="art art-icon"
+    viewBox="0 0 120 120"
+    aria-hidden="true"
+    set:html={icons[name as IconName]}
+  />
 )}
 
 {name === 'country' && (

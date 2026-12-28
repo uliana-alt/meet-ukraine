@@ -73,13 +73,15 @@ export const collections = {
   cards: defineCollection({
     loader: shared('cards'),
     schema: z.strictObject({
-      /** The chapter this card follows. */
-      after: reference('chapters'),
+      /** The chapter this card follows. Leave it out for a card that only a guide leads to. */
+      after: reference('chapters').optional(),
+      /** The guide that leads to this card. The card links back to it. */
+      guide: reference('guides').optional(),
       /** Its place among the cards the homepage shows first. The others are folded. */
       home: z.int().positive().optional(),
       tags: z.array(z.enum(cardTags)).min(1),
       photo: reference('photos').optional(),
-      art: z.enum(artNames).optional(),
+      art: z.enum([...artNames, ...iconNames]).optional(),
       facts: z.array(reference('facts')).default([]),
       /** Links to the apps the card mentions. */
       apps: z.array(z.enum(appNames)).default([]),

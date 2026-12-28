@@ -27,9 +27,9 @@ const chapters = (await getChapters(locale)).filter(
 // The first chapter is where the map at the top leads. The others are tiles.
 const [first, ...tiles] = chapters;
 // The best-known things come first; the rest are folded.
-const cards = (await getCards(locale)).sort(
-  (a, b) => (a.shared.data.home ?? 99) - (b.shared.data.home ?? 99),
-);
+const cards = (await getCards(locale))
+  .filter(({ shared }) => shared.data.after)
+  .sort((a, b) => (a.shared.data.home ?? 99) - (b.shared.data.home ?? 99));
 const shown = cards.filter(({ shared }) => shared.data.home);
 const folded = cards.filter(({ shared }) => !shared.data.home);
 const say = await getPronouncer(locale);

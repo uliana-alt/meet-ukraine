@@ -1,0 +1,17 @@
+guide: ukrainian-inventions
+tags: [engineering]
+art: branches
+facts: [gitlab-first-commit]
+sources:
+  - title: 'The history of GitLab: the tanuki that came out of Ukraine'
+    publisher: 'LinuxPro'
+    url: https://www.linuxpro.com.br/en/2026/09/a-historia-do-gitlab/
+    accessed: 2026-12-28
+  - title: 'The history of GitLab'
+    publisher: 'GitLab'
+    url: https://handbook.gitlab.com/handbook/company/history/
+    accessed: 2026-12-28
+  - title: '10 global companies you didn’t know have Ukrainian roots'
+    publisher: 'The Kyiv Independent'
+    url: https://kyivindependent.com/paypal-whatsapp-grammarly-10-global-companies-you-didnt-know-have-ukrainian-roots/
+    accessed: 2026-12-28

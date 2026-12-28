@@ -1,0 +1,26 @@
+guide: ukrainian-inventions
+tags: [engineering]
+art: passport
+facts: [diia-passport]
+apps: [diia]
+sources:
+  - title: 'Україна — перша держава світу, що повністю узаконила цифрові паспорти у смартфоні'
+    publisher: 'Кабінет Міністрів України'
+    url: https://www.kmu.gov.ua/news/mihajlo-fedorov-ukrayina-persha-derzhava-svitu-v-yakij-cifrovi-pasporti-u-smartfoni-stali-povnimi-yuridichnimi-analogami-zvichajnih-dokumentiv
+    accessed: 2026-12-28
+  - title: 'Електронні паспорти прирівняно до паперових: Закон набув чинності'
+    publisher: 'ЛІГА:ЗАКОН'
+    url: https://jurliga.ligazakon.net/news/205759_elektronn-pasporti-prirvnyano-do-paperovikh-zakon-nabuv-chinnost
+    accessed: 2026-12-28
+  - title: 'Застосунком «Дія» користуються понад 24 мільйони українців'
+    publisher: 'Київська обласна військова адміністрація'
+    url: https://koda.gov.ua/minczyfry-zastosunkom-diya-korystuyutsya-ponad-24-miljony-ukrayincziv/
+    accessed: 2026-12-28
+  - title: 'Код «Дії» відкривають для розробників з інших країн'
+    publisher: 'Укрінформ'
+    url: https://www.ukrinform.ua/rubric-technology/3839537-kod-dii-vidkrivaut-dla-rozrobnikiv-z-insih-krain.html
+    accessed: 2026-12-28
+  - title: 'Population, total: Netherlands'
+    publisher: 'World Bank'
+    url: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NL
+    accessed: 2026-12-28
