@@ -16,6 +16,8 @@ Except that today her hands are saying something else entirely.
 
 That morning, viewers who could hear heard the official version. **Those who couldn't got the truth.**
 
+These were the first days of protests that soon grew so large that those in power could no longer ignore them: the vote had to be held again. Ukrainians are used to holding power to account.
+
 ## Their own masters
 
 Where did Ukrainians get this habit of holding power to account? Start with the land. Beneath Ukrainians' feet lies [chornozem](../land/), rich black earth that repays those who work it.
