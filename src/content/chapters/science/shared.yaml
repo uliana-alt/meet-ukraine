@@ -3,17 +3,21 @@ core: true
 art: lamp
 sections:
   - art: hand
-    facts: [xray-america, puluj-bible]
   - art: thorn
-    facts: [odesa-station]
-  - facts: [khavkin-test]
-  - facts: [streptomycin-found]
+  - {}
+  - {}
   - art: voronoi
-    facts: [kidney-transplant]
   - art: tubes
-    facts: [mesm-start, mesm-tubes]
   - {}
 sources:
+  - title: 'Our history'
+    publisher: 'Danone'
+    url: https://www.danone.com/about-danone/ourhistory.html
+    accessed: 2026-12-28
+  - title: 'The Cultural History of Yogurt'
+    publisher: 'McGill Office for Science and Society'
+    url: https://www.mcgill.ca/oss/article/critical-thinking-health-and-nutrition/cultural-history-yogurt
+    accessed: 2026-12-28
   - title: 'Medical X-Rays'
     publisher: 'Dartmouth Alumni Magazine'
     url: https://archive.dartmouthalumnimagazine.com/article/1994/4/1/medical-x-rays
