@@ -53,7 +53,6 @@ export const artNames = [
   'sunflower',
   'soil',
   'chumak',
-  'lanterns',
   'field',
   'maidan',
   'news',

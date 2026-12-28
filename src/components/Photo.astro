@@ -16,6 +16,10 @@ const t = useTranslations(locale);
 const photo = await getPhoto(slug, locale);
 if (photo.kind === 'placeholder' && !siteConfig.includeDrafts)
   throw new Error(`Photo "${slug}" is still a placeholder`);
+/** The words around the source, which is a link. */
+const [creditStart, creditEnd] = t('photo.credit')
+  .replace('{author}', photo.kind === 'photo' ? photo.author : '')
+  .split('{source}');
 ---
 
 <figure
@@ -47,9 +51,13 @@ if (photo.kind === 'placeholder' && !siteConfig.includeDrafts)
     {photo.text.caption}
     {photo.kind === 'photo' && (
       <small>
-        {t('photo.credit')
-          .replace('{author}', photo.author)
-          .replace('{source}', photo.source)}{' '}
+        {creditStart}
+        {photo.sourceUrl ? (
+          <a href={photo.sourceUrl}>{photo.source}</a>
+        ) : (
+          photo.source
+        )}
+        {creditEnd}{' '}
         {photo.licenceUrl ? (
           <a href={photo.licenceUrl}>{photo.licence}</a>
         ) : (

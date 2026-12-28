@@ -1,0 +1,9 @@
+# A single frame quoted under point 4 of the site's terms: it needs a direct link to the film.
+# Remove it if Suspilne objects.
+kind: photo
+file: ./photo.jpg
+author: АТ «НСТУ»
+source: Суспільне Медіатека
+sourceUrl: https://mediateka.suspilne.media/uk/media/9899
+licence: © АТ «НСТУ»
+licenceUrl: https://mediateka.suspilne.media/uk/terms-of-use

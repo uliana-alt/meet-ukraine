@@ -1647,23 +1647,10 @@
     fill: #d8432b;
   }
 
-  & .art-lanterns,
   & .art-field {
     max-inline-size: 60rem;
     margin: 0 auto var(--space-l);
     padding-inline: var(--edge);
-  }
-
-  & .art-lanterns {
-    fill: #7f9cc9;
-  }
-
-  & .art-lanterns .glass {
-    fill: #35527f;
-  }
-
-  & .art-lanterns :is(.glow, .flame) {
-    fill: var(--sun);
   }
 
   & .art-field {

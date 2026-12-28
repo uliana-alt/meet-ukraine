@@ -899,30 +899,6 @@ const field = Array.from({ length: 60 }, (_, i) => {
   </svg>
 )}
 
-{name === 'lanterns' && (
-  <svg
-    class="art art-lanterns"
-    viewBox="0 0 500 160"
-    aria-hidden="true"
-    data-scroll
-  >
-    {[0, 1, 2, 3, 4].map((i) => (
-      <g
-        transform={`translate(${50 + i * 100} 150)`}
-        style={`--at: ${0.15 + i * 0.13}`}
-      >
-        <circle class="glow" cy="-108" r="34" />
-        <path d="M-2 0V-90H2V0ZM-8 0V-5H8V0ZM-7 -92H7V-88H-7ZM-14 -126H14L6 -135H-6ZM-1 -140H1V-134H-1Z" />
-        <path class="glass" d="M-12 -124H12L7 -93H-7Z" />
-        <path
-          class="flame"
-          d="M0 -97C-6 -101 -4 -108 0 -116C4 -108 6 -101 0 -97Z"
-        />
-      </g>
-    ))}
-  </svg>
-)}
-
 {name === 'field' && (
   <svg
     class="art art-field"

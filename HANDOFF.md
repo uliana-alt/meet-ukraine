@@ -83,7 +83,8 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 - [x] `democracy`: the owner approved the Ukrainian text on 28 December 2026. Do not change it without asking
 - [ ] Read the English `democracy` (`src/content/chapters/democracy/en.md`) and correct what sounds wrong or flat
-- [ ] Optional: a photo of the square in October 1990. None is freely licensed; it needs permission from Ukrinform or Suspilne
+- [ ] Write to Suspilne (ua.info@suspilne.media) and ask for written permission to use the frame of the 1990 rally (`src/content/photos/granite-square`, film https://mediateka.suspilne.media/uk/media/9899). It is on the page now as a quotation with a direct link, which point 4 of their terms allows, though points 2 and 7 forbid other use. Remove it if they object
+- [ ] Write to Ukrinform and ask for permission to use one or two of its photos of October 1990 (https://www.ukrinform.ua/rubric-society/2316357-revolucia-na-graniti-arhivni-foto.html)
 - [ ] Check the facts with `../meet-ukraine-sources/democracy.md`. Its first section lists what to check first. The owner confirmed all 6 figures on 28 December 2026
 - [ ] Find a stronger source for 1994: that no sitting president in the CIS had lost an election before
 - [ ] Approve the English wording of Orlyk's line about not taking offence, which is our translation

@@ -8,8 +8,7 @@ sections:
   - {}
   - art: chumak
     facts: [odesa-grain]
-  - art: lanterns
-    facts: [kobzar-1860]
+  - facts: [kobzar-1860]
   - art: field
     facts: [wheat-genes, myronivska-area]
   - facts: [grain-export, food-aid]
