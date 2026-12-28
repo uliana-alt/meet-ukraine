@@ -101,13 +101,15 @@ A young state could have begun with anything. **This one began by greeting every
 
 Ten in the morning, 2 October 1990. Students are arriving on Kyiv's main square in small groups, some from their universities, some straight off the train. They pull sleeping bags out of their rucksacks, spread them on the granite slabs and announce a hunger strike. There are a hundred and eight of them. The square is named after the October Revolution, Lenin stands over it, and all around is the Soviet Union.
 
-They have five demands. Among them are new elections, military service at home for Ukrainian soldiers, and the resignation of the prime minister.
+The Soviet Union was already shaking, and Moscow was preparing a new union treaty to hold the republics together. The authorities in Kyiv could not bring themselves to say no. People were angry, and the students decided to act.
+
+**They demanded that Ukraine should not sign up to a new union.** They also wanted new elections, military service at home for Ukrainian soldiers, the resignation of the prime minister, and the Communist Party's property handed over to the people.
 
 The police could not bring themselves to break up the camp. In parliament, when the deputies were told that the students' health was failing, part of the chamber laughed. After that Oles Honchar, one of the most respected writers in the country, left the Communist Party.
 
-And Kyiv came to the square. “The Maidan was drowning in flowers” (<span lang="uk">«Майдан потопав у квітах»</span>), one of the students, Viktor Roh, remembered. The singer Anzhelika Rudnytska had a philosophy lecturer whom everyone was afraid of. At the exam the lecturer gave her top marks, handed back her record book and said: “I am proud of you” (<span lang="uk">«Я вами пишаюся»</span>).
+And Kyiv came to the square. “The Maidan was drowning in flowers” (<span lang="uk">«Майдан потопав у квітах»</span>), one of the students, Viktor Roh, remembered. Among the hunger strikers was Anzhelika Rudnytska, a future singer. When she came to her philosophy exam, the lecturer, whom everyone was afraid of, gave her top marks for her courage on the square. She said: “I am proud of you” (<span lang="uk">«Я вами пишаюся»</span>).
 
-On 15 October about a hundred thousand people gathered. **On 17 October the prime minister resigned.**
+On 15 October about a hundred thousand people gathered. **On 17 October the prime minister resigned, and parliament resolved that it was too early to conclude a union treaty.** Ukraine never signed it.
 
 That year had begun with outstretched hands. On 21 January people formed a human chain from Kyiv through Zhytomyr, Rivne and Lviv all the way to Ivano-Frankivsk, about seven hundred kilometres. That is further than from Paris to Marseille as the crow flies. It was their way of remembering how two Ukrainian republics had joined into one in 1919. In the Rivne region the buses that had been booked never set off. People there had seen that coming, and one of the organisers recalls that seventy thousand reached the road in private vehicles. Even the official count for the whole chain was four hundred and fifty thousand.
 
