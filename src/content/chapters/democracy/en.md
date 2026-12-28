@@ -113,7 +113,11 @@ On 15 October about a hundred thousand people gathered. **On 17 October the prim
 
 That year had begun with outstretched hands. On 21 January people formed a human chain from Kyiv through Zhytomyr, Rivne and Lviv all the way to Ivano-Frankivsk, about seven hundred kilometres. That is further than from Paris to Marseille as the crow flies. It was their way of remembering how two Ukrainian republics had joined into one in 1919. The Communist authorities tried to get in the way: in the Rivne region, not one of the buses the organisers had booked ever set off. But people were ready for that. They took private cars instead, and one of the organisers recalls that seventy thousand reached the road. Even the official count for the whole chain was four hundred and fifty thousand.
 
-The following year everyone was asked about independence. On 1 December 1991 more than ninety per cent of those who voted said yes. There was a majority in every region, in Kyiv, in Crimea and in Sevastopol.
+The following year, on 24 August 1991, Ukraine's parliament declared independence. The last word was left to the people: on 1 December the whole country voted in a referendum.
+
+The ballot paper asked a single question: “Do you confirm the Act of Declaration of Independence of Ukraine?” (<span lang="uk">«Чи підтверджуєте ви Акт проголошення незалежності України?»</span>). Almost thirty-two million people came, 84 per cent of the voters. **More than ninety per cent of them said yes.** There was a majority for independence in every region: over 83 per cent in the Donetsk and Luhansk regions, 54 in Crimea, 57 in Sevastopol.
+
+The very next day Poland and Canada recognised independent Ukraine. And the Soviet Union, in which the students had spread out their sleeping bags, fell apart that same month. **It was Ukrainians who put the full stop there, and they did it by voting.**
 
 The square where the students sat is now called Independence Square, Maidan Nezalezhnosti. The whole world knows it simply as the Maidan.
 
@@ -121,9 +125,9 @@ The square where the students sat is now called Independence Square, Maidan Neza
 
 Back to November 2004, and to Nataliia Dmytruk.
 
-By the time she came off air, her family were already on the Maidan or helping those who were. Her son was living in a tent. Her mother, who is deaf, was cooking and inviting demonstrators in for hot borshch. Dmytruk herself joined the strike by her programme's journalists. They had one condition: **they would go back on air only with the truth.**
+By the time Nataliia came off air, her whole family were already on the Maidan or helping those who were. Her son was living in a tent. Her mother was cooking and inviting demonstrators in for hot borshch. Nataliia herself joined the strike by her programme's journalists. They had one condition: **they would go back on air only with the truth.**
 
-By then the Maidan had been standing for several days. The day after the vote, a hundred thousand people had come out into the centre of Kyiv. A day later there were four hundred tents along Khreshchatyk, the main street. Kyivans brought tea and warm clothes and gave strangers a bed for the night. They handed the police flowers and tied orange ribbons to their shields. In all that time not a single shot was fired.
+By then the Maidan had been standing for several days. The day after the vote, a hundred thousand people had come out into the centre of Kyiv. A day later there were four hundred tents along Khreshchatyk, the main street. Kyivans brought tea and warm clothes and gave strangers a bed for the night. **People were demanding an honest election, and they did not leave until they had won one.**
 
 On 3 December the Supreme Court ordered the vote to be held again. On 26 December the country went back to the polls and Viktor Yushchenko won: **the very man Dmytruk had named with her hands.**
 
