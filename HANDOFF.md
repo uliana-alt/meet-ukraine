@@ -28,7 +28,7 @@ If two files disagree, `CLAUDE.md` wins.
 | `science` chapter            | **Text done**, approved by the owner on 28 December 2026               |
 | `land` chapter               | **Text done**, approved by the owner on 28 December 2026               |
 | `democracy` chapter          | **Text done**, approved by the owner on 28 December 2026               |
-| `digital` chapter            | Full draft in both languages. Needs the owner's edits and a fact check |
+| `digital` chapter            | **Text done**, approved by the owner on 28 December 2026               |
 | `overview` chapter           | **Text done**, approved by the owner on 27 December 2026               |
 | `engineering` chapter        | Empty draft page. To be written later, when the owner says so          |
 | Homepage records             | 11 records, none verified yet                                          |
@@ -97,8 +97,10 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 **To publish the `digital` chapter**
 
-- [ ] Read `digital` in both languages (`src/content/chapters/digital/`) and correct what sounds wrong or flat, above all the Ukrainian
-- [ ] Check the facts with `../meet-ukraine-sources/digital.md`. Its first section lists what to check first. All 4 figures still say “Not checked yet”
+- [x] `digital`: the owner approved the Ukrainian text on 28 December 2026. Do not change it without asking
+- [ ] Read the English `digital` (`src/content/chapters/digital/en.md`) after it is translated again: the Ukrainian has changed a lot
+- [ ] Find who took the photo of Kateryna Yushchenko (`kateryna-yushchenko`) before publishing it
+- [ ] Check the facts with `../meet-ukraine-sources/digital.md`. Its first section lists what to check first
 - [ ] Approve the Ukrainian wording of Liam Maxwell's two quotes, which are our translations
 - [ ] Is the part about February 2022 right for the site? It tells how the state's data was carried out in three suitcases. Suggested: keep it, because it shows Ukraine prepared and in control
 - [ ] Update the figures before publishing: Diia users, the UN ranking, online weddings
