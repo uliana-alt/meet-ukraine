@@ -186,6 +186,14 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 All of these are first drafts for the owner to read, with sources in `../meet-ukraine-sources/engineering.md`. `engineering` has no `art` in `shared.yaml` yet, so it is not on the homepage. The five people and defence tech are cards with `after: engineering` and `kind: person` or `story`. Specific drones, ground robots and electronic warfare from the owner's list still need checking.
 
+**Publishing in stages, asked for by the owner on 28 December 2026: basic pages first, then about one a week.** What exists: a page with `status: draft` is left out of the public build. What is missing:
+
+- [ ] The owner's list of basic pages
+- [ ] A publication date in `shared.yaml`, separate from `status`, so that a finished page waits for its day
+- [ ] Links in texts to a page that is still hidden must become plain words, and tiles and table rows must work without them
+- [ ] A weekly automatic build, once the owner has approved deploying
+- [ ] A public repository would show hidden pages to anyone who looks there, so the owner needs to choose: accept this, or a paid plan with a private repository
+
 **Seven new pages, approved by the owner on 27 December 2026, but not to be started yet.** The order is: the review of every page (myth-busting out, new facts in), then the owner's own review of the pages, then the new pages, so that all the writing rules are settled first. The pages: the Ukrainian language, Christmas, symbols, how old Ukraine is, famous people born in Ukraine, names, folklore. “How old is Ukraine?” is a full chapter (`history`), which answers the question directly near the top; the others are guides unless the owner says otherwise. The evidence and the dates are in `../meet-ukraine-launch/search-plan.md`.
 
 1. The owner's list above.

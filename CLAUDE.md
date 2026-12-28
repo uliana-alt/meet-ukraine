@@ -81,6 +81,10 @@ Extras: a map and a pronunciation glossary (audio later).
 - On GitHub's free plan the repository must be public. Never commit secrets, private contacts, unlicensed photos or confidential drafts.
 - Until a custom domain is set, the site may be served from `/<repo-name>/`. Keep `site` and `base` in one config place and never hard-code root-relative links.
 
+## Publishing order
+
+The basic pages are published first, then about one a week. Many finished pages will therefore stay hidden for a while (owner, 28 December 2026). The list of basic pages and the dates are still to be settled with the owner.
+
 ## Localization
 
 Launch languages: English (`en`, default) and Ukrainian (`uk`, not `ua`). Many more will follow, so adding a language must not require changing components.
