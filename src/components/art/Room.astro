@@ -57,6 +57,18 @@ const things = [
     plus: [93.5, 19],
     cards: ['streptomycin', 'cholera-vaccine'],
   },
+  {
+    key: 'xray',
+    box: [82, 53, 12.5, 24],
+    plus: [94, 55],
+    cards: ['puluj-lamp'],
+  },
+  {
+    key: 'rocket',
+    box: [42, 11, 11, 22],
+    plus: [52, 13],
+    cards: ['space-welding'],
+  },
 ].map(({ key, box: [left, top, width, height], plus: [x, y], cards }) => ({
   key,
   // A card that is not in this language yet is left out.
@@ -81,7 +93,11 @@ const things = [
         />
         {/* Window: the Moon and a helicopter */}
         <rect class="night" x="50" y="50" width="270" height="250" />
-        <circle class="light" cx="117" cy="120" r="34" />
+        {/* A pale crescent, so that it does not look like a chosen plus */}
+        <path
+          class="moon"
+          d="M112 84A40 40 0 1 0 149 141A34 34 0 0 1 112 84Z"
+        />
         <path
           class="paper"
           transform="translate(41 10) scale(0.8)"
@@ -101,6 +117,25 @@ const things = [
         <path
           class="flame"
           d="M690 184C704 204 705 218 690 234C675 218 676 204 690 184Z"
+        />
+        {/* A shelf with a toy rocket. The yellow line is its welded seam. */}
+        <rect class="wood" x="400" y="186" width="150" height="12" />
+        <path
+          class="paper rim"
+          d="M475 74C494 92 498 122 494 162H456C452 122 456 92 475 74Z"
+        />
+        <path
+          class="metal"
+          d="M455 134L436 166V186H446L457 168ZM495 134L514 166V186H504L493 168ZM462 162H488L494 186H456Z"
+        />
+        <circle class="screen" cx="475" cy="112" r="9" />
+        <path class="seam" d="M455 142H495" />
+        {/* X-ray picture of a hand */}
+        <rect class="night" x="830" y="328" width="106" height="130" rx="4" />
+        <path class="wood" d="M868 320H898V332H868Z" />
+        <path
+          class="bones"
+          d="M860 388L856 368M871 384L869 352M884 384L885 348M896 387L901 358M862 398L870 420M873 394L877 420M884 394L884 420M895 397L891 420M906 410L917 392M898 424L904 414M874 432V448M888 432V448"
         />
         {/* Medicine cabinet */}
         <rect class="paper" x="820" y="110" width="120" height="164" rx="8" />
@@ -234,6 +269,10 @@ const things = [
     fill: #fff;
   }
 
+  .moon {
+    fill: #dceaf7;
+  }
+
   .glass {
     fill: #fff;
     fill-opacity: 0.65;
@@ -266,6 +305,24 @@ const things = [
 
   .mark {
     fill: var(--day);
+  }
+
+  .rim {
+    stroke: var(--night);
+    stroke-width: 3;
+  }
+
+  .seam {
+    stroke: var(--sun);
+    stroke-width: 6;
+    stroke-dasharray: 5 3;
+  }
+
+  .bones {
+    fill: none;
+    stroke: #dceaf7;
+    stroke-width: 6;
+    stroke-linecap: round;
   }
 
   /* The room does not turn around in right-to-left languages */
@@ -427,7 +484,9 @@ const things = [
   fieldset:has([data-thing='3']:checked) .story:nth-child(4),
   fieldset:has([data-thing='4']:checked) .story:nth-child(5),
   fieldset:has([data-thing='5']:checked) .story:nth-child(6),
-  fieldset:has([data-thing='6']:checked) .story:nth-child(7) {
+  fieldset:has([data-thing='6']:checked) .story:nth-child(7),
+  fieldset:has([data-thing='7']:checked) .story:nth-child(8),
+  fieldset:has([data-thing='8']:checked) .story:nth-child(9) {
     visibility: visible;
   }
 </style>
