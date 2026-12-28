@@ -161,23 +161,13 @@
   opacity: clamp(0, calc((var(--p) - var(--at)) * 6), 1);
 }
 
-/* The interpreter's hands move, and only her window is lit */
-.art-inset .arm {
-  fill: none;
-  stroke-width: 7;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  transform-box: view-box;
+/* The lights come on one after another */
+.art-maidan .light {
+  opacity: clamp(0, calc((var(--p) - var(--at)) * 8), 1);
 }
 
-.art-inset .left {
-  transform-origin: 283px 197px;
-  rotate: calc(sin(var(--p) * 1080deg) * 26deg + 14deg);
-}
-
-.art-inset .right {
-  transform-origin: 365px 197px;
-  rotate: calc(cos(var(--p) * 1080deg) * 26deg - 14deg);
+.art-maidan .glow {
+  fill-opacity: 0.3;
 }
 
 :is(.art-council .cossack, .art-year path, .art-tents g) {

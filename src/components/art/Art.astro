@@ -21,6 +21,21 @@ interface Props {
 
 const { name, locale } = Astro.props;
 
+/** People on the Maidan, from the far row to the near one, wide enough for the widest screen. Some hold up a light, a few a flag. */
+const maidan = [0, 1, 2].flatMap((row) => {
+  const step = [44, 62, 88][row]!;
+  return Array.from({ length: Math.ceil(2400 / step) }, (_, i) => ({
+    x: i * step - 700 + ((i * 13) % 9) - 4 - row * 14,
+    y: [486, 520, 566][row]! + ((i * 17) % 11),
+    size: [0.62, 0.88, 1.25][row]!,
+    row,
+    flag: [i % 16 === 15, i % 11 === 6, i % 7 === 3][row]!,
+    light: (i * 7 + row) % 3 !== 0,
+    // A third of the lights are on from the start, the others come on as the reader scrolls
+    at: ((((i * 11 + row * 5) % 12) - 4) / 14).toFixed(2),
+  }));
+});
+
 /** Flowers on a whitewashed wall: a stem, comma-shaped petals and leaves, in the order they are painted. */
 const wallFlowers = [
   { x: 110, y: 210, size: 0.8 },
@@ -961,27 +976,52 @@ const field = Array.from({ length: 60 }, (_, i) => {
   </svg>
 )}
 
-{name === 'inset' && (
+{name === 'maidan' && (
   <svg
-    class="art art-inset"
-    viewBox="0 0 400 270"
+    class="art art-maidan"
+    viewBox="0 0 1000 620"
     aria-hidden="true"
     data-scroll
   >
-    <rect class="screen" x="4" y="4" width="392" height="240" rx="14" />
-    <path d="M150 262h100l-14 -18h-72Z" />
-    <g class="presenter">
-      <circle cx="150" cy="104" r="30" />
-      <path d="M84 214C84 162 112 142 150 142S216 162 216 214Z" />
-      <rect x="24" y="214" width="250" height="8" />
+    {/* The Independence Monument: a column on a gate, and a woman holding up a branch */}
+    <g class="monument">
+      <path d="M432 500V424H424V412H440L456 392H544L560 412H576V424H568V500H530V462A30 30 0 0 0 470 462V500Z" />
+      <path d="M470 392V380H530V392ZM487 380L490 160H510L513 380Z" />
     </g>
-    <rect class="window" x="270" y="104" width="108" height="122" rx="8" />
-    <g class="signer">
-      <circle cx="324" cy="142" r="13" />
-      <path d="M302 226V192L286 202L278 194L304 166Q312 160 324 160T344 166L370 194L362 202L346 192V226Z" />
-      <path class="arm left" d="M283 197L280 164" />
-      <path class="arm right" d="M365 197L368 164" />
+    <g class="gold">
+      <path d="M480 160L486 142H514L520 160ZM491 142A10 10 0 0 1 509 142Z" />
+      <circle cx="500" cy="79" r="7" />
+      <path d="M482 134L493 90H507L518 134Z" />
+      <path
+        class="arms"
+        d="M495 94L480 74L484 54M505 94L520 74L516 54M476 53Q500 42 524 53"
+      />
     </g>
+    {maidan.map(({ x, y, size, row, flag, light, at }) => (
+      <g transform={`translate(${x} ${y}) scale(${size})`}>
+        {flag && (
+          <>
+            <path class="pole" d="M20 10V-120" />
+            <path class="flag" d="M21 -120Q42 -128 62 -120T100 -120V-97H21Z" />
+            <path
+              class="flag lower"
+              d="M21 -97H100V-74Q80 -82 62 -74T21 -74Z"
+            />
+          </>
+        )}
+        {light && (
+          <g class="light" style={`--at: ${at}`}>
+            <path class:list={['raised', `row-${row}`]} d="M17 34L25 -30" />
+            <circle class="glow" cx="26" cy="-42" r="22" />
+            <circle cx="26" cy="-42" r="8" />
+          </g>
+        )}
+        <path
+          class={`row-${row}`}
+          d="M0 -16A16 16 0 0 1 9 13Q30 18 32 44V260H-32V44Q-30 18 -9 13A16 16 0 0 1 0 -16Z"
+        />
+      </g>
+    ))}
   </svg>
 )}
 

@@ -12,9 +12,7 @@ It is eleven in the morning on 25 November 2004, and the news is on state televi
 
 Except that today her hands are saying something else entirely.
 
-“The results from the Central Election Commission have been falsified. Do not believe them” (<span lang="uk">«Результати ЦВК є сфальсифікованими. Не вірте»</span>). She names the man she believes the country really elected, and then she apologises. “I am very sorry that until now I have had to translate lies. I will not do it again. I don't know if we shall see each other” (<span lang="uk">«Мені дуже прикро, що до цього доводилося перекладати неправду. Більше я цього не робитиму. Не знаю, чи побачимось»</span>).
-
-Dmytruk's parents are deaf. The first words she ever spoke, she spoke with her hands.
+“The results from the Central Election Commission have been falsified. Do not believe them” (<span lang="uk">«Результати ЦВК є сфальсифікованими. Не вірте»</span>). The real president, she says, is Viktor Yushchenko, and then she apologises. “I am very sorry that until now I have had to translate lies. I will not do it again. I don't know if we shall see each other” (<span lang="uk">«Мені дуже прикро, що до цього доводилося перекладати неправду. Більше я цього не робитиму. Не знаю, чи побачимось»</span>).
 
 That morning, viewers who could hear heard the official version. **Those who couldn't got the truth.**
 

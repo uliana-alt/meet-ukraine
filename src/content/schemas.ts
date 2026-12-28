@@ -53,7 +53,7 @@ export const artNames = [
   'chumak',
   'lanterns',
   'field',
-  'inset',
+  'maidan',
   'council',
   'year',
   'tents',

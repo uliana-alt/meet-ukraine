@@ -1010,30 +1010,75 @@
     fill: var(--wheat);
   }
 
-  & .opener .art-inset {
+  /* The crowd fills the first screen from edge to edge, however wide it is */
+  & .opener .art-maidan {
+    --wide: min(150vw, 95svh);
+
     align-self: start;
     justify-self: center;
-    inline-size: min(88vw, 34rem, 68svh);
-    margin-block-start: 46svh;
-    fill: var(--night);
+    inline-size: var(--wide);
+    max-inline-size: none;
+    /* 5.5rem is the height of the site header above */
+    margin-block-start: calc(100svh - 5.5rem - var(--wide) * 0.62);
+    margin-inline: -100vw;
+    overflow: visible;
+    clip-path: inset(0 -100vw);
   }
 
-  & .art-inset .screen {
-    fill: var(--day);
-    stroke: var(--night);
-    stroke-width: 8;
-  }
+  & .art-maidan {
+    & .monument {
+      fill: #fff;
+    }
 
-  & .art-inset .presenter {
-    fill: #7fa3d8;
-  }
+    & .gold,
+    & .light {
+      fill: var(--sun);
+    }
 
-  & .art-inset .window {
-    fill: var(--sun);
-  }
+    & .arms {
+      fill: none;
+      stroke: var(--sun);
+      stroke-width: 5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
 
-  & .art-inset .arm {
-    stroke: var(--night);
+    & .row-0 {
+      fill: #2b5291;
+      stroke: #2b5291;
+    }
+
+    & .row-1 {
+      fill: #17356a;
+      stroke: #17356a;
+    }
+
+    & .row-2 {
+      fill: var(--night);
+      stroke: var(--night);
+    }
+
+    & [class*='row-'] {
+      stroke-width: 0;
+    }
+
+    & .raised {
+      stroke-width: 9;
+      stroke-linecap: round;
+    }
+
+    & .pole {
+      stroke: #fff;
+      stroke-width: 3;
+    }
+
+    & .flag {
+      fill: #4d8fe0;
+    }
+
+    & .lower {
+      fill: var(--sun);
+    }
   }
 
   & .art-council,
