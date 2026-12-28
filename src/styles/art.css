@@ -161,6 +161,17 @@
   opacity: clamp(0, calc((var(--p) - var(--at)) * 6), 1);
 }
 
+/* The interpreter's hands move while the page scrolls */
+.art-news .hand {
+  transform-box: view-box;
+  transform-origin: 520px 366px;
+  rotate: calc(sin(var(--p) * 1080deg) * 9deg - 3deg);
+}
+
+.art-news .left {
+  rotate: calc(cos(var(--p) * 1080deg) * 9deg - 3deg);
+}
+
 /* The lights come on one after another */
 .art-maidan .light {
   opacity: clamp(0, calc((var(--p) - var(--at)) * 8), 1);

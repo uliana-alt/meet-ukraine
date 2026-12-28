@@ -1019,6 +1019,115 @@ const field = Array.from({ length: 60 }, (_, i) => {
   </svg>
 )}
 
+{name === 'news' && (
+  <svg
+    class="art art-news"
+    viewBox="0 0 640 520"
+    aria-hidden="true"
+    data-scroll
+  >
+    {/* A television set of the time */}
+    <path class="set" d="M150 470H490L510 500H130Z" />
+    <rect class="set" x="20" y="70" width="600" height="410" rx="34" />
+    <clipPath id="news-screen">
+      <rect x="46" y="96" width="548" height="350" rx="22" />
+    </clipPath>
+    <g clip-path="url(#news-screen)">
+      <rect class="studio" x="46" y="96" width="548" height="350" />
+      <path
+        class="stripes"
+        d="M46 96H96V446H46ZM150 96H200V446H150ZM254 96H304V446H254Z"
+      />
+      {/* The presenter reads from a sheet of paper */}
+      <g class="presenter">
+        <path
+          class="fair"
+          d="M136 214C130 150 156 126 192 126S254 150 248 214C246 240 240 250 230 256H154C144 250 138 240 136 214Z"
+        />
+        <path class="skin" d="M176 246H208V292H176Z" />
+        <path
+          class="skin"
+          d="M154 196C154 162 168 150 192 150S230 162 230 196C230 232 212 254 192 254S154 232 154 196Z"
+        />
+        <path
+          class="fair"
+          d="M152 196C156 164 172 158 196 160C216 162 228 172 232 196C240 160 222 138 192 138S146 160 152 196Z"
+        />
+        <path
+          class="jacket"
+          d="M86 400C86 322 122 296 170 288L192 318L214 288C262 296 298 322 298 400Z"
+        />
+        <path class="paper" d="M150 334H234L242 396H142Z" />
+        <path class="lines" d="M160 348H226M158 360H228M157 372H214" />
+      </g>
+      <rect class="desk" x="46" y="392" width="300" height="60" />
+      {/* The interpreter's window */}
+      <rect class="window" x="336" y="124" width="238" height="300" rx="16" />
+    </g>
+    {/* What the presenter says, and what the hands say: a ballot, and a ballot crossed out */}
+    <g class="official">
+      <path d="M58 20H222A14 14 0 0 1 236 34V86A14 14 0 0 1 222 100H206L196 122L180 100H58A14 14 0 0 1 44 86V34A14 14 0 0 1 58 20Z" />
+      <path class="lines" d="M66 44H214M66 60H214M66 76H170" />
+    </g>
+    <g class="truth">
+      <path d="M398 6H606A16 16 0 0 1 622 22V112A16 16 0 0 1 606 128H500L480 152L470 128H398A16 16 0 0 1 382 112V22A16 16 0 0 1 398 6Z" />
+      <path class="sheet" d="M470 24H534V110H470Z" />
+      <path class="lines" d="M482 42H522M482 56H522M482 70H510" />
+      <path class="cross" d="M452 28L552 106M552 28L452 106" />
+    </g>
+    <g class="interpreter">
+      <path
+        class="dark"
+        d="M408 238C402 186 424 166 455 166S508 186 502 238C500 254 494 262 486 264H424C416 262 410 254 408 238Z"
+      />
+      <path class="skin" d="M441 268H469V306H441Z" />
+      <path
+        class="skin"
+        d="M422 226C422 196 434 186 455 186S488 196 488 226C488 258 473 276 455 276S422 258 422 226Z"
+      />
+      <path
+        class="dark"
+        d="M419 228C418 190 440 182 466 196C480 202 489 212 491 230C498 192 482 170 455 170S412 192 419 228Z"
+      />
+      <path
+        class="suit"
+        d="M372 424C372 344 396 314 436 304L455 322L474 304C514 314 538 344 538 424Z"
+      />
+      {[
+        {
+          side: 'left',
+          turn: 'translate(912 34) scale(-1 1) rotate(-62 520 366)',
+        },
+        { side: 'right', turn: 'translate(-8 0) rotate(-6 520 366)' },
+      ].map(({ side, turn }) => (
+        <g transform={turn}>
+          <g class={`hand ${side}`}>
+            <path class="sleeve" d="M520 366L538 338" />
+            <path class="wrist" d="M538 338L545 312" />
+            {side === 'right' && (
+              <>
+                <path class="ribbon" d="M533 330L550 335" />
+                <path
+                  class="ribbon tail"
+                  d="M549 335L562 346M549 335L556 352"
+                />
+              </>
+            )}
+            <path
+              class="palm"
+              d="M534 306C531 288 536 278 548 278S566 288 562 306C560 318 537 318 534 306Z"
+            />
+            <path
+              class="fingers"
+              d="M538 284L532 256M546 280L545 248M554 281L558 251M561 287L570 262M536 304L522 290"
+            />
+          </g>
+        </g>
+      ))}
+    </g>
+  </svg>
+)}
+
 {name === 'council' && (
   <svg
     class="art art-council"

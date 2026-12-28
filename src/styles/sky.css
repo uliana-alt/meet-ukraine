@@ -1099,6 +1099,108 @@
     }
   }
 
+  /* The story before the first heading, with a drawing beside it */
+  & .opener .lead {
+    display: grid;
+    gap: 2rem clamp(2rem, 5vw, 5rem);
+    align-items: center;
+    margin-block-start: 2rem;
+
+    @media (min-width: 60rem) {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    }
+  }
+
+  & .art-news {
+    & .set {
+      fill: var(--night);
+    }
+
+    & .studio {
+      fill: var(--day);
+    }
+
+    & .stripes {
+      fill: #2b6cc9;
+    }
+
+    & .skin,
+    & .palm {
+      fill: #f1c7a3;
+    }
+
+    & .fair {
+      fill: #b9793f;
+    }
+
+    & .dark {
+      fill: #3b2418;
+    }
+
+    & .jacket {
+      fill: #8fa3bd;
+    }
+
+    & .desk {
+      fill: #17356a;
+    }
+
+    & :is(.paper, .sheet, .official) {
+      fill: #fff;
+    }
+
+    & .window {
+      fill: #f3e3c8;
+    }
+
+    & .suit {
+      fill: var(--night);
+    }
+
+    & .truth {
+      fill: var(--sun);
+    }
+
+    & :is(.lines, .cross, .sleeve, .wrist, .ribbon, .fingers) {
+      fill: none;
+      stroke-linecap: round;
+    }
+
+    & .lines {
+      stroke: #8fa3bd;
+      stroke-width: 5;
+    }
+
+    & .cross {
+      stroke: #b3261e;
+      stroke-width: 11;
+    }
+
+    & .sleeve {
+      stroke: var(--night);
+      stroke-width: 34;
+    }
+
+    & .wrist {
+      stroke: #f1c7a3;
+      stroke-width: 17;
+    }
+
+    & .ribbon {
+      stroke: #f26a1b;
+      stroke-width: 8;
+    }
+
+    & .tail {
+      stroke-width: 5;
+    }
+
+    & .fingers {
+      stroke: #f1c7a3;
+      stroke-width: 8.5;
+    }
+  }
+
   & .art-council,
   & .art-bell {
     max-block-size: 80svh;

@@ -1,6 +1,7 @@
 order: 1
 core: true
 art: maidan
+leadArt: news
 sections:
   - {}
   - art: council

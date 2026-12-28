@@ -54,6 +54,7 @@ export const artNames = [
   'lanterns',
   'field',
   'maidan',
+  'news',
   'council',
   'tents',
   'bell',

@@ -33,7 +33,7 @@ const { locale } = Astro.params;
 const { chapter, next } = Astro.props;
 const t = useTranslations(locale);
 const { title, description, intro, search, status } = chapter.text.data;
-const { art, cover, read, sections, sources } = chapter.shared.data;
+const { art, cover, leadArt, read, sections, sources } = chapter.shared.data;
 const html = splitSections(chapter.text.rendered?.html ?? '');
 const cards = (await getCards(locale)).filter(
   ({ shared }) => shared.data.after?.id === chapter.slug,
@@ -68,7 +68,14 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
       <div class="wrap">
         <h1 style={`--letters: ${longestWord}`}>{title}</h1>
         <p class="intro" set:html={introHtml} />
-        <Fragment set:html={leadHtml} />
+        {leadArt ? (
+          <div class="lead">
+            <div set:html={leadHtml} />
+            <Art name={leadArt} locale={locale} />
+          </div>
+        ) : (
+          <Fragment set:html={leadHtml} />
+        )}
       </div>
     </div>
     {sections.map(({ photo, art, facts, apps }, index) => (
