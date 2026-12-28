@@ -28,7 +28,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 - When a chapter mentions a Ukrainian app, or one with a Ukrainian founder, link to its website, App Store and Google Play pages (`apps` in `shared.yaml`, addresses in `src/content/apps.ts`).
 - Chapters are full stories, not captions. Sections may have no photo.
 - Never use Russian: not in content, UI, locales, placeholders or sample text.
-- Use Ukrainian-based spellings: Kyiv, Kharkiv, Lviv, Chornozem, Mriya. Do not show the Russian-based ones even as examples of what not to write. The only exception is the guide “Kyiv or Kiev?”, because people search for that question: it lists the right names beside the old ones, Chornobyl among them (owner, December 2026). Keep established English forms of personal names (Sikorsky). Exception: use "Korolov", and mention the familiar spelling "Korolyov" once so readers recognise him.
+- Use Ukrainian-based spellings: Kyiv, Kharkiv, Lviv, Chornozem, Mriya. Do not show the Russian-based ones even as examples of what not to write. The only exception is the guide “Kyiv or Kiev?”, because people search for that question: it lists the right names beside the old ones, Chornobyl among them. The guide “Ukraine or the Ukraine?” likewise shows the form with the article (owner, December 2026). Keep established English forms of personal names (Sikorsky). Exception: use "Korolov", and mention the familiar spelling "Korolyov" once so readers recognise him.
 - Every number, date, record and "first" or "largest" claim needs a source. Never invent facts, quotes or sources. Mark anything unverified `TODO: verify` and keep it out of the published build.
 
 ## Chapters
@@ -51,7 +51,7 @@ The order above is provisional. Titles are working titles.
 
 Between chapters: "It's actually Ukrainian" cards, each showing that something famous is Ukrainian. Shchedryk (Carol of the Bells) is one of these, not a chapter.
 
-Homepage (rebuilt in December 2026): first a few sentences about the country, then the chapters as tiles with their drawings, the famous things that are Ukrainian, the records and the short answers. A chapter’s `description` is its line there: one connected sentence that a newcomer understands before reading, never a list of riddles.
+Homepage (rebuilt in December 2026): first a few sentences about the country beside a large map of Europe without a frame, then the chapters as tiles with their drawings, the famous things that are Ukrainian, the records and the short answers. A chapter’s `description` is its line there: one connected sentence that a newcomer understands before reading, never a list of riddles.
 
 Its block of records: everything where Ukraine is the first, the largest, the deepest or the best (asked for by the owner in December 2026). Each one needs a source and must still be true today.
 

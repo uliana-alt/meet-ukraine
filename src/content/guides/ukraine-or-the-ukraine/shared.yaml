@@ -1,0 +1,43 @@
+order: 5
+facts: [ukraine-without-the]
+art: country
+sources:
+  - title: 'Honest History Episode 11: Saying ‘the Ukraine’ is more than a mistake'
+    publisher: 'Kyiv Post'
+    url: https://www.kyivpost.com/post/8043
+    accessed: 2026-12-28
+  - title: 'Olena Goncharova: Ukraine is not ‘the Ukraine’ and why it matters now'
+    publisher: 'The Kyiv Independent'
+    url: https://kyivindependent.com/olena-goncharova-please-remember-ukraine-is-not-the-ukraine-and-why-it-matters-now/
+    accessed: 2026-12-28
+  - title: 'Why George H.W. Bush stopped calling Ukraine ‘The Ukraine’'
+    publisher: 'The Week'
+    url: https://theweek.com/speedreads/453864/why-george-hw-bush-stopped-calling-ukraine-ukraine
+    accessed: 2026-12-28
+  - title: 'Remarks to the Supreme Soviet of the Republic of the Ukraine'
+    publisher: 'The American Presidency Project'
+    url: https://www.presidency.ucsb.edu/documents/remarks-the-supreme-soviet-the-republic-the-ukraine-kiev-soviet-union
+    accessed: 2026-12-28
+  - title: 'Definitely no definite article for Ukraine'
+    publisher: 'Rosetta Translation'
+    url: https://www.rosettatranslation.com/definitely-no-definite-article-for-ukraine/
+    accessed: 2026-12-28
+  - title: 'Why you should say ‘Ukraine’ not ‘the Ukraine’'
+    publisher: 'Global News'
+    url: https://globalnews.ca/news/8645877/ukraine-correct-pronunciation/
+    accessed: 2026-12-28
+  - title: 'Why Africa’s ‘smiling coast’ is officially referred to as ‘The’ Gambia'
+    publisher: 'Africanews'
+    url: https://www.africanews.com/2017/01/19/why-africa-s-smiling-coast-is-referred-to-as-the-gambia/
+    accessed: 2026-12-28
+read:
+  en:
+    - 'https://www.kyivpost.com/post/8043'
+    - 'https://kyivindependent.com/olena-goncharova-please-remember-ukraine-is-not-the-ukraine-and-why-it-matters-now/'
+    - 'https://theweek.com/speedreads/453864/why-george-hw-bush-stopped-calling-ukraine-ukraine'
+    - 'https://globalnews.ca/news/8645877/ukraine-correct-pronunciation/'
+  uk:
+    - 'https://www.kyivpost.com/post/8043'
+    - 'https://kyivindependent.com/olena-goncharova-please-remember-ukraine-is-not-the-ukraine-and-why-it-matters-now/'
+    - 'https://theweek.com/speedreads/453864/why-george-hw-bush-stopped-calling-ukraine-ukraine'
+    - 'https://globalnews.ca/news/8645877/ukraine-correct-pronunciation/'

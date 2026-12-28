@@ -1,0 +1,8 @@
+claim: 'The Associated Press stopped writing “the Ukraine” in December 1991.'
+value: { type: date, value: 1991-12 }
+verified: false
+sources:
+  - title: 'Definitely no definite article for Ukraine'
+    publisher: 'Rosetta Translation'
+    url: https://www.rosettatranslation.com/definitely-no-definite-article-for-ukraine/
+    accessed: 2026-12-28

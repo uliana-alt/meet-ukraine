@@ -2,6 +2,7 @@
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import { siteConfig } from '../../../site.config';
 import Art from '../../components/art/Art.astro';
+import HomeMap from '../../components/art/HomeMap.astro';
 import CardTags from '../../components/CardTags.astro';
 import Records from '../../components/Records.astro';
 import {
@@ -23,6 +24,8 @@ const t = useTranslations(locale);
 const chapters = (await getChapters(locale)).filter(
   ({ shared }) => shared.data.art,
 );
+// The first chapter is where the map at the top leads. The others are tiles.
+const [first, ...tiles] = chapters;
 // The best-known things come first; the rest are folded.
 const cards = (await getCards(locale)).sort(
   (a, b) => (a.shared.data.home ?? 99) - (b.shared.data.home ?? 99),
@@ -32,10 +35,7 @@ const folded = cards.filter(({ shared }) => !shared.data.home);
 const say = await getPronouncer(locale);
 // In page order, because only the first appearance gets a pronunciation.
 const aboutHtml = say.inText(t('home.about'));
-// The first chapter is the wide tile, with room for its intro.
-const chapterHtml = chapters.map(({ text }, index) =>
-  say.inText(index === 0 ? text.data.intro : text.data.description),
-);
+const chapterHtml = tiles.map(({ text }) => say.inText(text.data.description));
 const guides = [
   ...(await getGuides(locale)).map(({ slug, text }) => ({
     path: `guides/${slug}`,
@@ -74,30 +74,27 @@ const guides = [
   draft
 >
   <div class="opener home">
-    <Art name="mriya" locale={locale} />
+    <HomeMap locale={locale} />
     <div class="wrap">
       <h1>{siteConfig.name}</h1>
       <p class="intro">{t('home.intro')}</p>
       <p set:html={aboutHtml} />
-      {chapters[0] && (
+      {first && (
         <p>
-          <a
-            class="start"
-            href={getRelativeLocaleUrl(locale, chapters[0].slug)}
-          >
-            {t('home.start')}: {chapters[0].text.data.title}
+          <a class="start" href={getRelativeLocaleUrl(locale, first.slug)}>
+            {t('home.start')}: {first.text.data.title}
           </a>
         </p>
       )}
     </div>
   </div>
-  {chapters.length > 0 && (
+  {tiles.length > 0 && (
     <nav class="chapters" aria-labelledby="chapters">
       <h2 id="chapters">{t('home.chapters')}</h2>
       <ul role="list">
-        {chapters.map(({ slug, text, shared }, index) => (
+        {tiles.map(({ slug, text, shared }, index) => (
           <li>
-            {/* The aircraft is already at the top of the page */}
+            {/* The aircraft is already on the map above */}
             <Art
               name={slug === 'air' ? 'yard' : shared.data.art!}
               locale={locale}

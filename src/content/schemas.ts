@@ -26,6 +26,7 @@ export const artNames = [
   'cities',
   'rus',
   'rankings',
+  'country',
   'room',
   'ahead',
   'ages',

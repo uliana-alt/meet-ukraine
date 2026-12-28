@@ -133,6 +133,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 **Homepage records**
 
 - [ ] Look at the rebuilt homepage and at `ukrainian-inventions` (28 December 2026), Ukrainian first. The empty `engineering` chapter is not on the homepage: a chapter appears there once it has an `art`
+- [ ] Read the guide `ukraine-or-the-ukraine` (28 December 2026)
 - [ ] Check the 11 records on the homepage (`src/content/records/`). None is published until its fact is marked as verified. Sunflower oil is given with its years, 2005/06 to 2024/25, because Ukraine lost first place in 2025/26. Left out on purpose: the An-2 as the most-built biplane (doubtful)
 
 **Map and pronunciations**
@@ -209,7 +210,7 @@ Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner'
 - Diia is not the base of an Estonian state app today: Estonia tested one built on it and then stopped.
 - The first kidney transplant was in Kherson or in Kharkiv. Sources disagree, and the owner decided to name both cities.
 - The wingspans in the `scale` drawing come from facts, but the outlines are in `src/components/art/planes.ts`. Change both.
-- The homepage lists cards by title only. The large card block appears after the chapter named in `after`, two at most.
+- On the homepage the first chapter, `overview`, has no tile: the button beside the map leads to it. In chapters, the large card block appears after the chapter named in `after`, two at most.
 - After a change to a content schema, start the local site once with `npx astro dev --force`. Otherwise pages can fail on old cached content.
 - Picasso's praise of Prymachenko is told in `art` as one painter's story, not as a fact, and her “gold medal” of 1937 is left out, although many websites state both. `art.md` in the source documents explains why.
 - Lighthouse gives about 66 for SEO because the site is hidden from search engines on purpose. All other scores should be 90 or more.

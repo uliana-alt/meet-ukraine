@@ -1287,6 +1287,12 @@ const field = Array.from({ length: 60 }, (_, i) => {
   </svg>
 )}
 
+{name === 'country' && (
+  <svg class="art art-country" viewBox="420 -440 1350 930" aria-hidden="true">
+    <path d={europe.ukraine} />
+  </svg>
+)}
+
 {name === 'exports' && (
   <figure class="art art-exports">
     <figcaption>{t('exports.title')}</figcaption>

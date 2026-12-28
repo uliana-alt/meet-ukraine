@@ -262,6 +262,69 @@
   font-weight: 700;
 }
 
+/* The map at the top of the homepage */
+.home-map .others {
+  fill: rgb(255 255 255 / 0.15);
+  stroke: var(--night);
+  stroke-width: 4;
+}
+
+.home-map .country {
+  fill: var(--sun);
+}
+
+.home-map :is(circle, .plane) {
+  fill: #fff;
+}
+
+.home-map text {
+  fill: #fff;
+  font-family: var(--font-body);
+  font-size: 82px;
+}
+
+/* On a phone the map is cut just there */
+@media (max-width: 59.99rem) {
+  .home-map .berlin {
+    display: none;
+  }
+}
+
+.home-map .kyiv :is(circle, text) {
+  fill: var(--ink);
+}
+
+.home-map .kyiv text {
+  font-size: 110px;
+  font-weight: 700;
+}
+
+.home-map .route {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 9;
+  stroke-dasharray: 4 30;
+  stroke-linecap: round;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .home-map .plane {
+    animation: from-kyiv 4s ease-out;
+  }
+}
+
+/* The same line as the dots, in the units of the turned and scaled aircraft */
+@keyframes from-kyiv {
+  from {
+    translate: 0 210px;
+  }
+}
+
+/* The outline of Ukraine alone */
+.art-country path {
+  fill: var(--sun);
+}
+
 /* The place in the world comes first, the share follows in words */
 .art-exports figcaption {
   margin-block-end: 1.25rem;

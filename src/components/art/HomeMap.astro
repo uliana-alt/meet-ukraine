@@ -1,0 +1,48 @@
+---
+/** The map at the top of the homepage: Europe, with Ukraine lit up and the Mriya leaving Kyiv. */
+import { useTranslations } from '../../i18n';
+import type { UiKey } from '../../i18n';
+import { europe } from './europe';
+import { planePath } from './planes';
+
+interface Props {
+  locale: string;
+}
+const t = useTranslations(Astro.props.locale);
+
+/** On the scale of the map. `dy` is where the name stands. */
+const cities: { key: UiKey; x: number; y: number; dy: number }[] = [
+  { key: 'europe.berlin', x: -176, y: -283, dy: -45 },
+  { key: 'europe.rome', x: -291, y: 893, dy: 100 },
+  { key: 'europe.warsaw', x: 341, y: -259, dy: 100 },
+  { key: 'europe.istanbul', x: 1087, y: 907, dy: 105 },
+];
+---
+
+<svg
+  class="home-map"
+  viewBox="-790 -1360 2590 3070"
+  preserveAspectRatio="xMaxYMid slice"
+  aria-hidden="true"
+>
+  <path class="others" d={europe.others}></path>
+  <path class="country" d={europe.ukraine}></path>
+  {cities.map(({ key, x, y, dy }) => (
+    <g class={key.replace('europe.', '')}>
+      <circle cx={x} cy={y} r="15" />
+      <text x={x} y={y + dy} text-anchor="middle">
+        {t(key)}
+      </text>
+    </g>
+  ))}
+  <g class="kyiv">
+    <circle cx="1021" cy="-150" r="24"></circle>
+    <text x="1080" y="-115">
+      {t('europe.kyiv')}
+    </text>
+  </g>
+  <path class="route" d="M1021 -150L330 -700"></path>
+  <g transform="translate(330 -700) rotate(-51.5) scale(4.2)">
+    <path class="plane" d={planePath('mriya')}></path>
+  </g>
+</svg>
