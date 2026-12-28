@@ -24,7 +24,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 - No chapters on hospitality, food, sport or Eurovision. Sports champions can appear as fact cards.
 - Chapters are concrete and focused. Do not group them into parts.
 - **The text is the main attraction.** We have no exclusive photos, so the writing must be outstanding: real scenes, people and surprising details, a clear rhythm, and emphasis where it counts. Photos support it.
-- Every page opens with an intro: two or three sentences under the title that say what it is about (`intro` in the text file, required).
+- Every page opens with an intro: two to five sentences under the title that say what it is about (`intro` in the text file, required). It is written for a foreigner who knows nothing about Ukraine: say plainly what Ukraine or this person gave the world, place names in the country (“Kyiv, the capital of Ukraine”), then invite the reader in with one or two vivid details. The `science` intro is the model (owner, 28 December 2026).
 - When a chapter mentions a Ukrainian app, or one with a Ukrainian founder, link to its website, App Store and Google Play pages (`apps` in `shared.yaml`, addresses in `src/content/apps.ts`).
 - Chapters are full stories, not captions. Sections may have no photo.
 - Never use Russian: not in content, UI, locales, placeholders or sample text.
