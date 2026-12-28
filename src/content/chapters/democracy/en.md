@@ -127,7 +127,7 @@ Back to November 2004, and to Nataliia Dmytruk.
 
 By the time Nataliia came off air, her whole family were already on the Maidan or helping those who were. Her son was living in a tent. Her mother was cooking and inviting demonstrators in for hot borshch. Nataliia herself joined the strike by her programme's journalists. They had one condition: **they would go back on air only with the truth.**
 
-By then the Maidan had been standing for several days. The day after the vote, a hundred thousand people had come out into the centre of Kyiv. A day later there were four hundred tents along Khreshchatyk, the main street. Kyivans brought tea and warm clothes and gave strangers a bed for the night. People were demanding an honest election, and they did it peacefully: they handed the police flowers and tied orange ribbons to their shields. **In all that time not a single shot was fired.**
+By then the Maidan had been standing for several days. The day after the vote, a hundred thousand people had come out into the centre of Kyiv. A day later there were four hundred tents along Khreshchatyk, the main street. Kyivans brought tea and warm clothes and gave strangers a bed for the night. They handed the police flowers and tied orange ribbons to their shields. In all that time not a single shot was fired.
 
 On 3 December the Supreme Court ordered the vote to be held again. On 26 December the country went back to the polls and Viktor Yushchenko won: **the very man Dmytruk had named with her hands.**
 
