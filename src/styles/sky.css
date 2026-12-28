@@ -14,13 +14,15 @@
   --edge: clamp(1.25rem, 5vw, 5rem);
   /* The widest block on a page, and the text inside it, so that left edges line up */
   --page: 80rem;
+  /* Keeps full-width bars in line with the text on wide screens */
+  --bar: max(var(--edge), calc((100% - var(--page)) / 2 + var(--edge)));
   --column: calc(var(--page) - 2 * var(--edge));
   --text: 64rem;
 }
 
 :root {
   & header.site {
-    padding-inline: var(--edge);
+    padding-inline: var(--bar);
     background: var(--night);
     color: #fff;
     font-family: var(--font-heading);
@@ -28,7 +30,7 @@
   }
 
   & footer.site {
-    padding: var(--space-m) var(--edge);
+    padding: var(--space-m) var(--bar);
     background: var(--night);
     color: #fff;
 
@@ -40,7 +42,7 @@
   & p.draft {
     max-inline-size: none;
     margin: 0;
-    padding: 0.4rem var(--edge);
+    padding: 0.4rem var(--bar);
     background: var(--night);
     color: #c9d8ee;
     font-size: 0.875rem;
@@ -1628,38 +1630,80 @@
   }
 
   /* In the sky under the title, above the intro */
-  @media (width >= 60rem) {
-    & .opener .art-phone {
-      justify-self: end;
-      inline-size: auto;
-      align-self: start;
-      block-size: 48svh;
-      /* Clear of a title in one line, whose size follows the width */
-      margin-block-start: calc(26svh + 7rem);
-      margin-inline-end: 8vw;
+  & .opener .art-phone {
+    align-self: start;
+    justify-self: center;
+    inline-size: min(92vw, 60rem);
+    block-size: auto;
+    max-block-size: 48svh;
+    margin-block-start: calc(22svh + 5rem);
+  }
+
+  & .art-phone {
+    & .body {
+      fill: #0a1833;
+    }
+
+    & .screen {
+      fill: #17428c;
+    }
+
+    & .card {
+      fill: #fff;
+    }
+
+    & .blue {
+      fill: #2160b8;
+    }
+
+    & .yellow {
+      fill: var(--sun);
+    }
+
+    & .code {
+      fill: var(--night);
+    }
+
+    & :is(.link, .line, .icon, .tick) {
+      fill: none;
+      stroke: var(--night);
+      stroke-width: 3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    & .link {
+      stroke: #fff;
+    }
+
+    & .line {
+      stroke: #9fb4d3;
+      stroke-width: 6;
+    }
+
+    & .tick {
+      stroke-width: 5;
+    }
+
+    & text {
+      fill: var(--night);
+      font-family: var(--font-body);
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    & .heading {
+      fill: #fff;
     }
   }
 
-  & .art-phone .body {
-    fill: var(--night);
-  }
+  /* On a small tile only the phone itself */
+  & .chapters .art-phone {
+    transform: scale(1.5);
 
-  & .art-phone .screen {
-    fill: #17428c;
-  }
-
-  & .art-phone .bubble {
-    fill: #dbe8f8;
-  }
-
-  & .art-phone .own {
-    fill: var(--sun);
-  }
-
-  & .art-phone path {
-    fill: none;
-    stroke: var(--night);
-    stroke-width: 2.2;
+    & :is(g, text, .link) {
+      display: none;
+    }
   }
 
   & .art-pointer {

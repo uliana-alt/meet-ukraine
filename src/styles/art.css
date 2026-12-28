@@ -265,10 +265,6 @@
   opacity: clamp(0, calc((var(--p) - var(--at)) * 6), 0.6);
 }
 
-.art-phone .bubble {
-  opacity: clamp(0, calc((var(--p) - var(--at, 0)) * 8 + 0.2), 1);
-}
-
 .art-pointer .route {
   fill: none;
 }
