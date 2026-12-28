@@ -1627,13 +1627,15 @@
     stroke: var(--wheat);
   }
 
-  /* Beside the text, so that it never sits behind a long title */
+  /* In the sky under the title, above the intro */
   @media (width >= 60rem) {
     & .opener .art-phone {
       justify-self: end;
       inline-size: auto;
-      block-size: 62svh;
-      margin-block-start: 88svh;
+      align-self: start;
+      block-size: 48svh;
+      /* Clear of a title in one line, whose size follows the width */
+      margin-block-start: calc(26svh + 7rem);
       margin-inline-end: 8vw;
     }
   }

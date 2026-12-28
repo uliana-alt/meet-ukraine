@@ -2,17 +2,15 @@ order: 6
 core: true
 art: phone
 sections:
-  - art: pointer
-  - art: well
-    facts: [gitlab-first-commit]
-    apps: [gitlab]
+  - album: [kateryna-yushchenko, feofaniia]
+  - apps: [gitlab]
   - apps: [prozorro]
-  - facts: [diia-users, diia-passport]
+  - album: [digital-state-coin]
     apps: [diia]
   - art: carousel
   - art: vows
-    facts: [online-weddings]
-  - apps: [whatsapp, paypal, grammarly, gitlab]
+  - album: [max-levchin]
+    apps: [whatsapp, paypal, grammarly, gitlab]
 sources:
   - title: 'How Jan Koum Built WhatsApp'
     publisher: 'Forbes'
@@ -126,6 +124,14 @@ sources:
     publisher: 'World Bank'
     url: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NL
     accessed: 2026-12-27
+  - title: 'The history of GitLab: the tanuki that came out of Ukraine'
+    publisher: 'LinuxPro'
+    url: https://www.linuxpro.com.br/en/2026/09/a-historia-do-gitlab/
+    accessed: 2026-12-25
+  - title: 'Електронні паспорти прирівняно до паперових: Закон набув чинності'
+    publisher: 'ЛІГА:ЗАКОН'
+    url: https://jurliga.ligazakon.net/news/205759_elektronn-pasporti-prirvnyano-do-paperovikh-zakon-nabuv-chinnost
+    accessed: 2026-12-26
 read:
   en:
     - 'https://www.open-contracting.org/2016/07/28/prozorro-volunteer-project-led-nation-wide-procurement-reform-ukraine/'
