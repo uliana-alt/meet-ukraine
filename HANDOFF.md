@@ -75,7 +75,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 **To publish the `land` chapter**
 
 - [ ] Read the new Ukrainian `land` (`src/content/chapters/land/uk.md`) and correct it. The English is translated after that
-- [ ] Check the facts with `../meet-ukraine-sources/land.md`. Its first section lists what to check first. All 7 figures still say “Not checked yet”
+- [ ] Check the facts with `../meet-ukraine-sources/land.md`. Its first section lists what to check first. The page shows no separate figures any more
 - [ ] Approve the English wording of two lines from Shevchenko's poem, which is our translation
 - [ ] Check the export figures again before publishing: the sunflower oil forecast changes every month
 

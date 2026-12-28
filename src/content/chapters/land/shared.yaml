@@ -3,15 +3,12 @@ core: true
 art: sunflower
 sections:
   - art: soil
-    facts: [black-soils]
   - {}
   - {}
   - art: chumak
-    facts: [odesa-grain]
-  - facts: [kobzar-1860]
+  - {}
   - art: field
-    facts: [wheat-genes, myronivska-area]
-  - facts: [grain-export, food-aid]
+  - {}
 sources:
   - title: 'Serfdom'
     publisher: 'Encyclopedia of Ukraine'
