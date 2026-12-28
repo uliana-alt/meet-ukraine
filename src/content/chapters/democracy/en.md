@@ -101,7 +101,7 @@ A young state could have begun with anything. **This one began by greeting every
 
 ## The Revolution on Granite
 
-Ten in the morning, 2 October 1990. Students are arriving on Kyiv's main square in small groups, some from their universities, some straight off the train. They pull sleeping bags out of their rucksacks, spread them on the granite slabs and announce a hunger strike. There are a hundred and eight of them. The square is named after the October Revolution, Lenin stands over it, and all around is the Soviet Union.
+Ten in the morning, 2 October 1990. Students are arriving on Kyiv's main square in small groups, some from their universities, some straight off the train. They pull sleeping bags out of their rucksacks, spread them on the bare granite slabs of the square and announce a hunger strike. There are a hundred and eight of them. They will spend two weeks on that granite, and it will give their protest its name: the Revolution on Granite. The square is named after the October Revolution, Lenin stands over it, and all around is the Soviet Union.
 
 The Soviet Union was already shaking, and Moscow was preparing a new union treaty to hold the republics together. The authorities in Kyiv could not bring themselves to say no. People were angry, and the students decided to act.
 
@@ -131,7 +131,9 @@ Back to November 2004, and to Nataliia Dmytruk.
 
 By the time Nataliia came off air, her whole family were already on the Maidan or helping those who were. Her son was living in a tent. Her mother was cooking and inviting demonstrators in for hot borshch. Nataliia herself joined the strike by her programme's journalists. They had one condition: **they would go back on air only with the truth.**
 
-By then the Maidan had been standing for several days. The day after the vote, a hundred thousand people had come out into the centre of Kyiv. A day later there were four hundred tents along Khreshchatyk, the main street. Kyivans brought tea and warm clothes and gave strangers a bed for the night. They handed the police flowers and tied orange ribbons to their shields. In all that time not a single shot was fired.
+By then the Maidan had been standing for several days. The day after the vote, a hundred thousand people had come out into the centre of Kyiv. A day later there were four hundred tents along Khreshchatyk, the main street. Kyivans brought tea and warm clothes and gave strangers a bed for the night.
+
+Orange was the colour of Viktor Yushchenko’s supporters. They wore it on scarves, ribbons and little flags to say: I am here too. That is how the revolution became the Orange one. They handed the police flowers and tied orange ribbons to their shields. In all that time not a single shot was fired.
 
 On 3 December the Supreme Court ordered the vote to be held again. On 26 December the country went back to the polls and Viktor Yushchenko won: **the very man Dmytruk had named with her hands.**
 
