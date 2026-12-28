@@ -1,3 +1,4 @@
+import { artNames, type ArtName } from './schemas';
 import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
 import { siteConfig } from '../../site.config';
 import { defaultLocale, locales } from '../i18n/locales';
@@ -250,19 +251,27 @@ export function splitOpening(html: string) {
 }
 
 /**
- * Splits text at `<!-- photos: one, two -->`, which shows those photos there.
- * `known` is the section's `album`; a slug outside it is a mistake.
+ * Splits text at `<!-- photos: one, two -->` and `<!-- art: name -->`, which show
+ * those photos or that drawing there. `known` is the section's `album`: a photo
+ * outside it is a mistake.
  */
-export function splitPhotos(html: string, known: string[]) {
-  const [first = '', ...others] = html.split(/<!-- photos: (.*?) -->/);
-  const blocks: { html: string; photos: string[] }[] = [
+export function splitPictures(html: string, known: string[]) {
+  const [first = '', ...others] = html.split(/<!-- (photos|art): (.*?) -->/);
+  const blocks: { html: string; photos: string[]; art?: ArtName }[] = [
     { html: first, photos: [] },
   ];
-  for (let i = 0; i < others.length; i += 2) {
-    const photos = (others[i] ?? '').split(',').map((slug) => slug.trim());
-    const unknown = photos.find((slug) => !known.includes(slug));
+  for (let i = 0; i < others.length; i += 3) {
+    const names = (others[i + 1] ?? '').split(',').map((name) => name.trim());
+    const text = others[i + 2] ?? '';
+    if (others[i] === 'art') {
+      const art = artNames.find((name) => name === names[0]);
+      if (!art) throw new Error(`There is no drawing "${names[0]}"`);
+      blocks.push({ html: text, photos: [], art });
+      continue;
+    }
+    const unknown = names.find((slug) => !known.includes(slug));
     if (unknown) throw new Error(`Photo "${unknown}" is not in the album`);
-    blocks.push({ html: others[i + 1] ?? '', photos });
+    blocks.push({ html: text, photos: names });
   }
   const placed = blocks.flatMap(({ photos }) => photos);
   return { blocks, left: known.filter((slug) => !placed.includes(slug)) };

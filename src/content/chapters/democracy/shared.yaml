@@ -15,7 +15,7 @@ sections:
     album: [orange-bridge, orange-night]
     facts: [orange-revote]
   - photo: dignity-khreshchatyk
-    album: [dignity-tents, dignity-square]
+    album: [dignity-piano, dignity-tents, dignity-square]
   - facts: [debate-crowd]
 sources:
   - title: 'Історичний аспект розвитку конституційної теорії розподілу влади'
@@ -89,6 +89,10 @@ sources:
   - title: 'В Україні чи у Росії – де хоче бути Донбас?'
     publisher: 'Радіо Свобода'
     url: https://www.radiosvoboda.org/a/donbas-richnytsya-referendumu-pro-nezalezhnist/30978449.html
+    accessed: 2026-12-28
+  - title: 'Відомості про результати всеукраїнського референдуму 1 грудня 1991 року'
+    publisher: 'Центральний державний архів вищих органів влади та управління України'
+    url: https://commons.wikimedia.org/wiki/File:1991_Ukrainian_independence_referendum_results.jpg
     accessed: 2026-12-28
   - title: '35 років референдуму за незалежність'
     publisher: 'Слово і діло'

@@ -1,0 +1,69 @@
+---
+import { useTranslations, type UiKey } from '../../i18n';
+import { regions } from './referendum';
+
+/** The referendum of 1991 on a map, with the same figures in a list below it. */
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+const number = new Intl.NumberFormat(locale, { minimumFractionDigits: 2 });
+const shade = (yes: number) =>
+  Math.round(yes) >= 95 ? 4 : yes >= 90 ? 3 : yes >= 80 ? 2 : 1;
+const name = (id: string) => t(`referendum.${id}` as UiKey);
+const legend = [
+  [1, '54–57%'],
+  [2, '84–89%'],
+  [3, '90–94%'],
+  [4, '95–99%'],
+];
+---
+
+<figure class="art art-referendum">
+  <figcaption>{t('referendum.title')}</figcaption>
+  <svg
+    viewBox="-675 -450 1332 900"
+    role="img"
+    aria-label={t('referendum.label')}
+  >
+    {regions.map(({ id, yes, path }) => (
+      <path data-shade={shade(yes)} d={path}>
+        <title>{`${name(id)}: ${number.format(yes)}%`}</title>
+      </path>
+    ))}
+    {regions.map(({ id, yes, x, y }) => (
+      <g
+        class="label"
+        data-id={id}
+        data-shade={shade(yes)}
+        transform={`translate(${x} ${y})`}
+      >
+        <text>{Math.round(yes)}</text>
+        <text class="name" x={id === '30' ? -34 : 0} y={id === '30' ? -26 : 19}>
+          {name(id)}
+        </text>
+      </g>
+    ))}
+  </svg>
+  <ul class="legend" role="list" aria-hidden="true">
+    {legend.map(([key, text]) => (
+      <li data-shade={key}>
+        <span>{text}</span>
+      </li>
+    ))}
+  </ul>
+  <details>
+    <summary>{t('referendum.all')}</summary>
+    <dl>
+      {regions.map(({ id, yes }) => (
+        <div>
+          <dt>{name(id)}</dt>
+          <dd>{number.format(yes)}%</dd>
+        </div>
+      ))}
+    </dl>
+    <p>{t('referendum.source')}</p>
+  </details>
+</figure>

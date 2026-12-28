@@ -1326,3 +1326,129 @@
     margin-inline: auto;
   }
 }
+
+.art-referendum {
+  --half: #b9d6f2;
+  --many: #6fa8e3;
+  --more: var(--day);
+  --most: var(--night);
+
+  & figcaption {
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+
+  & svg {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  & [data-shade='1'] {
+    --shade: var(--half);
+  }
+
+  & [data-shade='2'] {
+    --shade: var(--many);
+  }
+
+  & [data-shade='3'] {
+    --shade: var(--more);
+  }
+
+  & [data-shade='4'] {
+    --shade: var(--most);
+  }
+
+  & path {
+    fill: var(--shade);
+    stroke: var(--sun);
+    stroke-width: 2.5;
+    stroke-linejoin: round;
+  }
+
+  & .label {
+    fill: var(--ink);
+    font-size: 40px;
+    font-weight: 700;
+    text-anchor: middle;
+    pointer-events: none;
+
+    &:is([data-shade='3'], [data-shade='4']) {
+      fill: #fff;
+    }
+  }
+
+  /* In the sea beside it, because the city is smaller than its label */
+  & [data-id='40'] {
+    text-anchor: end;
+  }
+
+  & [data-id='30'] text:first-child {
+    font-size: 0.75em;
+  }
+
+  & .name {
+    display: none;
+    font-size: 15px;
+    font-weight: 400;
+  }
+
+  & .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin: 1rem 0;
+    padding: 0;
+
+    & li {
+      display: flex;
+      gap: 0.5rem;
+      align-items: center;
+      margin: 0;
+      font-size: 1.125rem;
+    }
+
+    & li::before {
+      inline-size: 1.5rem;
+      block-size: 1.5rem;
+      background: var(--shade);
+      content: '';
+    }
+  }
+
+  & summary {
+    font-size: 1.125rem;
+    cursor: pointer;
+  }
+
+  & dl {
+    columns: 15rem;
+    column-gap: 3rem;
+  }
+
+  & dl div {
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+    padding-block: 0.35rem;
+    border-block-end: 1px solid
+      color-mix(in srgb, currentcolor 35%, transparent);
+    break-inside: avoid;
+  }
+
+  & dd {
+    margin: 0;
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (width >= 60rem) {
+    & .label {
+      font-size: 30px;
+    }
+
+    & .name {
+      display: block;
+    }
+  }
+}

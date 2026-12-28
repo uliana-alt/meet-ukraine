@@ -118,9 +118,13 @@ That year had begun with outstretched hands. On 21 January people formed a human
 
 The following year, on 24 August 1991, Ukraine's parliament declared independence. The last word was left to the people: on 1 December the whole country voted in a referendum.
 
-The ballot paper asked a single question: “Do you confirm the Act of Declaration of Independence of Ukraine?” (<span lang="uk">«Чи підтверджуєте ви Акт проголошення незалежності України?»</span>). Almost thirty-two million people came, 84 per cent of the voters. **More than ninety per cent of them said yes.** There was a majority for independence in every region: over 83 per cent in the Donetsk and Luhansk regions, 54 in Crimea, 57 in Sevastopol.
+The ballot paper asked a single question: “Do you confirm the Act of Declaration of Independence of Ukraine?” (<span lang="uk">«Чи підтверджуєте ви Акт проголошення незалежності України?»</span>).
 
 <!-- photos: ballot-1991 -->
+
+Almost thirty-two million people came, 84 per cent of the voters. **More than ninety per cent of them said yes.** There was a majority for independence in every region: over 83 per cent in the Donetsk and Luhansk regions, 54 in Crimea, 57 in Sevastopol.
+
+<!-- art: referendum -->
 
 The very next day Poland and Canada recognised independent Ukraine. And the Soviet Union, in which the students had spread out their sleeping bags, fell apart that same month. **It was Ukrainians who put the full stop there, and they did it by voting.**
 
@@ -156,7 +160,9 @@ On 21 November 2013 the government halted its preparations for an agreement with
 
 It reads like an invitation to a stroll. What followed was a protest that lasted ninety-four days.
 
-On 7 December a piano appeared in front of the line of police guarding the president's offices. It had been bought second-hand and painted overnight in a garage in blue and yellow, the colours of the Ukrainian flag, and the police had been told it was on its way to somebody's home. Markiian Matsekh, aged twenty-two, took off his jacket, sat down facing the riot shields and played Chopin. In the cold his fingers would hardly move, so the concert lasted a minute and a half. The photograph went round the world. Soon there were pianos on Khreshchatyk too, and ten years later passers-by were still playing the street pianos of central Kyiv.
+On 7 December a piano appeared in front of the line of police guarding the president's offices. It had been bought second-hand and painted overnight in a garage in blue and yellow, the colours of the Ukrainian flag, and the police had been told it was on its way to somebody's home. Markiian Matsekh, aged twenty-two, took off his jacket, sat down facing the riot shields and played Chopin. In the cold his fingers would hardly move, so the concert lasted a minute and a half. [The photograph](https://www.vrt.be/vrtnws/nl/2018/12/07/hoe-verging-het-de-man-achter-de-piano-tijdens-de-rellen-in-kie/) went round the world. Soon there were pianos on Khreshchatyk too, and ten years later passers-by were still playing the street pianos of central Kyiv.
+
+<!-- photos: dignity-piano -->
 
 On the night of 10 to 11 December, security forces surrounded the square. Only a few hundred people were left on it. Then, above the city, the bells of St Michael's Golden-Domed Cathedral began to ring. Ivan Sydor, a young bell-ringer, was using the biggest ones, because they carry furthest. He rang for more than four hours, until his hands bled.
 

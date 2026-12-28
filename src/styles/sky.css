@@ -1423,25 +1423,32 @@
     }
   }
 
-  /* A row of photos of one height: each is as wide as its shape asks */
+  & .part > .art-referendum {
+    inline-size: min(100% - 2 * var(--edge), var(--column));
+    margin: 1rem auto var(--space-l);
+  }
+
+  /* More photos, one under another. Two in a row are never wanted */
   & .part > .album {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1.5rem;
-    align-items: flex-start;
-    justify-content: center;
+    display: grid;
+    gap: var(--space-l);
+    justify-items: center;
     inline-size: min(100% - 2 * var(--edge), var(--column));
     margin: 1rem auto var(--space-l);
 
     & figure {
-      flex: var(--own-ratio, 1.5) 1 calc(9rem * var(--own-ratio, 1.5));
-      max-inline-size: calc(24rem * var(--own-ratio, 1.5));
+      inline-size: min(
+        100%,
+        56rem,
+        var(--own-width, 56rem),
+        38rem * var(--own-ratio, 1.5)
+      );
       margin: 0;
     }
 
     /* A photo on its own is shown large, so that a document can be read */
     & figure:only-child {
-      max-inline-size: min(56rem, var(--own-width, 56rem));
+      inline-size: min(100%, 56rem, var(--own-width, 56rem));
     }
 
     & img {

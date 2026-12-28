@@ -12,7 +12,7 @@ import {
   getChapters,
   getPronouncer,
   splitOpening,
-  splitPhotos,
+  splitPictures,
   splitSections,
 } from '../../content';
 import { artAfterText, pinnedArt } from '../../content/schemas';
@@ -53,7 +53,7 @@ const leadHtml = say.inHtml(html.lead);
 const sectionsHtml = html.sections.map((section, index) => {
   const { opening, rest } = splitOpening(say.inHtml(section));
   const album = sections[index]?.album.map(({ id }) => id) ?? [];
-  const { blocks, left } = splitPhotos(rest, album);
+  const { blocks, left } = splitPictures(rest, album);
   return { opening, blocks, last: blocks.pop(), left };
 });
 const longestWord = Math.max(...title.split(' ').map((word) => word.length));
@@ -99,9 +99,10 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
         {art && !artAfterText.includes(art) && (
           <Art name={art} locale={locale} />
         )}
-        {sectionsHtml[index]?.blocks.map(({ html, photos }) => (
+        {sectionsHtml[index]?.blocks.map(({ html, photos, art: drawing }) => (
           <>
             <Album slugs={photos} locale={locale} />
+            {drawing && <Art name={drawing} locale={locale} />}
             <div class="wrap">
               <Fragment set:html={html} />
             </div>
@@ -111,6 +112,9 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
           slugs={sectionsHtml[index]?.last?.photos ?? []}
           locale={locale}
         />
+        {sectionsHtml[index]?.last?.art && (
+          <Art name={sectionsHtml[index].last.art} locale={locale} />
+        )}
         <div class="wrap">
           <Fragment set:html={sectionsHtml[index]?.last?.html} />
           <AppLinks names={apps} locale={locale} />

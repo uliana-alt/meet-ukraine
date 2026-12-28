@@ -82,7 +82,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 **To publish the `democracy` chapter**
 
 - [ ] Read `democracy` in both languages (`src/content/chapters/democracy/`) and correct what sounds wrong or flat, above all the Ukrainian
-- [ ] Check the facts with `../meet-ukraine-sources/democracy.md`. Its first section lists what to check first. All 6 figures still say “Not checked yet”
+- [ ] Check the facts with `../meet-ukraine-sources/democracy.md`. Its first section lists what to check first. The owner confirmed all 6 figures on 28 December 2026
 - [ ] Find a stronger source for 1994: that no sitting president in the CIS had lost an election before
 - [ ] Approve the English wording of Orlyk's line about not taking offence, which is our translation
 - [ ] Is it right to name living politicians in the last part (Poroshenko, Zelenskyy)? Suggested: yes, because it shows power changing hands peacefully

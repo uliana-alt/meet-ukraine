@@ -24,6 +24,7 @@ export const artNames = [
   'europe',
   'exports',
   'cities',
+  'referendum',
   'rus',
   'rankings',
   'country',

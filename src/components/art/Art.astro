@@ -1,6 +1,7 @@
 ---
 import { getFact } from '../../content';
 import CityMap from '../map/CityMap.astro';
+import Referendum from './Referendum.astro';
 import Room from './Room.astro';
 import type { ArtName } from '../../content/schemas';
 import { useTranslations, type UiKey } from '../../i18n';
@@ -1543,6 +1544,8 @@ const field = Array.from({ length: 60 }, (_, i) => {
 {name === 'cities' && <CityMap locale={locale} />}
 
 {name === 'room' && <Room locale={locale} />}
+
+{name === 'referendum' && <Referendum locale={locale} />}
 
 {name === 'ahead' && (
   <ul class="art art-ahead" role="list" data-scroll>
