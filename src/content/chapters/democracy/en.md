@@ -119,7 +119,7 @@ The ballot paper asked a single question: “Do you confirm the Act of Declarati
 
 The very next day Poland and Canada recognised independent Ukraine. And the Soviet Union, in which the students had spread out their sleeping bags, fell apart that same month. **It was Ukrainians who put the full stop there, and they did it by voting.**
 
-The square where the students sat is now called Independence Square, Maidan Nezalezhnosti. The whole world knows it simply as the Maidan.
+The square where the students sat is now called Independence Square, Maidan Nezalezhnosti. “Maidan” is simply the Ukrainian for a square. When those in power forget about the people, Ukrainians come out onto the maidans of their own towns, and the biggest crowd always gathers in Kyiv. That is why the protests themselves are called Maidans. **There have been three: the Revolution on Granite in 1990, the Orange Revolution in 2004 and the Revolution of Dignity, which began in 2013.**
 
 ## An orange winter
 
