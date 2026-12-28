@@ -1,0 +1,12 @@
+---
+/** The intro under a title. An empty line in the text file starts a new paragraph. */
+interface Props {
+  html: string;
+}
+
+const paragraphs = Astro.props.html.split(/\n+/).filter(Boolean);
+---
+
+{paragraphs.map((paragraph) => (
+  <p class="intro" set:html={paragraph} />
+))}

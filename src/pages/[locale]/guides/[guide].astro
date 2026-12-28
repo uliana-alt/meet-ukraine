@@ -1,5 +1,6 @@
 ---
 import { getRelativeLocaleUrl } from 'astro:i18n';
+import Intro from '../../../components/Intro.astro';
 import Art from '../../../components/art/Art.astro';
 import SourceList from '../../../components/SourceList.astro';
 import { icons } from '../../../components/art/icons';
@@ -63,7 +64,7 @@ const sections = (plan ?? []).map(({ art, tiles }, index) => {
 >
   <article class="wrap guide-page">
     <h1>{title}</h1>
-    <p class="intro" set:html={introHtml} />
+    <Intro html={introHtml} />
     {guide.shared.data.art && (
       <Art name={guide.shared.data.art} locale={locale} />
     )}

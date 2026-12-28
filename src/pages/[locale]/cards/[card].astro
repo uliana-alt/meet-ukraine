@@ -1,5 +1,6 @@
 ---
 import { getRelativeLocaleUrl } from 'astro:i18n';
+import Intro from '../../../components/Intro.astro';
 import AppLinks from '../../../components/AppLinks.astro';
 import Art from '../../../components/art/Art.astro';
 import CardTags from '../../../components/CardTags.astro';
@@ -57,7 +58,7 @@ const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
     <div class="wrap">
       <p>{t(`card.${card.shared.data.kind}`)}</p>
       <h1 style={`--letters: ${longestWord}`}>{title}</h1>
-      <p class="intro" set:html={introHtml} />
+      <Intro html={introHtml} />
       <Fragment set:html={bodyHtml} />
       <AppLinks names={apps} locale={locale} />
       <FactList slugs={facts} locale={locale} />
