@@ -38,13 +38,13 @@ This is no recent fame. It goes back more than two thousand years.
 
 ## Bread for Athens
 
-In the middle of the fourth century BC, four hundred years before London was founded, an Athenian named Demosthenes was speaking in court. The subject was tax exemptions, not the most thrilling of causes. Then he reminded his fellow citizens whose bread they were eating.
+Almost twenty-four centuries ago, grain from the Ukrainian shore of the Black Sea fed Athens, the city of Plato and Aristotle. Athens bought more foreign grain than anyone else, and **half of it came from the Black Sea**.
 
-As much grain reaches us from the Black Sea, he said, as from everywhere else put together. The Bosporan Kingdom alone, whose capital stood where Kerch in Crimea stands now, sent more than sixteen thousand tonnes a year. **Anyone who doubted it could check the grain inspectors' books.**
+The main seller was the Bosporan Kingdom. Its capital stood in Crimea, where Kerch is now. King Leukon looked after his Athenian customers: he charged them no duty and loaded their ships first. Athens thanked him with citizenship and a golden crown.
 
-Leukon, the Bosporan king, charged Athenian merchants no duty and loaded their ships first. Athens thanked him by making him a citizen and voting him a golden crown. The decrees were carved in stone and set up in three places along the sea route the grain took.
+We know all this from Demosthenes, the famous Athenian orator. He spoke about the grain in court, and invited his listeners to check his words against the grain inspectors' books.
 
-Demosthenes also named a new port that Leukon had opened for grain. It was in Crimea, and it was called Theodosia. **It is still there: Feodosia.**
+Demosthenes also mentioned the port that Leukon had opened for the grain trade, Theodosia. **The city still stands in Crimea, and today it is called Feodosia.**
 
 ## The Chumak Way
 
@@ -60,9 +60,11 @@ In 1871 the port put up a trestle almost four kilometres long, and grain poured 
 
 Grain was not the only thing the black earth gave. Sugar beet grew in it too, and in the middle of the nineteenth century **Ukrainian works made more than eighty per cent of all the sugar in the Russian Empire**.
 
-The boldest of them were built near Cherkasy by the Yakhnenko and Symyrenko families, who had once been serfs. They ground grain in rented mills, bought their freedom, grew rich in trade, and in 1843 opened, in Tashlyk, the empire's first steam-powered works to make both granulated and refined sugar. A whole little town followed, between Mliiv and Horodyshche. In 1860 its businesses produced twice as much as all the industry of Kyiv.
+Among those who built this industry were two families from the Cherkasy region, the Yakhnenkos and the Symyrenkos. They were born serfs, peasants who belonged to a landowner. They rented mills, earned some money, bought their freedom and began to trade in grain and cattle.
 
-But what struck visitors was something else. All around, serfdom was still the law. Here free people worked for good wages. There was a hospital with a pharmacy, a library, a theatre, gas lamps in the streets and a school for a hundred and fifty pupils.
+In 1843 these former serfs opened, in the village of Tashlyk, **the empire's first steam-powered works to make both granulated and refined sugar**. Later, between Mliiv and Horodyshche, they built an even larger works, with a whole little town around it. In 1860 its businesses produced twice as much as all the industry of Kyiv.
+
+The town was as impressive as the works. All around, serfdom was still the law. Here free people worked for good wages. They had a hospital with a pharmacy, a library, a theatre, gas lamps in the streets and a school for a hundred and fifty pupils.
 
 In the summer of 1859 the poet Taras Shevchenko, himself born a serf, came to visit. He looked round the school, then threw his arms around the eldest of the owners, Kindrat Yakhnenko, and kissed him. There were tears in the poet's eyes.
 
