@@ -325,18 +325,13 @@ const moonStops: {
   { x: 72, y: 330, key: 'moon.home', start: 0.86, anchor: 'end' },
 ];
 
-const rockets: { rocket: RocketName; x: number; start: number }[] = [
-  { rocket: 'energia', x: 11, start: 0 },
-  { rocket: 'zenit', x: 32, start: 0.25 },
-  { rocket: 'antares', x: 48, start: 0.5 },
-  { rocket: 'vega', x: 62, start: 0.75 },
-];
+const rockets: RocketName[] = ['energia', 'zenit', 'antares', 'vega'];
 const heights =
   name === 'rockets'
     ? await Promise.all(
-        rockets.map(async (item) => ({
-          ...item,
-          data: await getFact(`${item.rocket}-height`, locale),
+        rockets.map(async (rocket) => ({
+          rocket,
+          data: await getFact(`${rocket}-height`, locale),
         })),
       )
     : [];
@@ -659,33 +654,27 @@ const field = Array.from({ length: 60 }, (_, i) => {
 )}
 
 {name === 'rockets' && (
-  <figure class="art art-rockets" data-scroll>
-    <svg viewBox="0 -62 70 63" aria-hidden="true">
-      {rockets.map(({ rocket, x, start }) => {
+  <figure class="art art-rockets">
+    <figcaption>
+      <strong>{t('rockets.title')}</strong>
+      <span>{t('rockets.legend')}</span>
+    </figcaption>
+    <ul>
+      {heights.map(({ rocket, data }) => {
         const { dnipro, others } = rocketPaths(rocket);
         return (
-          <g
-            class="stop"
-            style={`--at: ${start}`}
-            transform={`translate(${x} 0)`}
-          >
-            <path class="others" d={others} />
-            <path class="dnipro" d={dnipro} />
-          </g>
+          <li>
+            <svg viewBox="-9 -61 18 61" aria-hidden="true">
+              <path class="others" d={others} />
+              <path class="dnipro" d={dnipro} />
+            </svg>
+            <strong>{t(`rockets.${rocket}`)}</strong>
+            <span>{t(`rockets.${rocket}Says`)}</span>
+            <span>{formatFactValue(data.value, locale, t)}</span>
+          </li>
         );
       })}
-    </svg>
-    <figcaption>
-      <p>{t('rockets.legend')}</p>
-      <ul>
-        {heights.map(({ start, data }) => (
-          <li class="stop" style={`--at: ${start}`}>
-            <strong>{formatFactValue(data.value, locale, t)}</strong>
-            <span>{data.text.label}</span>
-          </li>
-        ))}
-      </ul>
-    </figcaption>
+    </ul>
   </figure>
 )}
 

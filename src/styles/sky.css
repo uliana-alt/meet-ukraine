@@ -1791,6 +1791,12 @@
     fill: #a5650f;
   }
 
+  & .art-rockets {
+    max-inline-size: 44rem;
+    margin: 0 auto var(--space-l);
+    padding-inline: var(--edge);
+  }
+
   & .art-rockets .others {
     fill: #fff;
   }
@@ -1816,7 +1822,7 @@
     stroke-width: 0.4;
   }
 
-  & :is(.art-scale, .art-rockets) li strong {
+  & :is(.art-scale li, .art-rockets figcaption) strong {
     font-family: var(--font-heading);
     font-weight: 400;
   }
@@ -2611,6 +2617,11 @@
       align-self: start;
       block-size: 90svh;
       margin: 0;
+    }
+
+    & .part[data-pinned] > .art-rockets {
+      max-block-size: 44rem;
+      padding: 2rem 0;
     }
 
     & .part[data-pinned] > .wrap {
