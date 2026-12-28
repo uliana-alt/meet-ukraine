@@ -118,6 +118,8 @@
   "moon.orbit": "Orbit the Moon",
   "nav.home": "Home",
   "notFound.home": "Go to the homepage",
+  "notFound.next": "Where to go next",
+  "notFound.text": "There is nothing at this address, but there is a Black Square in place of the zero. It was painted by Kazymyr Malevych, an artist born in Kyiv.",
   "notFound.title": "Page not found",
   "overlay.legend": "Compare the sizes: every outline is to the same scale",
   "overlay.texas": "Texas",

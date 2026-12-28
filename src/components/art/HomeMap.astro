@@ -42,7 +42,10 @@ const cities: { key: UiKey; x: number; y: number; dy: number }[] = [
     </text>
   </g>
   <path class="route" d="M330 -700L1021 -150"></path>
-  <g transform="translate(330 -700) rotate(128.5) scale(4.2)">
-    <path class="plane" d={planePath('mriya')}></path>
+  {/* It stands at the end of its route; the style sheet lets it fly there */}
+  <g class="flight">
+    <g transform="translate(850 -286) rotate(128.5) scale(4.2)">
+      <path class="plane" d={planePath('mriya')}></path>
+    </g>
   </g>
 </svg>
