@@ -17,31 +17,32 @@ If two files disagree, `CLAUDE.md` wins.
 
 ## Where things stand
 
-| Part                    | State                                                                                                       |
-| ----------------------- | ----------------------------------------------------------------------------------------------------------- |
-| Site, languages, checks | Working, in English and Ukrainian                                                                           |
-| Design                  | Chosen: “the sky”                                                                                           |
-| `air` chapter           | Full draft in both languages. Needs the owner's edits and a fact check                                      |
-| `shchedryk` card        | Full draft in both languages. Needs the same                                                                |
-| 13 more cards           | Full drafts in both languages. Need the owner's edits and a fact check                                      |
-| `space` chapter         | Full draft in both languages. Needs the owner's edits and a fact check                                      |
-| `science` chapter       | Full draft in both languages. Needs the owner's edits and a fact check                                      |
-| `land` chapter          | Ukrainian rewritten on 28 December 2026, waiting for the owner's edits. English is a rough draft until then |
-| `democracy` chapter     | Full draft in both languages. Needs the owner's edits and a fact check                                      |
-| `digital` chapter       | Full draft in both languages. Needs the owner's edits and a fact check                                      |
-| `overview` chapter      | **Text done**, approved by the owner on 27 December 2026                                                    |
-| `engineering` chapter   | Empty draft page. To be written later, when the owner says so                                               |
-| Homepage records        | 11 records, none verified yet                                                                               |
-| `kyiv` chapter          | Full draft in both languages. Needs the owner's edits and a fact check                                      |
-| `art` chapter           | Full draft in both languages. Needs the owner's edits and a fact check                                      |
-| `kyiv-or-kiev` guide    | **Text done**, approved by the owner on 27 December 2026                                                    |
-| 4 more guides           | Answers to what people search for. Drafts in both languages                                                 |
-| Map of the stories      | Built, 25 places. Draft texts                                                                               |
-| Pronunciations          | On every English page, with a list at `/en/pronunciation/`. Draft                                           |
-| Social preview images   | One for each page and language                                                                              |
-| SEO                     | Built. Hidden from search engines until launch                                                              |
-| Website statistics      | Cloudflare counts by itself once the domain is proxied. Needs a check                                       |
-| Public website          | Never deployed. The deploy workflow exists but has not been tested                                          |
+| Part                         | State                                                                                                       |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Site, languages, checks      | Working, in English and Ukrainian                                                                           |
+| Design                       | Chosen: “the sky”                                                                                           |
+| `air` chapter                | Full draft in both languages. Needs the owner's edits and a fact check                                      |
+| `shchedryk` card             | Full draft in both languages. Needs the same                                                                |
+| 13 more cards                | Full drafts in both languages. Need the owner's edits and a fact check                                      |
+| `space` chapter              | Full draft in both languages. Needs the owner's edits and a fact check                                      |
+| `science` chapter            | Full draft in both languages. Needs the owner's edits and a fact check                                      |
+| `land` chapter               | Ukrainian rewritten on 28 December 2026, waiting for the owner's edits. English is a rough draft until then |
+| `democracy` chapter          | Full draft in both languages. Needs the owner's edits and a fact check                                      |
+| `digital` chapter            | Full draft in both languages. Needs the owner's edits and a fact check                                      |
+| `overview` chapter           | **Text done**, approved by the owner on 27 December 2026                                                    |
+| `engineering` chapter        | Empty draft page. To be written later, when the owner says so                                               |
+| Homepage records             | 11 records, none verified yet                                                                               |
+| `kyiv` chapter               | Full draft in both languages. Needs the owner's edits and a fact check                                      |
+| `art` chapter                | Full draft in both languages. Needs the owner's edits and a fact check                                      |
+| `kyiv-or-kiev` guide         | **Text done**, approved by the owner on 27 December 2026                                                    |
+| `ukrainian-inventions` guide | **Text done**, approved by the owner on 28 December 2026                                                    |
+| 4 more guides                | Answers to what people search for. Drafts in both languages                                                 |
+| Map of the stories           | Built, 25 places. Draft texts                                                                               |
+| Pronunciations               | On every English page, with a list at `/en/pronunciation/`. Draft                                           |
+| Social preview images        | One for each page and language                                                                              |
+| SEO                          | Built. Hidden from search engines until launch                                                              |
+| Website statistics           | Cloudflare counts by itself once the domain is proxied. Needs a check                                       |
+| Public website               | Never deployed. The deploy workflow exists but has not been tested                                          |
 
 Only the privacy page is `ready`, so the published build has that and an almost empty homepage. That is intended.
 
@@ -125,6 +126,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 **To publish the four guides**
 
 - [ ] Read them in both languages (`src/content/guides/`): what Ukraine is known for, inventions, Ukraine for kids
+- [x] `ukrainian-inventions`: the owner approved the Ukrainian page, with its room, on 28 December 2026. Do not change it without asking. The pages of the separate inventions are not reviewed yet
 - [x] `kyiv-or-kiev`: the owner approved the text on 27 December 2026. Do not change it without asking
 - [x] `kyiv-or-kiev`: the owner confirmed the fact `kyiv-ap-style` on 27 December 2026
 - [ ] `kyiv-or-kiev`: set both texts to `ready` together with the `kyiv` chapter and the pronunciation list, which it links to
@@ -132,7 +134,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 **Homepage records**
 
-- [ ] Look at the rebuilt homepage and at `ukrainian-inventions` (28 December 2026), Ukrainian first. The empty `engineering` chapter is not on the homepage: a chapter appears there once it has an `art`
+- [ ] Look at the rebuilt homepage (28 December 2026), Ukrainian first. The empty `engineering` chapter is not on the homepage: a chapter appears there once it has an `art`
 - [ ] Read the guide `ukraine-or-the-ukraine` (28 December 2026)
 - [ ] Check the 11 records on the homepage (`src/content/records/`). None is published until its fact is marked as verified. Sunflower oil is given with its years, 2005/06 to 2024/25, because Ukraine lost first place in 2025/26. Left out on purpose: the An-2 as the most-built biplane (doubtful)
 
