@@ -1,9 +1,9 @@
 /** A Voronoi diagram: every point of the map belongs to the nearest site. */
-type Point = [number, number];
+export type Point = [number, number];
 
 export const size = { width: 400, height: 520 };
 
-const sites: Point[] = [
+export const sites: Point[] = [
   [70, 60],
   [205, 95],
   [335, 50],
@@ -17,15 +17,8 @@ const sites: Point[] = [
   [370, 480],
 ];
 
-/** A walk through the city, as straight lines. */
-const walk: Point[] = [
-  [20, 390],
-  [120, 385],
-  [240, 375],
-  [225, 260],
-  [235, 155],
-  [385, 115],
-];
+/** Where the reader stands at first. */
+export const start: Point = [240, 390];
 
 const near = ([ax, ay]: Point, [bx, by]: Point) =>
   (ax - bx) ** 2 + (ay - by) ** 2;
@@ -48,42 +41,25 @@ function clip(shape: Point[], site: Point, other: Point): Point[] {
 const path = (points: Point[]) =>
   `M${points.map((p) => p.map((n) => n.toFixed(1)).join(' ')).join('L')}`;
 
-export const walkPath = path(walk);
+/** The number of the site nearest to a point. */
+export const nearestTo = (at: Point, all: Point[]) =>
+  all.reduce(
+    (best, site, i) =>
+      near(at, site) < near(at, all[best] ?? site) ? i : best,
+    0,
+  );
 
-/** When the walk enters and leaves each cell, from 0 to 1. */
-function visits(): Map<Point, [number, number]> {
-  const lengths = walk.slice(1).map((p, i) => Math.sqrt(near(p, walk[i] ?? p)));
-  const total = lengths.reduce((sum, n) => sum + n, 0);
-  const result = new Map<Point, [number, number]>();
-  let before = 0;
-  lengths.forEach((length, i) => {
-    const [a, b] = [walk[i], walk[i + 1]];
-    if (!a || !b) return;
-    for (let step = 0; step <= 100; step += 1) {
-      const t = step / 100;
-      const at: Point = [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
-      const p = (before + length * t) / total;
-      const nearest = sites.reduce((best, site) =>
-        near(at, site) < near(at, best) ? site : best,
-      );
-      result.set(nearest, [result.get(nearest)?.[0] ?? p, p]);
-    }
-    before += length;
+/** The outline of each site's cell. */
+export const cellPaths = (all: Point[]) =>
+  all.map((site) => {
+    const frame: Point[] = [
+      [0, 0],
+      [size.width, 0],
+      [size.width, size.height],
+      [0, size.height],
+    ];
+    const shape = all
+      .filter((other) => other !== site)
+      .reduce((rest, other) => clip(rest, site, other), frame);
+    return `${path(shape)}Z`;
   });
-  return result;
-}
-
-const visited = visits();
-
-export const cells = sites.map((site) => {
-  const frame: Point[] = [
-    [0, 0],
-    [size.width, 0],
-    [size.width, size.height],
-    [0, size.height],
-  ];
-  const shape = sites
-    .filter((other) => other !== site)
-    .reduce((rest, other) => clip(rest, site, other), frame);
-  return { site, d: `${path(shape)}Z`, visit: visited.get(site) };
-});

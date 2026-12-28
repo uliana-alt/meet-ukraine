@@ -16,9 +16,11 @@ const t = useTranslations(locale);
 const photo = await getPhoto(slug, locale);
 if (photo.kind === 'placeholder' && !siteConfig.includeDrafts)
   throw new Error(`Photo "${slug}" is still a placeholder`);
+const named = photo.kind === 'photo' ? photo.author : '';
+const author = named === 'unknown' ? t('photo.unknownAuthor') : named;
 /** The words around the source, which is a link. */
 const [creditStart, creditEnd] = t('photo.credit')
-  .replace('{author}', photo.kind === 'photo' ? photo.author : '')
+  .replace('{author}', author)
   .split('{source}');
 ---
 

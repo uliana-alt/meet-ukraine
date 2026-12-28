@@ -82,34 +82,72 @@
   text-align: center;
 }
 
-.art-hand :is(.flesh, .bones) {
+/* A hand under Puluj's lamp: outside the plate a sleeve, on the plate the bones */
+.art-xray .beam {
+  fill: var(--sun);
+  opacity: 0.55;
+}
+
+.art-xray .lamp {
+  fill: rgb(255 255 255 / 0.15);
+  stroke: #fff;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+.art-xray .anode {
+  fill: none;
+  stroke: var(--sun);
+  stroke-width: 3;
+}
+
+.art-xray .stem {
+  stroke: #fff;
+  stroke-width: 1.2;
+}
+
+.art-xray .plate {
+  fill: #07101f;
+  stroke: #fff;
+  stroke-width: 1.5;
+}
+
+.art-xray .sleeve {
+  fill: #fff;
+}
+
+.art-xray g path {
+  fill: none;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 
-.art-hand path {
-  fill: none;
-}
-
-.art-hand .flesh {
+.art-xray .flesh {
+  stroke: #35527f;
   stroke-width: 34;
 }
 
-.art-hand .wrist {
+.art-xray .flesh .palm {
+  fill: #35527f;
+}
+
+.art-xray .flesh .wrist {
   stroke-width: 82;
 }
 
-.art-hand .bones {
+.art-xray .bones {
+  fill: #fff;
+  stroke: #fff;
   stroke-width: 9;
-  opacity: clamp(0, calc(var(--p) * 1.6 - 0.2), 1);
 }
 
-.art-hand circle {
+.art-xray .bones circle {
   stroke: none;
 }
 
-.art-hand .arm {
-  stroke-width: 18;
+.art-xray .bones .arm {
+  stroke-width: 16;
+  stroke-linecap: butt;
 }
 
 .art-thorn circle {
@@ -119,17 +157,6 @@
   transform: translate(
     calc(var(--x) * var(--left)),
     calc(var(--y) * var(--left))
-  );
-}
-
-/* A cell lights up while the walker is inside it */
-.art-voronoi .visited {
-  fill-opacity: clamp(
-    0,
-    calc(
-      min((var(--p) - var(--in)) * 40 + 1, (var(--out) - var(--p)) * 40 + 1)
-    ),
-    1
   );
 }
 

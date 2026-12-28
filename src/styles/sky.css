@@ -771,6 +771,13 @@
     line-height: 1.02;
   }
 
+  /* Stories inside one section */
+  & .part h3:not(.art h3) {
+    margin: 2.2em 0 0.6em;
+    font-size: clamp(1.5rem, 2.6vw, 2.125rem);
+    line-height: 1.12;
+  }
+
   /* No single word alone on the last line */
   & :is(p, li, figcaption) {
     text-wrap: pretty;
@@ -986,23 +993,114 @@
     fill: var(--sun);
   }
 
-  & .art-hand,
   & .art-voronoi {
-    max-block-size: 90svh;
-    margin-block-end: var(--space-l);
+    display: block;
+    inline-size: min(100% - 2 * var(--edge), 30rem, 62svh);
+    margin: 0 auto var(--space-l);
   }
 
-  & .art-hand .flesh {
-    stroke: #35527f;
+  & .art-voronoi .hint {
+    margin-block: 0 0.75rem;
+    font-size: 1.125rem;
+    line-height: 1.35;
   }
 
-  & .art-hand .flesh path {
-    fill: #35527f;
+  & .art-voronoi:not([data-ready]) [data-live] {
+    visibility: hidden;
   }
 
-  & .art-hand .bones {
-    fill: #fff;
+  & .art-voronoi .town {
+    position: relative;
+    touch-action: none;
+    cursor: pointer;
+  }
+
+  & .art-voronoi svg {
+    display: block;
+    inline-size: 100%;
+    border: 2px solid #fff;
+  }
+
+  & .art-voronoi .cell {
+    fill: transparent;
     stroke: #fff;
+    stroke-width: 1.5;
+  }
+
+  & .art-voronoi .near {
+    fill: var(--night);
+  }
+
+  & .art-voronoi .hospitals {
+    fill: #fff;
+  }
+
+  & .art-voronoi .way {
+    stroke: var(--sun);
+    stroke-width: 3;
+    stroke-dasharray: 6 5;
+  }
+
+  & .art-voronoi .you {
+    position: absolute;
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
+    padding: 0;
+    border: 0;
+    background: radial-gradient(
+      circle,
+      var(--sun) 0 0.6rem,
+      rgb(255 180 45 / 0.35) 0.65rem 1.2rem,
+      transparent 1.25rem
+    );
+    translate: -50% -50%;
+    cursor: grab;
+    touch-action: none;
+  }
+
+  & .art-voronoi .you span {
+    position: absolute;
+    inset-block-end: 100%;
+    inset-inline-start: 50%;
+    padding: 0.1rem 0.6rem;
+    border-radius: 1rem;
+    background: var(--sun);
+    color: var(--night);
+    font-family: var(--font-body, inherit);
+    font-size: 1rem;
+    font-weight: 700;
+    white-space: nowrap;
+    translate: -50% 0;
+  }
+
+  & .art-voronoi .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-block-start: 1rem;
+  }
+
+  & .art-voronoi .actions button {
+    min-block-size: 2.75rem;
+    padding: 0.4rem 1.1rem;
+    border: 2px solid var(--sun);
+    border-radius: 2rem;
+    background: var(--sun);
+    color: var(--night);
+    font: inherit;
+    font-size: 1.0625rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  & .art-voronoi .actions [data-reset] {
+    background: transparent;
+    color: #fff;
+  }
+
+  & .art-voronoi .actions button:disabled {
+    opacity: 0.55;
+    cursor: default;
   }
 
   & .art-thorn {
@@ -1023,29 +1121,6 @@
 
   & .art-thorn circle {
     fill: var(--day);
-  }
-
-  & .art-voronoi .cell {
-    fill: transparent;
-    stroke: #fff;
-    stroke-width: 2;
-  }
-
-  & .art-voronoi .visited {
-    fill: var(--night);
-  }
-
-  & .art-voronoi .hospital {
-    fill: #fff;
-  }
-
-  & .art-voronoi .route {
-    stroke: var(--sun);
-    stroke-width: 4;
-  }
-
-  & .art-voronoi .traveller {
-    fill: var(--sun);
   }
 
   & .art-tubes {

@@ -1,6 +1,7 @@
 ---
 import { getFact } from '../../content';
 import CityMap from '../map/CityMap.astro';
+import NearestMap from './NearestMap.astro';
 import Referendum from './Referendum.astro';
 import Room from './Room.astro';
 import type { ArtName } from '../../content/schemas';
@@ -13,7 +14,6 @@ import { bellTower, cathedral, church, glints, trees } from './lavra';
 import { areas, outlines } from './outlines';
 import { planePath, type PlaneName } from './planes';
 import { rocketPaths, type RocketName } from './rockets';
-import { cells, size as city, walkPath } from './voronoi';
 
 interface Props {
   name: ArtName | IconName;
@@ -711,31 +711,47 @@ const field = Array.from({ length: 60 }, (_, i) => {
   </svg>
 )}
 
-{name === 'hand' && (
+{name === 'xray' && (
   <svg
-    class="art art-hand"
-    viewBox="0 0 300 420"
-    role="img"
-    aria-label={t('hand.label')}
-    data-scroll
+    class="art art-opener art-xray"
+    viewBox="-60 -60 120 120"
+    aria-hidden="true"
   >
-    <g class="flesh">
-      {fingers.map(({ joints }) => (
-        <path d={bone(joints)} />
-      ))}
-      <path class="palm" d="M100 215L196 215L188 290L122 290Z" />
-      <path class="wrist" d="M155 290V440" />
-    </g>
-    <g class="bones">
-      {fingers.map(({ joints }) =>
-        joints
-          .slice(1)
-          .map((end, i) => <path d={shorten(joints[i] ?? end, end)} />),
-      )}
-      {wrist.map(([cx, cy]) => (
-        <circle cx={cx} cy={cy} r="9" />
-      ))}
-      <path class="arm" d="M137 350V440M172 350V440" />
+    <defs>
+      <clipPath id="xray-plate">
+        <rect x="-33" y="-14" width="66" height="62" rx="2" />
+      </clipPath>
+    </defs>
+    <path class="beam" d="M-6 -36L-33 -14H33L6 -36Z" />
+    <path
+      class="lamp"
+      d="M-7 -60H7V-55H-7ZM-4.500 -55H4.500C5 -51 13 -48 13 -39C13 -31 7 -26 0 -26C-7 -26 -13 -31 -13 -39C-13 -48 -5 -51 -4.500 -55Z"
+    />
+    <path class="stem" d="M0 -55V-42" />
+    <path class="anode" d="M-7 -37.500L7 -44.500" />
+    <path class="sleeve" d="M-9 47H10L13 60H-12Z" />
+    <rect class="plate" x="-33" y="-14" width="66" height="62" rx="2" />
+    <g clip-path="url(#xray-plate)">
+      <g transform="translate(-24 -16) scale(0.16)">
+        <g class="flesh">
+          {fingers.map(({ joints }) => (
+            <path d={bone(joints)} />
+          ))}
+          <path class="palm" d="M100 215L196 215L188 290L122 290Z" />
+          <path class="wrist" d="M155 290V440" />
+        </g>
+        <g class="bones">
+          {fingers.map(({ joints }) =>
+            joints
+              .slice(1)
+              .map((end, i) => <path d={shorten(joints[i] ?? end, end)} />),
+          )}
+          {wrist.map(([cx, cy]) => (
+            <circle cx={cx} cy={cy} r="9" />
+          ))}
+          <path class="arm" d="M137 354V440M172 354V371M178 386V440" />
+        </g>
+      </g>
     </g>
   </svg>
 )}
@@ -766,35 +782,7 @@ const field = Array.from({ length: 60 }, (_, i) => {
   </svg>
 )}
 
-{name === 'voronoi' && (
-  <svg
-    class="art art-voronoi"
-    viewBox={`-4 -4 ${city.width + 8} ${city.height + 8}`}
-    role="img"
-    aria-label={t('voronoi.label')}
-    data-scroll
-  >
-    {cells.map(({ d, visit }) => (
-      <path
-        class:list={['cell', visit && 'visited']}
-        style={visit && `--in: ${visit[0]}; --out: ${visit[1]}`}
-        d={d}
-      />
-    ))}
-    {cells.map(({ site: [x, y] }) => (
-      <path
-        class="hospital"
-        transform={`translate(${x} ${y})`}
-        d="M-4 -12H4V-4H12V4H4V12H-4V4H-12V-4H-4Z"
-      />
-    ))}
-    <path class="route ghost" d={walkPath} />
-    <path class="route drawn" d={walkPath} pathLength="1" />
-    <g class="traveller">
-      <circle r="10" />
-    </g>
-  </svg>
-)}
+{name === 'voronoi' && <NearestMap locale={locale} />}
 
 {name === 'tubes' && (
   <svg

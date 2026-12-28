@@ -1,15 +1,21 @@
 order: 3
 core: true
-art: lamp
+art: xray
 sections:
-  - art: hand
+  - photo: puluj
   - art: thorn
-  - {}
-  - {}
+    album: [mechnikov]
+  - album: [khavkin-calcutta]
+  - album: [waksman]
   - art: voronoi
-  - art: tubes
+    album: [heorhii-voronyi, yurii-voronyi]
+  - album: [filatov, amosov]
   - {}
 sources:
+  - title: 'Walking-stalk skin flap'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/Walking-stalk_skin_flap
+    accessed: 2026-12-28
   - title: "Як народжувався перший комп'ютер"
     publisher: 'UA Computing'
     url: https://uacomputing.com/stories/mesm/

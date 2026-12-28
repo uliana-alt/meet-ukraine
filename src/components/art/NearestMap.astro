@@ -1,0 +1,180 @@
+---
+/**
+ * A map of a town split between its hospitals. The reader moves through it, and the
+ * nearest hospital lights up. A button adds one more hospital, and the borders move.
+ * Without JavaScript it is a still map with one place marked.
+ */
+import { useTranslations } from '../../i18n';
+import { cellPaths, nearestTo, size, sites, start } from './voronoi';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+const nearest = nearestTo(start, sites);
+const [hx, hy] = sites[nearest] ?? start;
+---
+
+<nearest-map class="art art-voronoi">
+  <p class="hint" data-live>
+    {t('nearest.hint')}
+  </p>
+  <div class="town">
+    <svg
+      viewBox={`0 0 ${size.width} ${size.height}`}
+      role="img"
+      aria-label={t('voronoi.label')}
+    >
+      <g class="cells">
+        {cellPaths(sites).map((d, i) => (
+          <path class:list={['cell', i === nearest && 'near']} d={d} />
+        ))}
+      </g>
+      <line class="way" x1={start[0]} y1={start[1]} x2={hx} y2={hy}></line>
+      <g class="hospitals">
+        {sites.map(([x, y]) => (
+          <path
+            transform={`translate(${x} ${y})`}
+            d="M-4 -12H4V-4H12V4H4V12H-4V4H-12V-4H-4Z"
+          />
+        ))}
+      </g>
+    </svg>
+    <button
+      class="you"
+      type="button"
+      style={`left: ${(start[0] / size.width) * 100}%; top: ${(start[1] / size.height) * 100}%`}
+      aria-label={t('nearest.move')}
+    >
+      <span>{t('nearest.you')}</span>
+    </button>
+  </div>
+  <div class="actions" data-live>
+    <button type="button" data-add>
+      {t('nearest.add')}
+    </button>
+    <button type="button" data-reset>
+      {t('nearest.reset')}
+    </button>
+  </div>
+</nearest-map>
+
+<script>
+  import {
+    cellPaths,
+    nearestTo,
+    size,
+    sites as first,
+    start,
+    type Point,
+  } from './voronoi';
+
+  const svgTag = 'http://www.w3.org/2000/svg';
+  /** Hospitals closer together than this would sit on top of each other. */
+  const tooClose = 26;
+  const most = 30;
+
+  customElements.define(
+    'nearest-map',
+    class extends HTMLElement {
+      connectedCallback() {
+        const find = <T extends Element>(selector: string) =>
+          this.querySelector<T>(selector)!;
+        const town = find<HTMLElement>('.town');
+        const you = find<HTMLButtonElement>('.you');
+        const add = find<HTMLButtonElement>('[data-add]');
+        const cells = find('.cells');
+        const hospitals = find('.hospitals');
+        const way = find('.way');
+        let sites = [...first];
+        let at: Point = start;
+
+        const show = () => {
+          const nearest = nearestTo(at, sites);
+          const [hx, hy] = sites[nearest] ?? at;
+          [...cells.children].forEach((cell, i) =>
+            cell.classList.toggle('near', i === nearest),
+          );
+          Object.entries({ x1: at[0], y1: at[1], x2: hx, y2: hy }).forEach(
+            ([name, value]) => way.setAttribute(name, String(value)),
+          );
+          you.style.left = `${(at[0] / size.width) * 100}%`;
+          you.style.top = `${(at[1] / size.height) * 100}%`;
+          add.disabled =
+            sites.length >= most ||
+            Math.hypot(at[0] - hx, at[1] - hy) < tooClose;
+        };
+
+        /** Draws the hospitals and borders again after one is added. */
+        const draw = () => {
+          const make = (values: Record<string, string>) => {
+            const path = document.createElementNS(svgTag, 'path');
+            Object.entries(values).forEach(([k, v]) => path.setAttribute(k, v));
+            return path;
+          };
+          cells.replaceChildren(
+            ...cellPaths(sites).map((d) => make({ class: 'cell', d })),
+          );
+          const cross = hospitals.firstElementChild?.getAttribute('d') ?? '';
+          hospitals.replaceChildren(
+            ...sites.map(([x, y]) =>
+              make({ d: cross, transform: `translate(${x} ${y})` }),
+            ),
+          );
+          show();
+        };
+
+        const go = (x: number, y: number) => {
+          at = [
+            Math.min(size.width - 8, Math.max(8, x)),
+            Math.min(size.height - 8, Math.max(8, y)),
+          ];
+          show();
+        };
+        const follow = (event: PointerEvent) => {
+          const box = town.getBoundingClientRect();
+          go(
+            ((event.clientX - box.left) / box.width) * size.width,
+            ((event.clientY - box.top) / box.height) * size.height,
+          );
+        };
+
+        let dragging = false;
+        town.addEventListener('pointerdown', (event) => {
+          dragging = true;
+          town.setPointerCapture(event.pointerId);
+          follow(event);
+        });
+        town.addEventListener('pointermove', (event) => {
+          if (dragging) follow(event);
+        });
+        ['pointerup', 'pointercancel'].forEach((name) =>
+          town.addEventListener(name, () => (dragging = false)),
+        );
+        you.addEventListener('keydown', (event) => {
+          const [dx, dy] = {
+            ArrowLeft: [-12, 0],
+            ArrowRight: [12, 0],
+            ArrowUp: [0, -12],
+            ArrowDown: [0, 12],
+          }[event.key] ?? [0, 0];
+          if (!dx && !dy) return;
+          event.preventDefault();
+          go(at[0] + dx!, at[1] + dy!);
+        });
+        add.addEventListener('click', () => {
+          sites = [...sites, at];
+          draw();
+        });
+        find('[data-reset]').addEventListener('click', () => {
+          sites = [...first];
+          at = start;
+          draw();
+        });
+        this.dataset['ready'] = '';
+      }
+    },
+  );
+</script>
