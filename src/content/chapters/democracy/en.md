@@ -35,9 +35,9 @@ Nowhere was this habit of being your own master stronger than among the Cossacks
 
 ## A handful of earth
 
-At the Zaporozhian Sich, the year began with an election.
+Around 1552 the first Zaporozhian Sich rose on an island in the Dnipro, near today's Zaporizhzhia. A Sich was a Cossack fortress with a rampart, a palisade and a square inside, the capital of free people who governed themselves. It moved several times, but for more than two hundred years, until 1775, it was the heart of the Cossack lands.
 
-The Sich was a Cossack fortress on the lower Dnipro. On 1 January, after church and dinner, a cannon was fired and the Cossacks came out onto the square. Their chief, the otaman, set his hat down in front of them all and laid his mace, the sign of power, on top of it. His year was over. Then the choosing began, and it was stormy, sometimes with quarrels and scuffles.
+And every year there began with an election. On 1 January, after church and dinner, a cannon was fired and the Cossacks came out onto the square. Their chief, the otaman, set his hat down in front of them all and laid his mace, the sign of power, on top of it. His year was over. Then the choosing began, and it was stormy, sometimes with quarrels and scuffles.
 
 The man they chose had to refuse. Then he had to refuse again. They coaxed him, swore at him and threatened him, all of it part of the ritual. The third time, he said yes.
 
