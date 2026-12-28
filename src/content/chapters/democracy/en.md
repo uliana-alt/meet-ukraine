@@ -18,7 +18,7 @@ That morning, viewers who could hear heard the official version. **Those who cou
 
 ## Their own masters
 
-Where did Ukrainians get this habit of holding power to account? Start with the land. Beneath Ukrainians' feet lies [chornozem](../land/), rich black earth that in places runs more than a metre deep. It repays those who work it.
+Where did Ukrainians get this habit of holding power to account? Start with the land. Beneath Ukrainians' feet lies [chornozem](../land/), rich black earth that repays those who work it.
 
 In a Ukrainian village, a family farmed its own holding. And after peasants joined the Cossacks in 1648, serfdom was abolished in the Cossack state. People who run their own field want a say in running their town and their country too. That is why Ukrainians say democracy is in their blood.
 
