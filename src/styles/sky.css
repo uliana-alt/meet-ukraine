@@ -1439,6 +1439,11 @@
       margin: 0;
     }
 
+    /* A photo on its own is shown large, so that a document can be read */
+    & figure:only-child {
+      max-inline-size: min(56rem, var(--own-width, 56rem));
+    }
+
     & img {
       inline-size: 100%;
       block-size: auto;
