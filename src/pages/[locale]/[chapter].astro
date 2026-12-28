@@ -78,6 +78,7 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
       <div class="wrap">
         <h1 style={`--letters: ${longestWord}`}>{title}</h1>
         <Intro html={introHtml} />
+        {leadPhoto && <Album slugs={[leadPhoto.id]} locale={locale} />}
         {leadArt ? (
           <div class="lead">
             <div set:html={leadHtml} />
@@ -86,7 +87,6 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
         ) : (
           <Fragment set:html={leadHtml} />
         )}
-        {leadPhoto && <Album slugs={[leadPhoto.id]} locale={locale} />}
       </div>
     </div>
     {sections.map(({ photo, art, facts, apps }, index) => (

@@ -47,7 +47,7 @@ export const collections = {
       core: z.boolean(),
       cover: reference('photos').optional(),
       art: z.enum(artNames).optional(),
-      /** A photo after the first words of a chapter, before its first section. */
+      /** A photo between the intro and the first words of a chapter. */
       leadPhoto: reference('photos').optional(),
       /** A drawing beside the story that comes before the first heading. */
       leadArt: z.enum(artNames).optional(),

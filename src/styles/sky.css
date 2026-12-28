@@ -206,9 +206,9 @@
     margin: 0;
   }
 
-  /* A photo under the first words stands on the pale end of the sky */
+  /* A photo under the intro stands on the pale end of the sky */
   & .opener .album {
-    margin-block-start: var(--space-l);
+    margin-block: var(--space-l);
     color: var(--night);
   }
 
