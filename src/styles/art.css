@@ -1337,3 +1337,61 @@
 .art .plane .module {
   fill: #7fb2e8;
 }
+
+/* The sunflower of the Chornozem chapter */
+.art-sunflower .stem {
+  fill: #4f9a4a;
+}
+
+.art-sunflower .leaf {
+  fill: #63b058;
+}
+
+.art-sunflower .leaf.dark {
+  fill: #468f45;
+}
+
+.art-sunflower .vein {
+  fill: none;
+  stroke: #a5d48c;
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+
+.art-sunflower .petal {
+  fill: #ffc629;
+}
+
+.art-sunflower .petal-shade {
+  fill: #f9a41b;
+}
+
+.art-sunflower .back .petal {
+  fill: #f39a17;
+}
+
+.art-sunflower .back .petal-shade {
+  fill: #dd7d10;
+}
+
+.art-sunflower .fold {
+  fill: none;
+  stroke: #e08a12;
+  stroke-width: 3;
+}
+
+.art-sunflower .heart {
+  fill: #3b1f12;
+}
+
+.art-sunflower .outer {
+  fill: #b8742f;
+}
+
+.art-sunflower .ripe {
+  fill: #8a3f1c;
+}
+
+.art-sunflower .young {
+  fill: #8d8a35;
+}

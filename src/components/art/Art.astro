@@ -1,6 +1,6 @@
 ---
 import plate from './plate.jpg';
-import sunflower from './sunflower.webp';
+import { backPetals, frontPetals, heart, seeds } from './sunflower';
 import { getFact } from '../../content';
 import CityMap from '../map/CityMap.astro';
 import { outline, project, size } from '../map/ukraine';
@@ -823,11 +823,43 @@ const villagePoints = villageMap
   </svg>
 )}
 
-{/* A real sunflower, cut out of a photo in the public domain:
-    https://commons.wikimedia.org/wiki/File:Sunflower_head_2015_G2.jpg by George Chernilevsky */}
 {name === 'sunflower' && (
-  <svg class="art art-sunflower" viewBox="0 0 824 769" aria-hidden="true">
-    <image href={sunflower.src} width="824" height="769" />
+  <svg class="art art-sunflower" viewBox="0 0 804 1130" aria-hidden="true">
+    <path
+      class="stem"
+      d="M398 520C410 700 392 900 404 1130H438C426 900 444 700 432 520Z"
+    />
+    <path
+      class="leaf"
+      d="M420 868C470 780 560 716 700 724C736 726 764 742 786 762C740 860 640 930 540 926C484 924 440 900 420 868Z"
+    />
+    <path
+      class="leaf"
+      d="M412 1010C370 900 270 826 150 834C104 838 66 852 34 876C74 990 180 1072 296 1066C348 1062 390 1042 412 1010Z"
+    />
+    <path
+      class="leaf dark"
+      d="M420 868C540 850 670 800 786 762C740 860 640 930 540 926C484 924 440 900 420 868ZM412 1010C290 980 150 920 34 876C74 990 180 1072 296 1066C348 1062 390 1042 412 1010Z"
+    />
+    <path
+      class="vein"
+      d="M420 868C540 850 670 800 786 762M520 848Q548 800 596 768M620 818Q640 780 676 754M412 1010C290 980 150 920 34 876M310 980Q282 920 230 880M206 940Q176 900 130 874"
+    />
+    {[backPetals, frontPetals].map((petals, layer) => (
+      <g class={layer ? 'front' : 'back'}>
+        {petals.map(({ whole, shade, fold }) => (
+          <>
+            <path class="petal" d={whole} />
+            <path class="petal-shade" d={shade} />
+            <path class="fold" d={fold} />
+          </>
+        ))}
+      </g>
+    ))}
+    <ellipse class="heart" {...heart} />
+    {seeds.map(({ x, y, r, ring }) => (
+      <circle class={`seed ${ring}`} cx={x} cy={y} r={r} />
+    ))}
   </svg>
 )}
 
