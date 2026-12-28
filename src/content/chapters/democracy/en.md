@@ -18,13 +18,23 @@ That morning, viewers who could hear heard the official version. **Those who cou
 
 ## Their own masters
 
-Where did Ukrainians get this habit of holding power to account? Start with the land.
+Where did Ukrainians get this habit of holding power to account? Start with the land. Beneath Ukrainians' feet lies [chornozem](../land/), rich black earth that in places runs more than a metre deep. It repays those who work it.
 
 In a Ukrainian village, a family farmed its own holding. And after peasants joined the Cossacks in 1648, serfdom was abolished in the Cossack state. People who run their own field want a say in running their town and their country too. That is why Ukrainians say democracy is in their blood.
 
-The dates bear it out. In 1068 the people of Kyiv met at a viche, a public assembly, threw out Prince Iziaslav and put another man on the throne. Later, one Ukrainian town after another received Magdeburg law, the right to its own council and its own court. Lviv got it in 1356, Kyiv at the end of the 15th century. **Here is how those years look beside the dates of other countries.**
+The dates bear it out. In 1068 the people of Kyiv met at a viche, a public assembly, threw out Prince Iziaslav and put another man on the throne. Later, one Ukrainian town after another received Magdeburg law, the right to its own council and its own court. It was born in the German city of Magdeburg and spread across Central and Eastern Europe. **Ukrainian cities were part of this large family.**
 
-| What happened                                             | In Ukraine                                         | Elsewhere                                                  |
+| Century | Ukrainian cities                                           | Other cities of Europe                                                        |
+| :------ | :--------------------------------------------------------- | :---------------------------------------------------------------------------- |
+| 13th    | The first communities in Lviv, Halych and Volodymyr        | Kraków: 1257, Prague (Lesser Town): 1257                                      |
+| 14th    | **Lviv: 1356**, Kamianets-Podilskyi: 1374                  | Vilnius: 1387, Brest (Belarus): 1390                                          |
+| 15th    | Lutsk: 1432, Kremenets: 1438, **Kyiv: end of the century** | Kaunas: 1408, Buda (now part of Budapest): middle of the century, Minsk: 1499 |
+
+By the early 1640s most towns of Ukraine west of the Dnipro lived by this law, and in 1752 Hetman Kyrylo Rozumovskyi granted it to Poltava.
+
+**Each nation took its own road to freedom. Here are a few steps along the way.**
+
+| What happened                                             | In Ukraine                                         | Around the world                                           |
 | :-------------------------------------------------------- | :------------------------------------------------- | :--------------------------------------------------------- |
 | Subjects get the better of their ruler                    | **1068**, the Kyiv viche threw out Prince Iziaslav | England: 1215, the barons made the king accept Magna Carta |
 | A city gets its own government                            | **1356**, Lviv                                     | Vilnius: 1387, New York: 1653                              |
