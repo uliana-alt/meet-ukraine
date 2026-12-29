@@ -50,11 +50,11 @@ By the early 1640s most towns in Ukraine west of the Dnipro River lived by Magde
 | A ruler's power is limited in writing, article by article | **1710**, Pylyp Orlyk's treaty                      | United States: 1787, Poland: 1791                          |
 | Women win the vote in national elections                  | **1917**, a law of the Central Rada, the parliament | United States: 1920, France: 1944, Switzerland: 1971       |
 
-Nowhere was this habit of being your own master stronger than among the Cossacks.
+The Cossacks were the most independent of all.
 
 ## A handful of earth
 
-Around 1552 the first Zaporozhian Sich rose on an island in the Dnipro, near today's Zaporizhzhia. A Sich was a Cossack fortress with a rampart, a palisade and a square inside, the capital of free people who governed themselves. It moved several times, but for more than two hundred years, until 1775, it was the heart of the Cossack lands.
+Around 1552 the first Zaporozhian Sich rose on an island in the Dnipro, near today's city of Zaporizhzhia. A Sich was a Cossack fortress with a rampart, a palisade and a square inside, the capital of free people who governed themselves. It moved several times, but for more than two hundred years, until 1775, it was the heart of the Cossack lands.
 
 And there, every year began with an election. On 1 January, after church and dinner, a cannon was fired and the Cossacks came out onto the square. Their leader, the otaman, set his hat down in front of them all and laid his mace, the sign of power, on top of it. His year was over. Then the choosing began, and it was stormy, with the occasional quarrel or fight.
 
