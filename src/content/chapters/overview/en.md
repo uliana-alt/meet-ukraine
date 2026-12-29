@@ -4,7 +4,7 @@ description: Where Ukraine is, how big it is, how many people live there, which 
 search:
   title: 'Where is Ukraine? Size, population, cities and age'
   description: 'Where Ukraine is on the map, whether it is bigger than France or Texas, how many people live there, its largest cities and how old it is. With interactive maps.'
-intro: 'Picture a country bigger than France. It has mountains in the west, the sea in the south, and black-earth steppe in between. Its capital is older than Berlin or Moscow. This is Ukraine.'
+intro: 'Picture a country bigger than France. It has mountains in the west, the sea in the south, and wide plains of rich black soil in between. Its capital is older than Berlin or Moscow. This is Ukraine.'
 status: draft
 ---
 
@@ -28,7 +28,7 @@ Ukraine has slightly more people than Poland, and almost twice as much land. Tha
 
 ## The breadbasket of Europe and the world
 
-This land is fertile, too: its black soil covers an area larger than the whole of Italy. Grain from these steppes fed ancient Athens. That is why Ukraine is called the breadbasket of Europe.
+This land is fertile, too: its black soil covers an area larger than the whole of Italy. Grain from these plains fed ancient Athens. That is why Ukraine is called the breadbasket of Europe.
 
 But it feeds more than Europe. In the early 2000s, Ukrainian food was enough for 40 million people abroad. By 2021 it was enough for 400 million, more than live in the United States. **Every Ukrainian was feeding about nine people in other countries.**
 

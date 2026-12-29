@@ -60,7 +60,7 @@ Bombay is now called Mumbai. The institute that grew out of that room bears the 
 
 ## A handful of soil
 
-Selman Waksman was born in Nova Pryluka, a small town in the steppe of the Podillia region. “The earth was black,” he recalled many years later in America. When he was nine, his little sister died of diphtheria. A cure already existed, but it did not reach Nova Pryluka in time.
+Selman Waksman was born in Nova Pryluka, a small town on the plains of the Podillia region. “The earth was black,” he recalled many years later in America. When he was nine, his little sister died of diphtheria. A cure already existed, but it did not reach Nova Pryluka in time.
 
 Across the ocean he began to study soil, and what interested him was not what grows on it but what lives in it. In a handful of earth a war never stops: microbes poison one another. Waksman asked a simple question: **could we borrow their weapons?** He gave those weapons a name that you know: antibiotics.
 
