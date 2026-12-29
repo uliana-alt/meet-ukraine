@@ -12,7 +12,7 @@ Dig into a Ukrainian field. The spade goes into black, and then more black, and 
 
 ## Black earth
 
-Where did such earth come from? For thousands of years this was steppe, a sea of tall grass. Every year the grass died back, its roots rotted in the ground, and the soil grew darker and richer. **That is how chornozem built up, year after year.**
+Where did such earth come from? For thousands of years this was steppe, or <i lang="uk-Latn">step</i> (<span lang="uk">«степ»</span>) in Ukrainian: a sea of tall grass. Every year the grass died back, its roots rotted in the ground, and the soil grew darker and richer. **That is how chornozem built up, year after year.**
 
 The people who farmed this earth named it simply for its colour. Scientists listened to them, and **that is how “chornozem”, black earth, entered science**.
 

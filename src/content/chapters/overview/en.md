@@ -22,17 +22,19 @@ It is in Europe, on the northern shore of the Black Sea. In a straight line, Kyi
 
 Ukraine has slightly more people than Poland, and almost twice as much land. That leaves plenty of room: **a field here can run all the way to the horizon**.
 
+<!-- photos: wheat-field -->
+
 ## Bigger than France
 
-**Of all the countries that lie entirely in Europe, Ukraine is the largest.** From west to east it stretches 1,316 kilometres (818 miles), almost as far as from Paris to Warsaw. See for yourself: take a country you know and lay it on top.
+**Of all the countries that lie entirely in Europe, Ukraine is the largest.** From west to east it stretches 1,316 kilometres (818 miles), almost as far as from Paris to Warsaw. See for yourself: lay France, Germany or even Texas on top of it.
 
-## The breadbasket of Europe and the world
+## Breadbasket of Europe and the world
 
 This land is fertile, too: its black soil covers an area larger than the whole of Italy. Grain from these plains fed ancient Athens. That is why Ukraine is called the breadbasket of Europe.
 
-But it feeds more than Europe. In the early 2000s, Ukrainian food was enough for 40 million people abroad. By 2021 it was enough for 400 million, more than live in the United States. **Every Ukrainian was feeding about nine people in other countries.**
+But it feeds more than Europe. In the early 2000s, Ukrainian food fed 40 million people abroad. **By 2021 it was feeding 400 million**, more than live in the United States.
 
-For twenty seasons in a row, no country exported more sunflower oil. And Ukraine is still feeding the world: in the 2025/26 season it exported more than 37 million tonnes of grain and pulses. [Where this land comes from, and who works it](../land/)
+For twenty seasons in a row, no country exported more sunflower oil. And Ukraine is still feeding the world: in the 2025/26 season it exported more than 37 million tonnes of grain and pulses. [Why the soil here is so rich, and who farms it](../land/)
 
 ## The five largest cities
 

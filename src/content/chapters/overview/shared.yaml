@@ -2,7 +2,7 @@ order: 0
 core: true
 art: europe
 sections:
-  - {}
+  - album: [wheat-field]
   - art: overlay
   - art: exports
   - art: cities
