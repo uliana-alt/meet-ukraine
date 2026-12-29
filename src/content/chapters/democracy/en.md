@@ -4,7 +4,10 @@ description: 'Ukrainians have been choosing their own leaders since Cossack time
 search:
   title: 'Democracy in Ukraine: from the Cossacks to the Maidan'
   description: "How Cossacks chose their leaders, what Pylyp Orlyk's treaty of 1710 promised, and how Ukrainians on the Maidan reminded their rulers whom they serve."
-intro: 'Ukrainians have long chosen their own leaders, and told them where their power ends. The Cossacks, free warriors who governed themselves, met every year to elect their leader. In 1710 Pylyp Orlyk, elected by Cossacks in exile, signed an agreement that limited his own power. And in our own time people have come out onto the Maidan, the main square of Kyiv, three times, and each time they got what they came for. This page tells how it happened.'
+intro: |-
+  Ukrainians have long chosen their own leaders, and told them where their power ends. In our own time people have come out onto the Maidan, the main square of Kyiv, three times to stand up to those in power, and each time they got what they came for.
+
+  The habit is an old one. About five hundred years ago, people who did not want to serve a lord fled to the empty grasslands in the south of Ukraine. They called themselves Cossacks, from a word that meant “free man”. They hunted, fished, learned to fight, and met every year to elect their own leader. Later they built a state, and in 1710 one of its leaders, Pylyp Orlyk, signed an agreement that limited his own power.
 status: draft
 ---
 
