@@ -1,5 +1,6 @@
 ---
 title: Science
+heading: Science in Ukraine
 description: "Ivan Puluj's lamp, which showed the bones of a living person, the cholera vaccine, a cure for tuberculosis: the scientists behind them were all born in Ukraine."
 search:
   title: 'Ukrainian scientists: Mechnikov, Waksman, Puluj, Amosov'

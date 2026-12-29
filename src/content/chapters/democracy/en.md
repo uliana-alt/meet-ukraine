@@ -1,5 +1,6 @@
 ---
 title: Democracy
+heading: Democracy in Ukraine
 description: 'Ukrainians have been choosing their own leaders since Cossack times. And when those leaders forget about the people, the people come out onto the Maidan and remind them.'
 search:
   title: 'Democracy in Ukraine: from the Cossacks to the Maidan'

@@ -1,5 +1,6 @@
 ---
 title: Kyiv
+heading: 'Kyiv, the capital of Ukraine'
 description: 'A walk down through an ancient city: from the Golden Gate, past Saint Sophia Cathedral, all the way to the Dnipro.'
 search:
   title: 'Kyiv on foot: from the Golden Gate to the Dnipro'

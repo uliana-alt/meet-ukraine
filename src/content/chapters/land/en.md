@@ -1,5 +1,6 @@
 ---
 title: Chornozem
+heading: Chornozem in Ukraine
 description: 'Why Ukraine is called the breadbasket of Europe, how its bread fed ancient Athens and how its wheat took root in America.'
 search:
   title: "Chornozem: why Ukraine is Europe's breadbasket"

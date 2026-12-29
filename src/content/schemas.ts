@@ -272,6 +272,8 @@ export const pageTextSchema = z.strictObject({
     .strictObject({ title: text, description: text.optional() })
     .optional(),
   /** Two or three sentences under the title: what the page is about. */
+  /** The title at the top of the page itself, where it differs from the short one used in links. */
+  heading: text.optional(),
   intro: text,
   status: z.enum(['draft', 'ready']),
 });

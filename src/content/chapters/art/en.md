@@ -1,5 +1,6 @@
 ---
 title: Art
+heading: Art in Ukraine
 description: 'Art that began at home, by the stove and over a cradle, travelled from the villages and cities of Ukraine to Paris and New York.'
 search:
   title: 'Ukrainian art: Petrykivka, Malevych, Prymachenko'

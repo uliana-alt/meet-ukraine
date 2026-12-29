@@ -99,6 +99,19 @@
     line-height: 0.9;
   }
 
+  /* A chapter's title names Ukraine too. It stays on one line on a wide screen, clear of the drawing */
+  & .chapter .opener h1 {
+    font-size: min(
+      clamp(3.25rem, 6.5vw, 5.75rem),
+      calc((100vw - 2 * var(--edge)) / (var(--letters, 1) * 0.72))
+    );
+  }
+
+  /* Over a photo the title keeps to one side, clear of the bright tower */
+  & .chapter .opener:has(> figure) h1 {
+    max-inline-size: 9em;
+  }
+
   & .opener.home h1 {
     font-size: clamp(3rem, 8vw, 6.5rem);
   }
@@ -234,6 +247,12 @@
     align-self: start;
     block-size: 66svh;
     margin-block-start: 27svh;
+  }
+
+  /* The lamp hangs right below the title */
+  & .opener .art-xray {
+    block-size: 70svh;
+    margin-block-start: 30svh;
   }
 
   & .art-opener .plane {

@@ -36,7 +36,14 @@ export async function getStaticPaths() {
 const { locale } = Astro.params;
 const { chapter, next } = Astro.props;
 const t = useTranslations(locale);
-const { title, description, intro, search, status } = chapter.text.data;
+const {
+  title,
+  heading = title,
+  description,
+  intro,
+  search,
+  status,
+} = chapter.text.data;
 const { art, cover, gallery, leadArt, leadPhoto, read, sections, sources } =
   chapter.shared.data;
 // This drawing has words in it, so it follows the title instead of lying behind it.
@@ -60,7 +67,7 @@ const sectionsHtml = html.sections.map((section, index) => {
   const { blocks, left } = splitPictures(rest, album);
   return { opening, blocks, last: blocks.pop(), left };
 });
-const longestWord = Math.max(...title.split(' ').map((word) => word.length));
+const longestWord = Math.max(...heading.split(' ').map((word) => word.length));
 /** The facts to list under a section, without those its drawing already shows. */
 const shownFacts = (art: string | undefined, facts: { id: string }[]) =>
   facts
@@ -89,7 +96,7 @@ const shownFacts = (art: string | undefined, facts: { id: string }[]) =>
         <Art name={art} locale={locale} />
       )}
       <div class="wrap">
-        <h1 style={`--letters: ${longestWord}`}>{title}</h1>
+        <h1 style={`--letters: ${longestWord}`}>{heading}</h1>
         {art && artUnderTitle && <Art name={art} locale={locale} />}
         {gallery.length > 0 && (
           <div class="gallery">
