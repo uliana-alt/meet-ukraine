@@ -8,7 +8,7 @@ intro: |-
   Ukrainians have long chosen their own leaders, and told them where their power ends. In our own time people have come out onto the Maidan, the main square of Kyiv, three times to stand up to those in power, and each time they got what they came for.
 
   The habit is an old one. About five hundred years ago, people who did not want to serve a lord fled to the empty grasslands in the south of Ukraine. They called themselves Cossacks, from a word that meant “free man”. They hunted, fished, learned to fight, and met every year to elect their own leader. Later they built a state, and in 1710 one of its leaders, Pylyp Orlyk, signed an agreement that limited his own power.
-status: draft
+status: ready
 ---
 
 It is eleven in the morning on 25 November 2004, and the news is on state television. The presenter is reading out the official result of the presidential election, and Nataliia Dmytruk is interpreting it into sign language.
