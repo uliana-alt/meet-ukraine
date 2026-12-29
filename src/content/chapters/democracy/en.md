@@ -4,7 +4,7 @@ description: 'Ukrainians have been choosing their own leaders since Cossack time
 search:
   title: 'Democracy in Ukraine: from the Cossacks to the Maidan'
   description: "How Cossacks chose their leaders, what Pylyp Orlyk's treaty of 1710 promised, and how Ukrainians on the Maidan reminded their rulers whom they serve."
-intro: 'Ukrainians have long chosen their own leaders, and told them where their power ends. The Cossacks, free warriors who governed themselves, met every year to elect their chief. In 1710 one Cossack leader, Pylyp Orlyk, signed an agreement that limited his own power. And in our own time people have come out onto the Maidan, the main square of Kyiv, three times, and each time they got what they came for. This page tells how it happened.'
+intro: 'Ukrainians have long chosen their own leaders, and told them where their power ends. The Cossacks, free warriors who governed themselves, met every year to elect their leader. In 1710 Pylyp Orlyk, elected by Cossacks in exile, signed an agreement that limited his own power. And in our own time people have come out onto the Maidan, the main square of Kyiv, three times, and each time they got what they came for. This page tells how it happened.'
 status: draft
 ---
 
@@ -53,7 +53,7 @@ Nowhere was this habit of being your own master stronger than among the Cossacks
 
 Around 1552 the first Zaporozhian Sich rose on an island in the Dnipro, near today's Zaporizhzhia. A Sich was a Cossack fortress with a rampart, a palisade and a square inside, the capital of free people who governed themselves. It moved several times, but for more than two hundred years, until 1775, it was the heart of the Cossack lands.
 
-And there, every year began with an election. On 1 January, after church and dinner, a cannon was fired and the Cossacks came out onto the square. Their chief, the otaman, set his hat down in front of them all and laid his mace, the sign of power, on top of it. His year was over. Then the choosing began, and it was stormy, with the occasional quarrel or fight.
+And there, every year began with an election. On 1 January, after church and dinner, a cannon was fired and the Cossacks came out onto the square. Their leader, the otaman, set his hat down in front of them all and laid his mace, the sign of power, on top of it. His year was over. Then the choosing began, and it was stormy, with the occasional quarrel or fight.
 
 The man they chose had to refuse. Then he had to refuse again. They coaxed him, swore at him and threatened him, all of it part of the ritual. The third time, he said yes.
 
