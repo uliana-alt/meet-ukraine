@@ -30,8 +30,10 @@ const [first, ...tiles] = chapters;
 const cards = (await getCards(locale))
   .filter(({ shared }) => shared.data.after && shared.data.kind === 'famous')
   .sort((a, b) => (a.shared.data.home ?? 99) - (b.shared.data.home ?? 99));
-const shown = cards.filter(({ shared }) => shared.data.home);
-const folded = cards.filter(({ shared }) => !shared.data.home);
+const others = cards.filter(({ shared }) => !shared.data.home);
+// One or two are not worth a button, as in the first weeks after the launch.
+const folded = others.length > 2 ? others : [];
+const shown = cards.filter((card) => !folded.includes(card));
 const say = await getPronouncer(locale);
 // In page order, because only the first appearance gets a pronunciation.
 const aboutHtml = say.inText(t('home.about'));

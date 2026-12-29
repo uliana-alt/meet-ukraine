@@ -3,7 +3,9 @@ import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
 import { siteConfig } from '../../site.config';
 import { defaultLocale, locales } from '../i18n/locales';
 import { checkContent, hasTodo, type ContentModel, type Page } from './check';
+import { unlinkHidden } from './links';
 import { createPronouncer } from './pronounce';
+import { checkSchedule, releasedPages, releases, today } from './schedule';
 
 /** `air/en` to `['air', 'en']`. */
 function splitId(id: string): [slug: string, code: string] {
@@ -132,7 +134,13 @@ async function loadModel(): Promise<ContentModel> {
 }
 
 async function runCheck() {
-  const problems = checkContent(await loadModel(), locales, defaultLocale);
+  const model = await loadModel();
+  const problems = checkContent(model, locales, defaultLocale);
+  const pages = [model.chapters, model.cards, model.guides].flatMap((items) =>
+    Object.values(items).map(({ name }) => name),
+  );
+  for (const message of checkSchedule(releases, pages))
+    problems.push({ level: 'error', message });
   const list = (level: string) =>
     problems
       .filter((problem) => problem.level === level)
@@ -154,19 +162,67 @@ export function assertContent(): Promise<void> {
   return (checked ??= runCheck());
 }
 
-const isVisible = ({ data }: CollectionEntry<PageTexts>) =>
-  data.status === 'ready' || siteConfig.includeDrafts;
+const folders = {
+  chapterTexts: 'chapters',
+  cardTexts: 'cards',
+  guideTexts: 'guides',
+} as const;
+
+const isReleased = (page: string) =>
+  (siteConfig.includeDrafts && siteConfig.previewReleases === undefined) ||
+  releasedPages(releases, today(), siteConfig.previewReleases).has(page);
+
+const isVisible = ({ id, collection, data }: CollectionEntry<PageTexts>) =>
+  (data.status === 'ready' || siteConfig.includeDrafts) &&
+  isReleased(`${folders[collection]}/${splitId(id)[0]}`);
+
+/** A page's address after the language: `air`, `cards/mriya`. */
+const pathOf = ({ id, collection }: CollectionEntry<PageTexts>) =>
+  `${folders[collection]}/${splitId(id)[0]}`.replace(/^chapters\//, '');
+
+/** Tells which addresses are pages that readers of a language cannot open yet. */
+async function hiddenPages(locale: string) {
+  const texts = (
+    await Promise.all([
+      getCollection('chapterTexts'),
+      getCollection('cardTexts'),
+      getCollection('guideTexts'),
+    ])
+  ).flat();
+  const all = new Set(texts.map(pathOf));
+  for (const text of texts)
+    if (splitId(text.id)[1] === locale && isVisible(text))
+      all.delete(pathOf(text));
+  if (!(await getPronunciation(locale))) all.add('pronunciation');
+  return all;
+}
 
 /** Joins shared data with one language's text, for the pages visible in that language. */
-function inLanguage<
+async function inLanguage<
   Shared extends { id: string },
   Text extends CollectionEntry<PageTexts>,
 >(items: Shared[], texts: Text[], locale: string) {
+  const hidden = await hiddenPages(locale);
+  /** The text without links to pages that are not published yet. */
+  const linked = (text: Text): Text =>
+    text.rendered
+      ? {
+          ...text,
+          rendered: {
+            ...text.rendered,
+            html: unlinkHidden(text.rendered.html, pathOf(text), (target) =>
+              hidden.has(target),
+            ),
+          },
+        }
+      : text;
   return items.flatMap((shared) => {
     const versions = texts.filter(({ id }) => splitId(id)[0] === shared.id);
     const text = versions.find(({ id }) => splitId(id)[1] === locale);
     const available = versions.map(({ id }) => splitId(id)[1]);
-    return text ? [{ slug: shared.id, shared, text, available }] : [];
+    return text
+      ? [{ slug: shared.id, shared, text: linked(text), available }]
+      : [];
   });
 }
 
@@ -176,7 +232,7 @@ export async function getChapters(locale: string) {
     getCollection('chapters'),
     getCollection('chapterTexts', isVisible),
   ]);
-  return inLanguage(items, texts, locale).sort(
+  return (await inLanguage(items, texts, locale)).sort(
     (a, b) => a.shared.data.order - b.shared.data.order,
   );
 }
@@ -196,7 +252,7 @@ export async function getGuides(locale: string) {
     getCollection('guides'),
     getCollection('guideTexts', isVisible),
   ]);
-  return inLanguage(items, texts, locale).sort(
+  return (await inLanguage(items, texts, locale)).sort(
     (a, b) => a.shared.data.order - b.shared.data.order,
   );
 }

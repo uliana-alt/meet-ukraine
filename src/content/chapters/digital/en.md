@@ -85,7 +85,7 @@ In Ukraine you can get married without going to a registry office. You choose a 
 
 The first three couples did it in June 2024. At the head of the queue were Roman Lozynskyi, a soldier and member of parliament, and Svitlana Kisilova, a university lecturer. The service was designed for couples kept apart by distance, but these two were standing side by side. They simply loved anything new.
 
-In the first half of 2026, 30,488 couples married this way, **more than a third of all the weddings in Ukraine**. When there is a whole continent or a front line between two people, the wedding no longer has to wait.
+In the first nine months of 2026, 47,306 couples married this way, **more than a third of all the weddings in Ukraine**. When there is a whole continent or a front line between two people, the wedding no longer has to wait.
 
 ## WhatsApp, PayPal, Grammarly: founders from Ukraine
 

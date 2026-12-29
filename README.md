@@ -65,6 +65,8 @@ Every item is a folder, `src/content/<type>/<slug>/`, with one `shared.yaml` for
 
 The fields are defined in `src/content/schemas.ts` and `src/content.config.ts`.
 
+Publication dates are in `src/content/schedule.ts`. A page is published when its text is `ready` and its day has come. Links to pages that are not out yet become plain text (`src/content/links.ts`). `npm run build:launch` builds the site as it will be on the first day, into `dist-launch/`.
+
 Drafts appear in `npm run dev` and `npm run build:drafts`, never in the published site. The build stops if:
 
 - a photo has no author, source or licence

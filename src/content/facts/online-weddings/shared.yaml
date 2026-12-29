@@ -1,8 +1,8 @@
-claim: 'In the first half of 2026, 30,488 couples in Ukraine registered their marriage online.'
-value: { type: number, value: 30488 }
+claim: 'In the first nine months of 2026, 47,306 couples in Ukraine registered their marriage online.'
+value: { type: number, value: 47306 }
 verified: false
 sources:
-  - title: 'На 16% зросла кількість шлюбів: майже половину реєструють онлайн'
-    publisher: 'Kyiv Post'
-    url: https://www.kyivpost.com/uk/post/81450
-    accessed: 2026-12-25
+  - title: '«Шлюб онлайн» стає доступнішим: відтепер до церемонії можна залучити перекладача жестової мови'
+    publisher: 'Кабінет Міністрів України'
+    url: https://www.kmu.gov.ua/news/shliub-onlain-staie-dostupnishym-vidteper-do-tseremonii-mozhna-zaluchyty-perekladacha-zhestovoi-movy
+    accessed: 2026-12-29

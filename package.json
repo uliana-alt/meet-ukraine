@@ -10,6 +10,7 @@
     "dev": "INCLUDE_DRAFTS=true astro dev",
     "build": "astro build",
     "build:drafts": "INCLUDE_DRAFTS=true astro build",
+    "build:launch": "INCLUDE_DRAFTS=true PREVIEW_RELEASES=1 astro build --outDir dist-launch",
     "preview": "astro preview",
     "previews": "node scripts/previews.ts",
     "typecheck": "astro check",

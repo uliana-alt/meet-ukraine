@@ -20,4 +20,11 @@ export const siteConfig = {
   showMap: false,
   /** Shows draft languages and draft texts. Never set this for the published site. */
   includeDrafts: process.env.INCLUDE_DRAFTS === 'true',
+  /**
+   * With drafts on, shows the site as it will be after this many groups of
+   * `src/content/schedule.ts`: `npm run build:launch` uses 1.
+   */
+  previewReleases: process.env.PREVIEW_RELEASES
+    ? Number(process.env.PREVIEW_RELEASES)
+    : undefined,
 };
