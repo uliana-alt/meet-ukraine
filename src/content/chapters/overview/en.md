@@ -5,7 +5,7 @@ search:
   title: 'Where is Ukraine? Size, population, cities and age'
   description: 'Where Ukraine is on the map, whether it is bigger than France or Texas, how many people live there, its largest cities and how old it is. With interactive maps.'
 intro: 'Picture a country bigger than France. It has mountains in the west, the sea in the south, and wide plains of rich black soil in between. Its capital is older than Berlin or Moscow. This is Ukraine.'
-status: draft
+status: ready
 ---
 
 It is in Europe, on the northern shore of the Black Sea. In a straight line, Kyiv is 1,200 kilometres (750 miles) from Berlin, about as far as Berlin is from Rome. Its neighbours to the west are Poland, Slovakia, Hungary, Romania and Moldova.
