@@ -9,7 +9,7 @@ intro: |-
   Ukraine gave the world artists who changed the art of the twentieth century. **Kazymyr Malevych**, who painted the “Black Square”, was born in Kyiv, the capital of Ukraine, and his first teachers were village women. **Sonia Delaunay** brought the colours of Ukrainian weddings to Paris. **Alexander Archipenko**, from Kyiv, taught sculpture to speak through empty space: in his works, openings take the place of a head or a body.
 
   Their art began at home. Ukrainian women were painting their houses, stoves and cloth long before those patterns reached museums. Meet the craftswomen whose brushes are made of cat hair, the artist who designed the money of a young state, and the village woman whose fantastic beasts went to the World's Fair in Paris.
-status: draft
+status: ready
 ---
 
 ## Petrykivka painting: flowers drawn with cat hair

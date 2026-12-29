@@ -8,7 +8,7 @@ intro: |-
   Ukraine feeds hundreds of millions of people around the world. Its engineers built the longest aeroplane in history and opened the way into space for all humanity, the whole world sings its music every December, and its citizens decide for themselves who is in power.
 
   You have already heard, seen and held quite a few Ukrainian things. Here is what is most worth knowing about this country.
-status: draft
+status: ready
 ---
 
 ## Feeding the world

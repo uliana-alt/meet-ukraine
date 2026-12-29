@@ -14,7 +14,8 @@ export interface Release {
 
 export const releases: Release[] = [
   {
-    // The launch. The owner chooses the date.
+    // The launch
+    from: '2026-12-30',
     pages: [
       'chapters/overview',
       'chapters/air',

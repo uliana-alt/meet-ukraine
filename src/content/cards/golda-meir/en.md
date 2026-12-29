@@ -7,7 +7,7 @@ intro: |-
   **Golda Meir**, who became prime minister of Israel in 1969, was born in Kyiv, the capital of Ukraine. She led her country's government ten years before Margaret Thatcher did so in Britain.
 
   And she was only ten when she first got people to follow her. She gathered her friends, found a hall, went up on stage and raised money for schoolbooks for children who could not afford them.
-status: draft
+status: ready
 ---
 
 ## A childhood in the centre of Kyiv

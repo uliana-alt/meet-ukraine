@@ -5,7 +5,7 @@ search:
   title: 'Carol of the Bells: the Ukrainian song and its meaning'
   description: 'How “Shchedryk”, a Ukrainian New Year song about a swallow, became Carol of the Bells. Its history, its composer and its lyrics in English.'
 intro: 'You have certainly heard this tune: “Carol of the Bells” plays in the film “Home Alone” and comes back every December. It was born in Ukraine. The original is called “Shchedryk”. The composer Mykola Leontovych made it out of an old folk song and went on perfecting it for eighteen years. It was not about bells at all, but about a swallow, some lambs and money.'
-status: draft
+status: ready
 ---
 
 Four notes go round and round. To this tune, a boy in a Christmas film runs home to save his house from burglars. To this tune, half the world buys its presents.

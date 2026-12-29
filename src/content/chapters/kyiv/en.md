@@ -9,7 +9,7 @@ intro: |-
   **Kyiv** is the capital of Ukraine, a big city on the banks of the Dnipro River. Almost three million people live here, more than in the city of Paris itself. Over a thousand years ago Kyiv was already the capital of a mighty state, Kyivan Rus, long before anyone wrote down the names of Berlin or Moscow. And Anna, the daughter of a prince of Kyiv, became queen of France.
 
   Today, in a single day, you can visit a cathedral about a thousand years old, go down into the deepest metro station in Europe and ride a funicular up the green hills. Let us take a walk: from the Golden Gate, the city's ancient entrance, down to the river itself.
-status: draft
+status: ready
 ---
 
 The walk begins at the **Golden Gate**. A thousand years ago this was the grand entrance to the capital of Rus, one of the largest states in Europe at the time. At its height it reached from the Black Sea to the Baltic. Modern Ukraine is its heir, and it all began here, on the hills of Kyiv.

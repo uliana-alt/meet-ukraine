@@ -5,7 +5,7 @@ search:
   title: 'Kyiv or Kiev? How to pronounce and spell it'
   description: "It is Kyiv. How to pronounce the name of Ukraine's capital, where it comes from, and how Ukrainians won their #KyivNotKiev campaign, chicken included."
 intro: 'It is Kyiv. That is how the name of the city sounds in Ukrainian. Say it in two syllables, with the first one a little louder. Read on to find out where the name comes from, and how Ukrainians got it spelled properly, even on a box of frozen chicken.'
-status: draft
+status: ready
 ---
 
 ## How to say it

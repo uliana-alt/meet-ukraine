@@ -4,7 +4,7 @@ description: 'The longest aeroplane in history was built in Kyiv. It lifted the 
 search:
   title: 'An-225 Mriya: the longest aeroplane in history and its records'
 intro: 'Mriya, or the An-225, is the longest aeroplane in history, and it lifted the greatest load that any aircraft has ever carried. It was created in Kyiv, the capital of Ukraine, and given a Ukrainian name that means “dream”: something you want with all your heart. It set about 240 world records and carried things that nobody else could take. Wherever it landed, people gathered to look at it.'
-status: draft
+status: ready
 ---
 
 In the 1980s the Soviet space programme needed an aircraft to carry the Buran space shuttle. The shuttle weighed more than sixty tonnes and would not fit inside any aeroplane in the world. The Antonov design bureau in Kyiv came to a decision: **it would ride on the aeroplane's back**.

@@ -7,7 +7,7 @@ intro: |-
   The “Black Square” is one of the most famous paintings of the twentieth century. It was painted by **Kazymyr Malevych**, also spelled Kazimir Malevich, who was born in Kyiv, the capital of Ukraine, to a Polish family. With this picture he showed that art does not have to depict anything, and he opened the way for artists all over the world.
 
   Malevych grew up in Ukrainian villages and learned to paint from village women. And his square, seen up close, turns out to be neither so black nor so simple.
-status: draft
+status: ready
 ---
 
 ## A painting of nothing

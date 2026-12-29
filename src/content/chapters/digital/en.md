@@ -9,7 +9,7 @@ intro: |-
   In Ukraine a passport, taxes and even a wedding fit into a phone. It was the first country in the world to give the passport on a smartphone the same legal force as the paper one, and more than twenty-four million people use Diia, the state's own app.
 
   Ukrainians have changed the phones of the rest of the world, too. One of the creators of WhatsApp grew up near Kyiv, the capital of Ukraine, and GitLab, where programmers write software together, was started by a developer from Kharkiv. Meet the people who made the state easy to use, and a mathematician who was inventing a language for computers when a single one still filled a room.
-status: draft
+status: ready
 ---
 
 One of the creators of [WhatsApp](https://www.whatsapp.com/), which people use all over the world, grew up in Fastiv, a town near Kyiv. His name is **Jan Koum**. He was sixteen when he moved to America with his mother, and at first they were so poor that he queued for food stamps. In February 2014 he sold WhatsApp for nineteen billion dollars, and to sign the deal he went back to the very building where he had once stood in that queue.

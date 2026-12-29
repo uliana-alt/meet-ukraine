@@ -6,8 +6,8 @@ export const siteConfig = {
   name: 'Meet Ukraine',
   url: process.env.SITE_URL || 'https://meetukraine.com',
   base: process.env.BASE_PATH || '/',
-  // TODO: set to true at launch, so search engines can list the site.
-  indexable: false,
+  /** Lets search engines list the site. On since the launch. */
+  indexable: true,
   /**
    * Leave empty while Cloudflare counts visits by itself, as it does for a domain
    * proxied through it. A token as well would count every visit twice.

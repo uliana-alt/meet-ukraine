@@ -7,7 +7,7 @@ intro: |-
   Dog ears, rainbow tongues and all the other masks that change your face right there on the screen came to Snapchat from Odesa, a Ukrainian city on the Black Sea. **The technology behind them was created by a team called Looksery**, and in 2015 it was bought by the company that owns Snapchat.
 
   It all began with a group of students, and with experts telling them that such a thing was not yet possible.
-status: draft
+status: ready
 ---
 
 ## An idea from a video call

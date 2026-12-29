@@ -7,7 +7,7 @@ intro: |-
   One of the two creators of WhatsApp, **Jan Koum**, grew up in Ukraine, in the town of Fastiv near Kyiv. As a teenager he moved to America, taught himself computer networking and, with Brian Acton, created a messaging app that the whole world uses.
 
   In 2014 Facebook bought WhatsApp for nineteen billion dollars. It had all begun with a suitcase of notebooks, and with manuals that Koum bought, read and took back to the shop.
-status: draft
+status: ready
 ---
 
 ## The boy from Fastiv

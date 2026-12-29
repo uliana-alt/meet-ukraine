@@ -1,7 +1,7 @@
 # How to say Ukrainian names and words, for readers of English.
 # The capitals show the stress. Each part of `word` needs a part of `say`.
 # The first time a word appears on a page, its pronunciation is added after it.
-status: draft
+status: ready
 # Useful in any conversation, in the order people need them.
 useful:
   - { word: 'Pryvit', ukrainian: 'Приві́т', say: 'prih-VEET', means: 'Hi' }

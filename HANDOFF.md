@@ -43,9 +43,9 @@ If two files disagree, `CLAUDE.md` wins.
 | Map of the stories                                               | Built, 25 places. Draft texts                                          |
 | Pronunciations                                                   | On every English page, with a list at `/en/pronunciation/`. Draft      |
 | Social preview images                                            | One for each page and language                                         |
-| SEO                                                              | Built. Hidden from search engines until launch                         |
+| SEO                                                              | Built. Open to search engines since the launch                         |
 | Website statistics                                               | Cloudflare counts by itself once the domain is proxied. Needs a check  |
-| Public website                                                   | Never deployed. The deploy workflow exists but has not been tested     |
+| Public website                                                   | Launched on 30 December 2026 at https://meetukraine.com                |
 
 **Що лишилося до публікації** (29 December 2026; how to publish is in `PUBLISHING.md`)
 
@@ -55,19 +55,19 @@ If two files disagree, `CLAUDE.md` wins.
 - [x] The map page is hidden for now, at the owner's request (29 December 2026). To bring it back, set `showMap: true` in `site.config.ts`
 - [x] The owner confirmed the facts of the first 17 pages and of the homepage records on 29 December 2026. The facts of later pages are still `verified: false`
 - [x] The 17 pages are translated into English, checked against the Ukrainian by a separate review, and corrected (29 December 2026)
-- [ ] The owner reads the English texts. Approved so far, and set to `ready` in both languages: `overview`, `democracy`, `land`, `science` (29 December 2026)
+- [ ] The owner reads the English texts. Approved so far: `overview`, `democracy`, `land`, `science` (29 December 2026). The owner decided to publish the other 13 as they are and polish them later
 - [x] Copyright of the works by Archipenko, Bilokur and Prymachenko in `art`: on 29 December 2026 the owner decided to accept the risk and keep them. If a rights holder objects, take the work out at once
 - [x] `kondratiuk-book`: the book names its publisher, the Ukrainian Engineers’ Society of America, New York, 1972, and no cover artist. The publisher is now credited
 - [x] `kateryna-yushchenko`: the photographer is unknown. The person who uploaded this photo of 1950 to Wikimedia Commons called it their own work, so the licence is doubtful. On 29 December 2026 the owner decided to keep it. If a rights holder objects, take it out at once
 - [x] Links to hidden pages become plain text by themselves, and publication dates live in `src/content/schedule.ts`, apart from `status` (29 December 2026). `npm run build:launch` shows the site as it will be on the first day: 17 pages in each language, no broken links
 - [x] Figures that change, checked on 29 December 2026: online weddings updated to nine months of 2026; for Diia users (24 million) nothing newer was found; exports are for the 2025/26 season
 - [ ] Check the same figures again in the week before the launch
-- [ ] Set the texts to `ready`, build without drafts, check phones, speed and links
+- [x] The 17 texts are `ready`, and the build without drafts has no broken links (30 December 2026)
 - [x] `meetukraine.com` is connected to GitHub Pages through Cloudflare, with HTTPS (checked on 29 December 2026). Nothing is deployed yet
 - [x] The domain is verified in the GitHub account settings (29 December 2026). Its TXT record in Cloudflare must stay
-- [ ] The owner chooses a launch date and approves the first deployment. The repository is public for now; before it becomes private, it needs GitHub Pro
+- [x] The owner asked to publish the site, and it went out on 30 December 2026 by the calendar in Kyiv. The repository is public for now; before it becomes private, it needs GitHub Pro
 
-Only the privacy page is `ready`, so the published build has that and an almost empty homepage. That is intended.
+The published site has the 17 pages of the first group, the homepage, the privacy page and, in English, the pronunciation page. A push does not change it: run **Deploy to GitHub Pages** to publish changes.
 
 ## Needed from the owner
 
