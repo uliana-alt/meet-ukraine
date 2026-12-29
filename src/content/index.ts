@@ -361,13 +361,20 @@ export async function getPronunciation(locale: string) {
 }
 
 /**
- * Adds pronunciations to one page. Make a new one for each page. Everyday
- * phrases (`useful`) stay out: the “Do” of “Do pobachennia” is an English word too.
+ * Adds pronunciations to one page. Make a new one for each page. Phrases
+ * of several words stay out: the “Do” of “Do pobachennia” is an English word too.
  */
 export async function getPronouncer(locale: string) {
   const list = await getPronunciation(locale);
   return createPronouncer(
-    list ? [...list.people, ...list.places, ...list.words] : [],
+    list
+      ? [
+          ...list.people,
+          ...list.places,
+          ...list.words,
+          ...list.useful.filter(({ word }) => !word.includes(' ')),
+        ]
+      : [],
   );
 }
 
