@@ -5,7 +5,7 @@ description: "Ivan Puluj's lamp, which showed the bones of a living person, the 
 search:
   title: 'Ukrainian scientists: Mechnikov, Waksman, Puluj, Amosov'
   description: 'The immune cells of Illia Mechnikov, the antibiotics of Selman Waksman, the lamp of Ivan Puluj and the heart surgery of Mykola Amosov.'
-intro: 'Ukraine, the largest country that lies entirely in Europe, gave the world scientists whose discoveries are still saving lives. The creator of the vaccines against cholera and plague was born here. So were the scientist whose laboratory found the first antibiotic against tuberculosis, and the surgeon who was the first to transplant a kidney from one human being to another. You may never have heard their names, but the whole world uses what they discovered. Come and meet them: some tried out vaccines on themselves, and one made heart valves out of a nylon shirt.'
+intro: 'Ukraine, the largest country that lies entirely in Europe, gave the world scientists whose discoveries are still saving lives. **The creator of the vaccines against cholera and plague** was born here. So were the scientist whose laboratory found the first antibiotic against tuberculosis, and the surgeon who was the first to transplant a kidney from one human being to another. You may never have heard their names, but the whole world uses what they discovered. Come and meet them: some tried out vaccines on themselves, and one made heart valves out of a nylon shirt.'
 status: draft
 ---
 

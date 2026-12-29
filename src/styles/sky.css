@@ -108,7 +108,7 @@
   }
 
   /* Over a photo the title keeps to one side, clear of the bright tower */
-  & .chapter .opener:has(> figure) h1 {
+  & .chapter .opener h1:has(+ .gallery > :only-child) {
     max-inline-size: 9em;
   }
 
