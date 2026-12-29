@@ -55,7 +55,7 @@ If two files disagree, `CLAUDE.md` wins.
 - [x] The map page is hidden for now, at the owner's request (29 December 2026). To bring it back, set `showMap: true` in `site.config.ts`
 - [x] The owner confirmed the facts of the first 17 pages and of the homepage records on 29 December 2026. The facts of later pages are still `verified: false`
 - [x] The 17 pages are translated into English, checked against the Ukrainian by a separate review, and corrected (29 December 2026)
-- [ ] The owner reads the English texts. Approved so far, and set to `ready` in both languages: `overview`, `democracy` (29 December 2026)
+- [ ] The owner reads the English texts. Approved so far, and set to `ready` in both languages: `overview`, `democracy`, `land` (29 December 2026)
 - [x] Copyright of the works by Archipenko, Bilokur and Prymachenko in `art`: on 29 December 2026 the owner decided to accept the risk and keep them. If a rights holder objects, take the work out at once
 - [x] `kondratiuk-book`: the book names its publisher, the Ukrainian Engineers’ Society of America, New York, 1972, and no cover artist. The publisher is now credited
 - [x] `kateryna-yushchenko`: the photographer is unknown. The person who uploaded this photo of 1950 to Wikimedia Commons called it their own work, so the licence is doubtful. On 29 December 2026 the owner decided to keep it. If a rights holder objects, take it out at once

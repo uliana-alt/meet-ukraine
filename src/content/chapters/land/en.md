@@ -5,7 +5,7 @@ search:
   title: "Chornozem: why Ukraine is Europe's breadbasket"
   description: 'How much black soil and farmland Ukraine has, what it sells to the world, how its grain fed Athens and how its wheat took root in Kansas and Canada.'
 intro: 'Ukraine has more ploughland than France and Germany put together. For twenty-four centuries its grain has travelled to distant cities, from ancient Athens to modern Cairo. This is the story of the black earth and of the people who made it the breadbasket of the world.'
-status: draft
+status: ready
 ---
 
 Dig into a Ukrainian field. The spade goes into black, and then more black, and then more. The dark layer is anywhere from 60 centimetres to 1.2 metres deep (two to four feet), and in places deeper still. This earth is called chornozem, and **the bread it gives is eaten on three continents**.
