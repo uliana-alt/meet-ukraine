@@ -200,6 +200,11 @@
     margin-block-start: 78svh;
   }
 
+  /* The smaller title leaves the drawing the same room above the text */
+  & .chapter .opener h1 + p {
+    margin-block-start: calc(78svh + 2rem);
+  }
+
   & .opener p + p {
     margin-block-start: 1em;
   }
@@ -251,8 +256,8 @@
 
   /* The lamp hangs right below the title */
   & .opener .art-xray {
-    block-size: 70svh;
-    margin-block-start: 30svh;
+    block-size: 64svh;
+    margin-block-start: 29svh;
   }
 
   & .art-opener .plane {
