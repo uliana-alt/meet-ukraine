@@ -121,17 +121,58 @@ On 15 October about a hundred thousand people gathered. **On 17 October the prim
 
 That year had begun with people holding hands. On 21 January they formed a human chain from Kyiv through Zhytomyr, Rivne and Lviv all the way to Ivano-Frankivsk, about seven hundred kilometres. That is further than from Paris to Marseille as the crow flies. It was their way of remembering how two Ukrainian republics had united in 1919. The Communist authorities tried to get in the way: in the Rivne region, not one of the buses the organisers had booked ever set off. But people were ready for that. They got into their own cars, and one of the organisers recalls that seventy thousand of them reached the road. Even the official count for the whole chain was four hundred and fifty thousand people.
 
+<!-- photos: chain-kalush -->
+
+You can see that day in [archive film from the Lviv region](https://mediateka.suspilne.media/en/media/103).
+
 The following year, on 24 August 1991, Ukraine's parliament declared independence. The last word was left to the people: on 1 December the whole country voted in a referendum.
 
 The ballot paper asked a single question: “Do you confirm the Act of Declaration of Independence of Ukraine?” (<span lang="uk">«Чи підтверджуєте ви Акт проголошення незалежності України?»</span>).
 
 <!-- photos: ballot-1991 -->
 
+<details class="translation">
+<summary>Read the whole ballot paper in English</summary>
+<div class="paper">
+
+**BALLOT PAPER**<br>for voting in the all-Ukrainian referendum
+
+**ACT OF DECLARATION OF INDEPENDENCE OF UKRAINE**
+
+In view of the mortal danger that hung over Ukraine in connection with the coup d'état in the USSR on 19 August 1991,
+
+– continuing the thousand-year tradition of state-building in Ukraine,
+
+– proceeding from the right to self-determination provided for by the Charter of the United Nations and other international legal documents,
+
+– carrying out the Declaration of State Sovereignty of Ukraine, the Verkhovna Rada (parliament) of the Ukrainian Soviet Socialist Republic solemnly
+
+**DECLARES THE INDEPENDENCE OF UKRAINE** and the creation of an independent Ukrainian state, **UKRAINE**.
+
+The territory of Ukraine is indivisible and inviolable.
+
+From now on, only the Constitution and laws of Ukraine are in force on the territory of Ukraine.
+
+This act takes effect from the moment it is approved.
+
+**THE VERKHOVNA RADA OF UKRAINE**<br>24 August 1991
+
+**“Do you confirm the Act of Declaration of Independence of Ukraine?”**
+
+**“YES, I CONFIRM”**<br>**“NO, I DO NOT CONFIRM”**
+
+Leave one of the answers given and cross out the other.
+
+A ballot paper on which all the words “Yes, I confirm” and “No, I do not confirm” have been crossed out, or on which no word has been crossed out, is considered invalid.
+
+</div>
+</details>
+
 Almost thirty-two million people came, 84 per cent of the voters. **More than ninety per cent of them said yes.** There was a majority for independence in every region: over 83 per cent in the Donetsk and Luhansk regions, 54 in Crimea, 57 in Sevastopol.
 
 <!-- art: referendum -->
 
-The very next day Poland and Canada recognised independent Ukraine. And the Soviet Union, in which the students had spread out their sleeping bags, fell apart that same month. **It was Ukrainians who closed that chapter, and they did it by voting.**
+The very next day Poland and Canada recognised independent Ukraine. And the Soviet Union fell apart that same month. **It was Ukrainians who closed that chapter, and they did it by voting.**
 
 The square where the students sat is now called Independence Square, Maidan Nezalezhnosti. “Maidan” is simply the Ukrainian word for a square. When those in power forget about the people, Ukrainians come out onto the maidans of their own towns, and the biggest crowd always gathers in Kyiv. That is why the protests themselves are called Maidans. **There have been three: the Revolution on Granite in 1990, the Orange Revolution in 2004 and the Revolution of Dignity, which began in 2013.**
 

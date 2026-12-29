@@ -8,7 +8,14 @@ sections:
   - photo: orlyk-manuscript
   - photo: karbovanets-1917
   - art: tents
-    album: [granite-demands, granite-posters, granite-square, ballot-1991]
+    album:
+      [
+        granite-demands,
+        granite-posters,
+        granite-square,
+        chain-kalush,
+        ballot-1991,
+      ]
   - photo: orange-maidan
     album: [orange-bridge, orange-night]
   - photo: dignity-khreshchatyk

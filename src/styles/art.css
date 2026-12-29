@@ -1108,10 +1108,10 @@
 }
 
 .art-referendum {
-  --half: #b9d6f2;
-  --many: #6fa8e3;
-  --more: var(--day);
-  --most: var(--night);
+  --half: #7fb0e6;
+  --many: #3676c6;
+  --more: #1a4a94;
+  --most: #122c5c;
 
   & figcaption {
     font-size: 1.25rem;
@@ -1154,7 +1154,7 @@
     text-anchor: middle;
     pointer-events: none;
 
-    &:is([data-shade='3'], [data-shade='4']) {
+    &:not([data-shade='1']) {
       fill: #fff;
     }
   }
