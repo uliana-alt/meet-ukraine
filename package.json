@@ -13,6 +13,7 @@
     "build:launch": "INCLUDE_DRAFTS=true PREVIEW_RELEASES=1 astro build --outDir dist-launch",
     "preview": "astro preview",
     "previews": "node scripts/previews.ts",
+    "gaps": "node scripts/gaps.ts",
     "typecheck": "astro check",
     "lint": "eslint .",
     "format": "prettier --write .",

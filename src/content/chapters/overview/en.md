@@ -44,7 +44,7 @@ They stand in different corners of the country, and each has its own age and its
 
 Ukraine has been independent since 1991. **But the first state with its capital in Kyiv arose more than 1,100 years ago.** People of the time simply called it Rus (<span lang="uk">«Русь»</span>). The name “Kyivan Rus” came from historians in the nineteenth century. At its height it reached from the Carpathians to the Volga, and from the Black Sea to the Baltic.
 
-**The heir of Rus is Ukraine.** Its capital and Saint Sophia Cathedral are here, and the trident that Prince Volodymyr stamped on his coins became the Ukrainian coat of arms. Muscovy, the state that had grown up around Moscow, later took over the name of Rus: in 1721 Tsar Peter I named his state Russia and proclaimed it an empire. Ukrainians, meanwhile, went on being called Ruthenians, in some places right up to the twentieth century.
+**The heir of Rus is Ukraine.** Kyiv, the capital of Rus, is the capital of Ukraine today, and the great cathedral of those times, Saint Sophia, still stands in the middle of the city after about a thousand years. The trident that Volodymyr the Great, the ruler of Rus, stamped on his coins has become the Ukrainian coat of arms. Muscovy, the state that had grown up around Moscow, later took over the name of Rus: in 1721 Tsar Peter I named his state Russia and proclaimed it an empire. Ukrainians, meanwhile, went on being called Ruthenians, in some places right up to the twentieth century.
 
 A chronicler wrote down the word “Ukraine” in 1187, more than half a century before Berlin first appeared in a document.
 

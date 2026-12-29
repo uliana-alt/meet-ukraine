@@ -61,6 +61,15 @@ const sectionsHtml = html.sections.map((section, index) => {
   return { opening, blocks, last: blocks.pop(), left };
 });
 const longestWord = Math.max(...title.split(' ').map((word) => word.length));
+/** The facts to list under a section, without those its drawing already shows. */
+const shownFacts = (art: string | undefined, facts: { id: string }[]) =>
+  facts
+    .map(({ id }) => id)
+    .filter(
+      (id) =>
+        !(art === 'scale' && id.endsWith('-wingspan')) &&
+        !(art === 'rockets' && id.endsWith('-height')),
+    );
 ---
 
 <BaseLayout
@@ -130,21 +139,16 @@ const longestWord = Math.max(...title.split(' ').map((word) => word.length));
         {sectionsHtml[index]?.last?.art && (
           <Art name={sectionsHtml[index].last.art} locale={locale} />
         )}
-        <div class="wrap">
-          <Fragment set:html={sectionsHtml[index]?.last?.html} />
-          <AppLinks names={apps} locale={locale} />
-          <FactList
-            slugs={facts
-              .map(({ id }) => id)
-              // These drawings already show the sizes.
-              .filter(
-                (id) =>
-                  !(art === 'scale' && id.endsWith('-wingspan')) &&
-                  !(art === 'rockets' && id.endsWith('-height')),
-              )}
-            locale={locale}
-          />
-        </div>
+        {/* An empty block here would add its margins to those of the picture above */}
+        {(sectionsHtml[index]?.last?.html.trim() ||
+          apps.length > 0 ||
+          shownFacts(art, facts).length > 0) && (
+          <div class="wrap">
+            <Fragment set:html={sectionsHtml[index]?.last?.html} />
+            <AppLinks names={apps} locale={locale} />
+            <FactList slugs={shownFacts(art, facts)} locale={locale} />
+          </div>
+        )}
         {art && artAfterText.includes(art) && (
           <Art name={art} locale={locale} />
         )}

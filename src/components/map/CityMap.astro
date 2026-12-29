@@ -16,6 +16,8 @@ const labels: Record<string, string> = {
   kyiv: 'below',
   lviv: 'after',
   odesa: 'above',
+  kharkiv: 'before',
+  dnipro: 'below',
 };
 const number = new Intl.NumberFormat(locale);
 const cities = (await getPlaces(locale))
@@ -28,10 +30,7 @@ const cities = (await getPlaces(locale))
       label: labels[city.slug] ?? city.label,
       // Shares of the width of the map, so that both can use the same unit.
       position: `--x: ${((x / size.width) * 100).toFixed(2)}; --y: ${((y / size.width) * 100).toFixed(2)}`,
-      people: t('cities.people').replace(
-        '{value}',
-        number.format(Math.round((city.population ?? 0) / 1000) * 1000),
-      ),
+      people: number.format(Math.round((city.population ?? 0) / 1000) * 1000),
       aboutHtml: say.inText(city.about ?? ''),
     };
   });
@@ -48,11 +47,16 @@ const cities = (await getPlaces(locale))
         <div class="city">
           <label class={label} style={position}>
             <input type="radio" name="city" value={slug} checked={i === 0} />
-            <span>{name}</span>
+            <span>
+              {name}
+              <small>{people}</small>
+            </span>
           </label>
           <div class="about">
             <h3>{name}</h3>
-            <p class="people">{people}</p>
+            <p class="people">
+              {t('cities.people').replace('{value}', people)}
+            </p>
             <p class="age">{age}</p>
             <p set:html={aboutHtml} />
           </div>
@@ -117,6 +121,13 @@ const cities = (await getPlaces(locale))
     font-size: clamp(1rem, 2.6cqi, 1.4rem);
     line-height: 1;
     white-space: nowrap;
+  }
+
+  label small {
+    display: block;
+    margin-block-start: 0.2em;
+    font-size: 0.75em;
+    font-weight: 400;
   }
 
   .above span {

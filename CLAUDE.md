@@ -107,6 +107,7 @@ Launch languages: English (`en`, default) and Ukrainian (`uk`, not `ua`). Many m
 - Visible language switcher that opens the same page in the other language. A small script may suggest a language, but must never force a redirect.
 - Set `<html lang>` and `dir`, `hreflang` alternates (with `x-default`), and canonical URLs.
 - Chapters are written in Ukrainian first. English is the last step: it is translated only when the owner has finished editing the Ukrainian (owner, December 2026). Until then the English file is a rough draft kept only so that the sections match. The English must read as if it had been written in English: easy, natural and high quality, never word for word. Both must state the same facts with the same caution.
+- A correction the owner gives on one language is made in the other too, wherever it applies: facts, photos, layout, unclear or odd sentences (owner, 29 December 2026).
 - When the English translates a Ukrainian phrase, name or quote, give the original in parentheses: `(<span lang="uk">«…»</span>)`. Do this only where the original really was Ukrainian.
 - The build should report missing translations. A language goes live only when its core chapters are complete.
 - Use CSS logical properties (`margin-inline-start`, not `margin-left`) so right-to-left languages work later.
@@ -125,6 +126,7 @@ The owner chose the interactive scrolling story, “the sky” (December 2026): 
 - The first time a Ukrainian name or word appears on a page, its pronunciation follows in brackets. It comes from `src/content/pronunciation/`, never typed into the text. Leave a word out if its stress is in doubt, and list any stress not yet found in a source in `../meet-ukraine-sources/pronunciation.md`.
 - Photos stand in the middle of the page, one under another, never two in a row (owner, 28 December 2026).
 - Photos and drawings stand inside a section, after its heading and first paragraph, never before the heading (owner, 28 December 2026).
+- No holes in the page: the space above a heading stays moderate, also after a photo or drawing. `npm run gaps` measures every page; run it after any change to the layout or to photos (owner, 29 December 2026).
 - Text uses the width of the page, gaps are moderate, and titles do not shout. Tables are welcome for comparing figures (owner, December 2026).
 - A page shows up to five sources worth reading under “Find out more”, chosen for each language (`read`), and folds the rest (owner, December 2026).
 - Links to other sites open in a new tab. Links in photo credits (source and licence) are also `nofollow` (owner, 28 December 2026).
