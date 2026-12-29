@@ -45,6 +45,18 @@ If two files disagree, `CLAUDE.md` wins.
 | Website statistics           | Cloudflare counts by itself once the domain is proxied. Needs a check  |
 | Public website               | Never deployed. The deploy workflow exists but has not been tested     |
 
+**Що лишилося до публікації** (29 December 2026; how to publish is in `PUBLISHING.md`)
+
+- [ ] The owner approves the Ukrainian text of `shchedryk`, `whatsapp`, `snapchat-masks`, `black-square`, `golda-meir`, the guide `ukraine-known-for`, the map, the pronunciation page and the new paragraph about videos in `privacy`
+- [ ] A person confirms the facts: 31 of the 33 used by the first 17 pages still have `verified: false`, and so have the homepage records
+- [ ] Translate the 17 pages into English, and the owner reads them
+- [ ] Settle the copyright of the works by Archipenko, Bilokur and Prymachenko in `art`. The owner is not writing any letters for now, so either accept the risk or take the works out
+- [ ] Name or replace the photos without a known author: `kateryna-yushchenko`, `kondratiuk-book`
+- [ ] Links to pages that are still hidden must become plain text, and publication dates must be separate from `status`
+- [ ] Update the figures that change: Diia users, exports, online weddings
+- [ ] Set the texts to `ready`, build without drafts, check phones, speed and links
+- [ ] The owner chooses a public repository or GitHub Pro, a launch date, and approves the first deployment
+
 Only the privacy page is `ready`, so the published build has that and an almost empty homepage. That is intended.
 
 ## Needed from the owner

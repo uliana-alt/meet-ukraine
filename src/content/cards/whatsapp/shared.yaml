@@ -1,9 +1,13 @@
 after: democracy
 home: 2
 tags: [founders]
-facts: [whatsapp-engineers]
+album: [koum-stage]
 apps: [whatsapp]
 sources:
+  - title: 'Ян Кум і Фастів'
+    publisher: 'Економічна правда'
+    url: https://epravda.com.ua/columns/2017/02/27/622038/
+    accessed: 2026-12-25
   - title: 'WhatsApp Milestone: Four Numbers That Explain Why Facebook Acquired WhatsApp'
     publisher: 'Sequoia Capital'
     url: https://sequoiacap.com/article/four-numbers-that-explain

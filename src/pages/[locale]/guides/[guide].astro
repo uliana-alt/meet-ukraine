@@ -1,10 +1,17 @@
 ---
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import Intro from '../../../components/Intro.astro';
+import Album from '../../../components/Album.astro';
+import Media from '../../../components/Media.astro';
 import Art from '../../../components/art/Art.astro';
 import SourceList from '../../../components/SourceList.astro';
 import { icons } from '../../../components/art/icons';
-import { getGuides, getPronouncer, splitSections } from '../../../content';
+import {
+  getGuides,
+  getPronouncer,
+  splitPictures,
+  splitSections,
+} from '../../../content';
 import { markDifferences } from '../../../content/differences';
 import { localePaths, useTranslations } from '../../../i18n';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
@@ -33,6 +40,10 @@ const bodyHtml = markDifferences(say.inHtml(guide.text.rendered?.html ?? ''));
 // A guide with `sections` shows each `###` as a tile with its own drawing.
 const plan = guide.shared.data.sections;
 const { lead, sections: parts } = splitSections(bodyHtml);
+const { blocks } = splitPictures(
+  bodyHtml,
+  guide.shared.data.album.map(({ id }) => id),
+);
 if (plan && plan.length !== parts.length)
   throw new Error(
     `${guide.slug}/${locale}: ${parts.length} headings, but ${plan.length} sections in shared.yaml`,
@@ -91,7 +102,14 @@ const sections = (plan ?? []).map(({ art, tiles }, index) => {
         ))}
       </>
     ) : (
-      <Fragment set:html={bodyHtml} />
+      blocks.map(({ html, photos, art, media }) => (
+        <>
+          <Album slugs={photos} locale={locale} />
+          {art && <Art name={art} locale={locale} />}
+          {media && <Media slug={media} locale={locale} />}
+          <Fragment set:html={html} />
+        </>
+      ))
     )}
     <SourceList
       sources={guide.shared.data.sources}

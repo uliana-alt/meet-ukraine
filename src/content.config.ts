@@ -121,6 +121,8 @@ export const collections = {
       facts: z.array(reference('facts')).min(1),
       /** A drawing between the intro and the text. */
       art: z.enum(artNames).optional(),
+      /** Photos shown where the text says `<!-- photos: one, two -->`. */
+      album: z.array(reference('photos')).default([]),
       /** One for each `##`, if given: a drawing, and a small one for each `###`. */
       sections: z
         .array(

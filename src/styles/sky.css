@@ -1566,7 +1566,7 @@
   }
 
   /* More photos, one under another. Two in a row are never wanted */
-  & :is(.part, .card-page) > .album {
+  & :is(.part, .card-page, .guide-page) > .album {
     display: grid;
     gap: var(--space-l);
     justify-items: center;
@@ -1655,6 +1655,31 @@
         inset-block-start: calc(-0.625rem - 1.5px);
         inset-inline-start: 0;
       }
+    }
+  }
+
+  /* A guide with photos: larger headings, and drawings that fit on the screen */
+  & .guide-page:has(> .album) {
+    & h2 {
+      margin-block: 3.5rem 0.5rem;
+      font-size: clamp(1.9rem, 4vw, 2.75rem);
+      line-height: 1.1;
+    }
+
+    & > .album {
+      margin-block-end: 1rem;
+    }
+
+    & > .art-sunflower {
+      display: block;
+      block-size: min(70svh, 34rem);
+      margin: 1.5rem auto;
+    }
+
+    & > .art-phone {
+      display: block;
+      block-size: auto;
+      margin: 1.5rem auto;
     }
   }
 
@@ -2976,6 +3001,12 @@
       calc(min(100vw - 2 * var(--edge), 36rem) / (var(--letters, 1) * 0.72))
     );
     line-height: 1;
+  }
+
+  & .card-page h2 {
+    margin-block: 3rem 0.5rem;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    line-height: 1.1;
   }
 
   & .card-page p {

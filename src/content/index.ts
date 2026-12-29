@@ -102,7 +102,7 @@ async function loadModel(): Promise<ContentModel> {
         {
           name: `guides/${id}`,
           core: false,
-          photos: [],
+          photos: ids(data.album),
           facts: ids(data.facts),
           texts: guideTexts[id] ?? {},
         },
