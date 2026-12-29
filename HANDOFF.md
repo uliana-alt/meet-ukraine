@@ -58,7 +58,7 @@ If two files disagree, `CLAUDE.md` wins.
 - [ ] The owner reads the English texts
 - [x] Copyright of the works by Archipenko, Bilokur and Prymachenko in `art`: on 29 December 2026 the owner decided to accept the risk and keep them. If a rights holder objects, take the work out at once
 - [x] `kondratiuk-book`: the book names its publisher, the Ukrainian Engineers’ Society of America, New York, 1972, and no cover artist. The publisher is now credited
-- [ ] `kateryna-yushchenko`: the photographer is unknown. The person who uploaded this photo of 1950 to Wikimedia Commons called it their own work, so the licence is doubtful. The owner decides: keep it, or take it out
+- [x] `kateryna-yushchenko`: the photographer is unknown. The person who uploaded this photo of 1950 to Wikimedia Commons called it their own work, so the licence is doubtful. On 29 December 2026 the owner decided to keep it. If a rights holder objects, take it out at once
 - [x] Links to hidden pages become plain text by themselves, and publication dates live in `src/content/schedule.ts`, apart from `status` (29 December 2026). `npm run build:launch` shows the site as it will be on the first day: 17 pages in each language, no broken links
 - [x] Figures that change, checked on 29 December 2026: online weddings updated to nine months of 2026; for Diia users (24 million) nothing newer was found; exports are for the 2025/26 season
 - [ ] Check the same figures again in the week before the launch
