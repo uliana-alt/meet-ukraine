@@ -20,11 +20,11 @@ These were the first days of protests that soon grew so large that those in powe
 
 ## Their own masters
 
-Where did they get this habit? Let us start with the land. Beneath Ukrainians' feet lies [chornozem](../land/), rich black earth that repays those who work it.
+Where did they get this habit? Let us start with the land. Beneath Ukrainians' feet lies [chornozem](../land/), rich black earth. **A family that worked hard could grow enough to feed itself, and so it did not depend very much on those in power.**
 
 In a Ukrainian village, each family farmed its own plot. And when the peasants rose alongside the Cossacks in 1648, serfdom was abolished in the Cossack state. People who are masters of their own field want to be masters of their own town and their own country too. That is why Ukrainians say democracy is in their blood.
 
-The dates bear it out. In 1068 the people of Kyiv met at a viche, a public assembly, threw out Prince Iziaslav and put another man on the throne. Later, one Ukrainian town after another received Magdeburg law, the right to its own council and its own court. It was born in the German city of Magdeburg and spread across Central and Eastern Europe. London, Vienna and New York governed themselves under charters of their own. **Here is when some famous cities won the right to run their own affairs.**
+The dates bear it out. In 1068 the people of Kyiv met at a viche, a public assembly, threw out Prince Iziaslav and put another man on the throne. Later, one Ukrainian town after another received the right to its own council and its own court. This was called Magdeburg law, because the German city of Magdeburg was the first to live by it. From there it spread across Central and Eastern Europe. London, Vienna and New York governed themselves under charters of their own. **Here is when some famous cities won the right to run their own affairs.**
 
 | Year                        | City      | What it received                      |
 | :-------------------------- | :-------- | :------------------------------------ |
