@@ -1,13 +1,21 @@
 ---
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import Intro from '../../../components/Intro.astro';
+import Album from '../../../components/Album.astro';
 import AppLinks from '../../../components/AppLinks.astro';
 import Art from '../../../components/art/Art.astro';
 import CardTags from '../../../components/CardTags.astro';
 import FactList from '../../../components/FactList.astro';
+import Media from '../../../components/Media.astro';
 import Photo from '../../../components/Photo.astro';
+import Timeline from '../../../components/Timeline.astro';
 import SourceList from '../../../components/SourceList.astro';
-import { getCards, getGuides, getPronouncer } from '../../../content';
+import {
+  getCards,
+  getGuides,
+  getPronouncer,
+  splitPictures,
+} from '../../../content';
 import { localePaths, useTranslations } from '../../../i18n';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 
@@ -27,15 +35,20 @@ const { locale } = Astro.params;
 const { card } = Astro.props;
 const t = useTranslations(locale);
 const { title, description, intro, search, status } = card.text.data;
-const { apps, art, photo, read, sources } = card.shared.data;
+const { album, apps, art, cover, photo, read, sources } = card.shared.data;
 const guide = (await getGuides(locale)).find(
   ({ slug }) => slug === card.shared.data.guide?.id,
 );
 const facts = card.shared.data.facts.map(({ id }) => id);
+const timeline = card.shared.data.timeline.map(({ id }) => id);
 const say = await getPronouncer(locale);
 // In page order, because only the first appearance gets a pronunciation.
 const introHtml = say.inText(intro);
-const bodyHtml = say.inHtml(card.text.rendered?.html ?? '');
+const { blocks } = splitPictures(
+  say.inHtml(card.text.rendered?.html ?? ''),
+  album.map(({ id }) => id),
+);
+const last = blocks.pop();
 const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
 ---
 
@@ -49,20 +62,41 @@ const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
   available={card.available}
   draft={status === 'draft'}
 >
-  <article class="card-page">
+  <article class:list={['card-page', { covered: cover }]}>
+    {cover && <Photo slug={cover.id} locale={locale} priority />}
     <div class="wrap">
       <CardTags tags={card.shared.data.tags} locale={locale} />
     </div>
     {photo && <Photo slug={photo.id} locale={locale} priority />}
-    {art && <Art name={art} locale={locale} />}
+    {art && !cover && <Art name={art} locale={locale} />}
     <div class="wrap">
       <p>{t(`card.${card.shared.data.kind}`)}</p>
       <h1 style={`--letters: ${longestWord}`}>{title}</h1>
       <Intro html={introHtml} />
-      <Fragment set:html={bodyHtml} />
+      <Fragment set:html={blocks[0]?.html ?? last?.html} />
+    </div>
+    {[...blocks.slice(1), ...(blocks.length > 0 && last ? [last] : [])].map(
+      ({ html, photos, art: drawing, media }) => (
+        <>
+          <Album slugs={photos} locale={locale} />
+          {drawing && <Art name={drawing} locale={locale} />}
+          {media && <Media slug={media} locale={locale} />}
+          <div class="wrap">
+            <Fragment set:html={html} />
+          </div>
+        </>
+      ),
+    )}
+    <div class="wrap">
       <AppLinks names={apps} locale={locale} />
       <FactList slugs={facts} locale={locale} />
-      <SourceList sources={sources} facts={facts} read={read} locale={locale} />
+      <Timeline slugs={timeline} locale={locale} />
+      <SourceList
+        sources={sources}
+        facts={[...facts, ...timeline]}
+        read={read}
+        locale={locale}
+      />
     </div>
   </article>
   <nav class="wrap" aria-label={t('chapter.label')}>

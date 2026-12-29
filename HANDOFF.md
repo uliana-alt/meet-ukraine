@@ -33,6 +33,7 @@ If two files disagree, `CLAUDE.md` wins.
 | `engineering` chapter        | Empty draft page. To be written later, when the owner says so          |
 | Homepage records             | 11 records, none verified yet                                          |
 | `kyiv` chapter               | **Text done**, approved by the owner on 28 December 2026               |
+| `mriya` card                 | **Text done**, approved by the owner on 29 December 2026               |
 | `art` chapter                | **Text done**, approved by the owner on 28 December 2026               |
 | `kyiv-or-kiev` guide         | **Text done**, approved by the owner on 27 December 2026               |
 | `ukrainian-inventions` guide | **Text done**, approved by the owner on 28 December 2026               |

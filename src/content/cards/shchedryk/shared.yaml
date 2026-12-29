@@ -2,7 +2,14 @@ after: air
 home: 1
 tags: [music]
 art: notes
-facts: [shchedryk-premiere, shchedryk-carnegie, bells-lyrics]
+timeline:
+  - shchedryk-first-version
+  - shchedryk-premiere
+  - shchedryk-last-version
+  - shchedryk-carnegie
+  - bells-lyrics
+  - shchedryk-home-alone
+  - shchedryk-centenary
 sources:
   - title: 'Шляхами «Щедрика». До 100-річчя премʼєри української різдвяної пісні у США'
     publisher: 'Главком'

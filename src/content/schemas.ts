@@ -238,6 +238,23 @@ export const photoSchema = <Image extends z.ZodType>(image: Image) =>
     }),
   ]);
 
+/** A recording kept here as `audio.mp3`, or a video that YouTube plays after a click. */
+export const mediaSchema = z.discriminatedUnion('kind', [
+  z.strictObject({
+    kind: z.literal('audio'),
+    source: text,
+    sourceUrl: z.url(),
+    licence: text,
+  }),
+  z.strictObject({
+    kind: z.literal('video'),
+    /** The id at the end of the address of the video. */
+    youtube: z.string().regex(/^[\w-]{11}$/),
+  }),
+]);
+
+export const mediaTextSchema = z.strictObject({ title: text, caption: text });
+
 export const photoTextSchema = z.strictObject({
   alt: text,
   caption: text.optional(),

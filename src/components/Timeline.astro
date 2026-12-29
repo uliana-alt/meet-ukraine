@@ -1,0 +1,27 @@
+---
+import { getFact } from '../content';
+
+interface Props {
+  /** Facts whose values are dates, in order. */
+  slugs: string[];
+  locale: string;
+}
+
+const { slugs, locale } = Astro.props;
+const facts = await Promise.all(slugs.map((slug) => getFact(slug, locale)));
+const points = facts.map(({ value, text }) => {
+  if (value.type !== 'date') throw new Error('A timeline needs dates');
+  return { year: String(value.value).slice(0, 4), label: text.label };
+});
+---
+
+{points.length > 0 && (
+  <ol class="timeline" role="list">
+    {points.map(({ year, label }) => (
+      <li>
+        <strong>{year}</strong>
+        <span>{label}</span>
+      </li>
+    ))}
+  </ol>
+)}

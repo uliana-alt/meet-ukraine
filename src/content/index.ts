@@ -12,7 +12,7 @@ function splitId(id: string): [slug: string, code: string] {
 }
 
 type PageTexts = 'chapterTexts' | 'cardTexts' | 'guideTexts';
-type TextCollection = PageTexts | 'photoTexts' | 'factTexts';
+type TextCollection = PageTexts | 'photoTexts' | 'factTexts' | 'mediaTexts';
 
 async function textStates(collection: TextCollection) {
   const states: Record<string, Page['texts']> = {};
@@ -86,8 +86,12 @@ async function loadModel(): Promise<ContentModel> {
           name: `cards/${id}`,
           core: false,
           after: data.after?.id,
-          photos: data.photo ? [data.photo.id] : [],
-          facts: ids(data.facts),
+          photos: ids([
+            ...(data.photo ? [data.photo] : []),
+            ...(data.cover ? [data.cover] : []),
+            ...data.album,
+          ]),
+          facts: ids([...data.facts, ...data.timeline]),
           texts: cardTexts[id] ?? {},
         },
       ]),
@@ -201,7 +205,7 @@ export type Chapter = Awaited<ReturnType<typeof getChapters>>[number];
 export type Card = Awaited<ReturnType<typeof getCards>>[number];
 
 /** Text in one language, or in English while a draft is still being translated. */
-async function getText<C extends 'photoTexts' | 'factTexts'>(
+async function getText<C extends 'photoTexts' | 'factTexts' | 'mediaTexts'>(
   collection: C,
   slug: string,
   locale: string,
@@ -217,6 +221,12 @@ export async function getPhoto(slug: string, locale: string) {
   const photo = await getEntry('photos', slug);
   if (!photo) throw new Error(`Unknown photo "${slug}"`);
   return { ...photo.data, text: await getText('photoTexts', slug, locale) };
+}
+
+export async function getMedia(slug: string, locale: string) {
+  const media = await getEntry('media', slug);
+  if (!media) throw new Error(`Unknown media "${slug}"`);
+  return { ...media.data, text: await getText('mediaTexts', slug, locale) };
 }
 
 export async function getFact(slug: string, locale: string) {
@@ -251,18 +261,27 @@ export function splitOpening(html: string) {
 }
 
 /**
- * Splits text at `<!-- photos: one, two -->` and `<!-- art: name -->`, which show
- * those photos or that drawing there. `known` is the section's `album`: a photo
+ * Splits text at `<!-- photos: one, two -->`, `<!-- art: name -->` and, on cards,
+ * `<!-- media: name -->`, which show those photos, that drawing or recording there. `known` is the section's `album`: a photo
  * outside it is a mistake.
  */
 export function splitPictures(html: string, known: string[]) {
-  const [first = '', ...others] = html.split(/<!-- (photos|art): (.*?) -->/);
-  const blocks: { html: string; photos: string[]; art?: ArtName }[] = [
-    { html: first, photos: [] },
-  ];
+  const [first = '', ...others] = html.split(
+    /<!-- (photos|art|media): (.*?) -->/,
+  );
+  const blocks: {
+    html: string;
+    photos: string[];
+    art?: ArtName;
+    media?: string;
+  }[] = [{ html: first, photos: [] }];
   for (let i = 0; i < others.length; i += 3) {
     const names = (others[i + 1] ?? '').split(',').map((name) => name.trim());
     const text = others[i + 2] ?? '';
+    if (others[i] === 'media') {
+      blocks.push({ html: text, photos: [], media: names[0] });
+      continue;
+    }
     if (others[i] === 'art') {
       const art = artNames.find((name) => name === names[0]);
       if (!art) throw new Error(`There is no drawing "${names[0]}"`);

@@ -17,6 +17,8 @@ import {
   photoTextSchema,
   placeSchema,
   placeTextSchema,
+  mediaSchema,
+  mediaTextSchema,
   pronunciationSchema,
   recordTextSchema,
   readSchema,
@@ -92,7 +94,13 @@ export const collections = {
       tags: z.array(z.enum(cardTags)).min(1),
       photo: reference('photos').optional(),
       art: z.enum([...artNames, ...iconNames]).optional(),
+      /** A large photo at the top of the page, instead of the drawing. */
+      cover: reference('photos').optional(),
+      /** Photos shown where the text says `<!-- photos: one, two -->`. */
+      album: z.array(reference('photos')).default([]),
       facts: z.array(reference('facts')).default([]),
+      /** Dated facts, shown on a line in this order. */
+      timeline: z.array(reference('facts')).default([]),
       /** Links to the apps the card mentions. */
       apps: z.array(z.enum(appNames)).default([]),
       sources: z.array(sourceSchema).default([]),
@@ -187,5 +195,12 @@ export const collections = {
   photoTexts: defineCollection({
     loader: texts('photos', 'yaml'),
     schema: photoTextSchema,
+  }),
+
+  /** Recordings and videos, shown where a card says `<!-- media: name -->`. */
+  media: defineCollection({ loader: shared('media'), schema: mediaSchema }),
+  mediaTexts: defineCollection({
+    loader: texts('media', 'yaml'),
+    schema: mediaTextSchema,
   }),
 };

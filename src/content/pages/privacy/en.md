@@ -27,6 +27,8 @@ Read more: [privacy at GitHub](https://docs.github.com/en/site-policy/privacy-po
 
 We link to sources, apps and app stores. Once you are there, their own rules apply.
 
+Some pages have videos from YouTube. Until you click on one, YouTube learns nothing about you. When you do, the video loads from its server and [Google's rules](https://policies.google.com/privacy) apply: YouTube will see your IP address and may store data in your browser.
+
 ## Your rights
 
 We count visits because we have a legitimate interest in knowing what people read and in making the site better. If you would rather not be counted, an ad blocker can switch the statistics off. The site will work just the same.

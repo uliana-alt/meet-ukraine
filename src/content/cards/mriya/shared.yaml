@@ -1,6 +1,8 @@
 after: air
 tags: [engineering]
 art: mriya
+cover: mriya-front
+album: [mriya-buran, mriya-flight, mriya-loading, mriya-perth]
 facts:
   - mriya-first-flight
   - mriya-takeoff-weight
