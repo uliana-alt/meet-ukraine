@@ -4,7 +4,7 @@ description: 'Ukrainians have been choosing their own leaders since Cossack time
 search:
   title: 'Democracy in Ukraine: from the Cossacks to the Maidan'
   description: "How Cossacks chose their leaders, what Pylyp Orlyk's treaty of 1710 promised, and how Ukrainians on the Maidan reminded their rulers whom they serve."
-intro: 'Ukrainians have long chosen their own leaders, and told them where their power ends. The Cossacks met every year to elect their chief, the otaman, Hetman Pylyp Orlyk signed an agreement that limited his own power, and in our own time people have come out onto the Maidan, the main square of Kyiv, three times, and each time they got what they came for. This page tells how it happened.'
+intro: 'Ukrainians have long chosen their own leaders, and told them where their power ends. The Cossacks, free warriors who governed themselves, met every year to elect their chief. In 1710 one Cossack leader, Pylyp Orlyk, signed an agreement that limited his own power. And in our own time people have come out onto the Maidan, the main square of Kyiv, three times, and each time they got what they came for. This page tells how it happened.'
 status: draft
 ---
 
@@ -78,11 +78,11 @@ And if the hetman breaks the people's rights and liberties, his officers and cou
 
 The agreement is usually called the Constitution of Pylyp Orlyk. It was in force from 1711 to 1713 on the right, or western, bank of the Dnipro. Here is how it looks beside two celebrated constitutions from the end of the same century.
 
-|                                    | Orlyk, 1710                                | United States, 1787                          | Poland, 1791                                                 |
-| :--------------------------------- | :----------------------------------------- | :------------------------------------------- | :----------------------------------------------------------- |
-| How often the representatives meet | The General Council: three times a year    | Congress: at least once a year               | The Sejm: every two years, and more often if needed          |
-| Who looks after public money       | A treasurer under oath, not the hetman     | Congress: nothing may be spent without a law | The Sejm: the king cannot change what it decides about money |
-| Who judges                         | A General Court, independent of the hetman | The Supreme Court and lower courts           | Courts separate from both the king and the Sejm              |
+|                                    | Orlyk, 1710                                | United States, 1787                          | Poland, 1791                                                        |
+| :--------------------------------- | :----------------------------------------- | :------------------------------------------- | :------------------------------------------------------------------ |
+| How often the representatives meet | The General Council: three times a year    | Congress: at least once a year               | The Sejm, the parliament: every two years, and more often if needed |
+| Who looks after public money       | A treasurer under oath, not the hetman     | Congress: nothing may be spent without a law | The Sejm: the king cannot change what it decides about money        |
+| Who judges                         | A General Court, independent of the hetman | The Supreme Court and lower courts           | Courts separate from both the king and the Sejm                     |
 
 Today this is called the separation of powers: some make the laws, others carry them out, and others judge. The best-known explanation of why it matters came from the French philosopher Montesquieu in 1748. **The Cossacks wrote down separate powers for the hetman, the council and the court in 1710.**
 
@@ -116,7 +116,7 @@ And Kyiv came to the square. People cheered the students on and sang with them, 
 
 On 15 October about a hundred thousand people gathered. **On 17 October the prime minister resigned, and parliament resolved that it was too early to sign a union treaty.** In the end, Ukraine never signed it.
 
-That year had begun with outstretched hands. On 21 January people formed a human chain from Kyiv through Zhytomyr, Rivne and Lviv all the way to Ivano-Frankivsk, about seven hundred kilometres. That is further than from Paris to Marseille as the crow flies. It was their way of remembering how two Ukrainian republics had united in 1919. The Communist authorities tried to get in the way: in the Rivne region, not one of the buses the organisers had booked ever set off. But people were ready for that. They got into their own cars, and one of the organisers recalls that seventy thousand of them reached the road. Even the official count for the whole chain was four hundred and fifty thousand people.
+That year had begun with people holding hands. On 21 January they formed a human chain from Kyiv through Zhytomyr, Rivne and Lviv all the way to Ivano-Frankivsk, about seven hundred kilometres. That is further than from Paris to Marseille as the crow flies. It was their way of remembering how two Ukrainian republics had united in 1919. The Communist authorities tried to get in the way: in the Rivne region, not one of the buses the organisers had booked ever set off. But people were ready for that. They got into their own cars, and one of the organisers recalls that seventy thousand of them reached the road. Even the official count for the whole chain was four hundred and fifty thousand people.
 
 The following year, on 24 August 1991, Ukraine's parliament declared independence. The last word was left to the people: on 1 December the whole country voted in a referendum.
 
@@ -172,7 +172,7 @@ The last time these bells sounded the alarm, people say, was in 1240, when the M
 
 **And Kyiv woke up.** From every end of the city people set out for the centre on foot, in the middle of a winter's night. Within an hour there were thousands of them. The security forces pulled back.
 
-The Maidan lived like a small town, with a kitchen, a library and even a university, with lectures for the protesters right there on the square. That same winter, they came under fire. The hundred and seven who died are known in Ukraine as the Heroes of the Heavenly Hundred, and the country remembers each of them by name. The Maidan did not give way, and on 22 February 2014 Ukraine learned that the president had fled.
+The Maidan lived like a small town, with a kitchen, a library and even a university, with lectures for the protesters right there on the square. That same winter, they came under fire. The hundred and seven who died are known in Ukraine as the Heroes of the Heavenly Hundred, and the country remembers each of them by name. The Maidan did not give way, and on 22 February 2014 Ukraine learned that the president, Viktor Yanukovych, had fled.
 
 <!-- photos: dignity-tents, dignity-square -->
 
