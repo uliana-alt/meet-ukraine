@@ -18,7 +18,7 @@ It is in Europe, on the northern shore of the Black Sea. In a straight line, Kyi
 | Population, millions |        39 |     69 |      84 |     36 |
 | Capital              |      Kyiv |  Paris |  Berlin | Warsaw |
 | Language             | Ukrainian | French |  German | Polish |
-| Money                |   hryvnia |   euro |    euro |  złoty |
+| Currency             |   hryvnia |   euro |    euro |  złoty |
 
 Ukraine has slightly more people than Poland, and almost twice as much land. That leaves plenty of room: **a field here can run all the way to the horizon**.
 
@@ -28,7 +28,7 @@ Ukraine has slightly more people than Poland, and almost twice as much land. Tha
 
 ## The breadbasket of Europe and the world
 
-This land is fertile, too: Ukraine has more black soil than there is land in Italy. Grain from these steppes was already feeding ancient Athens. That is why Ukraine is called the breadbasket of Europe.
+This land is fertile, too: its black soil covers an area larger than the whole of Italy. Grain from these steppes fed ancient Athens. That is why Ukraine is called the breadbasket of Europe.
 
 But it feeds more than Europe. In the early 2000s, Ukrainian food was enough for 40 million people abroad. By 2021 it was enough for 400 million, more than live in the United States. **Every Ukrainian was feeding about nine people in other countries.**
 
@@ -42,21 +42,21 @@ They stand in different corners of the country, and each has its own age and its
 
 Ukraine has been independent since 1991. **But the first state with its capital in Kyiv arose more than 1,100 years ago.** People of the time simply called it Rus (<span lang="uk">«Русь»</span>). The name “Kyivan Rus” came from historians in the nineteenth century. At its height it reached from the Carpathians to the Volga, and from the Black Sea to the Baltic.
 
-**The heir of Rus is Ukraine.** Its capital and Saint Sophia Cathedral are here, and the trident that Prince Volodymyr stamped on his coins became the Ukrainian coat of arms. Muscovy later took over the name of Rus: in 1721 Tsar Peter I named his state Russia and proclaimed it an empire. Ukrainians, meanwhile, went on being called Ruthenians for centuries, in some places until the twentieth.
+**The heir of Rus is Ukraine.** Its capital and Saint Sophia Cathedral are here, and the trident that Prince Volodymyr stamped on his coins became the Ukrainian coat of arms. Muscovy, the state that had grown up around Moscow, later took over the name of Rus: in 1721 Tsar Peter I named his state Russia and proclaimed it an empire. Ukrainians, meanwhile, went on being called Ruthenians, in some places right up to the twentieth century.
 
 A chronicler wrote down the word “Ukraine” in 1187, more than half a century before Berlin first appeared in a document.
 
 ## How old are the cities?
 
-Ukrainian cities are old, too. **Kyiv was already a capital when no document had yet mentioned Moscow or Berlin.** Compare them with cities you know.
+Ukrainian cities are old, too. **Kyiv was already a capital before any document mentioned Moscow or Berlin.** Compare them with cities you know.
 
 ## What Ukrainians can do
 
-- **Fly.** Igor Sikorsky, the maker of helicopters, was born in Kyiv, and Kyiv is where the Mriya was created, the heaviest aircraft in history. [Air](../air/)
+- **Fly.** Igor Sikorsky, the maker of helicopters, was born in Kyiv, and Kyiv is where Mriya was built, the longest aeroplane in history and the one that lifted the greatest load. [Air](../air/)
 - **Reach space.** The programme that launched the first satellite was led by Serhii Korolov, from Zhytomyr. [Space](../space/)
 - **Save lives.** Selman Waksman, from Nova Pryluka, won the Nobel Prize for a cure for tuberculosis. [Science](../science/)
 - **See the world their own way.** Kazymyr Malevych, who painted the “Black Square”, was born in Kyiv and learned to paint from village women. [Art](../art/)
-- **Make a state easy to use.** Ukraine was the first country in the world to make the passport in your phone equal to the paper one. [Digital nation](../digital/)
+- **Make a state easy to use.** Ukraine was the first country in the world to give the passport on your phone the same legal force as the paper one. [Digital nation](../digital/)
 - **Stand up for freedom.** More than once, Ukrainians have gone out to the Maidan, Kyiv's main square, to remind those in power whom they serve. [Democracy](../democracy/)
 
 And a couple of records besides: Kyiv has the deepest metro station in Europe, Arsenalna, and the Ternopil region has the longest gypsum cave in the world, Optymistychna. [Where else Ukraine is ahead of richer countries](../guides/ukraine-in-rankings/).

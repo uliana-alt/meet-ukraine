@@ -50,10 +50,12 @@ If two files disagree, `CLAUDE.md` wins.
 **Що лишилося до публікації** (29 December 2026; how to publish is in `PUBLISHING.md`)
 
 - [x] The owner approved the Ukrainian texts of all 17 pages (29 December 2026)
-- [ ] The owner reads the pronunciation page and the new paragraph about videos in `privacy`
+- [x] The owner approved the pronunciation page (29 December 2026)
+- [ ] The owner reads the new paragraph about videos in `privacy`
 - [x] The map page is hidden for now, at the owner's request (29 December 2026). To bring it back, set `showMap: true` in `site.config.ts`
 - [x] The owner confirmed the facts of the first 17 pages and of the homepage records on 29 December 2026. The facts of later pages are still `verified: false`
-- [ ] Translate the 17 pages into English, and the owner reads them
+- [x] The 17 pages are translated into English, checked against the Ukrainian by a separate review, and corrected (29 December 2026)
+- [ ] The owner reads the English texts
 - [x] Copyright of the works by Archipenko, Bilokur and Prymachenko in `art`: on 29 December 2026 the owner decided to accept the risk and keep them. If a rights holder objects, take the work out at once
 - [ ] Name or replace the photos without a known author: `kateryna-yushchenko`, `kondratiuk-book`
 - [ ] Links to pages that are still hidden must become plain text, and publication dates must be separate from `status`

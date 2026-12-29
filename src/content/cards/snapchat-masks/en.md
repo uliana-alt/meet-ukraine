@@ -3,22 +3,35 @@ title: 'Snapchat masks'
 description: 'The dog ears and rainbow tongues in Snapchat run on technology created by a team in Odesa.'
 search:
   title: 'Snapchat masks: the technology made in Odesa'
-intro: 'Open Snapchat, turn the camera on yourself, and your face changes right there on the screen. The technology behind these masks came from a company called Looksery, whose team started out in Odesa. The hardest part was explaining to people how to hold a phone.'
+intro: |-
+  Dog ears, rainbow tongues and all the other masks that change your face right there on the screen came to Snapchat from Odesa, a Ukrainian city on the Black Sea. **The technology behind them was created by a team called Looksery**, and in 2015 it was bought by the company that owns Snapchat.
+
+  It all began with a group of students, and with experts telling them that such a thing was not yet possible.
 status: draft
 ---
 
-The idea came up during a video call. Why do people so rarely call with the camera on? Perhaps they do not like how they look, suggested Viktor Shaburov, an entrepreneur. The person on the other end, Yurii Monastyrshin, was studying applied mathematics in Odesa and already had a summer internship at Facebook lined up. He turned Facebook down and took on the puzzle.
+## An idea from a video call
 
-In three months the students had a program that changed a face live. “The experts said it was impossible for now,” Shaburov recalled. “But the boys don't know it's impossible.”
+Why do people so rarely call with the camera on? Perhaps they do not like the way they look on the screen, suggested the entrepreneur Viktor Shaburov. He was on a video call himself, with Yurii Monastyrshyn, a student in Odesa. What if a program could change your face while you talked?
 
-Then they gave the app to ordinary people, who held the phone sideways and complained that nothing worked. The team added a hint: raise your hand. **People obediently raised a hand. The other one, without the phone.**
+Monastyrshyn was studying applied mathematics at Odesa University and already had an invitation to a summer internship at Facebook. **He turned Facebook down and set to work on the idea.**
 
-“We taught people how to take selfies,” said the lead designer, Lidiya Bogdanovich.
+## “But the boys don't know it's impossible”
 
-Meanwhile Monastyrshin was competing as well. In May 2015 he was in Marrakech, in the world finals of the student programming contest. His Odesa university team finished ahead of Princeton and Stanford. Snapchat itself had started out as the idea of Stanford students.
+In three months the students had made a program that changed a face live. “The experts said it was impossible for now. But the boys don't know it's impossible,” Shaburov recalled.
 
-That same year Looksery, an American company with a team in Odesa, was bought by Snapchat for 150 million dollars in cash and shares. Instagram got masks like these in 2017. On the wall of the Odesa office hung a board where Monastyrshin used to write down what the company was worth.
+<!-- photos: odesa -->
 
-In August 2021, for the thirtieth anniversary of Ukraine's independence, Snapchat let people try on a traditional wreath or a Cossack forelock, or dance the hopak.
+There is another way to see how good these students were. In May 2015 a team from Odesa University that included Monastyrshyn competed in the world finals of a programming contest for students. **It finished ahead of Princeton and Stanford.**
 
-That same summer, Bogdanovich said that her three-year-old daughter already held a phone the right way. And her grandparents still did not know the words “augmented reality”. They just said “funny faces”.
+## How to teach people to take a selfie
+
+When ordinary people were given the app, it turned out that the hardest part was not changing a face but showing people how to hold a phone. They held it sideways and complained that nothing worked. The team added a hint: raise your hand. People obediently raised a hand, but it was the other one, the one without the phone.
+
+“We taught people how to take selfies,” said the lead designer, Lidiia Bohdanovych.
+
+## Masks the whole world knows
+
+In 2015 Snapchat bought Looksery **for 150 million dollars** in cash and shares. That is how masks came to Snapchat, and in 2017 Instagram added similar ones of its own.
+
+In August 2021, for the thirtieth anniversary of Ukraine's independence, Snapchat users could try on a traditional flower wreath or a Cossack forelock, or dance the hopak, a lively folk dance.

@@ -1,91 +1,132 @@
 ---
 title: Art
-description: A cow for a sack of pictures, needlework that beat a famous exhibition, a sculpture with a hole in it, money nicknamed “fried eggs”, and a piglet for a painted stove.
+description: 'Art that began at home, by the stove and over a cradle, travelled from the villages and cities of Ukraine to Paris and New York.'
 search:
   title: 'Ukrainian art: Petrykivka, Malevych, Prymachenko'
-  description: "From the painted walls of Petrykivka to Malevych, Sonia Delaunay, Archipenko and Mariia Prymachenko: the people and villages behind Ukraine's art."
-intro: 'This chapter is about art that began at home: by the stove, over a cradle, in a pocket. It grew up in Ukrainian villages and cities and travelled as far as Paris and New York. Along the way, people paid for it in some unusual ways.'
+  description: "From the painted walls of Petrykivka to Malevych, Sonia Delaunay, Archipenko and Maria Prymachenko: the people and villages behind Ukraine's art."
+intro: |-
+  Ukraine gave the world artists who changed the art of the twentieth century. **Kazymyr Malevych**, who painted the “Black Square”, was born in Kyiv, the capital of Ukraine, and his first teachers were village women. **Sonia Delaunay** brought the colours of Ukrainian weddings to Paris. **Alexander Archipenko**, from Kyiv, taught sculpture to speak through empty space: in his works, openings take the place of a head or a body.
+
+  Their art began at home. Ukrainian women were painting their houses, stoves and cloth long before those patterns reached museums. Meet the craftswomen whose brushes are made of cat hair, the artist who designed the money of a young state, and the village woman whose fantastic beasts went to the World's Fair in Paris.
 status: draft
 ---
 
-A fair in Poltava. Everything is mooing, bleating and baaing. Among the carts, a couple from the village of Petrykivka are untying a sack.
+## Petrykivka painting: flowers drawn with cat hair
 
-The sack is full of pictures: strips of paper, painted in colours so bright that they're gone in no time. The harvest has failed and a long winter lies ahead. Nadiia Bilokin and her husband go home with flour, wheat, a small cart and **a cow**.
+Petrykivka is a village near the city of Dnipro, and its style of painting has made it famous all over the world. Here every woman knew how to decorate her own home with it.
 
-That, at least, is how they tell it in Petrykivka. So what is a picture worth? This chapter has several answers.
+<!-- art: petrykivka-map -->
 
-## The cat's fee
+Before a big holiday the women whitewashed their walls and painted them with new patterns. Then people went visiting and compared whose stove was the finest. The highest praise of all was: **“Her house is like a church”** (<span lang="uk">«у неї в хаті, як у церкві»</span>).
 
-In a village, paper was expensive, but everybody already had a wall. So the women of Petrykivka painted on their walls. Before a big holiday they whitewashed the house, and the old flowers disappeared under the lime. Then they got out their paints and began again.
+<!-- photos: petrykivka-box -->
 
-In other words, a woman would paint over her own work time after time, and never think of it as a loss. Guests were coming, and guests would notice whose stove was the finest. The highest praise went like this: her house is like a church (<span lang="uk">«у неї в хаті, як у церкві»</span>).
+They mixed their paints with egg yolk and put them on with their fingers and with thin brushes made of cat hair. Petrykivka's artists still use such brushes today. One of them, **Nataliia Rybak**, explains that you must never hold the cat by force. You snip a little fur, very gently, from under a paw and under the chin, and afterwards the cat receives “a tasty fee” (<span lang="uk">«смачний гонорар»</span>).
 
-They mixed their paint with egg yolk and put it on with their fingers and with cat hair. A brush made of it is called a <span lang="uk">«котячка»</span>, _kotiachka_, and you can't make one unless the cat agrees. Nataliia Rybak, who paints in Petrykivka today, calls it diplomatic work. You never hold the cat by force. You snip a little fur, very gently, from under a paw and under the chin, and afterwards the cat receives **a tasty fee** (<span lang="uk">«смачний гонорар»</span>).
+<!-- photos: petrykivka-brushes -->
 
-Kateryna Bilokur, from Bohdanivka, a village in what is now the Kyiv region, painted with cat hair too. She made her own brushes: a bit of cat, a bit of cow, a cherry twig, a scrap of metal from a tin can. They came out as fine as needles. In the spring of 1940 she heard the singer Oksana Petrusenko on the radio, in a folk song about a viburnum in the meadow (<span lang="uk">«Чи я в лузі не калина була»</span>), and wrote her a letter. She addressed it to “Kyiv, the Academic Theatre, Oksana Petrusenko” (<span lang="uk">«Київ, академічний театр, Оксані Петрусенко»</span>). With it she sent a viburnum of her own, drawn on a scrap of canvas.
+In time the women of Petrykivka moved on to paper and began to sell their work. The village still tells how this saved the family of the artist **Nadiia Bilokin**. One year, when the harvest failed, she and her husband painted a whole sackful of paper and took it to the fair in Poltava. The bright sheets were gone in no time, and the couple went home with flour, wheat, a small cart and **a cow**.
 
-The letter arrived. That same year Bilokur's paintings were shown at an exhibition in Poltava, and later the museum of folk decorative art in Kyiv gave them a large hall of their own.
+In 2013 UNESCO added Petrykivka painting to its list of humanity's intangible cultural heritage.
 
-In 2013, along with washoku, the traditional cuisine of Japan, UNESCO added Petrykivka painting to its list of humanity's intangible cultural heritage. The cats are still working.
+### Kateryna Bilokur: the villager whose flowers hang in a museum
 
-## The cushion that got there first
+**Kateryna Bilokur**, from the village of Bohdanivka in the Kyiv region, never went to art school. She taught herself to paint.
 
-Kazymyr Malevych's father worked in sugar factories, and the family kept moving from one Ukrainian village to another. The boy liked to watch the women decorate their houses. He helped them smear clay on the floors and draw patterns on the stoves. Then he tried it at home. At home they told him he was making the stoves dirty.
+<!-- art: bilokur-map -->
 
-The boy, whom the world usually spells Kazimir Malevich, grew up and invented Suprematism: pictures with no people, houses or apples in them, only rectangles and bars that seem to be flying off somewhere.
+What she painted was flowers. She made her own brushes too, out of cat hair and cherry twigs.
 
-In 1915 he was asked to design patterns for the embroiderers of Verbivka, a village in what is now the Cherkasy region. Nataliia Davydova ran the workshop there, and its artistic side was led by Oleksandra Ekster (you may know her as Alexandra Exter), a painter who had grown up in Kyiv. That November the embroideries went on show in Moscow. The exhibition of paintings from which the story of Suprematism is usually told opened in Petrograd a month later.
+<!-- photos: bilokur -->
 
-The art historian Charlotte Douglas compared the dates. Suprematism, she wrote, first appeared in public **“not as paintings, but as needlework or sketches for needlework”**.
+For years hardly anyone outside the village knew about these paintings. Another woman changed that. In the spring of 1940 Bilokur heard **Oksana Petrusenko**, a star of the Kyiv opera, on the radio, singing a folk song about a guelder rose in the meadow (<span lang="uk">«Чи я в лузі не калина була»</span>). It moved her so much that she spent the whole night writing the singer a letter, and enclosed a guelder rose, painted on a scrap of canvas.
 
-Later one of Malevych's designs became a cushion. It hasn't survived, but a photograph has. The pattern on it is a mirror image, because the women transferred it to the back of the cloth. The newest art in Europe was something you could rest your head on.
+<!-- photos: petrusenko -->
 
-## A blanket for Charles
+Bilokur did not know the address, so on the envelope she simply wrote: “Kyiv, the Academic Theatre, Oksana Petrusenko” (<span lang="uk">«Київ, академічний театр, Оксані Петрусенко»</span>). **The letter arrived.**
 
-Sonia Delaunay was born in Ukraine and brought up by relatives in Saint Petersburg. In 1911, by then in Paris, she had a son, Charles. She sewed him a blanket out of scraps, like the ones she had once seen in peasant houses.
+Petrusenko could have sent a few polite words in reply, but she decided to help this woman she had never met. She showed the painting to artists and told the people responsible for folk art about Bilokur. They found her and chose some of her paintings for an exhibition. One of the artists who supported her was **Matvii Dontsov**, who looked after her in Poltava.
 
-The client paid nothing. He had only just been born.
+That same year her **first solo exhibition**, eleven paintings, opened in Poltava. From then on Bilokur was no longer alone in her work. She exchanged letters with artists and poets and joined the Union of Artists, and the Museum of Folk Decorative Art in Kyiv gave her paintings a large hall of their own. It all began because one woman heard another.
 
-When it was finished, Sonia took a second look. The scraps had fallen into place as if a Cubist had arranged them. She and her husband, Robert, began trying the same thing on other objects and on canvas. Once the blanket had done its duty in the cradle, it was mounted and framed. In 1962 Delaunay boasted that galleries were showing it as **“one of the first abstract paintings”**. Today it belongs to the Centre Pompidou.
+<!-- photos: bilokur-house -->
 
-Sonia took on cars as well. In 1967, when she was over eighty, she was invited to design the colours for a Matra sports car, which was to be sold in aid of medical research. She gave some thought to road safety. She didn't want other drivers to stare and have an accident, she explained. She also chose the colours so that they would blend into blue once the car was moving. The famous painted BMWs, known as Art Cars, began eight years later.
+## Kazymyr Malevych: the artist who turned the art world upside down
 
-Late in life she dictated her memoirs. Her passion for pure colour had a simple explanation, she said. These were the colours of her childhood, of Ukraine, of village weddings where red and green dresses with ribbons flew about in the dance.
+**Kazymyr Malevych**, whose name you may have seen spelled Kazimir Malevich, was one of the founders of abstract art. He was born in Kyiv and grew up in Ukrainian villages, because his father worked in sugar factories and the family moved often. The boy watched the village women painting their houses and helped them decorate their stoves. He later said that they had been his first teachers.
 
-## The hole
+<!-- photos: malevych -->
 
-Oleksandr Arkhypenko, known to museums as Alexander Archipenko, grew up in Kyiv between his grandfather's icons and his father's inventions. In 1905 he was thrown out of art school for being too frank about his teachers. A few years later he was in Paris.
+In 1915 Malevych showed the [“Black Square”](../cards/black-square/) in Petrograd, and **the painting caused a sensation**. A painting had always been expected to show something: a person, a landscape, an object. Malevych gave that up and left only shape and colour. The critics were outraged. They called it emptiness, and the destruction of tradition.
 
-A sculptor, as everyone knows, either adds clay or cuts away stone. In 1912 Archipenko made a woman walking, and where her head and body should have been, he put nothing at all. You can see the wall through her. You can still see the woman.
+<!-- photos: black-square -->
 
-This was the first time in modern sculpture, wrote the art historian George Heard Hamilton, that a hole meant not emptiness but the very opposite. Archipenko himself said that sculpture may begin **“where space is encircled by the material”**. In Britain the hole made Barbara Hepworth famous. She first pierced her sculptures in the early 1930s, two decades later.
+But there was no going back. The “Black Square” proved that a painting can show nothing at all and still be art. It gave artists everywhere a new freedom, and the Tate gallery in London calls it **an icon of twentieth-century art**.
 
-Archipenko was his father's son, too. In America he built a motor-driven machine that displayed changing pictures, named it the Archipentura, and patented it in 1927.
+The movement that Malevych started is called **Suprematism**. In it, simple geometric shapes seem to float in space.
 
-## Fried eggs with a trident
+<!-- photos: malevych-suprematism -->
 
-As a small boy, Heorhii Narbut didn't draw. He cut silhouettes out of the blue paper that grocers wrapped around sugar. Later he became a graphic artist in Saint Petersburg, sewed himself a Cossack coat with his own hands, and wore it around the imperial capital.
+Suprematism was taking shape in embroidery as well as in painting. In that same year, 1915, the artists **Nataliia Davydova** and **Oleksandra Ekster** (also known as Alexandra Exter), who ran a workshop in the Ukrainian village of Verbivka, asked Malevych for designs. The village embroiderers turned them into cushions and handbags.
 
-In the spring of 1917 Narbut moved to Kyiv. The young Ukrainian People's Republic needed money of its own, and **it asked an artist to draw it**.
+The first of these works went on show in November, a month before the “Black Square”. That is why the art historian Charlotte Douglas notes that Suprematism first appeared in public **“not as paintings, but as needlework or sketches for needlework”**.
 
-His hundred-karbovanets note came into use on 5 January 1918. It had baroque ornament, a trident, and the sum written in four languages, Polish and Yiddish among them, because all sorts of people lived in the country. It was printed in a hurry, and on the first series the back came out upside down. The note was bright yellow, so people called it “fried eggs” (<span lang="uk">«яєчня»</span>).
+## Sonia Delaunay: Ukrainian colours in Paris
 
-Narbut himself, by the way, wanted the state's coat of arms to show a Cossack with a musket. It turned out differently. **Ukraine's coat of arms today is a trident**, the same sign as on his “fried eggs”.
+**Sonia Delaunay** was born in Ukraine and became famous in Paris. She painted pictures and designed fabrics and clothes, and whatever she turned her hand to, bright colour came first. In her memoirs she explained where this passion came from:
 
-## A piglet for a stove
+> “I am in love with pure colour. The colours of my childhood, of Ukraine. Memories of the peasant weddings of my country, where red and green dresses, decorated with many ribbons, flew about in the dance.”
 
-Mariia Prymachenko was seventeen. She was minding geese by the river in Bolotnia, a village in the northern woodlands, and drawing flowers in the sand. Then she noticed some blue clay. She gathered it up in her skirt, went home and painted the house. Everyone came to see the marvel.
+<!-- photos: sonia-delaunay -->
 
-The neighbours ordered a stove. They paid with a piglet. The piglet grew up and had eight of her own, and for several years the family lived off **the artist's first fee**.
+When her son Charles was born in 1911, Sonia sewed him **a blanket out of colourful scraps**, like the ones she had seen in village houses. When it was finished, it reminded her of the Cubist paintings that were just then conquering Paris. With her husband, the artist Robert Delaunay, she carried the idea over into painting. Today the baby's blanket is kept at the Centre Pompidou, one of the largest museums of modern art in Europe.
 
-Then animals nobody had ever seen moved into her pictures: a blue lion, a Ukrainian cobra, creatures without a name in any textbook. In 1937 her work travelled to the World's Fair in Paris.
+<!-- photos: sonia-delaunay-madrid -->
 
-Prymachenko wrote the captions for her animals herself, mostly on the back and often in rhyme: “Ada the little dog isn't afraid of a snake” (<span lang="uk">«Собачка Ада не боїться гада»</span>), or “A billion years have flown, and monkeys like these were never known” (<span lang="uk">«Мільярд літ прогуло, а таких мавп не було»</span>). She also has an idler who lay down under an apple tree so that an apple would fall into his mouth. It hit him on the forehead.
+Delaunay could turn even a car into a work of art. In 1967, when she was over eighty, she designed the colours for a sports car made by the French company Matra. The famous **BMW Art Cars**, racing cars painted by well-known artists, did not appear until eight years later. Delaunay's car now stands in the car museum in Mulhouse, in France, and you can have a look at it [in this photo](https://commons.wikimedia.org/wiki/File:MatraM530_SoniaDelaunay.JPG).
 
-Idlers weren't the only ones she judged. One day a journalist brought an album of Picasso's work to Bolotnia. Prymachenko leafed through it for a long time. Then she gave her verdict:
+## Alexander Archipenko: empty space instead of stone
 
-> “No, in our village they wouldn't understand this.”
+**Alexander Archipenko**, born Oleksandr Arkhypenko in Kyiv, changed the idea of what a sculpture is. He showed that a sculptor can work not only with stone, bronze or clay, but with empty space as well.
 
-(<span lang="uk">«Ні, у нас на селі цього не зрозуміли б».</span>)
+<!-- photos: archipenko -->
 
-And the village knew its pictures. **For a good one, it paid a piglet.**
+Artists call the space around a figure and inside it **negative space**. Before Archipenko, sculptors rendered the human body as a solid mass, and the empty places were only background. Archipenko gave them a shape and a meaning of their own.
+
+In his “Woman Walking” of 1912 there are openings where the face and chest should be. But their edges curve in such a way that we recognise both the head and the body. The imagination fills in what is not there.
+
+<!-- photos: archipenko-walking -->
+
+In “Dance”, made in the same year, two figures touch at the hands and feet, as if forming a ring. The centre of the sculpture is empty, yet it is what holds the whole composition together.
+
+<!-- photos: archipenko-dance -->
+
+The art historian George Heard Hamilton wrote that this was the **first time** in modern sculpture that a hole had taken the place of a part of the body. Later, such openings became a familiar device. They made the English sculptor Barbara Hepworth famous, but her first works of this kind date from the early 1930s, two decades after Archipenko's.
+
+Archipenko came from a family that valued both art and technology: his father was an engineer and inventor, and his grandfather painted icons. After moving to America, the sculptor became an inventor himself. In 1927 he patented the **“Archipentura”**, a motor-driven machine that displayed moving pictures.
+
+## Heorhii Narbut: the man who drew Ukraine's money
+
+In 1917 the Ukrainian People's Republic came into being, and the new state needed money of its own. Its first banknote was designed by **Heorhii Narbut**, an outstanding graphic artist. He studied Ukraine's past, and loved it so much that he sewed himself a Cossack zhupan, a long old-fashioned coat, and wore it on the streets of Saint Petersburg, where he was living at the time.
+
+<!-- photos: narbut -->
+
+Narbut's hundred karbovantsi **came into use on 5 January 1918**. The banknote is decorated with a trident and rich ornament in the style of the Ukrainian baroque. Its value is written in four languages, Polish and Yiddish among them: this was how the republic showed its respect for all the peoples who lived in it. The note was so bright that people nicknamed it **“fried eggs”** (<span lang="uk">«яєчня»</span>).
+
+<!-- photos: karbovanets-1917 -->
+
+The trident, a sign of the princes of Kyiv, had no official status then. Today it is **the coat of arms of Ukraine**.
+
+## Maria Prymachenko: the painter of fantastic beasts
+
+**Maria Prymachenko**, from the village of Bolotnia in the Kyiv region, created a world of her own and filled it with fantastic beasts: blue lions, flowery bulls, creatures that have no name. In 1937 her work was shown at the World's Fair in Paris.
+
+<!-- photos: prymachenko-stamp -->
+
+It all began with a chance find. At seventeen she was minding geese by the river when she came across some **blue clay**. She gathered it up in her apron, took it home and painted the house. The whole village came to see the marvel, and the neighbours asked her to paint their stove and paid her with a piglet.
+
+<!-- photos: prymachenko-stamps-1999 -->
+
+Prymachenko wrote the captions for her pictures herself, often in rhyme: “Ada the little dog isn't afraid of a snake” (<span lang="uk">«Собачка Ада не боїться гада»</span>), or “A billion years have flown, and monkeys like these were never known” (<span lang="uk">«Мільярд літ прогуло, а таких мавп не було»</span>). Today you can meet her beasts **on postage stamps and on the walls of buildings in Kyiv**.
+
+<!-- photos: prymachenko-wall -->

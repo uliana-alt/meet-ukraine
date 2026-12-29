@@ -10,7 +10,7 @@ status: draft
 
 ## How to say it
 
-Roughly **KEE-iv**, rather than KEE-yev. That is two syllables: the first sounds like “key”, the second rhymes with “give”. This is the closer of the two to the Ukrainian name. English does not have quite the same sounds, so don't worry about being perfect. If you say something close to that, people in Kyiv will understand you, and they will be pleased.
+Roughly **KEE-iv**, rather than KEE-yev, because that is closer to the Ukrainian name. It has two syllables: the first sounds like “key”, the second rhymes with “give”. English does not have quite the same sounds, so don't worry about being perfect. If you say something close to that, people in Kyiv will understand you, and they will be pleased.
 
 Here is a trick. You already know the word **naïve**, with its two dots and its two vowels side by side. **Kyïv** works the same way. The dots are no accident: the city's name in Ukrainian really has that letter, <span lang="uk">Київ</span>.
 
@@ -24,7 +24,7 @@ In 1991 Ukraine declared its independence and began to speak to the world for it
 
 ## Why it matters
 
-Think of a friend whose name you have been getting wrong. Once they tell you how it goes, you say it their way from then on. It matters enormously, because **to respect a name is to respect the person**.
+Think of a friend whose name you have been getting wrong. Once they tell you how to say it, you say it their way from then on. It matters enormously, because **to respect a name is to respect the person**.
 
 A city is no different. Kyiv is what its own people call it, in their own language. When you write Kyiv, you take the name straight from Ukrainian and not by way of Russian. You show that you see Ukraine as it is: **a country with its own language, its own history and its own voice**. The Christian Science Monitor, an American newspaper, put it simply when it switched to Kyiv in 2009:
 
@@ -42,17 +42,17 @@ The name most likely means “Kyi's city”. An old chronicle tells of three bro
 
 ## Under other names
 
-In the Icelandic sagas Kyiv is <span lang="non">Kænugarðr</span>. Icelanders still call it that today: <span lang="is">Kænugarður</span>. Some linguists think that seafarers from the north heard their own word for a boat in the name, which made Kyiv the city of boats.
+In the Icelandic sagas Kyiv is <span lang="non">Kænugarðr</span>. Icelanders still call it that today: <span lang="is">Kænugarður</span>. Some linguists think that seafarers from the north heard their own word for a boat in the name, which would make Kyiv the city of boats.
 
 And in North Dakota there is a tiny town called Kief. Ukrainian settlers named it after Kyiv early in the twentieth century, when that was a common way to spell the city in English.
 
 ## A voice that was heard
 
-Ukraine made “Kyiv” the official spelling in 1995, and had been asking others to use it ever since. In October 2018 Ukrainians said it all together, and loudly enough that it was hard to miss. The foreign ministry and a centre called StratCom Ukraine started a campaign named [#KyivNotKiev](https://en.wikipedia.org/wiki/KyivNotKiev). They picked the ten busiest airports in the world and the ten most popular news outlets, and wrote a separate post to each, asking it to spell the city's name the Ukrainian way. **Anyone could join in**: put a frame on a profile photo, share an example of the spelling, or write to an editor.
+Ukraine made “Kyiv” the official spelling in 1995, and has been asking others to use it ever since. In October 2018 Ukrainians said it all together, and so loudly that it was hard to miss. The foreign ministry and a centre called StratCom Ukraine started a campaign named [#KyivNotKiev](https://en.wikipedia.org/wiki/KyivNotKiev). They picked the ten busiest airports in the world and the ten most popular news outlets, and wrote a separate post to each, asking it to spell the city's name the Ukrainian way. **Anyone could join in**: put a frame on a profile photo, share an example of the spelling, or write to an editor.
 
 And they were heard. Airports began to change the spelling. In June 2019 the United States Board on Geographic Names switched to Kyiv, and on 14 August so did the Associated Press, whose stylebook many American newspapers follow. In October the International Air Transport Association (IATA) joined them, and in September 2020 so did the English Wikipedia. Since 2022, when Ukraine stood up to Russia's full-scale invasion, the Ukrainian name has been spreading faster still.
 
-The Kyiv Post had been spelling it that way since 1997.
+The Kyiv Post newspaper had been spelling it that way since 1997.
 
 See what people post, and add your own:
 

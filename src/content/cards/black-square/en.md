@@ -3,16 +3,35 @@ title: 'Black Square'
 description: 'The most famous square in the world was painted by a man from Kyiv. And it is not entirely black.'
 search:
   title: "Malevych's Black Square: painted by a man from Kyiv"
-intro: 'Even people who dislike modern art know “Black Square”. Its author, Kazymyr Malevych, was born in Kyiv to a Polish family and grew up among Ukrainian villages, where peasant women were his first art teachers.'
+intro: |-
+  The “Black Square” is one of the most famous paintings of the twentieth century. It was painted by **Kazymyr Malevych**, also spelled Kazimir Malevich, who was born in Kyiv, the capital of Ukraine, to a Polish family. With this picture he showed that art does not have to depict anything, and he opened the way for artists all over the world.
+
+  Malevych grew up in Ukrainian villages and learned to paint from village women. And his square, seen up close, turns out to be neither so black nor so simple.
 status: draft
 ---
 
-Step closer. The paint has cracked, other colours show through the gaps, and you can make out brushstrokes and fingerprints. X-rays have shown that two more pictures lie hidden under the black, and it is the colour of one of them that you see in the cracks. **The simplest picture in the world turns out not to be simple at all.**
+## A painting of nothing
 
-In 1915 Malevych showed it at an exhibition in Petrograd. He didn't hang it in the middle of a wall, as a painting expects, but high up in a corner. Visitors knew that spot at once: at home, it was where the icon hung.
+Before Malevych, a painting had always shown something: a person, a field, a jug on a table. He decided that it did not have to: **colour, shape and a white background were enough**. The researcher Tetiana Filevska says that the artist created a new alphabet, and the “Black Square” was its first letter.
 
-Until then, a painting had always been a painting of something. Malevych decided that it owed nobody a likeness. Colour, shape and a white background were enough. The researcher Tetiana Filevska says that he invented a new alphabet, and “Black Square” was its **first letter** (<span lang="uk">«першою літерою»</span>).
+<!-- photos: black-square -->
 
-The letter caught on. In Vitebsk, in today's Belarus, where Malevych taught, his students signed their joint works with a black square instead of their names. They wore the square on their jacket sleeves too.
+In 1915 Malevych showed the picture at an exhibition in Petrograd. He hung it not in the middle of a wall but high up in a corner. Visitors recognised that spot at once: at home, it was where the icon hung.
 
-And before “Black Square” ever reached its corner, the public had already seen embroideries made to Malevych's designs. They were the work of women from the Ukrainian village of Verbivka, and the Art chapter tells their story.
+## What is hidden under the black
+
+If you step closer, you can see that the paint has cracked, and other colours show through the gaps. X-rays have explained why: **two more pictures are hidden under the black square**. The surface still bears brushstrokes and fingerprints.
+
+## The square worn on a sleeve
+
+A few years later Malevych was teaching in Vitebsk, in Belarus, and the square became the emblem of his school. His students signed their joint works with it instead of their names, and wore it on the sleeves of their jackets.
+
+<!-- photos: malevych -->
+
+## Embroidery came first
+
+Even before the “Black Square”, the public had seen embroideries made to Malevych's designs. **They were the work of craftswomen from the Ukrainian village of Verbivka.**
+
+<!-- art: stitches -->
+
+Their story is told in the chapter [“Art”](../../art/).

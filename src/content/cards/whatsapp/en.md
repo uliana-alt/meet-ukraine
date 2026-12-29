@@ -1,20 +1,35 @@
 ---
 title: 'WhatsApp'
-description: 'The messenger founded by Jan Koum, from Fastiv, and Brian Acton did without advertising for years. A note on a desk made sure of it.'
+description: 'The messaging app founded by Jan Koum, from Fastiv, and Brian Acton did without advertising for years. A note on a desk was there as a reminder.'
 search:
   title: 'Jan Koum from Fastiv, the co-founder of WhatsApp'
-intro: "Jan Koum grew up in Fastiv, near Kyiv, and Brian Acton in America. Together they made a messenger that the whole world uses. Taped to Koum's desk was a note with three rules."
+intro: |-
+  One of the two creators of WhatsApp, **Jan Koum**, grew up in Ukraine, in the town of Fastiv near Kyiv. As a teenager he moved to America, taught himself computer networking and, with Brian Acton, created a messaging app that the whole world uses.
+
+  In 2014 Facebook bought WhatsApp for nineteen billion dollars. It had all begun with a suitcase of notebooks, and with manuals that Koum bought, read and took back to the shop.
 status: draft
 ---
 
-“No Ads! No Games! No Gimmicks!” Acton had written it for him.
+## The boy from Fastiv
 
-They both knew what they were talking about. Before WhatsApp they had worked at Yahoo, twenty years between the two of them, and Yahoo lived on advertising. In the summer of 2009 Acton applied for a job at Facebook. He was turned down. He was “looking forward to life's next adventure”, he wrote on Twitter.
+In the house where Koum grew up, people said little on the telephone, because under Soviet rule someone might be listening. **One day he would create an app built on the idea that a conversation belongs only to the people having it.**
 
-The adventure began that same year. He and Koum founded WhatsApp and decided to charge people openly: the first year free, then a dollar a year. In 2012 they explained why. “No one wakes up excited to see more advertising,” they wrote. People go to sleep thinking about who they talked to that day. The app stayed free of ads until 2025.
+When Jan was sixteen, he and his mother moved to California. To save money on school supplies, she had brought pens and twenty notebooks from home. Money was short: she looked after other people's children, he swept the floor in a shop, and they bought their food with food stamps from the state.
 
-Koum had grown up in a place where conversations were listened to. **So he built one where nothing interrupts them.**
+<!-- photos: koum-stage -->
 
-By February 2014 WhatsApp had 450 million users, more than the United States had people, and only 32 engineers. That was when Facebook bought it, the same Facebook that had not wanted to hire Acton.
+By the age of eighteen Koum had taught himself computer networking. He bought the manuals at a second-hand bookshop and, once he had read them, took them back. What he had learned was enough to get him into Yahoo, a big internet company. That was where he met Brian Acton.
 
-Koum himself had started out with little money. By the age of eighteen he had taught himself computer networking. He bought the manuals at a used bookstore and, once he had read them, took them back. Then he learned FreeBSD, an operating system that anyone can have for nothing. It helped him get the job at Yahoo, he said. In 2014 he gave the FreeBSD Foundation a million dollars. It had never received a bigger donation.
+## A messaging app without advertising
+
+Yahoo lived on advertising, and both of them were tired of it. So when they set to work on an app of their own in 2009, **they decided that it would have no ads**. They charged people openly instead: the first year was free, and after that it was a dollar a year. “No one wakes up excited to see more advertising,” they later explained.
+
+So as not to forget it, Koum kept a note from Acton on his desk: “No Ads! No Games! No Gimmicks!” As long as the two of them were at the company, that was how it stayed. Ads did not appear in WhatsApp until 2025.
+
+## A deal signed on the door of the food stamp office
+
+In five years WhatsApp gained 450 million users, more than the whole population of the United States. It was built by **just 32 engineers**. In February 2014 it was bought by Facebook, the same company that had turned Acton down for a job in 2009.
+
+To sign the deal, Koum went to the social services building **where he had once queued for food stamps**. He signed the papers right there, on its door.
+
+That same year he thanked those who had helped him at the start. Koum had learned his trade on FreeBSD, an operating system that anyone can have for nothing, and he said it was what had brought him to Yahoo. Now he gave its developers a million dollars, the largest donation they had ever received.

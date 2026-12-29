@@ -1,51 +1,80 @@
 ---
 title: 'What is Ukraine known for?'
-description: 'The short answer and the long one: soil, aircraft, space, songs, art and a state that fits in your phone.'
+description: 'Ukraine feeds hundreds of millions of people, and its engineers, musicians and artists have created things the whole world knows.'
 search:
-  title: 'What is Ukraine known for? Soil, planes, space, songs'
-  description: 'Black soil and sunflower oil, the Mriya and the helicopter, Carol of the Bells, Petrykivka painting and a passport in your phone, with the story behind each.'
-intro: 'The short answer: black soil, grain and sunflower oil, the heaviest aircraft in history, a song the whole world sings at Christmas, and people who know how to remind their rulers who is in charge. Here is the longer one.'
+  title: 'What is Ukraine known for? Grain, engineering, space, music'
+  description: 'The country that feeds hundreds of millions gave the world its longest aeroplane, the designer of the first satellite and Carol of the Bells.'
+intro: |-
+  Ukraine feeds hundreds of millions of people around the world. Its engineers built the longest aeroplane in history and opened the way into space for all humanity, the whole world sings its music every December, and its citizens decide for themselves who is in power.
+
+  You have already heard, seen and held quite a few Ukrainian things. Here is what is most worth knowing about this country.
 status: draft
 ---
 
-## Land that feeds people
+## Feeding the world
 
-Grain from the Ukrainian steppe was already feeding ancient Athens, and no wonder: Ukraine has so much black soil that it would cover the whole of Italy, with some left over. Sunflowers grow here too. For twenty seasons in a row, from 2005/06 to 2024/25, no country exported more sunflower oil. [See how it all grows](../../land/).
+In 2021 Ukrainian food was feeding about 400 million people abroad, **one in every twenty people on Earth**. And for twenty seasons in a row, from 2005/06 to 2024/25, Ukraine sold the world more sunflower oil than any other country.
 
-## Aircraft
+<!-- art: sunflower -->
 
-Kyiv is the birthplace of Igor Sikorsky, who gave the world its first mass-produced helicopter. It is also where the Mriya was designed, the heaviest aircraft in history. [From a yard in Kyiv to the sky](../../air/).
+What makes this possible is chornozem, a deep, dark and very fertile soil. Ukraine's black soils cover more land than the whole of Italy, and grain from here was already being shipped to ancient Athens. [How Ukraine became a breadbasket](../../land/)
 
-## Space
+## Engineering that put people in the sky
 
-The programme that launched the first satellite was led by Serhii Korolov, who was born in Zhytomyr. The machine that first welded metal in space came from Kyiv, and rockets were built in the city of Dnipro. [Meet the Ukrainians who helped people leave the Earth](../../space/).
+For the helicopter that rescues people from the sea, the world can thank Igor Sikorsky. He was born in Kyiv and built his first helicopter there, and his later machines were **the first in the world to be built in large numbers**.
 
-## Songs
+The same city created Mriya, the longest aeroplane in history and the one that lifted the greatest load.
 
-“Carol of the Bells” is a Ukrainian song, “Shchedryk” (<span lang="uk">«Щедрик»</span>). [There isn't a single bell in it](../../cards/shchedryk/). And the tune of “Hava Nagila” came from Sadhora, now a district of the city of Chernivtsi. [At first it had no words](../../cards/hava-nagila/).
+<!-- photos: mriya-perth -->
 
-In the Carpathian Mountains, meanwhile, herders talked from one mountain to the next on the trembita, a long wooden horn that can be heard ten kilometres (six miles) away. The best ones, they say, are made from a spruce that has been struck by lightning.
+[How Kyiv taught the world to fly](../../air/)
 
-## Art
+## The way into space
 
-Ukraine has given the world great cinema. In Brussels in 1958, more than a hundred critics and historians voted for the best films of all time, and one of the twelve chosen was “Earth” (<span lang="uk">«Земля»</span>), a silent film by Oleksandr Dovzhenko, shot in the Poltava region.
+**The first satellite and the first human being** were put into orbit by rockets built under Serhii Korolov, who came from Zhytomyr. The first welding ever done in space was carried out by an apparatus made in Kyiv. And rockets from the city of Dnipro have lifted more than 1,100 spacecraft into orbit.
 
-Some of its art fits in the palm of your hand. Before Easter, Ukrainians write on eggs. The word for a decorated egg, pysanka, comes from the verb “to write” (<span lang="uk">«писати»</span>). You draw a pattern in beeswax, dip the egg in dye, go back to the wax, and at the very end melt it all off, so that every colour appears at once. The pysanka has been on UNESCO's heritage list since 2024, and in the town of Kolomyia it has a museum of its own, which looks like a giant pysanka.
+<!-- photos: sputnik -->
 
-The same list includes Petrykivka painting, which is done with a brush made of cat hair. The Ukrainian village also raised artists the whole world knows: Mariia Prymachenko, whose animals look like nothing else on Earth, and Kazymyr Malevych, who was born in Kyiv and learned to paint from village women. [A cow for a sack of pictures, and other prices](../../art/).
+[The Ukrainians who opened the way into space](../../space/)
+
+## Music that the whole world sings
+
+You have heard “Carol of the Bells” in the film “Home Alone”, and you hear it every December. It is a Ukrainian song, “Shchedryk” (<span lang="uk">«Щедрик»</span>), and the composer Mykola Leontovych **spent eighteen years perfecting it**. [The story of “Shchedryk”](../../cards/shchedryk/)
+
+<!-- media: shchedryk-dnipro -->
+
+The tune of “Hava Nagila”, without which no Jewish wedding is complete, comes from Ukraine too. It was born in Sadhora, now part of the city of Chernivtsi. [The story of “Hava Nagila”](../../cards/hava-nagila/)
+
+## Art, from painted eggs to the “Black Square”
+
+Kazymyr Malevych, who painted the “Black Square”, was born in Kyiv and learned to paint from village women. Oleksandr Dovzhenko's silent film “Earth”, shot in the Poltava region, was **voted one of the twelve best films of all time** in Brussels in 1958.
+
+And before Easter, Ukrainians decorate eggs called pysanky. They draw a pattern on the egg in hot wax and dip it in dye, one colour after another. Both pysanky and Petrykivka painting are on UNESCO's list of intangible heritage.
+
+<!-- photos: pysanky -->
+
+[Artists worth knowing](../../art/)
 
 ## A state in your phone
 
-Ukraine was the first country in the world to make the passport in your phone equal to the paper one. You can even get married in the same app, Diia. [The country that became an app](../../digital/).
+Ukraine was **the first country in the world to give the passport on your phone the same legal force as the paper one**. In the Diia app you can register the birth of a child, sell a car and even get married.
 
-## Freedom
+<!-- art: phone -->
 
-In 1991 more than ninety per cent of those who voted chose independence, with a majority in every region. Since then Ukrainians have gone out to the Maidan, Kyiv's main square, more than once to remind those in power whom they serve. [From the Cossack council to the Maidan](../../democracy/).
+The messaging app on your phone may have roots here too: Jan Koum, one of the two creators of WhatsApp, grew up near Kyiv. [The country that lives in a phone](../../digital/)
 
-## And a few records
+## Freedom that people stand up for
 
-- The largest country that lies entirely in Europe
-- The deepest metro station in Europe, Arsenalna in Kyiv. The Statue of Liberty would fit inside, pedestal and all
-- The longest gypsum cave in the world, Optymistychna
+In 1991 **more than ninety per cent** of those who went to the polls voted for independence, and there was a majority in every region. Since then, whenever those in power have forgotten whom they serve, Ukrainians have come out onto the Maidan, the main square of the capital, and got what they came for.
 
-For its age, its size and its cities, see [Ukraine in the world](../../overview/).
+<!-- photos: orange-maidan -->
+
+[From the Cossack council to the Maidan](../../democracy/)
+
+## Records
+
+- **The largest country** that lies entirely in Europe
+- **The deepest metro station in Europe**, Arsenalna in Kyiv. The Statue of Liberty would fit inside it, pedestal and all
+- **The longest gypsum cave in the world**, Optymistychna
+
+To find out how old the country is and what its cities are like, read [“Ukraine in the world”](../../overview/).

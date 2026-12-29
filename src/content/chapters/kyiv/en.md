@@ -1,87 +1,94 @@
 ---
 title: Kyiv
-description: Mosaics hidden under paper, homework on a cathedral wall, frogs on a roof, a tram that replaced seventy horses, and a bridge without rivets.
+description: 'A walk down through an ancient city: from the Golden Gate, past Saint Sophia Cathedral, all the way to the Dnipro.'
 search:
   title: 'Kyiv on foot: from the Golden Gate to the Dnipro'
   description: 'A walk downhill through Kyiv: metro mosaics, Saint Sophia, the House with Chimaeras, the funicular, the Mohyla Academy and the Paton Bridge.'
-intro: 'Kyiv stands on a high riverbank, and it has always been short of level ground. This chapter is a walk downhill, from the Golden Gate to the Dnipro. On the way we will see what people come up with when their city is built on a slope.'
+intro: |-
+  **Kyiv** is the capital of Ukraine, a big city on the banks of the Dnipro River. Almost three million people live here, more than in the city of Paris itself. Over a thousand years ago Kyiv was already the capital of a mighty state, Kyivan Rus, long before anyone wrote down the names of Berlin or Moscow. And Anna, the daughter of a prince of Kyiv, became queen of France.
+
+  Today, in a single day, you can visit a cathedral about a thousand years old, go down into the deepest metro station in Europe and ride a funicular up the green hills. Let us take a walk: from the Golden Gate, the city's ancient entrance, down to the river itself.
 status: draft
 ---
 
-Imagine you are standing at the Golden Gate with a ball in your hands. Put it down on the cobbles and give it a gentle push.
+The walk begins at the **Golden Gate**. A thousand years ago this was the grand entrance to the capital of Rus, one of the largest states in Europe at the time. At its height it reached from the Black Sea to the Baltic. Modern Ukraine is its heir, and it all began here, on the hills of Kyiv.
 
-Off it rolls. Past a cathedral, past a strange house with frogs on the roof, down a street so steep that it once wore out the horses. It crosses the old market square and doesn't stop until it reaches the water.
+A timeline makes it easier to see how long ago that was. Here is **the age of Kyiv** beside cities you probably know.
 
-**Let's follow it.**
+## Zoloti Vorota metro station: an underground palace with princes
 
-## The secret under the paper
+**The Kyiv metro is worth seeing even when you have nowhere to go.** Zoloti Vorota, “Golden Gate”, looks like an ancient church: arches, heavy chandeliers, and mosaics of the princes who ruled Kyiv a thousand years ago.
 
-First, though, we go underground. In the late 1980s Kyiv was building a metro station called Zoloti Vorota, the Golden Gate. The design was finished, and the opening was about six months away. Then the city's chief architect, Mykola Zharykov, took a look at the drawings and sent for a colleague, Vadym Zhezherin. What station is this, he asked. A rather grey one, said Zhezherin. And so he was told to redo it.
+<!-- photos: zoloti-vorota-mosaic -->
 
-Zhezherin went to his father for help. Borys Zhezherin was an architect too. He was seventy-seven, and the two had never worked together. They began with a furious row. A day or two later they made up, and drew a station that looks like an ancient Kyiv church.
+The princes are there in spite of the authorities. The station was built in 1989, when Ukraine was still part of the Soviet Union. The officials of the day would never have allowed ancient princes and churches in the metro, and the architect, **Vadym Zhezherin**, knew it. He showed his superiors only the ornament, and the artists kept the faces of the princes covered with paper.
 
-Ornament was the most they could hope to get approved. The country was still Soviet, and nobody at the top would have liked princes and churches on the walls of the metro. So the artists put the mosaics together in a small house in a nearby yard, and showed the officials only the patterns. They kept the princes covered with paper.
+The paper came off the day before the opening, when it was too late to forbid anything. The official who had come to inspect the station stood speechless with delight. And the first passengers, Zhezherin remembers, walked along the platform **singing Ukrainian folk songs**. Less than two years later, Ukraine was independent.
 
-The paper came off the day before the opening. The official who had come to inspect the station stood speechless with delight.
+## Saint Sophia Cathedral: the heart of old Kyiv
 
-On 31 December 1989 the first passengers walked in. They went along the platform, looking up at their princes, and, as Zhezherin remembers it, **they began to sing Ukrainian songs**.
+**Saint Sophia Cathedral is the greatest monument in Kyiv.** It is about a thousand years old and is protected by UNESCO as a World Heritage Site. When it was built, work on Notre-Dame in Paris had not yet begun, and the founding of New York was still about six centuries away.
 
-## A pupil was here
+<!-- photos: sophia-cathedral -->
 
-Now up to Saint Sophia. Above the altar the Virgin raises her hands in prayer, six metres tall. She is made of about two million little cubes of coloured glass, and people have long believed that as long as she is there, Kyiv will stand. The company in the stair towers is merrier: musicians and acrobats look out from the walls, painted there in the eleventh century.
+Inside, the mosaics of the eleventh century still shine. The most famous is the **Oranta**, a six-metre figure of the Virgin Mary praying with her hands raised. She is made of about two million little cubes of coloured glass. The people of Kyiv have long believed that as long as the Oranta is in her place, Kyiv will stand.
 
-The cathedral is about a thousand years old, and people have been writing on its walls for almost as long. When the first inscriptions appeared, work on Notre-Dame in Paris had not begun. No document had yet mentioned Berlin or Moscow. And New York was still about six centuries away.
+<!-- photos: sophia-oranta -->
 
-Researchers have found some seven thousand inscriptions, in Church Slavonic, Greek, Latin, Armenian and Polish. People scratched prayers, news and jokes. The scholar Viacheslav Korniienko describes some of them as humorous. Others show that there was a school here, because the children left **their grammar exercises** on the walls.
+The walls have also kept some seven thousand inscriptions, scratched by visitors over the centuries: prayers, news, jokes. There are even **grammar exercises** among them, left by the children who went to school at the cathedral.
 
-The writing stayed on the walls, but Anna, a daughter of Prince Yaroslav the Wise, set out from here for France. She married King Henry I, and after his death she helped their young son Philip to rule. Her sisters became queens as well: one married the king of Hungary, another the king of Norway. It may have been Anna who brought to France a book, half of which, scholars believe, had been copied out at Saint Sophia. French kings later swore their oaths on it.
+### Anna of Kyiv, queen of France
 
-The princesses went off to thrones across Europe. **The grammar exercises are still where they were.**
+**In the eleventh century Kyiv was part of high European politics, and kings came here to look for brides.** Prince Yaroslav the Wise, under whom the city flourished, married his daughters to the rulers of three countries: France, Hungary and Norway.
 
-## The bet
+The best known of them is **Anna**. In 1051 she became the wife of King Henry I of France, and after he died in 1060 she helped their young son to rule. It may have been Anna who brought from Kyiv a handwritten Gospel book, on which **kings of France later swore their oaths**.
 
-The ball rolls on and stops short at the edge of a cliff. This is where, at the beginning of the twentieth century, the architect Vladyslav Horodetskyi decided to build himself a house.
+## The House with Chimaeras: the strangest house in the city
 
-The story goes that it was a bet. His fellow architects insisted that nothing could be built on such a slope, and one of them put a hand to his forehead and pronounced him mad. Horodetskyi bought the plot, drove fifty piles into the hillside and set his house on top. From the street it has three floors. **Walk round to the bottom, and it has six.**
+**This is where the president of Ukraine receives guests from other countries.** And there is plenty for them to look at, because the house is covered all over with sculptures. Giant frogs sit on the roof, lizards creep over the walls, and rainwater runs off through elephants' trunks.
 
-He built it with something that made the people of Kyiv laugh: cement. Grey powder, they said, was no match for good Kyiv brick. So Horodetskyi showed them what it could do. Lizards crept over the walls, frogs sat down on the roof with their mouths wide open, and two elephants carried the rainwater away through their trunks.
+<!-- photos: house-with-chimaeras -->
 
-When the scaffolding came down, somebody in the crowd is supposed to have shouted, “What a chimaera!” (<span lang="uk">«Ото химера!»</span>). It has been the House with Chimaeras ever since.
+The architect **Vladyslav Horodetskyi** built it for himself at the beginning of the twentieth century. The story goes that it was a bet: his friends insisted that nobody could put a house on the edge of a cliff. Horodetskyi drove fifty piles into the slope, and won. From the street the house has three floors. **From the cliff side, it has six.**
 
-The owner suited the house. He was one of the first people in Kyiv to have a car. The story goes that he first drove it down Khreshchatyk in leather shorts and driving goggles, with a monkey on his shoulder, and that the horses reared as he passed.
+<!-- photos: chimaeras-elephant -->
 
-## Seventy horses and one motor
+The sculptures were a challenge as well. They are made of cement, which nobody trusted in those days: the people of Kyiv called it grey powder. Horodetskyi proved that you could make wonders out of it.
 
-Now down to Podil, the merchants' quarter. Or up from it, if you are unlucky.
+## A city on hills: the tram, the funicular and the Maidan
 
-Kyiv's first city railway ran on horses: seventy of them pulled the cars along the rails. On the level they managed. On Kyiv's hills they weren't strong enough. An engineer named Amand Struve proposed something almost unheard of at the time, which was to do without the horses altogether.
+**Kyiv stands on high hills, and it was because of them that the first electric tram in Ukraine appeared here.** Until then the cars had been pulled by horses, which were not strong enough for the steep streets. In 1892 an electric motor took the horses' place, and the tram climbed from the river up to the centre of the city.
 
-In June 1892 an electric tram, the first in Ukraine, climbed the steep road from Podil to Khreshchatyk, a kilometre and a half. Its motor had twenty-seven horsepower. **Seventy horses had lost to twenty-seven.**
+In 1905 the **funicular** was built, a carriage that is pulled up the slope by a cable.
 
-In 1905 a shorter way opened nearby, straight up the slope. The carriages, motors and brakes were ordered from Switzerland, where they knew about mountains. It had a very grand name, the Mykhailivskyi Electric Cable Lift (<span lang="uk">«Михайлівський електричний канатний підйом»</span>). People in Kyiv just call it the funicular, and it still carries them today.
+<!-- photos: funicular-1905 -->
 
-## Halshka's gift
+It is still running today. The ride takes three minutes, and from the window you can see the Dnipro and the old district of Podil.
 
-At the bottom the ball rolls out onto Kontraktova Square, the square of contracts. Every winter merchants and landowners used to come down to Podil for a fair. They traded in wheat, and later in sugar, and they signed contracts. The Contracts House is still standing.
+<!-- photos: funicular-today -->
 
-One Kyiv meeting of those days needed no contract. In February 1847 Franz Liszt met Princess Carolyne von Sayn-Wittgenstein in the city. She believed in him as a composer. The next year he gave up the life of a travelling virtuoso for good and settled in Weimar, and she followed him there.
+### Independence Square, where Ukrainians chose freedom
 
-One paper in Podil is older than both Liszt and that fair. In October 1615 a noblewoman named Halshka Hulevychivna signed it, giving away her estate. On this land, she decided, there would be a school.
+In the very centre, on the main street, Khreshchatyk, lies **Maidan Nezalezhnosti**, Independence Square. This is where Ukrainians came when their freedom had to be defended: students in 1990, hundreds of thousands of people in 2004, and again in the winter of 2013–2014. Each time they got what they came for. That is why the word “maidan”, which simply means “square”, is now known all over the world. [How Ukrainians won their democracy](../democracy/)
 
-It taught languages, arithmetic and music, and also rhetoric, the art of persuading people. It was open to every class of society. The school grew into the Kyiv-Mohyla Academy, and from the academy came Hetman Ivan Mazepa, the philosopher Hryhorii Skovoroda, and Pylyp Orlyk, the same Orlyk who would later set written limits on a hetman's power.
+## Kyiv-Mohyla Academy: four centuries of learning
 
-In 1817 the academy was closed. A hundred and seventy-four years later Ukraine became independent, and within weeks parliament voted to bring it back, in the same place.
+**This school was founded in Kyiv while Shakespeare was still alive, and today it is one of Ukraine's best-known universities.** It began with a gift. In 1615 a wealthy woman of Kyiv, **Halshka Hulevychivna**, gave her own estate for a school that would teach children of every class, not only those from rich families.
 
-**Students still go to class where Halshka's house once stood.**
+<!-- photos: hulevychivna-stamp -->
 
-## A bridge without rivets
+The school grew into an academy where future rulers and thinkers of Ukraine studied. Among them were Hryhorii Skovoroda, the most famous Ukrainian philosopher, and **Pylyp Orlyk**, who in 1710 wrote [a constitution that limited the power of the ruler](../democracy/).
 
-And here is the water. The Dnipro is so wide here that the bridge across it is a kilometre and a half long.
+<!-- photos: kyiv-mohyla-academy -->
 
-In the middle of the twentieth century, bridges were riveted. People had tried welding them, and the welded ones cracked. Yevhen Paton of Kyiv had built thirty-five riveted bridges. When he was almost eighty, he proposed that the greatest bridge of his life should be welded from end to end. He met with disbelief. He did the calculations, ran the tests and proved his case.
+In 1817 tsarist Russia closed the academy. But in 1991, as soon as Ukraine became independent, Ukrainians decided to bring it back. **Students are learning again in the very place** that Hulevychivna once gave them.
 
-Machines welded it, seam by seam. In August 1953 Paton died, and twelve weeks later the bridge opened. In 1995 the American Welding Society put it on its list of outstanding engineering structures.
+## The Paton Bridge: welded, not riveted
 
-At night the cars cross over the water, and behind them the city shines on its high bank. The station where people sang. The wall where children practised their grammar. The frogs on the roof.
+**When this bridge opened in 1953, it was the largest all-welded bridge in Europe.** It is a kilometre and a half long, and there is not a single rivet in it.
 
-A flat city would have been more convenient. **But in a flat city, a ball doesn't roll anywhere.**
+<!-- photos: paton-bridge -->
+
+Until then big bridges had been held together by thousands of rivets, because welded ones often cracked. The engineer **Yevhen Paton** set out to prove that a welded bridge could be safe. He was almost eighty, and people did not believe him. But he did the calculations, ran the tests and in the end convinced them all. The American Welding Society put the bridge on its list of **outstanding welded structures**, and cars still cross it today.
+
+Here, by the Dnipro, the walk ends. If you remember only one thing about Kyiv, let it be this: it is more than a thousand years old, it was there when the Ukrainian state began, and today **it is the living capital of a free country**.

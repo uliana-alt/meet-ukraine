@@ -1,30 +1,30 @@
 ---
 title: Democracy
-description: A handful of earth on a leader's head, a banknote in four languages, news told by hand, and a country that keeps reminding its rulers whom they serve.
+description: 'Ukrainians have been choosing their own leaders since Cossack times. And when those leaders forget about the people, the people come out onto the Maidan and remind them.'
 search:
   title: 'Democracy in Ukraine: from the Cossacks to the Maidan'
   description: "How Cossacks chose their leaders, what Pylyp Orlyk's treaty of 1710 promised, and how Ukrainians on the Maidan reminded their rulers whom they serve."
-intro: 'Ukrainians have long chosen their own leaders, and told them where their power ends. The Cossacks met every year to elect their otaman, Hetman Pylyp Orlyk signed an agreement that limited his own power, and in our own time people have come out onto the Maidan three times and got their way each time. This page tells how it happened.'
+intro: 'Ukrainians have long chosen their own leaders, and told them where their power ends. The Cossacks met every year to elect their chief, the otaman, Hetman Pylyp Orlyk signed an agreement that limited his own power, and in our own time people have come out onto the Maidan, the main square of Kyiv, three times, and each time they got what they came for. This page tells how it happened.'
 status: draft
 ---
 
-It is eleven in the morning on 25 November 2004, and the news is on state television. The presenter is reading out the official result of the presidential election. Nataliia Dmytruk is interpreting it into sign language.
+It is eleven in the morning on 25 November 2004, and the news is on state television. The presenter is reading out the official result of the presidential election, and Nataliia Dmytruk is interpreting it into sign language.
 
-Except that today her hands are saying something else entirely.
+But today her hands are saying something else entirely.
 
-“The results from the Central Election Commission have been falsified. Do not believe them” (<span lang="uk">«Результати ЦВК є сфальсифікованими. Не вірте»</span>). The real president, she says, is Viktor Yushchenko, and then she apologises. “I am very sorry that until now I have had to translate lies. I will not do it again. I don't know if we shall see each other” (<span lang="uk">«Мені дуже прикро, що до цього доводилося перекладати неправду. Більше я цього не робитиму. Не знаю, чи побачимось»</span>).
+“The results from the Central Election Commission have been falsified. Do not believe them” (<span lang="uk">«Результати ЦВК є сфальсифікованими. Не вірте»</span>). Dmytruk goes on to say that the real president is Viktor Yushchenko, and she apologises: “I am very sorry that until now I have had to translate lies. I will not do it again. I don't know whether we shall see each other again” (<span lang="uk">«Мені дуже прикро, що до цього доводилося перекладати неправду. Більше я цього не робитиму. Не знаю, чи побачимось»</span>).
 
-That morning, viewers who could hear heard the official version. **Those who couldn't got the truth.**
+That morning, viewers who could hear got the official version. **Those who could not got the truth.**
 
-These were the first days of protests that soon grew so large that those in power could no longer ignore them: the vote had to be held again. Ukrainians are used to holding power to account.
+These were the first days of protests that soon grew so large that those in power could no longer ignore them, and the vote had to be held again. Ukrainians are used to holding power to account.
 
 ## Their own masters
 
-Where did Ukrainians get this habit of holding power to account? Start with the land. Beneath Ukrainians' feet lies [chornozem](../land/), rich black earth that repays those who work it.
+Where did they get this habit? Let us start with the land. Beneath Ukrainians' feet lies [chornozem](../land/), rich black earth that repays those who work it.
 
-In a Ukrainian village, a family farmed its own holding. And after peasants joined the Cossacks in 1648, serfdom was abolished in the Cossack state. People who run their own field want a say in running their town and their country too. That is why Ukrainians say democracy is in their blood.
+In a Ukrainian village, each family farmed its own plot. And when the peasants rose alongside the Cossacks in 1648, serfdom was abolished in the Cossack state. People who are masters of their own field want to be masters of their own town and their own country too. That is why Ukrainians say democracy is in their blood.
 
-The dates bear it out. In 1068 the people of Kyiv met at a viche, a public assembly, threw out Prince Iziaslav and put another man on the throne. Later, one Ukrainian town after another received Magdeburg law, the right to its own council and its own court. It was born in the German city of Magdeburg and spread across Central and Eastern Europe. London, Vienna and New York gained self-government through charters of their own. **Here is when some famous cities won the right to run their own affairs.**
+The dates bear it out. In 1068 the people of Kyiv met at a viche, a public assembly, threw out Prince Iziaslav and put another man on the throne. Later, one Ukrainian town after another received Magdeburg law, the right to its own council and its own court. It was born in the German city of Magdeburg and spread across Central and Eastern Europe. London, Vienna and New York governed themselves under charters of their own. **Here is when some famous cities won the right to run their own affairs.**
 
 | Year                        | City      | What it received                      |
 | :-------------------------- | :-------- | :------------------------------------ |
@@ -37,15 +37,15 @@ The dates bear it out. In 1068 the people of Kyiv met at a viche, a public assem
 | **End of the 15th century** | **Kyiv**  | **Magdeburg law**                     |
 | 1653                        | New York  | Its first city government             |
 
-By the early 1640s most towns of Ukraine west of the Dnipro lived by Magdeburg law.
+By the early 1640s most towns in Ukraine west of the Dnipro River lived by Magdeburg law.
 
 **Each nation took its own road to freedom. Here are a few steps along the way.**
 
-| What happened                                             | In Ukraine                                         | Around the world                                           |
-| :-------------------------------------------------------- | :------------------------------------------------- | :--------------------------------------------------------- |
-| Subjects get the better of their ruler                    | **1068**, the Kyiv viche threw out Prince Iziaslav | England: 1215, the barons made the king accept Magna Carta |
-| A ruler's power is limited in writing, article by article | **1710**, Pylyp Orlyk's treaty                     | United States: 1787, Poland: 1791                          |
-| Women win the vote in national elections                  | **1917**, a law of the Central Rada                | United States: 1920, France: 1944, Switzerland: 1971       |
+| What happened                                             | In Ukraine                                          | Around the world                                           |
+| :-------------------------------------------------------- | :-------------------------------------------------- | :--------------------------------------------------------- |
+| Subjects get the better of their ruler                    | **1068**, the Kyiv viche threw out Prince Iziaslav  | England: 1215, the barons made the king accept Magna Carta |
+| A ruler's power is limited in writing, article by article | **1710**, Pylyp Orlyk's treaty                      | United States: 1787, Poland: 1791                          |
+| Women win the vote in national elections                  | **1917**, a law of the Central Rada, the parliament | United States: 1920, France: 1944, Switzerland: 1971       |
 
 Nowhere was this habit of being your own master stronger than among the Cossacks.
 
@@ -53,7 +53,7 @@ Nowhere was this habit of being your own master stronger than among the Cossacks
 
 Around 1552 the first Zaporozhian Sich rose on an island in the Dnipro, near today's Zaporizhzhia. A Sich was a Cossack fortress with a rampart, a palisade and a square inside, the capital of free people who governed themselves. It moved several times, but for more than two hundred years, until 1775, it was the heart of the Cossack lands.
 
-And every year there began with an election. On 1 January, after church and dinner, a cannon was fired and the Cossacks came out onto the square. Their chief, the otaman, set his hat down in front of them all and laid his mace, the sign of power, on top of it. His year was over. Then the choosing began, and it was stormy, sometimes with quarrels and scuffles.
+And there, every year began with an election. On 1 January, after church and dinner, a cannon was fired and the Cossacks came out onto the square. Their chief, the otaman, set his hat down in front of them all and laid his mace, the sign of power, on top of it. His year was over. Then the choosing began, and it was stormy, with the occasional quarrel or fight.
 
 The man they chose had to refuse. Then he had to refuse again. They coaxed him, swore at him and threatened him, all of it part of the ritual. The third time, he said yes.
 
@@ -63,7 +63,7 @@ Guillaume de Beauplan, a French engineer who spent seventeen years in these land
 
 ## The hetman who promised not to take offence
 
-April 1710, in Bendery, a town in today's Moldova. Cossacks in exile are electing a new leader, or hetman: Pylyp Orlyk. Before he takes power, the two sides draw up an agreement. It has a preamble and sixteen articles, and much of it is about what the hetman may not do.
+April 1710, in Bendery, a town in today's Moldova. Cossacks in exile are electing a new leader, or hetman: Pylyp Orlyk. Before he takes power, the two sides draw up an agreement. It has a preamble and sixteen articles about what the hetman may not do.
 
 He may start nothing “by his own private authority” (<span lang="uk">«приватною своєю владою»</span>), without consent and advice. He must call a General Council **three times a year**: at Christmas, at Easter, and in autumn on the feast of the Intercession. He must keep his hands off the treasury, which has a keeper of its own, under oath.
 
@@ -76,13 +76,13 @@ And if the hetman breaks the people's rights and liberties, his officers and cou
 
 **A ruler had promised, in writing, not to be offended by criticism.** The Constitution of the United States was still seventy-seven years away.
 
-The agreement is usually called the Constitution of Pylyp Orlyk. It was in force from 1711 to 1713 on the right bank of the Dnipro. Here is how it looks beside two celebrated constitutions from the end of the same century.
+The agreement is usually called the Constitution of Pylyp Orlyk. It was in force from 1711 to 1713 on the right, or western, bank of the Dnipro. Here is how it looks beside two celebrated constitutions from the end of the same century.
 
-|                                    | Orlyk, 1710                                | United States, 1787                          | Poland, 1791                                        |
-| :--------------------------------- | :----------------------------------------- | :------------------------------------------- | :-------------------------------------------------- |
-| How often the representatives meet | The General Council: three times a year    | Congress: at least once a year               | The Sejm: every two years, and more often if needed |
-| Who looks after public money       | A treasurer under oath, not the hetman     | Congress: nothing may be spent without a law | The Sejm: the king cannot change what it decides    |
-| Who judges                         | A General Court, independent of the hetman | The Supreme Court and lower courts           | Courts separate from both the king and the Sejm     |
+|                                    | Orlyk, 1710                                | United States, 1787                          | Poland, 1791                                                 |
+| :--------------------------------- | :----------------------------------------- | :------------------------------------------- | :----------------------------------------------------------- |
+| How often the representatives meet | The General Council: three times a year    | Congress: at least once a year               | The Sejm: every two years, and more often if needed          |
+| Who looks after public money       | A treasurer under oath, not the hetman     | Congress: nothing may be spent without a law | The Sejm: the king cannot change what it decides about money |
+| Who judges                         | A General Court, independent of the hetman | The Supreme Court and lower courts           | Courts separate from both the king and the Sejm              |
 
 Today this is called the separation of powers: some make the laws, others carry them out, and others judge. The best-known explanation of why it matters came from the French philosopher Montesquieu in 1748. **The Cossacks wrote down separate powers for the hetman, the council and the court in 1710.**
 
@@ -108,13 +108,15 @@ The Soviet Union was already shaking, and Moscow was preparing a new union treat
 
 <!-- photos: granite-demands, granite-posters -->
 
-The police could not bring themselves to break up the camp. In parliament, when the deputies were told that the students' health was failing, part of the chamber laughed. After that Oles Honchar, one of the most respected writers in the country, left the Communist Party.
+The police did not dare to break up the camp. In parliament, when the deputies were told that the students' health was failing, part of the chamber laughed. After that Oles Honchar, one of the most respected writers in the country, left the Communist Party.
 
-And Kyiv came to the square: people cheered the students on and sang with them, as [this film from the archive of Suspilne](https://mediateka.suspilne.media/en/media/9899), the public broadcaster, shows. “The Maidan was drowning in flowers” (<span lang="uk">«Майдан потопав у квітах»</span>), one of the students, Viktor Roh, remembered. Among the hunger strikers was Anzhelika Rudnytska, a future singer. When she came to her philosophy exam, the lecturer, whom everyone was afraid of, gave her top marks for her courage on the square. She said: “I am proud of you” (<span lang="uk">«Я вами пишаюся»</span>).
+And Kyiv came to the square. People cheered the students on and sang with them, as you can see in [this film from the archive of Suspilne](https://mediateka.suspilne.media/en/media/9899), the public broadcaster. “The Maidan was drowning in flowers” (<span lang="uk">«Майдан потопав у квітах»</span>), one of the students, Viktor Roh, remembered. Among the hunger strikers was Anzhelika Rudnytska, a future singer. When she came to her philosophy exam, the lecturer, whom everyone was afraid of, gave her top marks for her courage on the square and told her: “I am proud of you” (<span lang="uk">«Я вами пишаюся»</span>).
 
-On 15 October about a hundred thousand people gathered. **On 17 October the prime minister resigned, and parliament resolved that it was too early to conclude a union treaty.** Ukraine never signed it.
+<!-- photos: granite-square -->
 
-That year had begun with outstretched hands. On 21 January people formed a human chain from Kyiv through Zhytomyr, Rivne and Lviv all the way to Ivano-Frankivsk, about seven hundred kilometres. That is further than from Paris to Marseille as the crow flies. It was their way of remembering how two Ukrainian republics had joined into one in 1919. The Communist authorities tried to get in the way: in the Rivne region, not one of the buses the organisers had booked ever set off. But people were ready for that. They took private cars instead, and one of the organisers recalls that seventy thousand reached the road. Even the official count for the whole chain was four hundred and fifty thousand.
+On 15 October about a hundred thousand people gathered. **On 17 October the prime minister resigned, and parliament resolved that it was too early to sign a union treaty.** In the end, Ukraine never signed it.
+
+That year had begun with outstretched hands. On 21 January people formed a human chain from Kyiv through Zhytomyr, Rivne and Lviv all the way to Ivano-Frankivsk, about seven hundred kilometres. That is further than from Paris to Marseille as the crow flies. It was their way of remembering how two Ukrainian republics had united in 1919. The Communist authorities tried to get in the way: in the Rivne region, not one of the buses the organisers had booked ever set off. But people were ready for that. They got into their own cars, and one of the organisers recalls that seventy thousand of them reached the road. Even the official count for the whole chain was four hundred and fifty thousand people.
 
 The following year, on 24 August 1991, Ukraine's parliament declared independence. The last word was left to the people: on 1 December the whole country voted in a referendum.
 
@@ -126,9 +128,9 @@ Almost thirty-two million people came, 84 per cent of the voters. **More than ni
 
 <!-- art: referendum -->
 
-The very next day Poland and Canada recognised independent Ukraine. And the Soviet Union, in which the students had spread out their sleeping bags, fell apart that same month. **It was Ukrainians who put the full stop there, and they did it by voting.**
+The very next day Poland and Canada recognised independent Ukraine. And the Soviet Union, in which the students had spread out their sleeping bags, fell apart that same month. **It was Ukrainians who closed that chapter, and they did it by voting.**
 
-The square where the students sat is now called Independence Square, Maidan Nezalezhnosti. “Maidan” is simply the Ukrainian for a square. When those in power forget about the people, Ukrainians come out onto the maidans of their own towns, and the biggest crowd always gathers in Kyiv. That is why the protests themselves are called Maidans. **There have been three: the Revolution on Granite in 1990, the Orange Revolution in 2004 and the Revolution of Dignity, which began in 2013.**
+The square where the students sat is now called Independence Square, Maidan Nezalezhnosti. “Maidan” is simply the Ukrainian word for a square. When those in power forget about the people, Ukrainians come out onto the maidans of their own towns, and the biggest crowd always gathers in Kyiv. That is why the protests themselves are called Maidans. **There have been three: the Revolution on Granite in 1990, the Orange Revolution in 2004 and the Revolution of Dignity, which began in 2013.**
 
 See for yourself: [archive photos from Ukrinform](https://www.ukrinform.ua/rubric-society/2316357-revolucia-na-graniti-arhivni-foto.html) and [a film of the students talking with the authorities](https://mediateka.suspilne.media/en/media/14776).
 
@@ -136,11 +138,11 @@ See for yourself: [archive photos from Ukrinform](https://www.ukrinform.ua/rubri
 
 Back to November 2004, and to Nataliia Dmytruk.
 
-By the time Nataliia came off air, her whole family were already on the Maidan or helping those who were. Her son was living in a tent. Her mother was cooking and inviting demonstrators in for hot borshch. Nataliia herself joined the strike by her programme's journalists. They had one condition: **they would go back on air only with the truth.**
+By the time Nataliia came off air, her whole family were already on the Maidan or helping those who were. Her son was living in a tent. Her mother was cooking, and inviting demonstrators in for hot borshch. Nataliia herself joined her programme's journalists, who had gone on strike. They had one condition: **they would go back on air only with the truth.**
 
-By then the Maidan had been standing for several days. The day after the vote, a hundred thousand people had come out into the centre of Kyiv. A day later there were four hundred tents along Khreshchatyk, the main street. Kyivans brought tea and warm clothes and gave strangers a bed for the night.
+By then the protest on the Maidan was already several days old. The day after the vote, a hundred thousand people had come out into the centre of Kyiv. A day later there were four hundred tents along Khreshchatyk, the main street. Kyivans brought tea and warm clothes and gave strangers a bed for the night.
 
-Orange was the colour of Our Ukraine (<span lang="uk">«Наша Україна»</span>), Viktor Yushchenko’s political force. People put on orange scarves and ribbons and carried little flags to say: I am here too. That is how the revolution became the Orange one. They handed the police flowers and tied orange ribbons to their shields. In all that time not a single shot was fired.
+Orange was the colour of Our Ukraine (<span lang="uk">«Наша Україна»</span>), Viktor Yushchenko's political bloc. People put on orange scarves and ribbons and carried little flags to say: I am here too. That is how it became the Orange Revolution. They handed the police flowers and tied orange ribbons to their shields. In all those weeks not a single shot was fired.
 
 <!-- photos: orange-bridge, orange-night -->
 
@@ -158,19 +160,19 @@ On 21 November 2013 the government halted its preparations for an agreement with
 <p><a href="https://www.facebook.com/Mustafanayyem/posts/10201178184682761">Open the post on Facebook (in Russian)</a></p>
 </blockquote>
 
-It reads like an invitation to a stroll. What followed was a protest that lasted ninety-four days.
+It reads like an invitation to a stroll. It turned into a protest that lasted ninety-four days.
 
 On 7 December a piano appeared in front of the line of police guarding the president's offices. It had been bought second-hand and painted overnight in a garage in blue and yellow, the colours of the Ukrainian flag, and the police had been told it was on its way to somebody's home. Markiian Matsekh, aged twenty-two, took off his jacket, sat down facing the riot shields and played Chopin. In the cold his fingers would hardly move, so the concert lasted a minute and a half. [The photograph](https://www.vrt.be/vrtnws/nl/2018/12/07/hoe-verging-het-de-man-achter-de-piano-tijdens-de-rellen-in-kie/) went round the world. Soon there were pianos on Khreshchatyk too, and ten years later passers-by were still playing the street pianos of central Kyiv.
 
 <!-- photos: dignity-piano -->
 
-On the night of 10 to 11 December, security forces surrounded the square. Only a few hundred people were left on it. Then, above the city, the bells of St Michael's Golden-Domed Cathedral began to ring. Ivan Sydor, a young bell-ringer, was using the biggest ones, because they carry furthest. He rang for more than four hours, until his hands bled.
+On the night of 10 to 11 December, security forces surrounded the square. Only a few hundred people were left on it. Then, above the city, the bells of St Michael's Golden-Domed Cathedral began to ring. Ivan Sydor, a young bell-ringer, was ringing the biggest ones, because they carry furthest. He kept going for more than four hours, until his hands bled.
 
 The last time these bells sounded the alarm, people say, was in 1240, when the Mongols were at the gates of Kyiv.
 
 **And Kyiv woke up.** From every end of the city people set out for the centre on foot, in the middle of a winter's night. Within an hour there were thousands of them. The security forces pulled back.
 
-The Maidan lived like a small town, with a kitchen, a library and even a university, with lectures for the protesters right there on the square. That same winter, these people were shot at. The country named the hundred and seven who died the Heroes of the Heavenly Hundred, and remembers each of them by name. The Maidan did not give way, and on 22 February 2014 Ukraine learned that the president had fled.
+The Maidan lived like a small town, with a kitchen, a library and even a university, with lectures for the protesters right there on the square. That same winter, they came under fire. The hundred and seven who died are known in Ukraine as the Heroes of the Heavenly Hundred, and the country remembers each of them by name. The Maidan did not give way, and on 22 February 2014 Ukraine learned that the president had fled.
 
 <!-- photos: dignity-tents, dignity-square -->
 
@@ -178,10 +180,10 @@ Ukrainians call that winter the Revolution of Dignity. A documentary about it, [
 
 ## Knowing how to lose
 
-Revolutions look good in photographs. But democracy has another side that is harder to photograph: **somebody loses, and leaves.**
+Revolutions look good in photographs. But there is something in a democracy that is harder to photograph: **somebody loses, and leaves.**
 
 In 1994 Leonid Kravchuk, the first president of independent Ukraine, lost an election. In the Commonwealth of Independent States, which had taken the place of the Soviet Union, that had never happened to a sitting president before.
 
-In 2019 two rivals even argued it out before the vote in front of twenty-two thousand people, in a debate at Kyiv's Olympic Stadium. Two days later the sitting president, Petro Poroshenko, conceded as soon as the polls had closed and the exit polls were out. He had won twenty-four per cent. His opponent, a television comedian named Volodymyr Zelenskyy, had seventy-three.
+In 2019, before the vote, two rivals even held a debate at Kyiv's Olympic Stadium, in front of twenty-two thousand people. Two days later the sitting president, Petro Poroshenko, conceded as soon as the polls had closed and the exit polls were out. He had won twenty-four per cent. His opponent, the comedian and television presenter Volodymyr Zelenskyy, had seventy-three.
 
 The Cossacks chose their otaman for a year and put earth on his head, so that he would remember whose servant he was. The Sich is long gone, and nobody puts earth on anybody's head. **But the reminders have never stopped.**

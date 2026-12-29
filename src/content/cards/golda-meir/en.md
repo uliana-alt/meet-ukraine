@@ -3,16 +3,31 @@ title: 'Golda Meir'
 description: 'The prime minister of Israel was born in Kyiv, near the Bessarabskyi Market. She ran her first campaign at the age of ten.'
 search:
   title: 'Golda Meir was born in Kyiv'
-intro: 'The future prime minister of Israel was born in Kyiv in 1898, the daughter of a Jewish carpenter. She took up her first public cause at the age of ten, by then in America. It was about schoolbooks.'
+intro: |-
+  **Golda Meir**, who became prime minister of Israel in 1969, was born in Kyiv, the capital of Ukraine. She led her country's government ten years before Margaret Thatcher did so in Britain.
+
+  And she was only ten when she first got people to follow her. She gathered her friends, found a hall, went up on stage and raised money for schoolbooks for children who could not afford them.
 status: draft
 ---
 
-Golda Mabovitch was born on Baseina Street, near the Bessarabskyi Market. Her father had his workshop on the ground floor of an old house in the courtyard. The family was poor, and for Jews the Russian Empire was a dangerous place as well. In 1906 Golda, her mother and her sisters joined him in the American city of Milwaukee.
+## A childhood in the centre of Kyiv
 
-School there was free, but the books were not. In December 1908 Golda and her friend Regina gathered a group of girls and founded a club with a very grand name: the American Young Sisters' Society. The fee was three cents a week.
+Golda Mabovitch was born in 1898 on Baseina Street, near the Bessarabskyi Market. Her father was a carpenter and had his workshop on the ground floor of an old house in the courtyard. The family was poor, and for Jews the Russian Empire was a dangerous place as well. So her father left for America, and in 1906 Golda, her mother and her sisters joined him in the city of Milwaukee.
 
-They sent invitations to the whole district and managed to get hold of a hall. Golda went up on stage, gave a speech “from my head”, as she put it, and then recited two poems in Yiddish. The audience gave generously. The girls bought fifteen schoolbooks and handed them to the children who needed them most. The city newspaper wrote about it.
+## Her first campaign, at the age of ten
 
-Sixty years later, in 1969, a decade before Margaret Thatcher in Britain, the same Golda became prime minister of Israel. That autumn she went back to her old school. One class greeted her in headbands the children had made, each with a Star of David.
+School in Milwaukee was free, but the books were not, and not everybody could afford them. In December 1908 Golda and her friend Regina decided to put that right. They gathered a group of girls, founded the American Young Sisters' Society, sent invitations to the whole district and managed to get hold of a hall.
 
-Both cities remember her. In Kyiv, Baseina Street has a plaque in her memory, and an archive in the city keeps the record of her birth, entry number 194. It is on the national list of unique documents, as is the birth record of Taras Shevchenko, Ukraine's great poet. **And the school in Milwaukee where the books ran short is now named after her.**
+**Golda went up on stage and gave a speech without a single note**, and then recited two poems in Yiddish. The money they raised was enough for fifteen schoolbooks, and the girls handed them out to the children who needed them most. The city newspaper wrote about it.
+
+<!-- photos: golda-1917 -->
+
+## Prime minister of Israel
+
+Sixty years later, the girl who had raised money for schoolbooks **became the head of Israel's government**. That same autumn, in 1969, she visited her old school in Milwaukee. One class greeted her in headbands the children had made themselves, each with a Star of David.
+
+<!-- photos: golda-meir -->
+
+## Remembered in both cities
+
+The school in Milwaukee where books were once so scarce is now named after Golda Meir. In Kyiv there is a plaque to her on Baseina Street, and the city archive keeps the record of her birth. It is **on the national list of unique documents**, as is the birth record of Taras Shevchenko, the most famous Ukrainian poet.
