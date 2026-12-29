@@ -60,11 +60,11 @@ In 1871 the port built a raised railway almost four kilometres long, and grain p
 
 Grain was not the only thing the black earth gave. Sugar beet grew in it too, and in the middle of the nineteenth century **Ukrainian factories made more than eighty per cent of all the sugar in the Russian Empire**.
 
-Among those who built this industry were two families from the Cherkasy region, the Yakhnenkos and the Symyrenkos. Both had been serfs.
+Among those who built this industry were two families from the Cherkasy region in central Ukraine, the Yakhnenkos and the Symyrenkos. Both had been serfs.
 
 It was Russia that made Ukrainians serfs: at the end of the eighteenth century Catherine II extended to Ukraine the Russian system of serfdom, under which a peasant belonged to a landowner. The Yakhnenkos and the Symyrenkos won their freedom themselves. They rented mills, earned some money, bought themselves out and began to trade in grain and cattle.
 
-In 1843 these former serfs opened, in the village of Tashlyk, **the empire's first steam-powered factory to make both granulated and refined sugar**. Later, between Mliiv and Horodyshche, they built an even larger one, with a whole little town around it. In 1860 the businesses there produced twice as much as all the industry of Kyiv.
+In 1843 these former serfs opened, in the village of Tashlyk, **the empire's first steam-powered factory to make both granulated and refined sugar**. Later, between Mliiv and Horodyshche, they built an even larger one, with a whole town around it. In 1860 the businesses there produced twice as much as all the industry of Kyiv.
 
 The town was as impressive as the factory. All around, serfdom was still the law, while here free people worked for good wages. They had a hospital with a pharmacy, a library, a theatre, gas lamps in the streets and a school for a hundred and fifty pupils.
 
@@ -92,6 +92,6 @@ Ukraine is feeding the world today, too. In the 2025/26 season it sold more than
 
 Then there are the sunflowers. For twenty seasons in a row, Ukraine sold the world more sunflower oil than any other country. In 2025/26 almost one tonne in three on the world market was Ukrainian. Have a look at the bottle in your kitchen.
 
-And some of the harvest goes where food is scarcest. Since 2022, a Ukrainian programme has bought more than 340,000 tonnes of food through the UN World Food Programme. This autumn, wheat was being prepared for Somalia, Pakistan and Bolivia.
+And some of the harvest goes where food is scarcest. Since 2022, a Ukrainian programme has bought more than 340,000 tonnes of food through the UN World Food Programme. In autumn 2026 wheat was being prepared for Somalia, Pakistan and Bolivia.
 
 Athens, Odesa, Kansas, Cairo. The cities and the ships have changed, but the soil is the same, **and every summer it feeds the world again**.
