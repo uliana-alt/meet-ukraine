@@ -1309,8 +1309,16 @@
     align-items: center;
     margin-block-start: 2rem;
 
+    /* Beside the text the drawing begins with its first line and stays in view,
+       so that no hole opens above or below it */
     @media (min-width: 60rem) {
       grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      align-items: start;
+
+      & > .art:not(.art-ages) {
+        position: sticky;
+        inset-block-start: 12svh;
+      }
     }
 
     /* The line of years needs the whole width */

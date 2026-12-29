@@ -1331,3 +1331,8 @@
   stroke-width: 6;
   stroke-linecap: round;
 }
+
+/* “Los Angeles” on two lines would run into the city below it */
+.art-ages li strong {
+  white-space: nowrap;
+}
