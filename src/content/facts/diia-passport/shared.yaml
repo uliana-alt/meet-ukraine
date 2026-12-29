@@ -1,6 +1,6 @@
 claim: 'The law that makes the passport in Diia equal to the paper one took effect on 23 August 2021.'
 value: { type: date, value: '2021-08-23' }
-verified: false
+verified: true
 sources:
   - title: 'Україна — перша держава світу, що повністю узаконила цифрові паспорти у смартфоні'
     publisher: 'Кабінет Міністрів України'

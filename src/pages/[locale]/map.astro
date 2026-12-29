@@ -1,12 +1,14 @@
 ---
 import { getRelativeLocaleUrl } from 'astro:i18n';
+import { siteConfig } from '../../../site.config';
 import { outline, project, size } from '../../components/map/ukraine';
 import { getPlaces, getPronouncer } from '../../content';
 import { localePaths, useTranslations } from '../../i18n';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
-/** Exists only where at least one story is published. */
+/** Exists only where at least one story is published, and only while the map is switched on. */
 export async function getStaticPaths() {
+  if (!siteConfig.showMap) return [];
   const pages = await Promise.all(
     (await localePaths()).map(async ({ params }) => {
       const places = await getPlaces(params.locale);

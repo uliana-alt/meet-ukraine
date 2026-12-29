@@ -1,6 +1,6 @@
 claim: 'The longest pieces of cargo ever flown are two 42.1-metre wind turbine blades, carried by Mriya from China to Denmark. Guinness dates the flight 2011, trade press June 2010.'
 value: { type: number, value: 42.1, unit: meter }
-verified: false
+verified: true
 sources:
   - title: 'Longest cargo piece flown by aircraft'
     publisher: 'Guinness World Records'

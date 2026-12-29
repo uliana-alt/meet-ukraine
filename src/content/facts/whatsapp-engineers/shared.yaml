@@ -1,6 +1,6 @@
 claim: 'WhatsApp had 32 engineers when Facebook announced its purchase in February 2014.'
 value: { type: number, value: 32 }
-verified: false
+verified: true
 sources:
   - title: 'WhatsApp Milestone: Four Numbers That Explain Why Facebook Acquired WhatsApp'
     publisher: 'Sequoia Capital'

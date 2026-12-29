@@ -1,6 +1,6 @@
 claim: 'Ukraine was the largest exporter of sunflower oil in the world for 20 seasons in a row, from 2005/06 to 2024/25.'
 value: { type: number, value: 20 }
-verified: false
+verified: true
 sources:
   - title: 'Україна вперше за 20 сезонів втратила світове лідерство в експорті соняшникової олії'
     publisher: 'UkrAgroConsult'

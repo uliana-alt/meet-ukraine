@@ -1,6 +1,6 @@
 claim: 'The Grand, designed by Igor Sikorsky and first flown in Saint Petersburg in May 1913, was the first four-engine aeroplane.'
 value: { type: date, value: 1913-05 }
-verified: false
+verified: true
 sources:
   - title: 'The Life of Igor Sikorsky'
     publisher: 'Igor I. Sikorsky Historical Archives'

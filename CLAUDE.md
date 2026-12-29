@@ -88,7 +88,7 @@ Extras: a map and a pronunciation glossary (audio later).
 
 The basic pages are published first, then about one a week. Many finished pages will therefore stay hidden for a while (owner, 28 December 2026). The dates are still to be settled with the owner.
 
-The first 17 pages (approved by the owner, 28 December 2026), published together with the homepage, privacy, map and pronunciation pages:
+The first 17 pages (approved by the owner, 28 December 2026), published together with the homepage, privacy and pronunciation pages. The map is hidden for now (owner, 29 December 2026):
 
 - Chapters: `overview`, `air`, `space`, `science`, `land`, `digital`, `democracy`, `art`, `kyiv`.
 - Guides: `kyiv-or-kiev`, `ukraine-known-for`.

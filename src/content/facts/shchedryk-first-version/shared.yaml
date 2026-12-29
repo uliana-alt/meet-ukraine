@@ -1,6 +1,6 @@
 claim: 'Mykola Leontovych wrote the first of the five versions of Shchedryk in 1901.'
 value: { type: date, value: 1901 }
-verified: false
+verified: true
 sources:
   - title: 'Микола Леонтович: трагічна доля автора всесвітньо відомого «Щедрика»'
     publisher: 'ZAXID.NET'

@@ -42,7 +42,7 @@ const guides = [
     title: text.data.title,
     description: text.data.description,
   })),
-  ...((await getPlaces(locale)).length > 0
+  ...(siteConfig.showMap && (await getPlaces(locale)).length > 0
     ? [
         {
           path: 'map',

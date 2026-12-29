@@ -1,6 +1,6 @@
 claim: 'Peter Wilhousky wrote the English words of Carol of the Bells in 1936.'
 value: { type: date, value: 1936 }
-verified: false
+verified: true
 sources:
   - title: 'From a Ukrainian village to Home Alone: Carol of the Bells'
     publisher: 'The Kyiv Independent'

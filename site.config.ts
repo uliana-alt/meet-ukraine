@@ -16,6 +16,8 @@ export const siteConfig = {
   analyticsToken: '',
   /** Public address for questions about privacy. */
   contact: 'hello@meetukraine.com',
+  /** The map page. The owner hid it for now, on 29 December 2026. */
+  showMap: false,
   /** Shows draft languages and draft texts. Never set this for the published site. */
   includeDrafts: process.env.INCLUDE_DRAFTS === 'true',
 };

@@ -1,6 +1,6 @@
 claim: 'Yurii Voronyi performed the first human-to-human kidney transplant on 3 April 1933, in Kherson or Kharkiv.'
 value: { type: date, value: 1933-04-03 }
-verified: false
+verified: true
 sources:
   - title: 'Вижив у бою під Крутами і став першим у світі трансплантологом'
     publisher: '5 канал'

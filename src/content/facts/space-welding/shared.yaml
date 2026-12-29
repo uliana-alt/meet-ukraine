@@ -1,6 +1,6 @@
 claim: 'The first welding in space was carried out aboard Soyuz 6 on 16 October 1969 with the Vulkan apparatus of the Paton Institute.'
 value: { type: date, value: 1969-10-16 }
-verified: false
+verified: true
 sources:
   - title: 'Борис Патон: винаходи'
     publisher: 'Вісник НАНУ'

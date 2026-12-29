@@ -1,6 +1,6 @@
 claim: 'The An-124 Ruslan has a wingspan of almost 242 feet (73.7 m).'
 value: { type: number, value: 73.7, unit: meter }
-verified: false
+verified: true
 sources:
   - title: 'Antonov Design Bureau History'
     publisher: 'FundingUniverse'

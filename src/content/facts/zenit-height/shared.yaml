@@ -1,6 +1,6 @@
 claim: 'The Zenit-3SL rocket was 59.6 m tall.'
 value: { type: number, value: 59.6, unit: meter }
-verified: false
+verified: true
 sources:
   - title: 'Zenit-3SL'
     publisher: 'Wikipedia'

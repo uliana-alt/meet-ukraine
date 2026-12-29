@@ -17,40 +17,44 @@ If two files disagree, `CLAUDE.md` wins.
 
 ## Where things stand
 
-| Part                         | State                                                                  |
-| ---------------------------- | ---------------------------------------------------------------------- |
-| Site, languages, checks      | Working, in English and Ukrainian                                      |
-| Design                       | Chosen: “the sky”                                                      |
-| `air` chapter                | **Text done**, approved by the owner on 28 December 2026               |
-| `shchedryk` card             | Full draft in both languages. Needs the same                           |
-| 13 more cards                | Full drafts in both languages. Need the owner's edits and a fact check |
-| `space` chapter              | **Text done**, approved by the owner on 28 December 2026               |
-| `science` chapter            | **Text done**, approved by the owner on 28 December 2026               |
-| `land` chapter               | **Text done**, approved by the owner on 28 December 2026               |
-| `democracy` chapter          | **Text done**, approved by the owner on 28 December 2026               |
-| `digital` chapter            | **Text done**, approved by the owner on 28 December 2026               |
-| `overview` chapter           | **Text done**, approved by the owner on 27 December 2026               |
-| `engineering` chapter        | Empty draft page. To be written later, when the owner says so          |
-| Homepage records             | 11 records, none verified yet                                          |
-| `kyiv` chapter               | **Text done**, approved by the owner on 28 December 2026               |
-| `mriya` card                 | **Text done**, approved by the owner on 29 December 2026               |
-| `art` chapter                | **Text done**, approved by the owner on 28 December 2026               |
-| `kyiv-or-kiev` guide         | **Text done**, approved by the owner on 27 December 2026               |
-| `ukrainian-inventions` guide | **Text done**, approved by the owner on 28 December 2026               |
-| 4 more guides                | Answers to what people search for. Drafts in both languages            |
-| Map of the stories           | Built, 25 places. Draft texts                                          |
-| Pronunciations               | On every English page, with a list at `/en/pronunciation/`. Draft      |
-| Social preview images        | One for each page and language                                         |
-| SEO                          | Built. Hidden from search engines until launch                         |
-| Website statistics           | Cloudflare counts by itself once the domain is proxied. Needs a check  |
-| Public website               | Never deployed. The deploy workflow exists but has not been tested     |
+| Part                                                             | State                                                                  |
+| ---------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| Site, languages, checks                                          | Working, in English and Ukrainian                                      |
+| Design                                                           | Chosen: “the sky”                                                      |
+| `air` chapter                                                    | **Text done**, approved by the owner on 28 December 2026               |
+| 13 more cards                                                    | Full drafts in both languages. Need the owner's edits and a fact check |
+| `space` chapter                                                  | **Text done**, approved by the owner on 28 December 2026               |
+| `science` chapter                                                | **Text done**, approved by the owner on 28 December 2026               |
+| `land` chapter                                                   | **Text done**, approved by the owner on 28 December 2026               |
+| `democracy` chapter                                              | **Text done**, approved by the owner on 28 December 2026               |
+| `digital` chapter                                                | **Text done**, approved by the owner on 28 December 2026               |
+| `overview` chapter                                               | **Text done**, approved by the owner on 27 December 2026               |
+| `engineering` chapter                                            | Empty draft page. To be written later, when the owner says so          |
+| Homepage records                                                 | 11 records, confirmed by the owner on 29 December 2026                 |
+| `kyiv` chapter                                                   | **Text done**, approved by the owner on 28 December 2026               |
+| `mriya` card                                                     | **Text done**, approved by the owner on 29 December 2026               |
+| `shchedryk` card                                                 | **Text done**, approved by the owner on 29 December 2026               |
+| `whatsapp`, `snapchat-masks`, `black-square`, `golda-meir` cards | **Text done**, approved by the owner on 29 December 2026               |
+| `ukraine-known-for` guide                                        | **Text done**, approved by the owner on 29 December 2026               |
+| `art` chapter                                                    | **Text done**, approved by the owner on 28 December 2026               |
+| `kyiv-or-kiev` guide                                             | **Text done**, approved by the owner on 27 December 2026               |
+| `ukrainian-inventions` guide                                     | **Text done**, approved by the owner on 28 December 2026               |
+| 4 more guides                                                    | Answers to what people search for. Drafts in both languages            |
+| Map of the stories                                               | Built, 25 places. Draft texts                                          |
+| Pronunciations                                                   | On every English page, with a list at `/en/pronunciation/`. Draft      |
+| Social preview images                                            | One for each page and language                                         |
+| SEO                                                              | Built. Hidden from search engines until launch                         |
+| Website statistics                                               | Cloudflare counts by itself once the domain is proxied. Needs a check  |
+| Public website                                                   | Never deployed. The deploy workflow exists but has not been tested     |
 
 **Що лишилося до публікації** (29 December 2026; how to publish is in `PUBLISHING.md`)
 
-- [ ] The owner approves the Ukrainian text of `shchedryk`, `whatsapp`, `snapchat-masks`, `black-square`, `golda-meir`, the guide `ukraine-known-for`, the map, the pronunciation page and the new paragraph about videos in `privacy`
-- [ ] A person confirms the facts: 31 of the 33 used by the first 17 pages still have `verified: false`, and so have the homepage records
+- [x] The owner approved the Ukrainian texts of all 17 pages (29 December 2026)
+- [ ] The owner reads the pronunciation page and the new paragraph about videos in `privacy`
+- [x] The map page is hidden for now, at the owner's request (29 December 2026). To bring it back, set `showMap: true` in `site.config.ts`
+- [x] The owner confirmed the facts of the first 17 pages and of the homepage records on 29 December 2026. The facts of later pages are still `verified: false`
 - [ ] Translate the 17 pages into English, and the owner reads them
-- [ ] Settle the copyright of the works by Archipenko, Bilokur and Prymachenko in `art`. The owner is not writing any letters for now, so either accept the risk or take the works out
+- [x] Copyright of the works by Archipenko, Bilokur and Prymachenko in `art`: on 29 December 2026 the owner decided to accept the risk and keep them. If a rights holder objects, take the work out at once
 - [ ] Name or replace the photos without a known author: `kateryna-yushchenko`, `kondratiuk-book`
 - [ ] Links to pages that are still hidden must become plain text, and publication dates must be separate from `status`
 - [ ] Update the figures that change: Diia users, exports, online weddings
@@ -142,7 +146,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 **To publish the `art` chapter**
 
-- [ ] Copyright, to settle before `art` is published. Archipenko died in 1964, Delaunay in 1979, Bilokur in 1961 and Prymachenko in 1997, so their works are protected in Ukraine and Europe. At the owner's request the page shows two early Archipenko sculptures from books of 1920 and 1921, which are free in the United States only: ask the Archipenko Foundation (archipenko.org) for permission. Prymachenko is shown on postage stamps and a street wall; a letter to her family would allow the paintings themselves. The Matra painted by Delaunay is only linked: its photo is free, her design is not. Exter (died 1949) is free
+- [x] Copyright: the owner accepted the risk on 29 December 2026. Archipenko died in 1964, Delaunay in 1979, Bilokur in 1961 and Prymachenko in 1997, so their works are protected in Ukraine and Europe. At the owner's request the page shows two early Archipenko sculptures from books of 1920 and 1921, which are free in the United States only: ask the Archipenko Foundation (archipenko.org) for permission. Prymachenko is shown on postage stamps and a street wall; a letter to her family would allow the paintings themselves. The Matra painted by Delaunay is only linked: its photo is free, her design is not. Exter (died 1949) is free
 - [x] The owner approved the Ukrainian `art` on 28 December 2026. Do not change it without asking. The English is an old draft and must be translated anew
 - [ ] Check the facts with `../meet-ukraine-sources/art.md`. Its first section lists what to check first
 - [ ] Approve the Ukrainian wording of the Douglas, Archipenko, Hamilton and Delaunay quotes, which are our translations
@@ -160,7 +164,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 - [ ] Look at the rebuilt homepage (28 December 2026), Ukrainian first. The empty `engineering` chapter is not on the homepage: a chapter appears there once it has an `art`
 - [ ] Read the guide `ukraine-or-the-ukraine` (28 December 2026)
-- [ ] Check the 11 records on the homepage (`src/content/records/`). None is published until its fact is marked as verified. Sunflower oil is given with its years, 2005/06 to 2024/25, because Ukraine lost first place in 2025/26. Left out on purpose: the An-2 as the most-built biplane (doubtful)
+- [x] Checked by the owner on 29 December 2026: the 11 records on the homepage (`src/content/records/`). None is published until its fact is marked as verified. Sunflower oil is given with its years, 2005/06 to 2024/25, because Ukraine lost first place in 2025/26. Left out on purpose: the An-2 as the most-built biplane (doubtful)
 
 **Map and pronunciations**
 

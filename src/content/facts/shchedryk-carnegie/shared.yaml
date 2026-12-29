@@ -1,6 +1,6 @@
 claim: 'The Ukrainian National Chorus gave the American premiere of Shchedryk at Carnegie Hall on 5 October 1922.'
 value: { type: date, value: 1922-10-05 }
-verified: false
+verified: true
 sources:
   - title: 'У США відзначать 100-річчя американської премʼєри «Щедрика»'
     publisher: 'Kyiv Post'

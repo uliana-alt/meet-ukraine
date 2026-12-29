@@ -1,6 +1,6 @@
 claim: 'Carol of the Bells was heard in the film Home Alone in 1990.'
 value: { type: date, value: 1990 }
-verified: false
+verified: true
 sources:
   - title: 'Шляхами «Щедрика». До 100-річчя премʼєри української різдвяної пісні у США'
     publisher: 'Главком'

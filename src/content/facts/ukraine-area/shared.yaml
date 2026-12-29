@@ -1,6 +1,6 @@
 claim: 'The area of Ukraine is 603,550 square kilometres, the largest of any country that lies entirely in Europe.'
 value: { type: number, value: 603550, unit: square-kilometer }
-verified: false
+verified: true
 sources:
   - title: 'Surface area (sq. km): Ukraine'
     publisher: 'World Bank'

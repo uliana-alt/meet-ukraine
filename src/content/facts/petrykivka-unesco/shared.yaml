@@ -1,6 +1,6 @@
 claim: 'Petrykivka painting joined the UNESCO list of intangible cultural heritage in 2013.'
 value: { type: date, value: '2013' }
-verified: false
+verified: true
 sources:
   - title: 'Не просто розпис, а вітамін, який дає натхнення'
     publisher: '24 Канал'

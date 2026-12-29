@@ -1,6 +1,6 @@
 claim: 'The Antares 230+ rocket was 42.5 m tall.'
 value: { type: number, value: 42.5, unit: meter }
-verified: false
+verified: true
 sources:
   - title: 'Antares (rocket)'
     publisher: 'Wikipedia'

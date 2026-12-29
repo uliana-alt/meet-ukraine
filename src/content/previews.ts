@@ -2,6 +2,7 @@
  * Images shown when a page is shared on social media, in `src/previews/`.
  * `npm run previews` makes them again after a title or a drawing changes.
  */
+import { siteConfig } from '../../site.config';
 import { existsSync, readFileSync } from 'node:fs';
 import { activeLocales, useTranslations } from '../i18n';
 import {
@@ -82,7 +83,7 @@ export async function getPreviewPages(): Promise<PreviewPage[]> {
           title: text.data.title,
           art: pictureFor(shared.data.art),
         });
-      if ((await getPlaces(locale)).length > 0)
+      if (siteConfig.showMap && (await getPlaces(locale)).length > 0)
         add('map', { title: t('map.title'), map: true });
       if (await getPronunciation(locale))
         add('pronunciation', { title: t('pronunciation.title') });

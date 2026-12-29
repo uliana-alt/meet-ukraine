@@ -1,6 +1,6 @@
 claim: 'The heaviest single item airlifted is a 187.6-tonne generator, flown by Mriya from Frankfurt Hahn on 11 August 2009.'
 value: { type: number, value: 187.6, unit: tonne }
-verified: false
+verified: true
 sources:
   - title: 'Heaviest item airlifted'
     publisher: 'Guinness World Records'

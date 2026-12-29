@@ -1,6 +1,6 @@
 claim: 'Mykola Leontovych finished the fifth and last version of Shchedryk in 1919.'
 value: { type: date, value: 1919 }
-verified: false
+verified: true
 sources:
   - title: 'Микола Леонтович: трагічна доля автора всесвітньо відомого «Щедрика»'
     publisher: 'ZAXID.NET'

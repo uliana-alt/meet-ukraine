@@ -1,6 +1,6 @@
 claim: 'Ukrainian choirs sang Shchedryk at Carnegie Hall again on 4 December 2022, for the centenary of its American premiere.'
 value: { type: date, value: 2022-12-04 }
-verified: false
+verified: true
 sources:
   - title: 'Celebrating 100 Years of “Carol of the Bells” at Carnegie Hall'
     publisher: 'Ukrainian Institute'

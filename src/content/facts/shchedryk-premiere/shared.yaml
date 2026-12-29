@@ -1,6 +1,6 @@
 claim: 'Shchedryk was first performed by the student choir of Kyiv University in December 1916.'
 value: { type: date, value: 1916-12 }
-verified: false
+verified: true
 sources:
   - title: 'From a Ukrainian village to Home Alone: Carol of the Bells'
     publisher: 'The Kyiv Independent'

@@ -1,6 +1,6 @@
 claim: 'The Optymistychna cave in the Ternopil region is more than 260 kilometres long, the longest gypsum cave in the world.'
 value: { type: number, value: 260, unit: kilometer }
-verified: false
+verified: true
 sources:
   - title: 'Подорож ніби на іншу планету'
     publisher: 'Телеграф'
