@@ -6,7 +6,7 @@ search:
   title: 'Ukrainian scientists: Mechnikov, Waksman, Puluj, Amosov'
   description: 'The immune cells of Illia Mechnikov, the antibiotics of Selman Waksman, the lamp of Ivan Puluj and the heart surgery of Mykola Amosov.'
 intro: 'Ukraine, the largest country that lies entirely in Europe, gave the world scientists whose discoveries are still saving lives. **The creator of the vaccines against cholera and plague** was born here. So were the scientist whose laboratory found the **first antibiotic against tuberculosis**, and the surgeon who was the **first to transplant a kidney** from one human being to another. You may never have heard their names, but the whole world uses what they discovered. Come and meet them: some tried out vaccines on themselves, and one made heart valves out of a nylon shirt.'
-status: draft
+status: ready
 ---
 
 The boy was called Eddie McCarthy, and he was fourteen. In the winter of 1896 he was skating on a frozen river in New England when he fell and hurt his wrist. The doctor suspected a break, but nobody could say for certain: no doctor in America had yet seen a bone inside a living arm.
