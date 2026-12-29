@@ -113,11 +113,13 @@ The Soviet Union was already shaking, and Moscow was preparing a new union treat
 
 The police did not dare to break up the camp. In parliament, when the deputies were told that the students' health was failing, part of the chamber laughed. After that Oles Honchar, one of the most respected writers in the country, left the Communist Party.
 
-And Kyiv came to the square. People cheered the students on and sang with them, as you can see in [this film from the archive of Suspilne](https://mediateka.suspilne.media/en/media/9899), the public broadcaster. “The Maidan was drowning in flowers” (<span lang="uk">«Майдан потопав у квітах»</span>), one of the students, Viktor Roh, remembered. Among the hunger strikers was Anzhelika Rudnytska, a future singer. When she came to her philosophy exam, the lecturer, whom everyone was afraid of, gave her top marks for her courage on the square and told her: “I am proud of you” (<span lang="uk">«Я вами пишаюся»</span>).
+**The students started it, but others joined them quickly.** The very next day a well-known actress, Nila Kriukova, went on hunger strike beside them, and several members of parliament did the same. Before long there were 158 hunger strikers from 24 towns. Dozens of factories and research institutes declared their support.
+
+And Kyiv came to the square. Every day people brought warm clothes. They cheered the students on and sang with them, as you can see in [this film from the archive of Suspilne](https://mediateka.suspilne.media/en/media/9899), the public broadcaster. “The Maidan was drowning in flowers” (<span lang="uk">«Майдан потопав у квітах»</span>), one of the students, Viktor Roh, remembered. Among the hunger strikers was Anzhelika Rudnytska, a future singer. When she came to her philosophy exam, the lecturer, whom everyone was afraid of, gave her top marks for her courage on the square and told her: “I am proud of you” (<span lang="uk">«Я вами пишаюся»</span>).
 
 <!-- photos: granite-square -->
 
-On 15 October about a hundred thousand people gathered. **On 17 October the prime minister resigned, and parliament resolved that it was too early to sign a union treaty.** In the end, Ukraine never signed it.
+On 15 October about a hundred thousand people gathered: workers, students, people of every kind. **On 17 October the prime minister resigned, and parliament resolved that it was too early to sign a union treaty.** In the end, Ukraine never signed it.
 
 That year had begun with people holding hands. On 21 January they formed a human chain from Kyiv through Zhytomyr, Rivne and Lviv all the way to Ivano-Frankivsk, about seven hundred kilometres. That is further than from Paris to Marseille as the crow flies. It was their way of remembering how two Ukrainian republics had united in 1919. The Communist authorities tried to get in the way: in the Rivne region, not one of the buses the organisers had booked ever set off. But people were ready for that. They got into their own cars, and one of the organisers recalls that seventy thousand of them reached the road. Even the official count for the whole chain was four hundred and fifty thousand people.
 
@@ -201,7 +203,7 @@ On 21 November 2013 the government halted its preparations for an agreement with
 <blockquote class="post" cite="https://www.facebook.com/Mustafanayyem/posts/10201178184682761">
 <p class="by"><strong>Mustafa Nayyem</strong> <span>21 November 2013</span></p>
 <p>We're meeting at 22:30 by the Independence monument. Dress warmly, bring umbrellas, tea, coffee, a good mood and friends.</p>
-<p><a href="https://www.facebook.com/Mustafanayyem/posts/10201178184682761">Open the post on Facebook (in Russian)</a></p>
+<p><a href="https://www.facebook.com/Mustafanayyem/posts/10201178184682761">Open the post on Facebook</a></p>
 </blockquote>
 
 It reads like an invitation to a stroll. It turned into a protest that lasted ninety-four days.
