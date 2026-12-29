@@ -64,7 +64,7 @@ If two files disagree, `CLAUDE.md` wins.
 - [ ] Check the same figures again in the week before the launch
 - [ ] Set the texts to `ready`, build without drafts, check phones, speed and links
 - [x] `meetukraine.com` is connected to GitHub Pages through Cloudflare, with HTTPS (checked on 29 December 2026). Nothing is deployed yet
-- [ ] The owner verifies the domain in the GitHub account settings
+- [x] The domain is verified in the GitHub account settings (29 December 2026). Its TXT record in Cloudflare must stay
 - [ ] The owner chooses a launch date and approves the first deployment. The repository is public for now; before it becomes private, it needs GitHub Pro
 
 Only the privacy page is `ready`, so the published build has that and an almost empty homepage. That is intended.
