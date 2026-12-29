@@ -73,13 +73,13 @@ He may start nothing “by his own private authority” (<span lang="uk">«пр�
 And if the hetman breaks the people's rights and liberties, his officers and councillors may say so to his face, in council. Then comes a line that deserves a place on the wall of every government office:
 
 > “At such reproaches the hetman must not take offence, nor seek revenge.”
-> (<span lang="uk">«На такі викази не має ясновельможний гетьман вражатися й чинити помсти»</span>)
 >
+> <span lang="uk">«На такі викази не має ясновельможний гетьман вражатися й чинити помсти»</span>
 > Pylyp Orlyk's treaty, article six, 1710
 
-**A ruler had promised, in writing, not to be offended by criticism.** The Constitution of the United States was still seventy-seven years away.
+**A ruler had promised, in writing, not to be offended by criticism.** The agreement is usually called the Constitution of Pylyp Orlyk, and it is **one of the first constitutions in the world**.
 
-The agreement is usually called the Constitution of Pylyp Orlyk. It was in force from 1711 to 1713 on the right, or western, bank of the Dnipro. Here is how it looks beside two celebrated constitutions from the end of the same century.
+It was in force from 1711 to 1713 on the right, or western, bank of the Dnipro. Here is how it looks beside two celebrated constitutions from the end of the same century.
 
 |                                    | Orlyk, 1710                                | United States, 1787                          | Poland, 1791                                                        |
 | :--------------------------------- | :----------------------------------------- | :------------------------------------------- | :------------------------------------------------------------------ |
@@ -93,7 +93,7 @@ Today this is called the separation of powers: some make the laws, others carry 
 
 Two centuries later Ukrainians were once again deciding what their state should be, and you could read about it on its money.
 
-On 5 January 1918 the Ukrainian People's Republic put its first banknote into circulation: one hundred karbovantsi. It was designed by Heorhii Narbut, one of the artists reviving a Ukrainian style. On the front, the value was written in Ukrainian. On the back it appeared **in the languages of the country's three largest minorities**.
+On 5 January 1918 the Ukrainian People's Republic put its first banknote into circulation: one hundred karbovantsi. It was designed by Heorhii Narbut, one of the artists reviving a Ukrainian style. On the front, the value was written in Ukrainian. On the back it appeared **in the languages of the country's three largest minorities: Russian, Polish and Yiddish**.
 
 It was printed in a hurry. The back came out upside down, and the yellow paper earned the notes a nickname: fried eggs.
 

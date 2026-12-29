@@ -114,8 +114,8 @@ In November 2014 a European probe touched down on the comet. **It was the first 
 <!-- photos: kadeniuk -->
 
 > “I thought: I waited 20 years while I was training, so I can wait another 20 seconds.”
-> (<span lang="uk">«Думав, 20 років чекав, поки готувався, то тепер 20 секунд дочекаюся»</span>)
 >
+> <span lang="uk">«Думав, 20 років чекав, поки готувався, то тепер 20 секунд дочекаюся»</span>
 > Leonid Kadeniuk
 
 In orbit Kadeniuk grew plants: turnips, soya and moss. Scientists wanted to know how they would grow in a place with no up and no down. Back on Earth, **about forty thousand schoolchildren from Ukraine and the United States** joined the experiment and grew the same plants as he did.
@@ -135,6 +135,6 @@ Now let us return to August 1962 and the man who began to sing in orbit.
 “Why am I not a falcon, why can't I fly?” For more than a century Ukrainians had sung this with their feet on the ground. But Popovych was already flying, so he sang it differently:
 
 > “Here I am, a falcon, and here I am, flying!”
-> (<span lang="uk">«Ось я сокіл, і ось я літаю!»</span>)
 >
+> <span lang="uk">«Ось я сокіл, і ось я літаю!»</span>
 > Pavlo Popovych
