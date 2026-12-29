@@ -194,7 +194,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 **To go live**
 
-- The repository stays private until the owner says otherwise. GitHub Pages needs it to be public, or a paid plan
+- The owner made the repository public on purpose on 25 December 2026 and will make it private later. GitHub Pages needs it to be public, or a paid plan
 - [ ] Connect `meetukraine.com` to GitHub Pages at the domain registrar and in the repository settings
 - [ ] Add the site to Google Search Console and Bing Webmaster Tools, and send them the sitemap
 - [ ] Approve the first deployment
@@ -240,7 +240,7 @@ Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner'
 
 - **Source documents**, in a folder beside this one: `../meet-ukraine-sources/<slug>.md`. For each chapter: every claim with the passage behind it, a verification log, all links and the full source texts. They hold copyrighted articles, so they must never be committed. **Git does not carry them: ask the owner for the folder.**
 - **Launch plan**, in `../meet-ukraine-launch/`: a calendar, 20 posts, draft letters and search topics. Nothing in it has been posted or sent. A post may go out only when its page is `ready`.
-- **GitHub:** `uliana-alt/meet-ukraine`, private.
+- **GitHub:** `uliana-alt/meet-ukraine`, public for now (see CLAUDE.md).
 
 ## Decisions and their reasons
 
