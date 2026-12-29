@@ -63,7 +63,9 @@ If two files disagree, `CLAUDE.md` wins.
 - [x] Figures that change, checked on 29 December 2026: online weddings updated to nine months of 2026; for Diia users (24 million) nothing newer was found; exports are for the 2025/26 season
 - [ ] Check the same figures again in the week before the launch
 - [ ] Set the texts to `ready`, build without drafts, check phones, speed and links
-- [ ] The owner chooses a public repository or GitHub Pro, a launch date, and approves the first deployment
+- [x] `meetukraine.com` is connected to GitHub Pages through Cloudflare, with HTTPS (checked on 29 December 2026). Nothing is deployed yet
+- [ ] The owner verifies the domain in the GitHub account settings
+- [ ] The owner chooses a launch date and approves the first deployment. The repository is public for now; before it becomes private, it needs GitHub Pro
 
 Only the privacy page is `ready`, so the published build has that and an almost empty homepage. That is intended.
 
