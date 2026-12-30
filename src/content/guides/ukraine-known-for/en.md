@@ -5,7 +5,7 @@ search:
   title: 'What is Ukraine known for? Grain, engineering, space, music'
   description: 'The country that feeds hundreds of millions gave the world its longest aeroplane, the designer of the first satellite and Carol of the Bells.'
 intro: |-
-  Ukraine feeds hundreds of millions of people around the world. Its engineers built the longest aeroplane in history and opened the way into space for all humanity, the whole world sings its music every December, and its citizens decide for themselves who is in power.
+  Ukraine feeds hundreds of millions of people around the world. Its engineers built the longest aeroplane in history and opened the way into space for all humanity, the whole world sings a Ukrainian carol every December, and its citizens decide for themselves who is in power.
 
   You have already heard, seen and held quite a few Ukrainian things. Here is what is most worth knowing about this country.
 status: ready
@@ -37,7 +37,7 @@ The same city created Mriya, the longest aeroplane in history and the one that l
 
 [The Ukrainians who opened the way into space](../../space/)
 
-## Music that the whole world sings
+## Songs that the whole world sings
 
 You have heard “Carol of the Bells” in the film “Home Alone”, and you hear it every December. It is a Ukrainian song, “Shchedryk” (<span lang="uk">«Щедрик»</span>), and the composer Mykola Leontovych **spent eighteen years perfecting it**. [The story of “Shchedryk”](../../cards/shchedryk/)
 
