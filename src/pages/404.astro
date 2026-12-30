@@ -4,7 +4,7 @@
 import { Font } from 'astro:assets';
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import { siteConfig } from '../../site.config';
-import { getChapters } from '../content';
+import { getCards, getChapters } from '../content';
 import {
   activeLocales,
   defaultLocale,
@@ -15,12 +15,19 @@ import '../styles/global.css';
 import '../styles/sky.css';
 
 const title = useTranslations(defaultLocale)('notFound.title');
+const cards = await Promise.all(
+  activeLocales.map(({ code }) => getCards(code)),
+);
 const languages = await Promise.all(
-  activeLocales.map(async ({ code, dir }) => ({
+  activeLocales.map(async ({ code, dir }, index) => ({
     code,
     dir,
     t: useTranslations(code),
     chapters: (await getChapters(code)).filter(({ shared }) => shared.data.art),
+    // His own card once it is published, until then the card of his painting
+    artist: ['kazimir-malevich', 'black-square'].find((slug) =>
+      cards[index].some((card) => card.slug === slug),
+    ),
   })),
 );
 
@@ -116,12 +123,23 @@ const bars = [
           <path d="M480 172L731 167L735 424L477 429Z" fill="#141210"></path>
         </g>
       </svg>
-      {languages.map(({ code, dir, t, chapters }) => {
+      {languages.map(({ code, dir, t, chapters, artist }) => {
+        const [before, after] = t('notFound.text').split('{artist}');
         const Heading = code === defaultLocale ? 'h1' : 'h2';
         return (
           <section lang={code} dir={dir} data-title={t('notFound.title')}>
             <Heading>{t('notFound.title')}</Heading>
-            <p>{t('notFound.text')}</p>
+            <p>
+              {before}
+              {artist ? (
+                <a href={getRelativeLocaleUrl(code, `cards/${artist}`)}>
+                  {t('notFound.artist')}
+                </a>
+              ) : (
+                t('notFound.artist')
+              )}
+              {after}
+            </p>
             <a class="home" href={getRelativeLocaleUrl(code)}>
               {t('notFound.home')}
             </a>

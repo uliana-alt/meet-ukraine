@@ -168,6 +168,7 @@ export const cardTags = [
   'music',
   'art',
   'farming',
+  'language',
   /** People, tunes and stories that began here and grew up elsewhere. */
   'born',
 ] as const;

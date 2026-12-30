@@ -105,7 +105,7 @@ export const collections = {
       /** The card this one comes straight after in “Read next”. */
       follows: reference('cards').optional(),
       /** What the page is about. Only `famous` ones join the homepage. */
-      kind: z.enum(['famous', 'person', 'story']).default('famous'),
+      kind: z.enum(['famous', 'person', 'story', 'answer']).default('famous'),
       /** The guide that leads to this card. The card links back to it. */
       guide: reference('guides').optional(),
       /** Its place among the cards the homepage shows first. The others take turns. */

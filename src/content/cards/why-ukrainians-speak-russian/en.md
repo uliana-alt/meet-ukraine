@@ -1,0 +1,25 @@
+---
+title: 'Why do some Ukrainians speak Russian at home?'
+description: 'Because their families were forced to change to Russian while Ukraine was ruled from Russia. Now many of them are taking Ukrainian back.'
+search:
+  title: 'Why do some Ukrainians speak Russian at home?'
+intro: |-
+  **Because their families were forced to change to Russian.** For more than two hundred years most of Ukraine was ruled from Russia, first by the empire, then by the Soviet Union. Those rulers banned Ukrainian books, closed schools and punished people who stood up for their language.
+
+  Now people are taking it back. At the start of 2025, 63 per cent spoke Ukrainian at home, and only 13 per cent spoke just Russian.
+status: draft
+---
+
+## How they were forced
+
+In the cities you could not get an education or a good job without Russian. In the 1930s people who wrote and created in Ukrainian **were shot or sent to camps**. To protect their children, parents began to speak Russian to them. The children grew up and spoke the same way to their own.
+
+## Does it make them Russian?
+
+No. In Ireland most people speak English at home, and that has not made them English. It is the same in Ukraine: in 1991 a majority voted for independence **in every region**, whatever language people spoke at home.
+
+## What is changing now
+
+As late as 2020 a quarter of people spoke Russian at home. In five years that share has almost halved: many families have decided to speak Ukrainian, though it is not easy.
+
+Who banned Ukrainian, who saved it, and why did the west of the country keep it best? Read the long story: [How the Ukrainian language survived](../../guides/ukrainian-language/).

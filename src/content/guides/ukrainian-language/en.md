@@ -1,13 +1,13 @@
 ---
-title: 'Why do some Ukrainians speak Russian at home?'
-description: 'How rulers from Russia tried to destroy the Ukrainian language, why many families were forced to change to Russian, and how people are taking back what is theirs.'
+title: 'How the Ukrainian language survived'
+description: 'For three hundred years rulers from Russia banned the Ukrainian language. People wrote in it, taught it, went to prison for it, and kept it alive.'
 search:
-  title: 'Why do some Ukrainians speak Russian at home?'
-  description: 'A short answer and the story behind it: banned books and schools, punishment, force. With a map of native languages and the return of Ukrainian to the home.'
+  title: 'The Ukrainian language: how it survived the bans'
+  description: 'Banned books and schools, the Executed Renaissance, the Holodomor, Russification. With a timeline of bans, a map of native languages and the return of Ukrainian to the home.'
 intro: |
-  Because Ukraine was ruled from Russia for a long time, and those rulers set out to destroy the Ukrainian language. They banned books, closed Ukrainian schools, and punished and exiled people who stood up for their language. In the cities, without Russian, you could neither get an education nor earn a living. Giving up your own language is hard, but many families were forced to change to Russian. They did not stop being Ukrainian families.
+  **The Ukrainian language was banned for three hundred years, and today most people in Ukraine speak it at home.** The country was ruled from Russia for a long time, and those rulers set out to destroy the language: they banned books, closed schools, and punished and exiled people who stood up for it. Many families were forced to change to Russian. They did not stop being Ukrainian families.
 
-  The Russian Empire and the Soviet Union are gone, and Ukrainian is still here. Today most people in the country speak it at home, and more and more families are returning to it. This is how it happened.
+  The Russian Empire and the Soviet Union are gone, and the Ukrainian language has outlived them both. People kept it alive: in the villages, in the west of the country and in books printed abroad. This is their story.
 status: draft
 ---
 
@@ -82,7 +82,7 @@ Kurbas, Kulish, Zerov and Pidmohylnyi were killed **on one day, 3 November 1937*
 
 </aside>
 
-It was harshest in the Kuban, a region inside Russia where **two thirds of the people were of Ukrainian descent**: Ukrainian schools and newspapers there were ordered to change to Russian. Speaking your own language in public became dangerous. From 1938 Russian was compulsory in every school.
+Moscow was cruellest to the Kuban, a region inside Russia where **two thirds of the people were of Ukrainian descent**: it ordered every Ukrainian school and newspaper there to change to Russian. Speaking your own language in public became dangerous. From 1938 Russian was compulsory in every school.
 
 ## School, the factory and new neighbours
 

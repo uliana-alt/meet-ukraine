@@ -24,7 +24,7 @@ const { available } = Astro.props;
 const t = useTranslations(locale);
 const say = await getPronouncer(locale);
 const all = await getCards(locale);
-const groups = (['famous', 'person', 'story'] as const)
+const groups = (['famous', 'person', 'story', 'answer'] as const)
   .map((kind) => ({
     kind,
     // The best-known come first, as on the homepage

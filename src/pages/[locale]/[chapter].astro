@@ -67,7 +67,7 @@ const cards = (await getCards(locale)).filter(
 );
 const stories = cards.filter(({ shared }) => shared.data.kind === 'famous');
 // People and longer stories stand together as small tiles.
-const more = ['person', 'story'].flatMap((kind) =>
+const more = ['person', 'story', 'answer'].flatMap((kind) =>
   cards.filter(({ shared }) => shared.data.kind === kind),
 );
 const say = await getPronouncer(locale);

@@ -1,0 +1,43 @@
+teaser: books
+after: democracy
+kind: answer
+tags: [language]
+sources:
+  - title: 'Від початку повномасштабної війни вдвічі зменшилася частка українців, які вдома розмовляють російською'
+    publisher: 'ZMINA'
+    url: https://zmina.info/news/vid-pochatku-povnomasshtabnoyi-vijny-vdvichi-zmenshylasya-chastka-ukrayincziv-yaki-vdoma-rozmovlyayut-rosijskoyu-kmis/
+    accessed: 2026-12-30
+  - title: 'Циркуляр'
+    publisher: 'ZAXID.NET'
+    url: https://zaxid.net/tsirkulyar_n1290518
+    accessed: 2026-12-30
+  - title: '100 історій про мову: «Рішення моїх батьків перейти на російську не було добровільним»'
+    publisher: 'Іфпортал'
+    url: https://ifportal.net/100-istoriy-pro-movu-rishennia-moikh-batkiv-pereyty-na-rosiysku-ne-bulo-dobrovilnym/
+    accessed: 2026-12-30
+  - title: 'Ukrainization'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CU%5CK%5CUkrainization.htm
+    accessed: 2026-12-30
+  - title: 'Kurbas, Les'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CU%5CKurbasLes.htm
+    accessed: 2026-12-30
+  - title: 'Census of Population 2022, Profile 8: The Irish Language and Education'
+    publisher: 'Central Statistics Office, Ireland'
+    url: https://www.cso.ie/en/releasesandpublications/ep/p-cpp8/censusofpopulation2022profile8-theirishlanguageandeducation/irishlanguageandthegaeltacht/
+    accessed: 2026-12-30
+  - title: '35 років референдуму за незалежність'
+    publisher: 'Слово і діло'
+    url: https://slovoidilo.ua/2026/11/30/infografika/suspilstvo/35-rokiv-referendumu-nezalezhnist-yakoyu-bula-yavka-ta-pidtrymka-rehionax-ukrayiny
+    accessed: 2026-12-30
+read:
+  en:
+    - 'http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CU%5CK%5CUkrainization.htm'
+    - 'http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CU%5CKurbasLes.htm'
+    - 'https://www.cso.ie/en/releasesandpublications/ep/p-cpp8/censusofpopulation2022profile8-theirishlanguageandeducation/irishlanguageandthegaeltacht/'
+  uk:
+    - 'https://zmina.info/news/vid-pochatku-povnomasshtabnoyi-vijny-vdvichi-zmenshylasya-chastka-ukrayincziv-yaki-vdoma-rozmovlyayut-rosijskoyu-kmis/'
+    - 'https://zaxid.net/tsirkulyar_n1290518'
+    - 'https://ifportal.net/100-istoriy-pro-movu-rishennia-moikh-batkiv-pereyty-na-rosiysku-ne-bulo-dobrovilnym/'
+    - 'https://slovoidilo.ua/2026/11/30/infografika/suspilstvo/35-rokiv-referendumu-nezalezhnist-yakoyu-bula-yavka-ta-pidtrymka-rehionax-ukrayiny'
