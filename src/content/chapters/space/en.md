@@ -8,7 +8,7 @@ search:
 intro: |-
   Ukrainians have long had their eyes on the sky. As early as 1483 Yurii Drohobych, who was born in the west of Ukraine, published a book in Rome in which he correctly predicted two eclipses of the Moon. Centuries later, engineers from Ukraine designed the rockets that took humanity into space.
 
-  Serhii Korolov, who was born in Zhytomyr, was in charge of building the rockets that put the first satellite and the first human being into orbit. During the First World War Yurii Kondratyuk, from Poltava, described how to reach the Moon, and that is exactly how the astronauts later got there. And rockets from the city of Dnipro have lifted more than 1,100 spacecraft. Meet these people: one worked out the way to the Moon in a notebook, others built the machine that first welded metal in orbit, and one sang a Ukrainian song up there.
+  Serhii Korolov, who was born in Zhytomyr, was in charge of building the rockets that put the first satellite and the first human being into orbit. During the First World War Yurii Kondratyuk, from Poltava, described how to reach the Moon, and that is exactly how NASA astronauts later got there. And rockets from the city of Dnipro have lifted more than 1,100 spacecraft. Meet these people: one worked out the way to the Moon in a notebook, others built the machine that first welded metal in orbit, and one sang a Ukrainian song up there.
 status: ready
 ---
 
