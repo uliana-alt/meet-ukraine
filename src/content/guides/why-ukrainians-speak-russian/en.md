@@ -13,7 +13,7 @@ status: draft
 
 ## One family from Kharkiv
 
-Liudmyla Tkachenko's mother came from a village in the north to study in Kharkiv, a big city in the east of Ukraine. She spoke as people spoke at home: in Ukrainian. She was given to understand that this was not done here. She should speak “normal”, which meant Russian. Liudmyla's father heard the same. They changed to Russian and raised three daughters in it.
+Liudmyla Tkachenko's mother came from a village in the north to study in Kharkiv, a big city in the east of Ukraine. She spoke as people spoke at home: in Ukrainian. She was given to understand that this was not done here. She should speak “normal”, which meant Russian. Liudmyla's father heard the same. They changed to Russian and spoke it with their three daughters too.
 
 In Grandmother's village, people went on speaking Ukrainian.
 
@@ -56,7 +56,7 @@ Moscow cut this flowering short. In 1933 it was shut down, and many of those who
 
 ## School, the factory and new neighbours
 
-It was not the bans that changed most people's language, but life. Someone from a village came to the city to work or study, and there the institute, the managers and the careers were all in Russian. Ukrainian was called the language of the village. Parents who loved their children chose the language that would make life easier for them.
+It was not the bans that changed most people's language, but life. Someone from a village came to the city to work or study, and there the institute, the managers and the careers were all in Russian. Ukrainian was called the language of the village, and Russian the one that “everyone understands”. Parents who loved their children chose the language that would make life easier for them.
 
 In the school year of 1958/59 only **26.5 per cent of pupils in Kyiv, 4.1 per cent in Kharkiv and 1.2 per cent in Donetsk** were taught in Ukrainian. In 1959 a law let parents choose the language of the school. It sounds like freedom. But without Russian it was hard to get into an institute or a good job, so the choice was not an equal one. Two of the country's best-known writers, Maksym Rylskyi and Mykola Bazhan, spoke out against the law in the press.
 
