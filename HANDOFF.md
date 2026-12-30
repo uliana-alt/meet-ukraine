@@ -198,7 +198,9 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 
 - The owner made the repository public on purpose on 25 December 2026 and will make it private later. GitHub Pages needs it to be public, or a paid plan
 - [ ] Connect `meetukraine.com` to GitHub Pages at the domain registrar and in the repository settings
-- [ ] Add the site to Google Search Console and Bing Webmaster Tools, and send them the sitemap
+- [x] Google Search Console: site added and sitemap sent, 29 December 2026. It said “Couldn’t fetch” at first, which is usual for a new site; look again in about a week
+- [ ] Bing Webmaster Tools: add the site and send the sitemap
+- [ ] Sound for names (the owner asked, 30 December 2026): a native speaker reads `../meet-ukraine-sources/recording-list.md`, then the files are cut and a play button is added beside each pronunciation. No Russian recordings: the one for Korolov in English Wikipedia is Russian
 - [ ] Approve the first deployment
 - [ ] Read the launch plan (`../meet-ukraine-launch/launch-plan.md`) and choose a launch date. Suggested: a quiet opening in April 2027 and a public launch on 20 May
 

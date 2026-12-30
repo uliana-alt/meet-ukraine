@@ -332,7 +332,7 @@ people:
   - {
       word: 'Oleksandr Koshyts',
       ukrainian: 'Олекса́ндр Ко́шиць',
-      say: 'oh-lek-SAHN-dr KOH-shits',
+      say: 'o-lek-SAHNDR KOH-shits',
     }
   - { word: 'Jan Koum', ukrainian: 'Ян Кум', say: 'yahn KOOM' }
   - {
