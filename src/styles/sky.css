@@ -626,8 +626,11 @@
     & svg {
       display: block;
       inline-size: 100%;
-      min-inline-size: 78rem;
       block-size: auto;
+
+      @media (max-width: 64rem) {
+        min-inline-size: 78rem;
+      }
     }
 
     /* Brighter leaves than on a white wall */

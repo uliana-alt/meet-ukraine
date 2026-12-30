@@ -525,6 +525,11 @@ const villageMaps: Record<
     cities: ['kyiv', 'lviv', 'odesa', 'kharkiv'],
     label: 'bilokur.map',
   },
+  'ripyn-map': {
+    village: 'chuhuiv',
+    cities: ['kyiv', 'kharkiv', 'dnipro'],
+    label: 'ripyn.map',
+  },
   'kropyvnytskyi-map': {
     village: 'kropyvnytskyi',
     cities: ['kyiv', 'dnipro'],
@@ -539,6 +544,12 @@ const otherPlaces = [
     name: t('bilokur.village'),
     latitude: 50.218,
     longitude: 32.013,
+  },
+  {
+    slug: 'chuhuiv',
+    name: t('ripyn.town'),
+    latitude: 49.835,
+    longitude: 36.681,
   },
   {
     slug: 'kropyvnytskyi',
@@ -556,6 +567,7 @@ const nameSpots: Record<string, { x: number; y: number; anchor: string }> = {
   dnipro: { x: 28, y: 34, anchor: 'start' },
   petrykivka: { x: -28, y: 14, anchor: 'end' },
   bohdanivka: { x: 24, y: 72, anchor: 'end' },
+  chuhuiv: { x: 20, y: 76, anchor: 'middle' },
   kropyvnytskyi: { x: 0, y: -34, anchor: 'middle' },
 };
 const villageNames = villageMap

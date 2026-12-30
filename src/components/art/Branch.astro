@@ -56,8 +56,10 @@ const edge = (side: 1 | -1) =>
 const wood = `M${edge(-1).join('L')}L${edge(1).reverse().join('L')}Z`;
 const beads = `M${along.map((x) => `${x} ${height(x)}`).join('L')}`;
 
+/** The lion needs the widest gap, between the third and the fifth. */
+const spots = [165, 375, 555, 773, 1010, 1210, 1410, 1610, 1822];
 const places = blossoms.map((html, index) => {
-  const x = 175 + index * 205;
+  const x = spots[index] ?? 0;
   const up = index % 2 === 0;
   return { html, x, y: up ? 116 : 440, up, foot: height(x + 60) };
 });
@@ -76,14 +78,14 @@ const small: Small[] = [
         ]
       : index % 4 === 1
         ? [
-            [twig(84, 'yellow', -1), x - 14, -28, 0],
+            [twig(68, 'yellow', -1), x - 10, -28, 0],
             [
               bud(36, index === 1 ? 'orange' : 'blue', 'yellow'),
               x + 10,
               0,
               -44,
             ],
-            [twig(84, 'yellow', 1), x + 34, 28, 0],
+            [twig(68, 'yellow', 1), x + 30, 28, 0],
           ]
         : [],
   ),
@@ -123,10 +125,10 @@ const small: Small[] = [
           />
         </g>
       ))}
-      <g transform="translate(694 138) scale(.42)">
+      <g transform="translate(652 138) scale(.42)">
         <g class="open" style="--at: 1.1" set:html={lion} />
       </g>
-      <g transform="translate(1524 210) scale(.62)">
+      <g transform="translate(1506 210) scale(.62)">
         <g class="open" style="--at: 1.5" set:html={hedgehog} />
       </g>
     </g>
