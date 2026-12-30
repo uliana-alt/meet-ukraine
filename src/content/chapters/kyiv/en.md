@@ -6,7 +6,7 @@ search:
   title: 'Kyiv on foot: from the Golden Gate to the Dnipro'
   description: 'A walk downhill through Kyiv: metro mosaics, Saint Sophia, the House with Chimaeras, the funicular, the Mohyla Academy and the Paton Bridge.'
 intro: |-
-  **Kyiv** is the capital of Ukraine, a big city on the banks of the Dnipro River. Almost three million people live here, more than in the city of Paris itself. Over a thousand years ago Kyiv was already the capital of a mighty state, Kyivan Rus, long before anyone wrote down the names of Berlin or Moscow. And Anna, the daughter of a prince of Kyiv, became queen of France.
+  **Kyiv** is the capital of Ukraine, a big city on the banks of the Dnipro River. Almost **three million people** live here, more than in the city of Paris itself. Over a thousand years ago Kyiv was already the capital of a mighty state, Kyivan Rus, long before anyone wrote down the names of Berlin or Moscow. And Anna, the daughter of a prince of Kyiv, became queen of France.
 
   Today, in a single day, you can visit a cathedral about a thousand years old, go down into the deepest metro station in Europe and ride a funicular up the green hills. Let us take a walk: from the Golden Gate, the city's ancient entrance, down to the river itself.
 status: ready
