@@ -22,7 +22,7 @@ That helicopter was built by a company called Sikorsky. **It is named after a ma
 
 <!-- photos: sikorsky -->
 
-At nineteen, by now a student at the Kyiv Polytechnic Institute, Sikorsky decided to build a real helicopter, one that could lift a person. He went to Paris to buy the engine. It produced twenty-five horsepower, about as much as a small motorcycle does today. His first helicopter never left the ground. The second, a year later, managed to lift itself, but not a pilot as well.
+At nineteen, by now a student at the Kyiv Polytechnic Institute, Sikorsky decided to build a real helicopter, one that could lift a person. He went to Paris to buy an engine. The engine he brought back had twenty-five horsepower, about as much as a small motorcycle has today. The helicopter he built never left the ground. A year later Sikorsky built a second helicopter. This one could lift its own weight, but not the weight of a pilot.
 
 The idea was sound, but the engines of the time were too weak for it. So **he put the helicopter aside for almost thirty years** and turned to aeroplanes.
 
