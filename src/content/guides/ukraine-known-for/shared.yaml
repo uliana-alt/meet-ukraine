@@ -44,14 +44,6 @@ sources:
     publisher: 'Межа'
     url: https://mezha.ua/articles/10-znakovih-ukrajinskih-filmiv-do-1991-316973/
     accessed: 2026-12-27
-  - title: 'Trembita'
-    publisher: 'Internet Encyclopedia of Ukraine'
-    url: https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrembitaIT.htm
-    accessed: 2026-12-27
-  - title: 'Духові інструменти Гуцульщини'
-    publisher: 'ZAXID.NET'
-    url: https://zaxid.net/duhovi_instrumenti_gutsulshhini_n1448031
-    accessed: 2026-12-27
   - title: 'Statue Statistics'
     publisher: 'National Park Service'
     url: https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm
@@ -64,16 +56,57 @@ sources:
     publisher: 'Укрінформ'
     url: https://www.ukrinform.ua/rubric-culture/3247070-mikola-murasko-ostannij-dzedaj.html
     accessed: 2026-12-30
+  - title: 'Supporting exports of Ukrainian food'
+    publisher: 'World Food Programme'
+    url: https://www.wfp.org/publications/wfp-ukraine-supporting-exports-ukrainian-food
+    accessed: 2026-12-30
+  - title: 'Sputnik Biographies: Sergei P. Korolev'
+    publisher: 'NASA'
+    url: https://www.nasa.gov/history/sputnik/korolev.html
+    accessed: 2026-12-30
+  - title: 'Ukraine’s digital revolution continues with enhanced legal status for e-passports'
+    publisher: 'Atlantic Council'
+    url: https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-digital-revolution-continues-with-enhanced-legal-status-for-e-passports/
+    accessed: 2026-12-30
+  - title: 'Ukraine’s Referendum on Independence and Presidential Election'
+    publisher: 'US Helsinki Commission'
+    url: https://www.csce.gov/publications/ukraine-s-referendum-on-independence-and-presidential-election
+    accessed: 2026-12-30
+  - title: 'Deepest Metro Stations in the World'
+    publisher: 'WorldAtlas'
+    url: https://www.worldatlas.com/society/deepest-metro-stations-in-the-world-58534.html
+    accessed: 2026-12-30
+  - title: 'Україна вперше за багато сезонів поступилася Росії лідерством в експорті олії'
+    publisher: 'Економічна правда'
+    url: https://epravda.com.ua/biznes/ukrajina-vpershe-za-bagato-sezoniv-postupilasya-rosiji-liderstvom-v-eksporti-oliji-825598/
+    accessed: 2026-12-30
+  - title: 'Корольов Сергій Павлович'
+    publisher: 'Енциклопедія Сучасної України'
+    url: https://esu.com.ua/article-5104
+    accessed: 2026-12-30
+  - title: 'Прилетіла ластівочка'
+    publisher: 'ZAXID.NET'
+    url: https://zaxid.net/shhedrik_leontovicha_nevidomi_fakti_pro_ukrayinskogo_kompozitora_n1600910
+    accessed: 2026-12-30
+  - title: 'Електронні паспорти прирівняно до паперових: Закон набув чинності'
+    publisher: 'ЮРЛІГА'
+    url: https://jurliga.ligazakon.net/news/205759_elektronn-pasporti-prirvnyano-do-paperovikh-zakon-nabuv-chinnost
+    accessed: 2026-12-30
+  - title: 'Референдум про незалежність України – як голосували регіони 1 грудня 1991 року'
+    publisher: 'Слово і Діло'
+    url: https://www.slovoidilo.ua/2026/11/30/infografika/suspilstvo/35-rokiv-referendumu-nezalezhnist-yakoyu-bula-yavka-ta-pidtrymka-rehionax-ukrayiny
+    accessed: 2026-12-30
+
 read:
   en:
     - 'https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134'
     - 'https://kyivindependent.com/from-a-ukrainian-village-to-home-alone-carol-of-the-bells'
     - 'https://keyframe.fandor.com/first-and-foremost/'
-    - 'https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrembitaIT.htm'
+    - 'https://www.wfp.org/publications/wfp-ukraine-supporting-exports-ukrainian-food'
     - 'https://news.lockheedmartin.com/2014-09-12-Igor-Sikorsky-s-VS-300-Helicopter-Transformed-Aviation-75-Years-Ago'
   uk:
     - 'https://www.radiosvoboda.org/a/24785846.html'
     - 'https://mezha.ua/articles/10-znakovih-ukrajinskih-filmiv-do-1991-316973/'
-    - 'https://zaxid.net/duhovi_instrumenti_gutsulshhini_n1448031'
+    - 'https://esu.com.ua/article-5104'
     - 'https://24tv.ua/ne_prosto_rozpis_a_vitamin_yakiy_daye_nathnennya_n1169422'
     - 'https://news.telegraf.com.ua/ukr/ukraina/2025-06-13/5911909-podorozh-nibi-na-inshu-planetu-de-v-ukraini-znayti-naydovshu-pecheru-svitu-z-labirintami-y-ozerami'

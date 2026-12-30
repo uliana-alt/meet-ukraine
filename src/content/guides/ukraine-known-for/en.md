@@ -19,6 +19,8 @@ In 2021 Ukraine fed about 400 million people beyond its borders, **one in every 
 
 The secret is chornozem, a deep, dark and very fertile soil. Ukraine's black soils cover an area larger than Italy, and the ancient Athenians were already eating bread made from grain grown here. [How Ukraine became a breadbasket](../../land/)
 
+See for yourself: [Supporting exports of Ukrainian food](https://www.wfp.org/publications/wfp-ukraine-supporting-exports-ukrainian-food), World Food Programme.
+
 ## Engineering that took people into the sky
 
 When a helicopter rescues someone at sea, there is a Kyivan to thank: Igor Sikorsky. He was born in Kyiv and built his first helicopter there. His later helicopters were **the first in the world to go into mass production**.
@@ -29,6 +31,8 @@ Kyiv is also the birthplace of Mriya, the longest aeroplane in history and the o
 
 [From Sikorsky to Mriya: aviation in Ukraine](../../air/)
 
+See for yourself: [Igor Sikorsky’s helicopter transformed aviation](https://news.lockheedmartin.com/2014-09-12-Igor-Sikorsky-s-VS-300-Helicopter-Transformed-Aviation-75-Years-Ago), Lockheed Martin.
+
 ## The way to space
 
 **The first satellite and the first human being** travelled into orbit on rockets created under Serhii Korolov, who was born in Zhytomyr. The first welding in space was done with a machine made in Kyiv. And rockets from the city of Dnipro have carried more than 1,100 spacecraft into orbit.
@@ -37,6 +41,8 @@ Kyiv is also the birthplace of Mriya, the longest aeroplane in history and the o
 
 [The Ukrainians who opened the way to space](../../space/)
 
+See for yourself: [The life of Serhii Korolov](https://www.nasa.gov/history/sputnik/korolev.html), NASA.
+
 ## Songs that the whole world sings
 
 You hear “Carol of the Bells” every December, and you may remember it from the film “Home Alone”. It is a Ukrainian song called “Shchedryk” (<span lang="uk">«Щедрик»</span>). The composer Mykola Leontovych **spent eighteen years perfecting it**. [The story of “Shchedryk”](../../cards/shchedryk/)
@@ -44,6 +50,8 @@ You hear “Carol of the Bells” every December, and you may remember it from t
 <!-- media: shchedryk-dnipro -->
 
 “Hava Nagila”, a favourite at Jewish weddings, has its roots in Ukraine too. The tune comes from Sadhora, now part of the city of Chernivtsi. [The story of “Hava Nagila”](../../cards/hava-nagila/)
+
+See for yourself: [From a Ukrainian village to “Home Alone”](https://kyivindependent.com/from-a-ukrainian-village-to-home-alone-carol-of-the-bells), The Kyiv Independent.
 
 ## Art, from painted eggs to the “Black Square”
 
@@ -55,6 +63,8 @@ Before Easter, Ukrainians make pysanky, decorated eggs. They draw a pattern in h
 
 [Artists worth knowing](../../art/)
 
+See for yourself: [Pysanka, the Ukrainian art of decorating eggs](https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134), UNESCO.
+
 ## A government in your phone
 
 Ukraine was **the first country in the world to make a passport on your phone as valid as a paper one**. In the Diia app, Ukrainians can register the birth of a child, sell a car and even get married.
@@ -62,6 +72,8 @@ Ukraine was **the first country in the world to make a passport on your phone as
 <!-- art: phone -->
 
 You may have something with Ukrainian roots on your own phone: Jan Koum, one of the two founders of WhatsApp, grew up near Kyiv. [A country that fits in your phone](../../digital/)
+
+See for yourself: [Ukraine gives e-passports full legal status](https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-digital-revolution-continues-with-enhanced-legal-status-for-e-passports/), Atlantic Council.
 
 ## Freedom that people stand up for
 
@@ -71,10 +83,14 @@ In 1991 **more than ninety per cent** of voters chose independence, with a major
 
 [From the Cossack council to the Maidan](../../democracy/)
 
+See for yourself: [Ukraine’s referendum on independence](https://www.csce.gov/publications/ukraine-s-referendum-on-independence-and-presidential-election), US Helsinki Commission.
+
 ## Records
 
 - **The largest country** entirely in Europe
 - **The deepest metro station in Europe**, Arsenalna in Kyiv. It is so deep that the Statue of Liberty would fit inside, pedestal and all
 - **The longest gypsum cave in the world**, Optymistychna
+
+See for yourself: [The deepest metro stations in the world](https://www.worldatlas.com/society/deepest-metro-stations-in-the-world-58534.html), WorldAtlas.
 
 How old is Ukraine, and what are its cities like? Read [“Ukraine in the world”](../../overview/).

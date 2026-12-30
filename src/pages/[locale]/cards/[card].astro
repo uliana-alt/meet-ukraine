@@ -9,6 +9,7 @@ import FactList from '../../../components/FactList.astro';
 import Media from '../../../components/Media.astro';
 import Photo from '../../../components/Photo.astro';
 import Timeline from '../../../components/Timeline.astro';
+import ReadNext from '../../../components/ReadNext.astro';
 import SourceList from '../../../components/SourceList.astro';
 import {
   getCards,
@@ -100,16 +101,12 @@ const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
       />
     </div>
   </article>
-  <nav class="wrap" aria-label={t('chapter.label')}>
-    {guide && (
-      <p>
-        <a href={getRelativeLocaleUrl(locale, `guides/${guide.slug}`)}>
-          {guide.text.data.title}
-        </a>
-      </p>
-    )}
-    <p>
-      <a href={getRelativeLocaleUrl(locale)}>{t('chapter.all')}</a>
+  {guide && (
+    <p class="wrap">
+      <a href={getRelativeLocaleUrl(locale, `guides/${guide.slug}`)}>
+        {guide.text.data.title}
+      </a>
     </p>
-  </nav>
+  )}
+  <ReadNext path={`cards/${card.slug}`} locale={locale} />
 </BaseLayout>

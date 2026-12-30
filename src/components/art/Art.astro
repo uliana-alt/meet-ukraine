@@ -18,6 +18,7 @@ import { icons, type IconName } from './icons';
 import { rus } from './rus';
 import { bellTower, cathedral, church, glints, trees } from './lavra';
 import { areas, outlines } from './outlines';
+import { ear } from './wheat';
 import { planePath } from './planes';
 import { rocketPaths, type RocketName } from './rockets';
 
@@ -472,15 +473,6 @@ const guards = Array.from({ length: 34 }, (_, i) => {
     r: 6 + (i % 3),
   };
 });
-
-/** One ear of wheat, growing up from 0,0: pairs of grains, a tip and beards. */
-const ear = [
-  ...[0, 1, 2, 3, 4, 5].map((i) => {
-    const y = -9 - i * 5.5;
-    return `M0 ${y}C-6 ${y - 1} -7 ${y - 7} -4 ${y - 10}C-1 ${y - 8} 0 ${y - 4} 0 ${y}C6 ${y - 1} 7 ${y - 7} 4 ${y - 10}C1 ${y - 8} 0 ${y - 4} 0 ${y}Z`;
-  }),
-  'M0 -40C-3 -45 -2 -50 0 -53C2 -50 3 -45 0 -40Z',
-].join('');
 
 /** Grass roots, each a wavy line that grows down into the soil. */
 const roots = Array.from({ length: 24 }, (_, i) => {

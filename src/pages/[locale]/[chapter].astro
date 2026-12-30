@@ -11,6 +11,7 @@ import CardTeaser from '../../components/CardTeaser.astro';
 import FactList from '../../components/FactList.astro';
 import Media from '../../components/Media.astro';
 import Photo from '../../components/Photo.astro';
+import ReadNext from '../../components/ReadNext.astro';
 import SourceList from '../../components/SourceList.astro';
 import {
   getCards,
@@ -21,16 +22,16 @@ import {
   splitSections,
 } from '../../content';
 import { artAfterText, pinnedArt } from '../../content/schemas';
-import { localePaths, useTranslations } from '../../i18n';
+import { localePaths } from '../../i18n';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 export async function getStaticPaths() {
   const pages = await Promise.all(
     (await localePaths()).map(async ({ params: { locale } }) => {
       const chapters = await getChapters(locale);
-      return chapters.map((chapter, index) => ({
+      return chapters.map((chapter) => ({
         params: { locale, chapter: chapter.slug },
-        props: { chapter, next: chapters[index + 1] },
+        props: { chapter },
       }));
     }),
   );
@@ -38,8 +39,7 @@ export async function getStaticPaths() {
 }
 
 const { locale } = Astro.params;
-const { chapter, next } = Astro.props;
-const t = useTranslations(locale);
+const { chapter } = Astro.props;
 const {
   title,
   heading = title,
@@ -240,16 +240,5 @@ const shownFacts = (art: string | undefined, facts: { id: string }[]) =>
       </ul>
     </section>
   )}
-  <nav class="wrap onward" aria-label={t('chapter.label')}>
-    {next && (
-      <p>
-        <a href={getRelativeLocaleUrl(locale, next.slug)}>
-          {t('chapter.next')}: {next.text.data.title}
-        </a>
-      </p>
-    )}
-    <p>
-      <a href={getRelativeLocaleUrl(locale)}>{t('chapter.all')}</a>
-    </p>
-  </nav>
+  <ReadNext path={chapter.slug} locale={locale} />
 </BaseLayout>

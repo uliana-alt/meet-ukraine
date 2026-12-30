@@ -1,0 +1,29 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { getReadingOrder } from '../content';
+import { pageAfter } from '../content/reading-order';
+import { useTranslations } from '../i18n';
+
+interface Props {
+  /** The address of the page this stands on, after the language. */
+  path: string;
+  locale: string;
+}
+
+const { path, locale } = Astro.props;
+const t = useTranslations(locale);
+const next = pageAfter(await getReadingOrder(locale), path);
+---
+
+{next && (
+  <nav class="read-next" aria-labelledby="read-next">
+    <div>
+      <p id="read-next">{t('next.label')}</p>
+      <a href={getRelativeLocaleUrl(locale, next.path)}>{next.title}</a>
+      <p>{next.description}</p>
+    </div>
+    <svg viewBox="0 0 48 48" aria-hidden="true">
+      <path d="M6 24h34M26 10l14 14-14 14" />
+    </svg>
+  </nav>
+)}

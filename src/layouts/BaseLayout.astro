@@ -4,6 +4,7 @@ import { siteConfig } from '../../site.config';
 import { Font } from 'astro:assets';
 import { getPrivacy } from '../content';
 import { hasPreview, previewId } from '../content/previews';
+import Horizon from '../components/Horizon.astro';
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
 import {
   activeLocales,
@@ -168,9 +169,13 @@ const structuredData = {
     </main>
     {privacy && (
       <footer class="site">
+        <a href={`${getRelativeLocaleUrl(locale)}#chapters`}>
+          {t('chapter.all')}
+        </a>
         <a href={getRelativeLocaleUrl(locale, 'privacy')}>
           {privacy.data.title}
         </a>
+        <Horizon />
       </footer>
     )}
     {countsVisits && (

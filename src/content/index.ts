@@ -257,6 +257,33 @@ export async function getGuides(locale: string) {
   );
 }
 
+/**
+ * Every page to read in one language, one after another: the guides, the
+ * chapters, then the cards in the order of the chapters they follow.
+ */
+export async function getReadingOrder(locale: string) {
+  const [guides, chapters, cards] = await Promise.all([
+    getGuides(locale),
+    getChapters(locale),
+    getCards(locale),
+  ]);
+  const order = new Map(
+    (await getCollection('chapters')).map(({ id, data }) => [id, data.order]),
+  );
+  const place = ({ shared }: Card) =>
+    order.get(shared.data.after?.id ?? '') ?? Infinity;
+  const sorted = [...cards].sort(
+    (a, b) =>
+      (place(a) === place(b) ? 0 : place(a) - place(b)) ||
+      a.slug.localeCompare(b.slug, 'en'),
+  );
+  return [...guides, ...chapters, ...sorted].map(({ text }) => ({
+    path: pathOf(text),
+    title: text.data.title,
+    description: text.data.description,
+  }));
+}
+
 export type Chapter = Awaited<ReturnType<typeof getChapters>>[number];
 export type Card = Awaited<ReturnType<typeof getCards>>[number];
 

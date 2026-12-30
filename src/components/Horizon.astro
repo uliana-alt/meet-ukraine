@@ -1,0 +1,52 @@
+---
+/* The foot of every page: a field of wheat at night, with Mriya and the first satellite above. */
+import { planePath } from './art/planes';
+import { ear, rows, width } from './art/wheat';
+
+const strips = Array.from({ length: 8 }, (_, i) => i * width);
+const stars = Array.from({ length: 22 }, (_, i) => ({
+  cx: (i * 157 + (i % 5) * 61) % 420,
+  cy: (i * 43 + (i % 3) * 37) % 165,
+  r: 0.8 + (i % 3) * 0.5,
+}));
+---
+
+<svg class="horizon-sky" viewBox="0 0 420 170" aria-hidden="true">
+  {stars.map((star) => (
+    <circle {...star} />
+  ))}
+  <g class="satellite">
+    <path d="M-6 6L-62 42M-3 10L-50 56M-11 0L-72 20M3 11L-32 62" />
+    <circle r="12" />
+  </g>
+  <g class="aircraft">
+    <path d={planePath('mriya')} transform="rotate(68)" />
+  </g>
+</svg>
+<svg
+  class="horizon-wheat"
+  viewBox={`0 0 ${strips.length * width} 150`}
+  preserveAspectRatio="xMidYMax slice"
+  aria-hidden="true"
+>
+  <defs>
+    <path id="wheat-ear" d={ear}></path>
+    {rows.map((row, index) => (
+      <g id={`wheat-row-${index}`}>
+        {row.map(({ x, y, lean }) => (
+          <g transform={`translate(${x} ${y}) rotate(${lean})`}>
+            <path d="M-1 -10H1V110H-1Z" />
+            <use href="#wheat-ear" />
+          </g>
+        ))}
+      </g>
+    ))}
+  </defs>
+  {rows.map((_, index) => (
+    <g class="row">
+      {strips.map((x) => (
+        <use href={`#wheat-row-${index}`} x={x} />
+      ))}
+    </g>
+  ))}
+</svg>

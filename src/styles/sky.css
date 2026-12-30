@@ -34,13 +34,172 @@
     font-size: 1.0625rem;
   }
 
+  /* The way on, at the end of every page to read: the whole band is the link */
+  & .read-next {
+    position: relative;
+    display: flex;
+    gap: var(--space-m);
+    align-items: center;
+    justify-content: space-between;
+    padding: clamp(2rem, 5vw, 3.5rem) var(--bar);
+    background: var(--sun);
+    color: var(--ink);
+
+    & p {
+      max-inline-size: 44rem;
+      margin: 0;
+      font-size: 1.25rem;
+      line-height: 1.45;
+    }
+
+    & #read-next {
+      font-size: 1.375rem;
+      font-weight: 700;
+    }
+
+    & a {
+      display: block;
+      margin-block: 0.4rem 0.75rem;
+      color: inherit;
+      font-family: var(--font-heading);
+      font-size: clamp(2.25rem, 6vw, 4rem);
+      line-height: 1.1;
+      text-decoration: none;
+      text-wrap: balance;
+    }
+
+    & a::after {
+      position: absolute;
+      inset: 0;
+      content: '';
+    }
+
+    & a:focus-visible {
+      outline: none;
+    }
+
+    & a:focus-visible::after {
+      outline: 4px solid var(--ink);
+      outline-offset: -0.75rem;
+    }
+
+    & svg {
+      flex: none;
+      inline-size: clamp(3.5rem, 9vw, 6.5rem);
+      padding: clamp(0.75rem, 2vw, 1.5rem);
+      border-radius: 50%;
+      background: var(--night);
+      transition: transform 0.2s;
+      fill: none;
+      stroke: #fff;
+      stroke-width: 4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    &:hover a {
+      text-decoration: underline;
+      text-decoration-thickness: 0.06em;
+    }
+
+    &:hover svg {
+      transform: translateX(0.5rem);
+    }
+
+    &:dir(rtl) svg {
+      scale: -1 1;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      & svg {
+        transition: none;
+      }
+    }
+  }
+
   & footer.site {
-    padding: var(--space-m) var(--bar);
-    background: var(--night);
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 2rem;
+    align-content: start;
+    align-items: start;
+    min-block-size: 19rem;
+    padding: 2rem var(--bar);
+    overflow: clip;
+    background: linear-gradient(var(--night) 45%, #1c4a8f);
     color: #fff;
 
     & a {
       color: inherit;
+    }
+  }
+
+  & .horizon-sky {
+    position: absolute;
+    inset-block-start: 3.25rem;
+    inset-inline-end: var(--bar);
+    inline-size: min(75%, 19rem);
+    overflow: visible;
+    fill: #fff;
+
+    @media (min-width: 40rem) {
+      inset-block-start: 1rem;
+      inline-size: 26rem;
+    }
+
+    & circle {
+      opacity: 0.7;
+    }
+
+    & .satellite {
+      transform: translate(358px, 36px);
+      animation: orbit 24s linear infinite;
+    }
+
+    & .satellite circle {
+      opacity: 1;
+      fill: #dbe8f8;
+    }
+
+    & .satellite path {
+      stroke: #dbe8f8;
+      stroke-width: 1.5;
+    }
+
+    & .aircraft {
+      transform: translate(130px, 104px);
+      animation: climb 24s linear infinite;
+    }
+  }
+
+  & .horizon-wheat {
+    position: absolute;
+    inset-block-end: 0;
+    inset-inline: 0;
+    inline-size: 100%;
+    block-size: 9rem;
+
+    & .row {
+      fill: #a5650f;
+      transform-origin: 50% 100%;
+      animation: sway 6s ease-in-out infinite alternate;
+    }
+
+    & .row:nth-of-type(2) {
+      fill: #d98f1f;
+      animation-duration: 7.5s;
+    }
+
+    & .row:nth-of-type(3) {
+      fill: var(--sun);
+      animation-duration: 5s;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    & :is(.horizon-sky, .horizon-wheat) g {
+      animation: none;
     }
   }
 
@@ -2721,7 +2880,7 @@
 
   /* The map and the list of pronunciations */
   & .guide-page {
-    padding-block: 10svh;
+    padding-block: 10svh 3rem;
 
     & h1 {
       margin-block: 0 0.4em;
@@ -3385,7 +3544,7 @@
   }
 
   & .card-page {
-    padding-block: 12svh;
+    padding-block: 12svh 3rem;
     background: linear-gradient(var(--night) 70%, var(--day));
     color: #fff;
   }
@@ -3526,5 +3685,56 @@
 @keyframes reach {
   from {
     clip-path: inset(0 100% 0 0);
+  }
+}
+
+@keyframes sway {
+  from {
+    transform: skewX(-1.5deg);
+  }
+
+  to {
+    transform: skewX(1.5deg);
+  }
+}
+
+/* Both only ever climb, then start again out of sight. The satellite stays ahead. */
+@keyframes climb {
+  from {
+    transform: translate(-20px, 180px);
+  }
+
+  0%,
+  100% {
+    opacity: 0;
+  }
+
+  8%,
+  88% {
+    opacity: 1;
+  }
+
+  to {
+    transform: translate(400px, 10px);
+  }
+}
+
+@keyframes orbit {
+  from {
+    transform: translate(190px, 78px);
+  }
+
+  0%,
+  100% {
+    opacity: 0;
+  }
+
+  8%,
+  88% {
+    opacity: 1;
+  }
+
+  to {
+    transform: translate(570px, -42px);
   }
 }

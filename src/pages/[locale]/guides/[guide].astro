@@ -1,9 +1,9 @@
 ---
-import { getRelativeLocaleUrl } from 'astro:i18n';
 import Intro from '../../../components/Intro.astro';
 import Album from '../../../components/Album.astro';
 import Media from '../../../components/Media.astro';
 import Art from '../../../components/art/Art.astro';
+import ReadNext from '../../../components/ReadNext.astro';
 import SourceList from '../../../components/SourceList.astro';
 import { icons } from '../../../components/art/icons';
 import {
@@ -13,7 +13,7 @@ import {
   splitSections,
 } from '../../../content';
 import { markDifferences } from '../../../content/differences';
-import { localePaths, useTranslations } from '../../../i18n';
+import { localePaths } from '../../../i18n';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 
 export async function getStaticPaths() {
@@ -30,7 +30,6 @@ export async function getStaticPaths() {
 
 const { locale } = Astro.params;
 const { guide } = Astro.props;
-const t = useTranslations(locale);
 const { title, description, intro, search, status } = guide.text.data;
 const facts = guide.shared.data.facts.map(({ id }) => id);
 const say = await getPronouncer(locale);
@@ -117,8 +116,6 @@ const sections = (plan ?? []).map(({ art, tiles }, index) => {
       read={guide.shared.data.read}
       locale={locale}
     />
-    <p>
-      <a href={getRelativeLocaleUrl(locale)}>{t('chapter.all')}</a>
-    </p>
   </article>
+  <ReadNext path={`guides/${guide.slug}`} locale={locale} />
 </BaseLayout>
