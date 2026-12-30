@@ -6,20 +6,20 @@ search:
 intro: |-
   **Because their families were forced to change to Russian.** For more than two hundred years most of Ukraine was ruled from Russia, first by the empire, then by the Soviet Union. Those rulers banned Ukrainian books, closed schools and punished people who stood up for their language.
 
-  Now people are taking it back. At the start of 2025, 63 per cent spoke Ukrainian at home, and only 13 per cent spoke just Russian.
+  Now people are taking it back. At the start of 2025, 63 per cent spoke Ukrainian at home, and only 13 per cent spoke Russian alone.
 status: draft
 ---
 
 ## How they were forced
 
-In the cities you could not get an education or a good job without Russian. In the 1930s people who wrote and created in Ukrainian **were shot or sent to camps**. To protect their children, parents began to speak Russian to them. The children grew up and spoke the same way to their own.
+In the cities you could not get an education or a good job without Russian. In the 1930s people who wrote and created in Ukrainian **were shot or sent to camps**. To protect their children, parents began to speak Russian to them. Those children grew up and spoke Russian to children of their own.
 
 ## Does it make them Russian?
 
-No. In Ireland most people speak English at home, and that has not made them English. It is the same in Ukraine: in 1991 a majority voted for independence **in every region**, whatever language people spoke at home.
+No. In Ireland most people speak English at home, and that has not made them English. It is the same in Ukraine: in 1991 a majority voted for independence **in every region**, whatever language was spoken there at home.
 
 ## What is changing now
 
-As late as 2020 a quarter of people spoke Russian at home. In five years that share has almost halved: many families have decided to speak Ukrainian, hard as it is for an adult to change the language of everyday life.
+As late as 2020 a quarter of people spoke Russian at home. Within five years that share had almost halved: many families have decided to speak Ukrainian, hard as it is for an adult to change the language of everyday life.
 
-Who banned Ukrainian, who saved it, and why did the west of the country keep it best? Read the long story: [How the Ukrainian language survived](../../guides/ukrainian-language/).
+Who banned Ukrainian, who saved it, and why did the west of the country keep it best? Read the fuller explanation: [How the Ukrainian language survived](../../guides/ukrainian-language/).
