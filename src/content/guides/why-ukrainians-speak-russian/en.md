@@ -33,7 +33,9 @@ In the nineteenth century most of Ukraine was under the rule of the Russian Empi
 
 In 1863 the interior minister of the Russian Empire, Valuev, ordered a halt to the printing of Ukrainian textbooks, religious books and books for ordinary people. In 1876 Tsar Alexander II went further. He banned bringing in Ukrainian books from abroad, staging plays in Ukrainian and teaching in it at school.
 
-The following year not one Ukrainian book appeared. And people were punished for caring about things Ukrainian: a Kyiv newspaper and a learned society were closed, and Mykhailo Drahomanov and others were dismissed from Kyiv University. The tsar ordered Drahomanov himself and Pavlo Chubynskyi, who studied folk songs, to be sent out of Ukraine as “dangerous agitators”. **Chubynskyi wrote the words that are now the national anthem of Ukraine.** And Drahomanov went abroad and in 1878 defended the Ukrainian language at a literary congress in Paris. The bans lasted almost thirty years.
+The following year not one Ukrainian book appeared. And people who worked for Ukrainian culture were punished. In Kyiv a newspaper and a learned society were closed, and several teachers were dismissed from the university. The tsar ordered two scholars to be sent out of Ukraine as “dangerous agitators”.
+
+One was Pavlo Chubynskyi, who collected folk songs and customs. **He wrote the words that are now the national anthem of Ukraine.** The other was Mykhailo Drahomanov, a historian at Kyiv University. He went abroad, and in 1878, at an international literary congress in Paris, he told writers that a whole language had been banned in the Russian Empire. The bans lasted almost thirty years.
 
 People went on writing in Ukrainian. The main place where it could be printed freely was Lviv, which was then under Austrian rule.
 
