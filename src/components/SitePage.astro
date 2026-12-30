@@ -1,0 +1,39 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { siteConfig } from '../../site.config';
+import { useTranslations } from '../i18n';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+/** A page about the site itself. Its text is in `src/content/pages`. */
+interface Props {
+  path: string;
+  locale: string;
+  text: CollectionEntry<'pages'>;
+  available: string[];
+}
+
+const { path, locale, text, available } = Astro.props;
+const t = useTranslations(locale);
+const { title, description, intro, status } = text.data;
+---
+
+<BaseLayout
+  locale={locale}
+  title={title}
+  description={description}
+  path={path}
+  available={available}
+  draft={status === 'draft'}
+>
+  <article class="wrap guide-page">
+    <h1>{title}</h1>
+    <p class="intro">{intro}</p>
+    <Fragment set:html={text.rendered?.html} />
+    {siteConfig.contact && (
+      <p>
+        {t('contact.write')}{' '}
+        <a href={`mailto:${siteConfig.contact}`}>{siteConfig.contact}</a>
+      </p>
+    )}
+  </article>
+</BaseLayout>

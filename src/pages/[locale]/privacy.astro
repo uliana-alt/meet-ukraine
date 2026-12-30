@@ -1,45 +1,10 @@
 ---
-import { siteConfig } from '../../../site.config';
-import { getPrivacy } from '../../content';
-import { localePaths, useTranslations } from '../../i18n';
-import BaseLayout from '../../layouts/BaseLayout.astro';
+import SitePage from '../../components/SitePage.astro';
+import { getSitePagePaths } from '../../content/site-pages';
 
-export async function getStaticPaths() {
-  const pages = await Promise.all(
-    (await localePaths()).map(async ({ params }) => {
-      const text = await getPrivacy(params.locale);
-      return text ? [{ params, props: { text } }] : [];
-    }),
-  );
-  const available = pages.flat().map(({ params }) => params.locale);
-  return pages
-    .flat()
-    .map(({ params, props }) => ({ params, props: { ...props, available } }));
-}
+export const getStaticPaths = () => getSitePagePaths('privacy');
 
 const { locale } = Astro.params;
-const { text, available } = Astro.props;
-const t = useTranslations(locale);
-const { title, description, intro, status } = text.data;
 ---
 
-<BaseLayout
-  locale={locale}
-  title={title}
-  description={description}
-  path="privacy"
-  available={available}
-  draft={status === 'draft'}
->
-  <article class="wrap guide-page">
-    <h1>{title}</h1>
-    <p class="intro">{intro}</p>
-    <Fragment set:html={text.rendered?.html} />
-    {siteConfig.contact && (
-      <p>
-        {t('privacy.contact')}{' '}
-        <a href={`mailto:${siteConfig.contact}`}>{siteConfig.contact}</a>
-      </p>
-    )}
-  </article>
-</BaseLayout>
+<SitePage path="privacy" locale={locale} {...Astro.props} />

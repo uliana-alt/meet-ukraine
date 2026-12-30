@@ -51,6 +51,7 @@ If two files disagree, `CLAUDE.md` wins.
 
 - [x] The owner approved the Ukrainian texts of all 17 pages (29 December 2026)
 - [x] The owner approved the pronunciation page (29 December 2026)
+- [ ] The page `terms` (using our texts and drawings with a link to us) is a draft: the owner has to read it, then set `status: ready` in both languages
 - [x] The owner approved the new paragraph about videos in `privacy` (29 December 2026)
 - [x] The map page is hidden for now, at the owner's request (29 December 2026). To bring it back, set `showMap: true` in `site.config.ts`
 - [x] The owner confirmed the facts of the first 17 pages and of the homepage records on 29 December 2026. The facts of later pages are still `verified: false`

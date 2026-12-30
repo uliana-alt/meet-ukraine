@@ -1,0 +1,10 @@
+---
+import SitePage from '../../components/SitePage.astro';
+import { getSitePagePaths } from '../../content/site-pages';
+
+export const getStaticPaths = () => getSitePagePaths('terms');
+
+const { locale } = Astro.params;
+---
+
+<SitePage path="terms" locale={locale} {...Astro.props} />

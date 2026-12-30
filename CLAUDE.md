@@ -170,7 +170,7 @@ Each page has its own title, description and social preview image in its languag
 
 - Whether the repository later moves from the personal account to an NGO one. For now it is `uliana-alt/meet-ukraine`. The owner made it public on purpose on 25 December 2026 and will make it private later (said on 29 December 2026). Do not change its visibility yourself. While it is public, everything pushed can be read by anyone.
 - Final chapter order and titles.
-- Licences for the code and for the content.
+- A licence for the code. For the content the owner chose free use with a link to us (30 December 2026): the page `terms`, a draft until the owner approves its text, including use for profit.
 
 ## Working style
 

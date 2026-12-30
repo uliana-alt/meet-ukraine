@@ -472,3 +472,11 @@ export async function getPrivacy(locale: string) {
     );
   return ready || siteConfig.includeDrafts ? text : undefined;
 }
+
+/** How others may use the texts and drawings. */
+export async function getTerms(locale: string) {
+  const text = await getEntry('pages', `terms/${locale}`);
+  return text?.data.status === 'ready' || siteConfig.includeDrafts
+    ? text
+    : undefined;
+}
