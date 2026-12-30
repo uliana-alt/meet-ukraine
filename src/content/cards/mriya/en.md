@@ -19,7 +19,7 @@ To bear such a weight, the aeroplane was given thirty-two wheels: seven pairs on
 
 ## Why “Mriya”
 
-The aeroplane was very nearly called “Liudmyla”, to make a pair with “Ruslan”. Another word was chosen instead, a Ukrainian one (<span lang="uk">«Мрія»</span>), and it was the chief designer, Petro Balabuiev, who chose it. At the time that was a bold step: Mriya became **the first Soviet aeroplane with a Ukrainian name**.
+The aeroplane was very nearly called “Liudmyla”, to make a pair with “Ruslan”. But the chief designer, Petro Balabuiev, gave it a Ukrainian name instead: Mriya (<span lang="uk">«Мрія»</span>). At the time that was a bold step. It became **the first Soviet aeroplane with a Ukrainian name**.
 
 ## The first flight
 
