@@ -431,6 +431,9 @@
       /* The title ends before the map begins */
       & h1 {
         font-size: min(5.6vw, 5rem);
+        /* A long heading takes two lines and never runs onto the map */
+        max-inline-size: 42vw;
+        text-wrap: balance;
       }
 
       & .home-map {
