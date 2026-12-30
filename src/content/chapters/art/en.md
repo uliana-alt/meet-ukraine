@@ -164,7 +164,7 @@ Narbut's hundred karbovantsi **came into use on 5 January 1918**. The banknote i
 
 <!-- photos: karbovanets-1917 -->
 
-The trident in the middle of the note is about a thousand years old. It was the sign of Volodymyr the Great, the prince of Kyiv, who stamped it on his coins.
+The trident in the middle of the note is about a thousand years old. It was the sign of Volodymyr the Great, the ruler of Kyiv, who stamped it on his coins.
 
 <!-- photos: volodymyr-coin -->
 

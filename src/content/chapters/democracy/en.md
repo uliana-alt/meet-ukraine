@@ -28,7 +28,7 @@ Where did they get this habit? Let us start with the land. Beneath Ukrainians' f
 
 In a Ukrainian village, each family farmed its own plot. And when the peasants rose alongside the Cossacks in 1648, serfdom was abolished in the Cossack state. People who are masters of their own field want to be masters of their own town and their own country too. That is why Ukrainians say democracy is in their blood.
 
-The dates bear it out. In 1068 the people of Kyiv met at a viche, a public assembly, threw out Prince Iziaslav and put another man on the throne. Later, one Ukrainian town after another received the right to its own council and its own court. This was called Magdeburg law, because the German city of Magdeburg was the first to live by it. From there it spread across Central and Eastern Europe. London, Vienna and New York governed themselves under charters of their own. **Here is when some famous cities won the right to run their own affairs.**
+The dates bear it out. In 1068 the people of Kyiv met at a viche, a public assembly, threw out their ruler, Iziaslav, and put another man on the throne. Later, one Ukrainian town after another received the right to its own council and its own court. This was called Magdeburg law, because the German city of Magdeburg was the first to live by it. From there it spread across Central and Eastern Europe. London, Vienna and New York governed themselves under charters of their own. **Here is when some famous cities won the right to run their own affairs.**
 
 | Year                        | City      | What it received                      |
 | :-------------------------- | :-------- | :------------------------------------ |
@@ -47,7 +47,7 @@ By the early 1640s most towns in Ukraine west of the Dnipro River lived by Magde
 
 | What happened                                             | In Ukraine                                          | Around the world                                           |
 | :-------------------------------------------------------- | :-------------------------------------------------- | :--------------------------------------------------------- |
-| Subjects get the better of their ruler                    | **1068**, the Kyiv viche threw out Prince Iziaslav  | England: 1215, the barons made the king accept Magna Carta |
+| Subjects get the better of their ruler                    | **1068**, the Kyiv viche threw out Iziaslav         | England: 1215, the barons made the king accept Magna Carta |
 | A ruler's power is limited in writing, article by article | **1710**, Pylyp Orlyk's treaty                      | United States: 1787, Poland: 1791                          |
 | Women win the vote in national elections                  | **1917**, a law of the Central Rada, the parliament | United States: 1920, France: 1944, Switzerland: 1971       |
 
