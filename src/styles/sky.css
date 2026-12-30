@@ -137,7 +137,7 @@
 
   & .horizon-sky {
     position: absolute;
-    inset-block-start: 3.25rem;
+    inset-block-start: 4rem;
     inset-inline-end: var(--bar);
     inline-size: min(75%, 19rem);
     overflow: visible;
@@ -153,7 +153,7 @@
     }
 
     & .satellite {
-      transform: translate(358px, 36px);
+      transform: translate(300px, 30px);
       animation: orbit 24s linear infinite;
     }
 
@@ -2879,6 +2879,12 @@
   }
 
   /* The map and the list of pronunciations */
+  /* A link to an outside source at the end of a part */
+  & .proof {
+    font-size: 1.125rem;
+    text-align: end;
+  }
+
   & .guide-page {
     padding-block: 10svh 3rem;
 
@@ -3698,7 +3704,7 @@
   }
 }
 
-/* Both only ever climb, then start again out of sight. The satellite stays ahead. */
+/* They fly opposite ways and only ever climb, then start again out of sight. */
 @keyframes climb {
   from {
     transform: translate(-20px, 180px);
@@ -3721,7 +3727,7 @@
 
 @keyframes orbit {
   from {
-    transform: translate(190px, 78px);
+    transform: translate(250px, 35px);
   }
 
   0%,
@@ -3735,6 +3741,6 @@
   }
 
   to {
-    transform: translate(570px, -42px);
+    transform: translate(-60px, 0);
   }
 }

@@ -15,11 +15,15 @@ status: ready
 
 2021 року Україна годувала за кордоном близько 400 мільйонів людей, тобто **кожного двадцятого на Землі**. А соняшникової олії Україна продавала світові найбільше двадцять сезонів поспіль, від 2005/06 до 2024/25.
 
-<!-- art: sunflower -->
+<!-- photos: poppy-field -->
 
 Допомагає в цьому чорнозем, глибока, темна й дуже родюча земля. Чорних ґрунтів в Україні більше, ніж уся площа Італії, і хліб із них возили ще в давні Афіни. [Як Україна стала житницею](../../land/).
 
+<div class="proof">
+
 Переконайтеся самі: [Двадцять сезонів першості в експорті олії](https://epravda.com.ua/biznes/ukrajina-vpershe-za-bagato-sezoniv-postupilasya-rosiji-liderstvom-v-eksporti-oliji-825598/), Економічна правда.
+
+</div>
 
 ## Інженерія, що підняла людей у небо
 
@@ -31,7 +35,11 @@ status: ready
 
 [Від Сікорського до «Мрії»: авіація в Україні](../../air/).
 
+<div class="proof">
+
 Переконайтеся самі: [Як гелікоптер Сікорського змінив авіацію](https://news.lockheedmartin.com/2014-09-12-Igor-Sikorsky-s-VS-300-Helicopter-Transformed-Aviation-75-Years-Ago), Lockheed Martin, англійською.
+
+</div>
 
 ## Дорога в космос
 
@@ -41,7 +49,11 @@ status: ready
 
 [Українці, які відкрили космос](../../space/).
 
+<div class="proof">
+
 Переконайтеся самі: [Сергій Корольов](https://esu.com.ua/article-5104), Енциклопедія Сучасної України.
+
+</div>
 
 ## Пісні, які співає весь світ
 
@@ -51,7 +63,11 @@ status: ready
 
 З України родом і мелодія «Хави Нагіли», без якої не обходиться єврейське весілля: вона прийшла із Садгори, тепер це район Чернівців. [Історія «Хави Нагіли»](../../cards/hava-nagila/).
 
+<div class="proof">
+
 Переконайтеся самі: [Прилетіла ластівочка: невідоме про Леонтовича](https://zaxid.net/shhedrik_leontovicha_nevidomi_fakti_pro_ukrayinskogo_kompozitora_n1600910), ZAXID.NET.
+
+</div>
 
 ## Мистецтво: від писанки до «Чорного квадрата»
 
@@ -63,7 +79,11 @@ status: ready
 
 [Художники, яких варто знати](../../art/).
 
+<div class="proof">
+
 Переконайтеся самі: [Писанка](https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134), ЮНЕСКО, англійською.
+
+</div>
 
 ## Держава в телефоні
 
@@ -73,7 +93,11 @@ status: ready
 
 І месенджер у вашому телефоні може бути звідси: один із двох творців WhatsApp, Ян Кум, виріс під Києвом. [Країна, що живе в телефоні](../../digital/).
 
+<div class="proof">
+
 Переконайтеся самі: [Електронні паспорти прирівняно до паперових](https://jurliga.ligazakon.net/news/205759_elektronn-pasporti-prirvnyano-do-paperovikh-zakon-nabuv-chinnost), ЮРЛІГА.
+
+</div>
 
 ## Свобода, яку обстоюють самі
 
@@ -83,7 +107,11 @@ status: ready
 
 [Від козацької ради до Майдану](../../democracy/).
 
+<div class="proof">
+
 Переконайтеся самі: [Референдум 1991 року: як голосували регіони](https://www.slovoidilo.ua/2026/11/30/infografika/suspilstvo/35-rokiv-referendumu-nezalezhnist-yakoyu-bula-yavka-ta-pidtrymka-rehionax-ukrayiny), Слово і Діло.
+
+</div>
 
 ## Рекорди
 
@@ -91,6 +119,10 @@ status: ready
 - **Найглибша станція метро в Європі**, «Арсенальна» в Києві. Статуя Свободи разом із постаментом сховалася б у ній цілком
 - **Найдовша гіпсова печера світу**, Оптимістична
 
+<div class="proof">
+
 Переконайтеся самі: [Найглибші станції метро світу](https://www.worldatlas.com/society/deepest-metro-stations-in-the-world-58534.html), WorldAtlas, англійською.
+
+</div>
 
 Скільки країні років і які в неї міста, розповідає [«Україна у світі»](../../overview/).

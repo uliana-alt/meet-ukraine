@@ -15,11 +15,15 @@ status: ready
 
 In 2021 Ukraine fed about 400 million people beyond its borders, **one in every twenty people on Earth**. And for twenty seasons in a row, from 2005/06 to 2024/25, Ukraine exported more sunflower oil than any other country.
 
-<!-- art: sunflower -->
+<!-- photos: poppy-field -->
 
 The secret is chornozem, a deep, dark and very fertile soil. Ukraine's black soils cover an area larger than Italy, and the ancient Athenians were already eating bread made from grain grown here. [How Ukraine became a breadbasket](../../land/)
 
+<div class="proof">
+
 See for yourself: [Supporting exports of Ukrainian food](https://www.wfp.org/publications/wfp-ukraine-supporting-exports-ukrainian-food), World Food Programme.
+
+</div>
 
 ## Engineering that took people into the sky
 
@@ -31,7 +35,11 @@ Kyiv is also the birthplace of Mriya, the longest aeroplane in history and the o
 
 [From Sikorsky to Mriya: aviation in Ukraine](../../air/)
 
+<div class="proof">
+
 See for yourself: [Igor Sikorsky’s helicopter transformed aviation](https://news.lockheedmartin.com/2014-09-12-Igor-Sikorsky-s-VS-300-Helicopter-Transformed-Aviation-75-Years-Ago), Lockheed Martin.
+
+</div>
 
 ## The way to space
 
@@ -41,7 +49,11 @@ See for yourself: [Igor Sikorsky’s helicopter transformed aviation](https://ne
 
 [The Ukrainians who opened the way to space](../../space/)
 
+<div class="proof">
+
 See for yourself: [The life of Serhii Korolov](https://www.nasa.gov/history/sputnik/korolev.html), NASA.
+
+</div>
 
 ## Songs that the whole world sings
 
@@ -51,7 +63,11 @@ You hear “Carol of the Bells” every December, and you may remember it from t
 
 “Hava Nagila”, a favourite at Jewish weddings, has its roots in Ukraine too. The tune comes from Sadhora, now part of the city of Chernivtsi. [The story of “Hava Nagila”](../../cards/hava-nagila/)
 
+<div class="proof">
+
 See for yourself: [From a Ukrainian village to “Home Alone”](https://kyivindependent.com/from-a-ukrainian-village-to-home-alone-carol-of-the-bells), The Kyiv Independent.
+
+</div>
 
 ## Art, from painted eggs to the “Black Square”
 
@@ -63,7 +79,11 @@ Before Easter, Ukrainians make pysanky, decorated eggs. They draw a pattern in h
 
 [Artists worth knowing](../../art/)
 
+<div class="proof">
+
 See for yourself: [Pysanka, the Ukrainian art of decorating eggs](https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134), UNESCO.
+
+</div>
 
 ## A government in your phone
 
@@ -73,7 +93,11 @@ Ukraine was **the first country in the world to make a passport on your phone as
 
 You may have something with Ukrainian roots on your own phone: Jan Koum, one of the two founders of WhatsApp, grew up near Kyiv. [A country that fits in your phone](../../digital/)
 
+<div class="proof">
+
 See for yourself: [Ukraine gives e-passports full legal status](https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-digital-revolution-continues-with-enhanced-legal-status-for-e-passports/), Atlantic Council.
+
+</div>
 
 ## Freedom that people stand up for
 
@@ -83,7 +107,11 @@ In 1991 **more than ninety per cent** of voters chose independence, with a major
 
 [From the Cossack council to the Maidan](../../democracy/)
 
+<div class="proof">
+
 See for yourself: [Ukraine’s referendum on independence](https://www.csce.gov/publications/ukraine-s-referendum-on-independence-and-presidential-election), US Helsinki Commission.
+
+</div>
 
 ## Records
 
@@ -91,6 +119,10 @@ See for yourself: [Ukraine’s referendum on independence](https://www.csce.gov/
 - **The deepest metro station in Europe**, Arsenalna in Kyiv. It is so deep that the Statue of Liberty would fit inside, pedestal and all
 - **The longest gypsum cave in the world**, Optymistychna
 
+<div class="proof">
+
 See for yourself: [The deepest metro stations in the world](https://www.worldatlas.com/society/deepest-metro-stations-in-the-world-58534.html), WorldAtlas.
+
+</div>
 
 How old is Ukraine, and what are its cities like? Read [“Ukraine in the world”](../../overview/).
