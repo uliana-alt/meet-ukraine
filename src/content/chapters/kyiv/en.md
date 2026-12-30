@@ -22,7 +22,7 @@ A timeline makes it easier to see how long ago that was. Here is **the age of Ky
 
 <!-- photos: zoloti-vorota-mosaic -->
 
-The princes are there in spite of the authorities. The station was built in 1989, when Ukraine was still part of the Soviet Union. The officials of the day would never have allowed ancient rulers and churches in the metro, and the architect, **Vadym Zhezherin**, knew it. He showed his superiors only the ornament, and the artists kept the faces of the princes covered with paper.
+The rulers are there in spite of the Soviet authorities. The station was built in 1989, when Ukraine was still part of the Soviet Union. The officials of the day would never have allowed ancient rulers and churches in the metro, and the architect, **Vadym Zhezherin**, knew it. He showed his superiors only the ornament, and the artists kept the faces of the princes covered with paper.
 
 The paper came off the day before the opening, when it was too late to forbid anything. The official who had come to inspect the station stood speechless with delight. And the first passengers, Zhezherin remembers, walked along the platform **singing Ukrainian folk songs**. Less than two years later, Ukraine was independent.
 
