@@ -49,7 +49,7 @@ scripts/                previews.ts makes the images for shared links
 integrations/           Reports missing UI translations during a build
 tests/                  Tests for the publishing rules and translation report
 research/               Raw notes for the chapters
-.github/workflows/      ci.yml checks every push, deploy.yml publishes by hand
+.github/workflows/      ci.yml checks every push, deploy.yml publishes the branch `live`, by hand and every Tuesday
 ```
 
 ## Content

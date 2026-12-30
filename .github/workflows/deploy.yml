@@ -1,9 +1,13 @@
 name: Deploy to GitHub Pages
 
-# Manual only until the owner approves the first deployment.
-# To deploy on every push afterwards, add: push: { branches: [main] }
+# Publishes the branch `live`, which holds only what the owner has approved.
+# Work goes to `main`; move `live` forward when the owner says so.
+# Runs by hand, and every Tuesday morning from February 2027.
 on:
   workflow_dispatch:
+  schedule:
+    # 05:17 UTC on Tuesdays: 07:17 in Kyiv in winter, 08:17 in summer
+    - cron: '17 5 * * 2'
 
 permissions:
   contents: read
@@ -15,10 +19,28 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  start:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.day.outputs.go }}
+    steps:
+      - name: Weekly publishing begins in February 2027
+        id: day
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == schedule && "$(date -u +%F)" < 2027-02-01 ]]; then
+            echo "go=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=yes" >> "$GITHUB_OUTPUT"
+          fi
+
   build:
+    needs: start
+    if: needs.start.outputs.go == 'yes'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: live
       - name: Read the GitHub Pages address
         id: pages
         uses: actions/configure-pages@v6

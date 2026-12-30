@@ -95,7 +95,7 @@ Extras: a map and a pronunciation glossary (audio later).
 
 ## Publishing order
 
-The basic pages are published first, then about one a week. Many finished pages will therefore stay hidden for a while (owner, 28 December 2026). The dates are still to be settled with the owner. They go in `src/content/schedule.ts`, separate from `status`: a page is published when its text is `ready` and its day has come.
+The basic pages are published first, then about one a week. Many finished pages will therefore stay hidden for a while (owner, 28 December 2026). The dates are still to be settled with the owner. They go in `src/content/schedule.ts`, separate from `status`: a page is published when its text is `ready` and its day has come. From 2 February 2027 the site is published by itself every Tuesday morning from the branch `live`, which holds only what the owner has approved. Work goes to `main`; move `live` forward (`git push origin main:live`) only when the owner approves (owner, 30 December 2026).
 
 The first 17 pages (approved by the owner, 28 December 2026), published together with the homepage, privacy and pronunciation pages. The map is hidden for now (owner, 29 December 2026):
 

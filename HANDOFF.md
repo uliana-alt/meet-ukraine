@@ -232,9 +232,9 @@ All of these are first drafts for the owner to read, with sources in `../meet-uk
 **Publishing in stages, asked for by the owner on 28 December 2026: basic pages first, then about one a week.** What exists: a page with `status: draft` is left out of the public build. What is missing:
 
 - [x] The owner's list of basic pages: 17 pages, in `CLAUDE.md` under “Publishing order”
-- [ ] A publication date in `shared.yaml`, separate from `status`, so that a finished page waits for its day
+- [x] A publication date, separate from `status`, so that a finished page waits for its day: `src/content/schedule.ts`
 - [ ] Links in texts to a page that is still hidden must become plain words, and tiles and table rows must work without them
-- [ ] A weekly automatic build, once the owner has approved deploying
+- [x] A weekly automatic publication: every Tuesday from 2 February 2027, from the branch `live` (approved by the owner on 30 December 2026). Look at the first run on that day. Suggested first pages, still to be read by the owner: `kazimir-malevich`, `ukraine-or-the-ukraine`, `big-bang`, `ilya-repin`, `kharkiv-wheat`
 - [ ] A public repository would show hidden pages to anyone who looks there, so the owner needs to choose: accept this, or a paid plan with a private repository
 
 **Seven new pages, approved by the owner on 27 December 2026, but not to be started yet.** The order is: the review of every page (myth-busting out, new facts in), then the owner's own review of the pages, then the new pages, so that all the writing rules are settled first. The pages: the Ukrainian language, Christmas, symbols, how old Ukraine is, famous people born in Ukraine, names, folklore. “How old is Ukraine?” is a full chapter (`history`), which answers the question directly near the top; the others are guides unless the owner says otherwise. The evidence and the dates are in `../meet-ukraine-launch/search-plan.md`.
