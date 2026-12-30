@@ -1,7 +1,7 @@
 /**
  * Takes away links to pages readers cannot open yet. A link inside a sentence
  * becomes plain text. A link that is a sentence of its own at the end of a
- * paragraph (“How Kyiv taught the world to fly”) goes altogether.
+ * paragraph (“From Sikorsky to Mriya: aviation in Ukraine”) goes altogether.
  *
  * `path` is the page's own address after the language, such as `cards/mriya`.
  */

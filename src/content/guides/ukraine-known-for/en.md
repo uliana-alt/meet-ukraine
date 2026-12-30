@@ -27,7 +27,7 @@ Kyiv is also the birthplace of Mriya, the longest aeroplane in history and the o
 
 <!-- photos: mriya-perth -->
 
-[How Kyiv taught the world to fly](../../air/)
+[From Sikorsky to Mriya: aviation in Ukraine](../../air/)
 
 ## The way to space
 
