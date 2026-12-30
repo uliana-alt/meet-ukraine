@@ -1,7 +1,7 @@
 ---
 title: Engineering
 heading: Engineering in Ukraine
-description: 'A rocket engineer became president here. Ukraine also built the heaviest aircraft in history and an all-welded bridge, and now writes software for the world.'
+description: 'A rocket engineer became president here. Ukraine also built the longest aeroplane in history and an all-welded bridge, and now writes software for the world.'
 intro: 'Ukraine builds things that fly, calculate, carry weight and last. This is the story of what its engineers made and what they are making now.'
 status: draft
 ---
