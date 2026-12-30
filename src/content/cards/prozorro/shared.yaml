@@ -1,0 +1,59 @@
+after: digital
+tags: [engineering]
+apps: [prozorro]
+read:
+  en:
+    - https://www.open-contracting.org/2016/07/28/prozorro-volunteer-project-led-nation-wide-procurement-reform-ukraine/
+    - https://theukrainians.org/myroslav-opyr-quintagroup/
+    - https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/legal-transition/Law%20in%20Transition%20journal/LiTJ%202025/ebrd-lit25-the-impact-of-the-prozorro-procurement-system-on-the-ukrainian-economy.pdf
+    - https://files.transparencycdn.org/images/2017_ProzorroCaseStudy_EN.pdf
+  uk:
+    - https://forbes.ua/30-rokiv-ukrainskogo-biznesu/2015-rik-derzhzakupivli-istoriya-ukrainskogo-biznesu-16082021-1979
+    - https://epravda.com.ua/columns/2021/04/02/672578/
+    - https://texty.org.ua/fragments/74041/Sumy_namagalysa_kupyty_cherez_prozorro_mavpu_VIDeO-74041/
+    - https://theukrainians.org/myroslav-opyr-quintagroup/
+sources:
+  - title: 'ProZorro: How a volunteer project led to nation-wide procurement reform in Ukraine'
+    publisher: 'Open Contracting Partnership'
+    url: https://www.open-contracting.org/2016/07/28/prozorro-volunteer-project-led-nation-wide-procurement-reform-ukraine/
+    accessed: 2026-12-30
+  - title: 'Co-creation of ProZorro: an account of the process and actors'
+    publisher: 'Transparency International'
+    url: https://files.transparencycdn.org/images/2017_ProzorroCaseStudy_EN.pdf
+    accessed: 2026-12-30
+  - title: 'The impact of the Prozorro procurement system on the Ukrainian economy'
+    publisher: 'European Bank for Reconstruction and Development'
+    url: https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/legal-transition/Law%20in%20Transition%20journal/LiTJ%202025/ebrd-lit25-the-impact-of-the-prozorro-procurement-system-on-the-ukrainian-economy.pdf
+    accessed: 2026-12-30
+  - title: '2015 рік: держзакупівлі. Історія українського бізнесу'
+    publisher: 'Forbes Україна'
+    url: https://forbes.ua/30-rokiv-ukrainskogo-biznesu/2015-rik-derzhzakupivli-istoriya-ukrainskogo-biznesu-16082021-1979
+    accessed: 2026-12-30
+  - title: 'Myroslav Opyr, Quintagroup'
+    publisher: 'The Ukrainians'
+    url: https://theukrainians.org/myroslav-opyr-quintagroup/
+    accessed: 2026-12-30
+  - title: 'Як втілити реформу попри внутрішній спротив'
+    publisher: 'Економічна правда'
+    url: https://epravda.com.ua/columns/2021/04/02/672578/
+    accessed: 2026-12-30
+  - title: 'Відсьогодні Prozorro відновлює трираундові аукціони'
+    publisher: 'Укрінформ'
+    url: https://www.ukrinform.ua/rubric-economy/3711336-vidsogodni-prozorro-vidnovlue-triraundovi-aukcioni.html
+    accessed: 2026-12-30
+  - title: 'Підсумки закупівель у Prozorro за 2023 рік'
+    publisher: 'Міністерство економіки України'
+    url: https://www.me.gov.ua/News/Print/eae84bc3-8355-497f-a96a-911e4b23dfa7?lang=uk-UA
+    accessed: 2026-12-30
+  - title: 'Суми намагалися купити через ProZorro мавпу'
+    publisher: 'Тексти'
+    url: https://texty.org.ua/fragments/74041/Sumy_namagalysa_kupyty_cherez_prozorro_mavpu_VIDeO-74041/
+    accessed: 2026-12-30
+  - title: 'Ukraine wins the first place award at the annual Open Government Awards 2016'
+    publisher: 'Ukraine Crisis Media Center'
+    url: https://uacrisis.org/en/50453-prozorro-5
+    accessed: 2026-12-30
+  - title: 'eProcurement system ProZorro'
+    publisher: 'OECD Observatory of Public Sector Innovation'
+    url: https://oecd-opsi.org/innovations/eprocurement-system-prozorro/
+    accessed: 2026-12-30

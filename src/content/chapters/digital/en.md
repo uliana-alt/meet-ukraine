@@ -44,7 +44,7 @@ In 2021 GitLab went public in New York, and the company was valued at **eleven b
 
 The state buys beds for hospitals and chalk for schools with the public's money. In Ukraine anyone can open a website and see exactly what it bought, from whom and for how much. The system is called [Prozorro](https://prozorro.gov.ua/), from the Ukrainian word for “transparently” (<span lang="uk">«прозоро»</span>).
 
-**It was invented by volunteers.** In the spring of 2014, right after the [Revolution of Dignity](../democracy/), they set out to put public buying in order. They took advice from colleagues in Georgia, found programmers, and by February 2015 had a working system to show. Since 1 August 2016 every state institution has had to buy through it.
+**It was [invented by volunteers](../cards/prozorro/).** In the spring of 2014, right after the [Revolution of Dignity](../democracy/), they set out to put public buying in order. They took advice from colleagues in Georgia, found programmers, and by February 2015 had a working system to show. Since 1 August 2016 every state institution has had to buy through it.
 
 Now it is hard to hide a strange purchase. In 2016 a hospital in Kyiv bought fifty “devices with a holder and an attachment” (<span lang="uk">«пристрій з тримачем із насадкою»</span>) at almost a hundred dollars each. They were ordinary **mops**. The purchase stayed in Prozorro for all to see, and journalists found out.
 
