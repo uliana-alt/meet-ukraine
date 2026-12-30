@@ -1,13 +1,13 @@
 ---
 title: 'Why do some Ukrainians speak Russian at home?'
-description: 'How an empire, schools and city life changed the language of Ukrainian families, and how people are taking Ukrainian back.'
+description: 'How rulers from Russia tried to destroy the Ukrainian language, why many families were forced to change to Russian, and how people are taking back what is theirs.'
 search:
   title: 'Why do some Ukrainians speak Russian at home?'
-  description: 'A short answer and the story behind it: banned books, schools, moving to the city. With a map of native languages and the return of Ukrainian to the home.'
+  description: 'A short answer and the story behind it: banned books and schools, punishment, force. With a map of native languages and the return of Ukrainian to the home.'
 intro: |
-  Because Ukraine was ruled from Russia for a long time, and those rulers made sure that the key to education and a good job was Russian, not Ukrainian. Giving up your own language is hard, but many families in the cities had no choice: without Russian, their children could not get an education or earn a living. They were forced to change to Russian, but they did not stop being Ukrainian.
+  Because Ukraine was ruled from Russia for a long time, and those rulers set out to destroy the Ukrainian language. They banned books, closed Ukrainian schools, and punished and exiled people who stood up for their language. Without Russian you could neither get an education nor earn a living. Giving up your own language is hard, but many families in the cities were forced to change to Russian. They did not stop being Ukrainian.
 
-  Both the Russian Empire and the Soviet Union held the Ukrainian language back. It has outlived them both. Today most people in the country speak it at home, and more and more families are returning to it. This is how it happened.
+  The Russian Empire and the Soviet Union are gone, and Ukrainian is still here. Today most people in the country speak it at home, and more and more families are returning to it. This is how it happened.
 status: draft
 ---
 
@@ -58,7 +58,7 @@ Moscow cut this flowering short. In 1933 it was shut down, and many of those who
 
 ## School, the factory and new neighbours
 
-It was not the bans that changed most people's language, but life. Someone from a village came to the city to work or study. With Ukrainian they could hardly hope for more than the simplest job, such as cleaning. **Anyone who wanted to study, get a good post and earn a living had to speak Russian.** Ukrainian was called the language of the village, and Russian the one that “everyone understands”. Parents who loved their children chose the language that would make life easier for them.
+On top of bans and arrests came pressure every day. Someone from a village came to the city to work or study. With Ukrainian they could hardly hope for more than the simplest job, such as cleaning. **Anyone who wanted to study, get a good post and earn a living had to speak Russian.** Ukrainian was called the language of the village, and Russian the one that “everyone understands”. Parents saw what awaited a child who spoke Ukrainian, and were forced to speak Russian to them.
 
 In the school year of 1958/59 only **26.5 per cent of pupils in Kyiv, 4.1 per cent in Kharkiv and 1.2 per cent in Donetsk** were taught in Ukrainian. In 1959 a law let parents choose the language of the school. It sounds like freedom. But without Russian it was hard to get into an institute or a good job, so the choice was not an equal one. Two of the country's best-known writers, Maksym Rylskyi and Mykola Bazhan, spoke out against the law in the press.
 
@@ -94,7 +94,7 @@ After a year and a half he was pardoned. The person who found him a job was [Ole
 
 ## Three hundred years of bans
 
-Ukrainian was held back again and again, under different tsars and different regimes. It has outlived them all.
+Ukrainian was banned again and again, under different tsars and different regimes. It has outlived them all.
 
 <ol class="years" role="list">
 <li><strong>1720</strong> <span>Tsar Peter I bans printing books in Ukrainian. Even church books have to match the Russian ones.</span></li>
