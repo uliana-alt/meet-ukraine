@@ -12,7 +12,12 @@ status: ready
 
 Roughly **KEE-iv**, rather than KEE-yev, because that is closer to the Ukrainian name. It has two syllables: the first sounds like “key”, the second rhymes with “give”. English does not have quite the same sounds, so don't worry about being perfect. If you say something close to that, people in Kyiv will understand you, and they will be pleased.
 
+<div class="trick">
+<p class="words" aria-hidden="true"><span lang="en">na<b>ï</b>ve</span> <span lang="en">Ky<b>ï</b>v</span> <span lang="uk">Ки<b>ї</b>в</span></p>
+
 Here is a trick. You already know the word **naïve**, with its two dots and its two vowels side by side. **Kyïv** works the same way. The dots are no accident: the city's name in Ukrainian really has that letter, <span lang="uk">Київ</span>.
+
+</div>
 
 There is [a list of other Ukrainian names and how to say them](../../pronunciation/).
 

@@ -3007,6 +3007,36 @@
     }
   }
 
+  /* A hint worth remembering, with its words written large */
+  & .trick {
+    max-inline-size: var(--text);
+    margin-block: 2rem;
+    margin-inline: 0;
+    padding: 1.5rem clamp(1.25rem, 4vw, 2rem);
+    border-radius: 1rem;
+    background: var(--night);
+    color: #fff;
+
+    & p {
+      margin: 0;
+    }
+
+    & .words {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem clamp(1.1rem, 5vw, 2.5rem);
+      margin-block-end: 0.75rem;
+      font-family: var(--font-heading);
+      font-size: clamp(1.6rem, 7vw, 3.75rem);
+      line-height: 1.15;
+    }
+
+    & b {
+      color: var(--sun);
+      font-weight: inherit;
+    }
+  }
+
   /* The map and the list of pronunciations */
   & .guide-page {
     padding-block: 10svh 3rem;
