@@ -2,7 +2,7 @@
 title: Terms of use
 description: 'The terms on which the texts, drawings, maps and charts of Meet Ukraine may be used, and how the source must be credited.'
 intro: 'The texts, drawings, maps and charts on Meet Ukraine may be used free of charge and without prior permission, provided that the source is credited.'
-status: draft
+status: ready
 ---
 
 ## Permitted use
@@ -16,7 +16,7 @@ Provided that the source is credited, you may:
 
 ## Crediting the source
 
-**Online**, the credit must be an active link to the page from which the material was taken. Example: “Source: Meet Ukraine”.
+**Online**, the credit must be an active link to the page from which the material was taken. Example: Source: [Meet Ukraine](https://meetukraine.com/en/).
 
 **In print, in videos and in public talks**, the name and address of the site must be given: Meet Ukraine, meetukraine.com.
 

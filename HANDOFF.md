@@ -51,7 +51,9 @@ If two files disagree, `CLAUDE.md` wins.
 
 - [x] The owner approved the Ukrainian texts of all 17 pages (29 December 2026)
 - [x] The owner approved the pronunciation page (29 December 2026)
-- [ ] The page `terms` (using our texts and drawings with a link to us) is a draft: the owner has to read it, then set `status: ready` in both languages
+- [x] The page `terms` (using our texts and drawings with a link to us): approved by the owner on 30 December 2026, `ready`, goes live with the next publication
+- [x] The page `cards` with every card, and the lines on it: approved by the owner on 30 December 2026. It appears once more cards are published than the homepage shows
+- [x] Every Ukrainian text was made gender-sensitive on 30 December 2026, approved ones included
 - [x] The owner approved the new paragraph about videos in `privacy` (29 December 2026)
 - [x] The map page is hidden for now, at the owner's request (29 December 2026). To bring it back, set `showMap: true` in `site.config.ts`
 - [x] The owner confirmed the facts of the first 17 pages and of the homepage records on 29 December 2026. The facts of later pages are still `verified: false`

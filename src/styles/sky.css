@@ -3450,6 +3450,7 @@
   & .cards > .all {
     max-inline-size: var(--page);
     margin: var(--space-l) auto 0;
+    text-align: end;
   }
 
   /* The page with every card */

@@ -31,6 +31,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 - Write for a reader who knows nothing about the subject. Each part opens with the one thing worth remembering, says why it matters, and only then tells the story; names and details that do not serve that thing are left out (owner, 28 December 2026).
 - Chapters are full stories, not captions. Sections may have no photo.
 - `tests/words.test.ts` keeps out words the site never uses, such as Russian letters and old spellings. Add a word there when the owner rejects one.
+- Ukrainian texts are gender-sensitive: the masculine never stands for everybody (owner, 30 December 2026). Name both, women first («інженерки та інженери»), or choose words that need no gender («команда», «люди», «в Україні», «усі» instead of «кожен»). Do not pile up pairs in one sentence. A masculine plural stays only for people known to be men, in exact quotations and in titles of sources. In English, write “they”, “people”, never “he” or “-man” for anyone.
 - Never use Russian: not in content, UI, locales, placeholders or sample text.
 - In Ukrainian, write «Совєцький Союз» and «совєцький», never «Радянський» (owner, 28 December 2026). Titles of sources and exact quotations stay as they are.
 - Use Ukrainian-based spellings: Kyiv, Kharkiv, Lviv, Chornozem, Mriya. Do not show the Russian-based ones even as examples of what not to write. The only exception is the guide “Kyiv or Kiev?”, because people search for that question: it lists the right names beside the old ones, Chornobyl among them. The guide “Ukraine or the Ukraine?” likewise shows the form with the article (owner, December 2026). It is “borshch”, without a T at the end (owner, 30 December 2026). Keep established English forms of personal names (Sikorsky). The painter is Illia Ripyn («Ілля Ріпин»), and the familiar “Ilya Repin” stands beside it so that readers recognise him. Exception: use "Korolov", and mention the familiar spelling "Korolyov" once so readers recognise him.
@@ -170,7 +171,7 @@ Each page has its own title, description and social preview image in its languag
 
 - Whether the repository later moves from the personal account to an NGO one. For now it is `uliana-alt/meet-ukraine`. The owner made it public on purpose on 25 December 2026 and will make it private later (said on 29 December 2026). Do not change its visibility yourself. While it is public, everything pushed can be read by anyone.
 - Final chapter order and titles.
-- A licence for the code. For the content the owner chose free use with a link to us (30 December 2026): the page `terms`, a draft until the owner approves its text, including use for profit.
+- A licence for the code. For the content the owner chose free use with a link to us (30 December 2026): the page `terms`, approved by the owner on 30 December 2026, including use for profit.
 
 ## Working style
 
