@@ -243,6 +243,14 @@ sources:
     publisher: 'Слово і діло'
     url: https://www.slovoidilo.ua/2026/10/05/novyna/suspilstvo/13-miljoniv-knyzhok-znyshheno-rosijskymy-udaramy-ukrayini-lito-the-guardian
     accessed: 2026-12-30
+  - title: 'В окупованому Криму вчаться українською в 50 разів менше школярів, ніж до окупації'
+    publisher: 'Тексти.org.ua'
+    url: https://texty.org.ua/fragments/103046/v-okupovanomu-krymu-vchatsya-ukrayinskoyu-v-50-raziv-menshe-shkolyariv-nizh-do-okupaciyi/
+    accessed: 2026-12-30
+  - title: 'ICJ Delivers Judgment in Ukraine v. Russia Case Concerning Terrorism Financing and CERD'
+    publisher: 'American Society of International Law'
+    url: https://asil.org/ilib/icj-delivers-judgment-ukraine-v-russia-case-concerning-terrorism-financing-and-cerd/
+    accessed: 2026-12-30
 read:
   en:
     - 'https://kyivindependent.com/explainer-why-do-some-ukrainians-speak-russian'

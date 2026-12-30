@@ -141,6 +141,7 @@ Ukrainian was banned, pushed out of schools, and now its books are being burned 
 <li><strong>1933</strong> <span>The Ukrainian letter Ґ (G) is taken out of the alphabet, and the spelling is brought closer to Russian. Ґ did not return until 1990.</span></li>
 <li><strong>1938</strong> <span>Russian becomes compulsory in every school.</span></li>
 <li><strong>1984</strong> <span>Teachers of Russian in villages are paid 15 per cent more than teachers of Ukrainian.</span></li>
+<li><strong>Since 2014</strong> <span>Russia occupies Crimea and forces Ukrainian out of the schools. In seven years the number of children taught in Ukrainian falls fiftyfold, to 249. Ukraine took Russia to court, and in 2024 the International Court of Justice, the UN’s highest court, ruled that Russia had violated the ban on racial discrimination.</span></li>
 <li><strong>Since 2022</strong> <span>In the territories occupied by Russia, the Ukrainian language, literature and history are taken out of schools, and textbooks are destroyed. A UN commission has called this a crime against humanity.</span></li>
 <li><strong>2026</strong> <span>Russia strikes book warehouses, publishers and the great book market in Kyiv. In the summer and autumn between 10 and 13 million books burn, about a third of what Ukraine prints in a year.</span></li>
 </ol>
