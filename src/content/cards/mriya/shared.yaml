@@ -55,6 +55,26 @@ sources:
     publisher: 'Kyiv Post'
     url: https://archive.kyivpost.com/article/content/ukraine-politics/ukraines-mriya-an-225-aircraft-sets-new-record-69397.html
     accessed: 2026-12-28
+  - title: '747-8 Airplane Characteristics for Airport Planning'
+    publisher: 'Boeing'
+    url: https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-8_Rev_E.pdf
+    accessed: 2026-12-27
+  - title: 'A380'
+    publisher: 'Airbus'
+    url: https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a380
+    accessed: 2026-12-30
+  - title: 'A320neo'
+    publisher: 'Airbus'
+    url: https://aircraft.airbus.com/en/aircraft/a320-family/a320neo
+    accessed: 2026-12-30
+  - title: 'Airbus A380'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/Airbus_A380
+    accessed: 2026-12-30
+  - title: '737-600/-700/-800/-900 Airplane Characteristics for Airport Planning'
+    publisher: 'Boeing'
+    url: https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737NG_REV_C.pdf
+    accessed: 2026-12-27
 read:
   en:
     - 'https://australianaviation.com.au/2016/05/massive-crowds-greet-an-225s-arrival-in-perth/'

@@ -17,6 +17,20 @@ The designers started with the Ruslan, the largest aeroplane in the world at the
 
 To bear such a weight, the aeroplane was given thirty-two wheels: seven pairs on each side and four at the front. The rear ones could steer, so a giant 84 metres long **could turn round on a runway 56 metres wide**. And it could land at ordinary airfields.
 
+## How big it was
+
+Here is Mriya beside the airliners that you may have flown on.
+
+| Aircraft         | Length, m | Wingspan, m | Maximum take-off weight, t | Engines |
+| :--------------- | --------: | ----------: | -------------------------: | ------: |
+| **An-225 Mriya** |      84.0 |        88.4 |                        640 |       6 |
+| Boeing 747-8     |      76.3 |        68.4 |                        448 |       4 |
+| Airbus A380      |      72.7 |        79.8 |                        575 |       4 |
+| Boeing 737-800   |      39.5 |        35.8 |                         79 |       2 |
+| Airbus A320neo   |      37.6 |        35.8 |                         79 |       2 |
+
+Its wings were longer than two Boeing 737s parked wing tip to wing tip.
+
 ## Why “Mriya”
 
 The aeroplane was very nearly called “Liudmyla”, to make a pair with “Ruslan”. But the chief designer, Petro Balabuiev, gave it a Ukrainian name instead: Mriya (<span lang="uk">«Мрія»</span>). At the time that was a bold step. It became **the first Soviet aeroplane with a Ukrainian name**.
@@ -60,4 +74,4 @@ Standing beside Mriya, you could easily feel what people are capable of. It was 
 
 In 2022 Russia deliberately destroyed the aeroplane, but **its records and people's love for it can never be destroyed**.
 
-You can read about Kyiv's other giants, and see Mriya in a table beside today's Boeings, in the chapter [“Air”](../../air/).
+You can read about Kyiv's other giants in the chapter [“Air”](../../air/).

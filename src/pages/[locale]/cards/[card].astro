@@ -5,7 +5,6 @@ import Album from '../../../components/Album.astro';
 import AppLinks from '../../../components/AppLinks.astro';
 import Art from '../../../components/art/Art.astro';
 import CardTags from '../../../components/CardTags.astro';
-import FactList from '../../../components/FactList.astro';
 import Media from '../../../components/Media.astro';
 import Photo from '../../../components/Photo.astro';
 import Timeline from '../../../components/Timeline.astro';
@@ -91,7 +90,6 @@ const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
     )}
     <div class="wrap">
       <AppLinks names={apps} locale={locale} />
-      <FactList slugs={facts} locale={locale} />
       <Timeline slugs={timeline} locale={locale} />
       <SourceList
         sources={sources}
