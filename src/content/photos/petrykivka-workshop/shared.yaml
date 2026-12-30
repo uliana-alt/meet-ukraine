@@ -1,0 +1,8 @@
+kind: photo
+file: ./photo.jpg
+author: 'Mykola Swarnyk'
+source: Wikimedia Commons
+sourceUrl: 'https://commons.wikimedia.org/wiki/File:Petrykivka_painting_workshop_at_the_BWF_2019.jpg'
+licence: CC BY-SA 4.0
+licenceUrl: https://creativecommons.org/licenses/by-sa/4.0
+maxWidth: 1000

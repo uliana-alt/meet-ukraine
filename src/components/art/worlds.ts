@@ -64,7 +64,7 @@ const bloom = (r: number, count: number, wide: number, colours: string[]) =>
     })
     .join('') +
   `<circle r="${r * 0.13}" fill="#f9d65c"/><circle r="${r * 0.06}" fill="#c9772b"/>`;
-const blooms: Record<string, string> = {
+export const blooms: Record<string, string> = {
   peony: bloom(50, 7, 0.62, ['#8f1d45', '#c43a68', '#e8779b', '#f9c1d1']),
   dahlia: bloom(46, 13, 0.24, ['#9c2415', '#d24a24', '#f07f38', '#fbc168']),
   white: bloom(34, 10, 0.32, ['#cfd8e6', '#ffffff', '#fff3cf']),
@@ -103,7 +103,7 @@ const wave = (
     });
     return `<path stroke="${line % 3 ? '#b4741a' : '#27598c'}" d="M${points.join('L')}"/>`;
   });
-const rosette = (r: number, leaves: number) =>
+export const rosette = (r: number, leaves: number) =>
   `<circle r="${r}" fill="#f1e7c9" stroke="none"/>` +
   times(6, (line) => {
     const points = Array.from({ length: 121 }, (_, i) => {
@@ -120,7 +120,28 @@ const scroll =
   '<path stroke="#27598c" stroke-width="5" stroke-linecap="round" d="M0 0C4-34 34-52 50-34 62-18 48-2 36-8 28-14 34-24 41-21"/><path fill="#c2451e" stroke="none" d="M6-18C-10-26-14-44-6-58 6-48 12-34 6-18Z"/>';
 const engraved = (html: string) => `<g fill="none">${html}</g>`;
 
+/* Ripyn: the woven sashes of the Cossacks he painted */
+const lozenge = (x: number, y: number) =>
+  `<g transform="translate(${x} ${y})"><path fill="#f1c24b" d="M0-46L30 0 0 46-30 0Z"/><path fill="#701520" d="M0-33L21 0 0 33-21 0Z"/><path fill="#fdf0d0" d="M0-20L12 0 0 20-12 0Z"/><path fill="#2c8577" d="M0-10L6 0 0 10-6 0Z"/></g>`;
+const carnation = (x: number, y: number, turn: number) =>
+  `<g transform="translate(${x} ${y}) rotate(${turn})"><path fill="none" stroke="#2c8577" stroke-width="4" d="M0 34V4M0 26Q-16 24-20 8M0 26Q16 24 20 8"/><path fill="#f1c24b" d="M0 8L-24-8-16-14-20-26-8-22 0-32 8-22 20-26 16-14 24-8Z"/><path fill="#d8402f" d="M0 2L-12-10 0-20 12-10Z"/></g>`;
+const teeth = (length: number) =>
+  times(length / 20, (i) => `M${i * 20} 0l10 10 10-10Z`);
+/** One length of a sash, lying down: it is turned to hang at the sides. */
+const sash = (length: number) =>
+  `<path fill="#8f1f2a" d="M0 8H${length}V116H0Z"/><path fill="#f1c24b" d="M0 8H${length}V13H0ZM0 111H${length}V116H0Z"/><path fill="#2c8577" d="M0 13H${length}V22H0ZM0 102H${length}V111H0Z"/><path transform="translate(0 22)" fill="#fdf0d0" d="${teeth(length)}"/><path transform="matrix(1 0 0 -1 0 102)" fill="#fdf0d0" d="${teeth(length)}"/>`;
+
 export const frames: Record<string, Frame> = {
+  ripyn: {
+    band: {
+      width: 240,
+      html: `${sash(240)}<g transform="translate(60 62) rotate(90) scale(.68)">${lozenge(0, 0)}</g><g transform="translate(180 62) scale(.95)">${carnation(0, -2, 0)}</g>`,
+    },
+    side: {
+      height: 240,
+      html: `<g transform="matrix(0 1 -1 0 124 0)">${sash(240)}</g><g transform="translate(62 60) scale(.72)">${lozenge(0, 0)}</g>${carnation(62, 180, 0)}`,
+    },
+  },
   petrykivka: {
     band: {
       width: 360,
@@ -258,7 +279,7 @@ const discColours = [
   '#8a6fc0',
   '#6fb4dd',
 ];
-const disc = (r: number, shift: number) =>
+export const disc = (r: number, shift: number) =>
   times(5, (ring) => {
     const size = Math.round(r * (1 - ring * 0.19));
     return times(
@@ -277,7 +298,11 @@ const turning = (
   `<g transform="translate(${x} ${y})"><g class="turn" style="--d:${turn}">${disc(r, shift)}</g></g>`;
 
 /* Archipenko: openings in bronze, with the sky behind them */
-const openings = (id: string, box: [number, number], paths: string[]) => {
+export const openings = (
+  id: string,
+  box: [number, number],
+  paths: string[],
+) => {
   const [width, height] = box;
   const shape = paths.join('');
   return (

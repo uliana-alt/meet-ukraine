@@ -200,6 +200,17 @@ places:
       say: 'SEECH',
       means: 'a Cossack fortress',
     }
+  - { word: 'Chuhuiv', ukrainian: 'Чугу́їв', say: 'choo-HOO-yeev' }
+  - {
+      word: 'Dmytro Yavornytskyi',
+      ukrainian: 'Дмитро́ Яворни́цький',
+      say: 'dmih-TRO yah-vor-NIHTS-kihy',
+    }
+  - {
+      word: 'Arkhyp Kuindzhi',
+      ukrainian: 'Архи́п Куї́нджі',
+      say: 'ar-KHIHP koo-YEEN-jee',
+    }
   - { word: 'Solomianka', ukrainian: 'Соло́мʼянка', say: 'so-LOH-myahn-kah' }
   - {
       word: 'Stara Nekrasivka',

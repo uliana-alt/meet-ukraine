@@ -1,0 +1,151 @@
+---
+import { useTranslations } from '../../i18n';
+import { daisy, hedgehog, lion } from './beasts';
+import { berries, bud, flower, leaf, twig } from './petrykivka';
+import { blooms, disc, openings, rosette } from './worlds';
+
+/**
+ * A long branch that grows past both edges of the screen, because Ukraine has
+ * more artists than one page can hold. Each blossom looks like the art of one
+ * section and leads to it; the bud at the end leads to the last section.
+ */
+interface Props {
+  locale: string;
+  /** The sections of the page, in order: their names and the ids of their headings. */
+  sections: { name: string; id: string }[];
+}
+
+const { locale, sections } = Astro.props;
+const t = useTranslations(locale);
+
+const suprematism =
+  '<path fill="#fff" d="M-104-96H104V96H-104Z"/><path fill="#14161a" d="M-74-66L6-76 16 2-64 12Z"/><path fill="#d3291f" d="M-30 40L82-4 92 24-20 68Z"/><path fill="#f3bd1d" d="M-90 78L70-88 80-78-80 88Z"/><path fill="#2350a8" d="M44-70L86-62 80-30 38-38Z"/><circle cx="-62" cy="46" r="13" fill="#d3291f"/>';
+const opening = `<g transform="translate(-85 -105)">${openings(
+  'tree-hole',
+  [170, 210],
+  [
+    'M95 8C150 8 172 60 150 104 134 138 158 168 122 194 82 216 34 196 34 156 34 126 8 106 12 66 18 26 54 8 95 8Z',
+  ],
+)}</g>`;
+/** One of Ripyn's laughing Cossacks, in a gold frame. */
+const cossack =
+  '<path fill="#c98a1d" d="M-80-92H80V92H-80Z"/><path fill="#f7cf62" d="M-73-85H73V85H-73Z"/><path fill="#b9cfdd" d="M-62-74H62V74H-62Z"/><path fill="#c9261f" d="M-62 74C-60 42-34 32 0 32S60 42 62 74Z"/><path fill="#fdf0d0" d="M-14 32L0 62 14 32Z"/><path fill="#e8a27c" d="M-34-26H34V6C34 30 18 46 0 46S-34 30-34 6Z"/><circle cx="-22" cy="6" r="8" fill="#dc6f55"/><circle cx="22" cy="6" r="8" fill="#dc6f55"/><path fill="#5a0d18" d="M-16 16H16C16 32 8 38 0 38S-16 32-16 16Z"/><path fill="#fff" d="M-13 16H13V21H-13Z"/><path fill="#6b3a1c" d="M0 8C-10 2-26 8-34 34-22 28-12 20 0 16 12 20 22 28 34 34 26 8 10 2 0 8Z"/><path fill="#dc8a63" d="M-6-8H6L9 6C5 11-5 11-9 6Z"/><path fill="none" stroke="#3a2012" stroke-width="4" stroke-linecap="round" d="M-24-6Q-17-14-10-6M10-6Q17-14 24-6M-27-18L-10-20M27-18L10-20"/><path fill="#fff" d="M-42-24C-50-36-42-46-36-48-34-62-18-68-8-64 6-72 22-66 28-58 42-58 48-42 42-34 48-28 42-20 34-22 12-28-14-28-34-20-38-18-42-20-42-24Z"/>';
+
+/** In the order of the sections: every other one hangs below the branch. */
+const blossoms = [
+  flower(100, 'red', 'yellow', 13),
+  `<g transform="scale(2)">${blooms.peony}</g>`,
+  cossack,
+  suprematism,
+  `<g class="turn" style="--d:200">${disc(100, 1)}</g>`,
+  opening,
+  `<g class="turn" style="--d:-120" fill="none">${rosette(92, 9)}</g>`,
+  daisy(100, '#f0642a', '#f7c62f', 11) +
+    `<g transform="scale(.62)">${daisy(100, '#4aa3e0', '#f7c62f', 11)}</g>`,
+  `<g transform="translate(0 50)">${bud(92, 'crimson', 'orange')}</g>`,
+];
+
+/** The height of the branch at any point along it. */
+const height = (x: number) => Math.round(300 + 20 * Math.sin(x / 170));
+const along = Array.from({ length: 54 }, (_, i) => i * 40 - 40);
+/** The branch is thick at its start and thin at its end. */
+const edge = (side: 1 | -1) =>
+  along.map((x) => `${x} ${Math.round(height(x) + side * (15 - x / 220))}`);
+const wood = `M${edge(-1).join('L')}L${edge(1).reverse().join('L')}Z`;
+const beads = `M${along.map((x) => `${x} ${height(x)}`).join('L')}`;
+
+const places = blossoms.map((html, index) => {
+  const x = 175 + index * 205;
+  const up = index % 2 === 0;
+  return { html, x, y: up ? 116 : 440, up, foot: height(x + 60) };
+});
+
+/** Small things that grow on the branch: what, where, which way and how far from it. */
+type Small = [html: string, x: number, turn: number, off: number];
+const small: Small[] = [
+  ...places.flatMap(({ x, up }, index): Small[] =>
+    up
+      ? [
+          [leaf(70), x - 62, 202, 0],
+          index % 4
+            ? [daisy(25, '#fff', '#f0642a'), x + 4, 0, 50]
+            : [berries(9), x + 4, 0, 52],
+          [leaf(70), x + 66, 160, 0],
+        ]
+      : index % 4 === 1
+        ? [
+            [twig(84, 'yellow', -1), x - 14, -28, 0],
+            [
+              bud(36, index === 1 ? 'orange' : 'blue', 'yellow'),
+              x + 10,
+              0,
+              -44,
+            ],
+            [twig(84, 'yellow', 1), x + 34, 28, 0],
+          ]
+        : [],
+  ),
+  /* Still to open */
+  [bud(36, 'orange', 'yellow'), 1950, 150, 44],
+  [bud(34, 'blue', 'yellow'), 1984, 20, -40],
+];
+---
+
+<div class="branch">
+  <svg
+    viewBox="0 0 2000 600"
+    role="group"
+    aria-label={t('branch.label')}
+    data-scroll
+  >
+    <g class="stems">
+      {places.map(({ x, y, up, foot }, index) => (
+        <path
+          style={`--at: ${0.3 + index * 0.1}`}
+          pathLength="1"
+          d={`M${x + 60} ${foot}Q${x} ${up ? foot - 20 : foot + 20} ${x} ${y}`}
+        />
+      ))}
+    </g>
+    <g class="wood">
+      <path d={wood}></path>
+      <path class="beads" d={beads}></path>
+    </g>
+    <g aria-hidden="true">
+      {small.map(([html, x, turn, off]) => (
+        <g transform={`translate(${x} ${height(x) + off}) rotate(${turn})`}>
+          <g
+            class="open"
+            style={`--at: ${(0.4 + x / 2000).toFixed(2)}`}
+            set:html={html}
+          />
+        </g>
+      ))}
+      <g transform="translate(694 138) scale(.42)">
+        <g class="open" style="--at: 1.1" set:html={lion} />
+      </g>
+      <g transform="translate(1524 210) scale(.62)">
+        <g class="open" style="--at: 1.5" set:html={hedgehog} />
+      </g>
+    </g>
+    {places.map(({ html, x, y }, index) => {
+      const section = sections[index];
+      return (
+        section && (
+          <g transform={`translate(${x} ${y})`}>
+            <a href={`#${section.id}`}>
+              <g
+                class="open"
+                style={`--at: ${(0.6 + index * 0.1).toFixed(1)}`}
+                set:html={html}
+              />
+              <text y="138" text-anchor="middle">
+                {section.name}
+              </text>
+            </a>
+          </g>
+        )
+      );
+    })}
+  </svg>
+</div>

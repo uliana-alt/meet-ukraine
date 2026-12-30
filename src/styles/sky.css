@@ -592,6 +592,119 @@
     padding-block-end: 0;
   }
 
+  /* The Art chapter opens with a long branch that blossoms like the art of its sections */
+  & .chapter .opener:has(.branch) {
+    background: linear-gradient(var(--night), #1d4a94 55%, var(--day));
+
+    & > .wrap {
+      min-inline-size: 0;
+      padding-block-start: 1rem;
+    }
+
+    & .first {
+      min-inline-size: 0;
+      max-inline-size: none;
+      margin-block-end: var(--space-l);
+    }
+
+    & .first .intro {
+      max-inline-size: none;
+      margin-block-start: 1.5rem;
+      font-size: clamp(1.2rem, 1.7vw, 1.6rem);
+    }
+  }
+
+  /* From one edge of the screen to the other. On a phone it is wider than the screen: slide it along */
+  & .branch {
+    /* Its own width must not stretch the column of text: Safari would let it */
+    contain: inline-size;
+    margin-block-start: 1rem;
+    margin-inline: calc(50% - 50vw);
+    overflow: auto hidden;
+    scrollbar-width: none;
+
+    & svg {
+      display: block;
+      inline-size: 100%;
+      min-inline-size: 78rem;
+      block-size: auto;
+    }
+
+    /* Brighter leaves than on a white wall */
+    & [fill='#1d5230'] {
+      fill: #4fa352;
+    }
+
+    & [fill='#2f7a3a'] {
+      fill: #86c65f;
+    }
+
+    & .wood path:first-child {
+      fill: #fff0cf;
+    }
+
+    & .stems path {
+      fill: none;
+      stroke: #fff0cf;
+      stroke-width: 9;
+      stroke-linecap: round;
+    }
+
+    & .wood .beads {
+      fill: none;
+      stroke: #d4302b;
+      stroke-width: 8;
+      stroke-linecap: round;
+      stroke-dasharray: 0 22;
+    }
+
+    & text {
+      fill: #fff;
+      stroke: #163566;
+      stroke-width: 9;
+      stroke-linejoin: round;
+      paint-order: stroke;
+      font-family: var(--font-body);
+      font-size: 30px;
+      font-weight: 700;
+    }
+
+    & a .open {
+      transition: scale 0.3s;
+    }
+
+    & a:is(:hover, :focus-visible) {
+      & .open {
+        scale: 1.08;
+      }
+
+      & text {
+        text-decoration: underline;
+      }
+    }
+
+    & .turn {
+      transform: rotate(calc(var(--p, 0) * var(--d) * 1deg));
+    }
+
+    /* It grows once, when the page opens */
+    @media (prefers-reduced-motion: no-preference) {
+      & .wood {
+        animation: reach 1.4s ease-out backwards;
+      }
+
+      & .stems path {
+        stroke-dasharray: 1;
+        animation: grow 0.6s calc(var(--at) * 1s) ease-out backwards;
+      }
+
+      & .open {
+        animation: open 0.8s calc(var(--at) * 1s) cubic-bezier(0.3, 1.4, 0.5, 1)
+          backwards;
+      }
+    }
+  }
+
   /* Sections that look like the art they tell about */
   & .part[data-world] {
     position: relative;
@@ -624,8 +737,13 @@
       --sky: #12131c;
     }
 
-    &[data-world='malevych'] {
+    &[data-world='ripyn'] {
       --from: #12131c;
+      --sky: #701520;
+    }
+
+    &[data-world='malevych'] {
+      --from: #701520;
       --sky: #fff;
     }
 
@@ -651,6 +769,7 @@
 
     &:is(
       [data-world='bilokur'],
+      [data-world='ripyn'],
       [data-world='archipenko'],
       [data-world='beasts']
     ) {
@@ -2196,6 +2315,7 @@
 
     & .wrap,
     & .wrap > p,
+    & .first > p,
     & .album,
     & .album :is(figcaption, figcaption *) {
       color: #fff;
@@ -3352,5 +3472,23 @@
 @keyframes arrive {
   from {
     transform: translate(-1100px, -875px);
+  }
+}
+
+@keyframes grow {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+
+@keyframes open {
+  from {
+    transform: scale(0);
+  }
+}
+
+@keyframes reach {
+  from {
+    clip-path: inset(0 100% 0 0);
   }
 }

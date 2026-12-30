@@ -3,6 +3,7 @@ import { getRelativeLocaleUrl } from 'astro:i18n';
 import Intro from '../../components/Intro.astro';
 import Art from '../../components/art/Art.astro';
 import Beasts from '../../components/art/Beasts.astro';
+import Branch from '../../components/art/Branch.astro';
 import World from '../../components/art/World.astro';
 import Album from '../../components/Album.astro';
 import AppLinks from '../../components/AppLinks.astro';
@@ -47,8 +48,17 @@ const {
   search,
   status,
 } = chapter.text.data;
-const { art, cover, gallery, leadArt, leadPhoto, read, sections, sources } =
-  chapter.shared.data;
+const {
+  art,
+  cover,
+  gallery,
+  branch,
+  leadArt,
+  leadPhoto,
+  read,
+  sections,
+  sources,
+} = chapter.shared.data;
 // This drawing has words in it, so it follows the title instead of lying behind it.
 const artUnderTitle = art === 'phone';
 const html = splitSections(chapter.text.rendered?.html ?? '');
@@ -69,6 +79,16 @@ const sectionsHtml = html.sections.map((section, index) => {
   const album = sections[index]?.album.map(({ id }) => id) ?? [];
   const { blocks, left } = splitPictures(rest, album);
   return { opening, blocks, last: blocks.pop(), left };
+});
+// On a page that opens with the branch, the works hang between the two paragraphs of the intro.
+const [introStart = '', introEnd = ''] = branch
+  ? introHtml.split(/\n\s*\n/)
+  : [introHtml];
+/** The names on the branch: what stands before the colon in each heading. */
+const names = html.sections.map((section) => {
+  const [, id = '', name = ''] =
+    /<h2 id="([^"]*)"[^>]*>([^:<]*)/.exec(section) ?? [];
+  return { id, name };
 });
 const longestWord = Math.max(...heading.split(' ').map((word) => word.length));
 /** The facts to list under a section, without those its drawing already shows. */
@@ -99,7 +119,15 @@ const shownFacts = (art: string | undefined, facts: { id: string }[]) =>
         <Art name={art} locale={locale} />
       )}
       <div class="wrap">
-        <h1 style={`--letters: ${longestWord}`}>{heading}</h1>
+        {branch ? (
+          <div class="first">
+            <h1 style={`--letters: ${longestWord}`}>{heading}</h1>
+            <Branch locale={locale} sections={names} />
+            <Intro html={introStart} />
+          </div>
+        ) : (
+          <h1 style={`--letters: ${longestWord}`}>{heading}</h1>
+        )}
         {art && artUnderTitle && <Art name={art} locale={locale} />}
         {gallery.length > 0 && (
           <div class="gallery">
@@ -117,7 +145,7 @@ const shownFacts = (art: string | undefined, facts: { id: string }[]) =>
             ))}
           </div>
         )}
-        <Intro html={introHtml} />
+        <Intro html={branch ? introEnd : introStart} />
         {leadPhoto && <Album slugs={[leadPhoto.id]} locale={locale} />}
         {leadArt ? (
           <div class="lead">

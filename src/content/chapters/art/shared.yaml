@@ -1,7 +1,8 @@
 order: 7
 core: false
 art: petrykivka
-leadPhoto: painted-house
+leadPhoto: petrykivka-workshop
+branch: true
 gallery:
   - narbut-eneida
   - ekster-construction
@@ -11,18 +12,21 @@ gallery:
 sections:
   - album: [petrykivka-box, petrykivka-brushes]
     world: petrykivka
-  - album: [bilokur, petrusenko, bilokur-house]
+  - album: [bilokur, petrusenko, bilokur-stamp, bilokur-house]
     world: bilokur
+  - album: [zaporozhtsi, zaporozhtsi-kharkiv]
+    world: ripyn
   - album: [malevych, black-square, malevych-suprematism]
     world: malevych
   - album: [sonia-delaunay, sonia-delaunay-madrid]
     world: delaunay
   - album: [archipenko, archipenko-walking, archipenko-dance]
     world: archipenko
-  - album: [narbut, karbovanets-1917]
+  - album: [narbut, karbovanets-1917, volodymyr-coin]
     world: narbut
   - album: [prymachenko-stamp, prymachenko-stamps-1999, prymachenko-wall]
     world: beasts
+  - {}
 sources:
   - title: '«Петриківська весна». Розповідь про таємниці петриківського розпису, який відзначений ЮНЕСКО'
     publisher: 'Радіо Свобода'
@@ -147,6 +151,34 @@ sources:
   - title: 'Микола Мурашко. Останній джедай'
     publisher: 'Укрінформ'
     url: https://www.ukrinform.ua/rubric-culture/3247070-mikola-murasko-ostannij-dzedaj.html
+    accessed: 2026-12-30
+  - title: 'Flowers Behind the Wicker Fence'
+    publisher: 'Google Arts & Culture'
+    url: https://artsandculture.google.com/asset/flowers-behind-the-wicker-fence-kateryna-bilokur/nQF6-UKutZf7BA
+    accessed: 2026-12-30
+  - title: 'Державний герб України: історія та цікаві факти про великий герб й тризуб'
+    publisher: 'Kyiv Post'
+    url: https://www.kyivpost.com/uk/post/30462
+    accessed: 2026-12-30
+  - title: '«Солодка, весела Україна». Що робить Іллю Рєпіна саме українським художником?'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/khudozhnyk-illya-repin-ukrayina/32911149.html
+    accessed: 2026-12-30
+  - title: 'Вкрадена культура. Харківський нащадок козаків Ілля Рєпін'
+    publisher: 'Kyiv Post'
+    url: https://www.kyivpost.com/uk/post/18793
+    accessed: 2026-12-30
+  - title: 'Запорожці пишуть листа турецькому султанові. 1889-1896'
+    publisher: 'Харківський художній музей'
+    url: https://kharkiv.ua.museum-digital.org/object/52667
+    accessed: 2026-12-30
+  - title: 'Met Museum recognizes Aivazovsky, Kuindzhi, Repin as Ukrainian artists'
+    publisher: 'Ukrinform'
+    url: https://www.ukrinform.net/rubric-society/3668671-met-museum-recognizes-aivazovsky-kuindzhi-repin-as-ukrainian-artists.html
+    accessed: 2026-12-30
+  - title: "Finland's largest art museum recognises Illia Riepin as Ukrainian"
+    publisher: 'Ukrainska Pravda'
+    url: https://www.pravda.com.ua/eng/news/2024/01/30/7439553/
     accessed: 2026-12-30
 read:
   en:

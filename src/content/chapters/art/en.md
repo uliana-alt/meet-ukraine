@@ -8,7 +8,7 @@ search:
 intro: |-
   Ukraine gave the world artists who changed the art of the twentieth century. **Kazymyr Malevych**, who painted the “Black Square”, was born in Kyiv, the capital of Ukraine, studied drawing there and later came back to teach. His first teachers, though, were village women. **Sonia Delaunay** brought the colours of Ukrainian weddings to Paris. **Alexander Archipenko**, from Kyiv, taught sculpture to speak through empty space: in his works, openings take the place of a head or a body.
 
-  Their art began at home. Ukrainian women were painting their houses, stoves and cloth long before those patterns reached museums. Meet the craftswomen whose brushes are made of cat hair, the artist who designed the money of a young state, and the village woman whose fantastic beasts went to the World's Fair in Paris.
+  Their art began at home. Ukrainian women were painting their houses, stoves and cloth long before those patterns reached museums. Meet the craftswomen whose brushes are made of cat hair, the artist who designed the money of a young state, and the village woman whose fantastic beasts went to the World’s Fair in Paris.
 status: ready
 ---
 
@@ -50,9 +50,29 @@ Bilokur did not know the address, so on the envelope she simply wrote: “Kyiv, 
 
 Petrusenko could have sent a few polite words in reply, but she decided to help this woman she had never met. She showed the painting to artists and told the people responsible for folk art about Bilokur. They found her and chose some of her paintings for an exhibition. One of the artists who supported her was **Matvii Dontsov**, who looked after her in Poltava.
 
-That same year her **first solo exhibition**, eleven paintings, opened in Poltava. From then on Bilokur was no longer alone in her work. She exchanged letters with artists and poets and joined the Union of Artists, and the Museum of Folk Decorative Art in Kyiv gave her paintings a large hall of their own. It all began because one woman heard another.
+That same year her **first solo exhibition**, eleven paintings, opened in Poltava.
+
+<!-- photos: bilokur-stamp -->
+
+From then on Bilokur was no longer alone in her work. She exchanged letters with artists and poets and joined the Union of Artists, and the Museum of Folk Decorative Art in Kyiv gave her paintings a large hall of their own. It all began because one woman heard another.
 
 <!-- photos: bilokur-house -->
+
+## Illia Ripyn: the laughter of the Cossacks
+
+**Illia Ripyn**, known to the world as Ilya Repin, was born in 1844 in Chuhuiv, a town near Kharkiv. He came from a Cossack family, and as a teenager he learned to paint in a workshop that made icons. He became famous for a picture in which the Cossacks, the free warriors of Ukraine, laugh so hard that you want to laugh with them.
+
+<!-- photos: zaporozhtsi -->
+
+The idea is said to have come to him at supper in the house of the historian Dmytro Yavornytskyi. The guests were reading an old letter aloud. The Turkish sultan had ordered the Cossacks to submit, and they had sent him back **nothing but mockery**. Everyone at the table roared with laughter, and Ripyn wanted to paint the moment when the Cossacks were writing that letter.
+
+The painting took him **more than ten years**. He studied Cossack weapons and clothes, and Yavornytskyi himself posed as the scribe: he is the one in the middle with a quill in his hand. Ripyn loved the Cossacks for their free spirit. “Nobody in the whole world felt so deeply about freedom, equality and brotherhood,” he said.
+
+Before the first painting was finished, Ripyn had already begun a second. It belongs to **the art museum in Kharkiv**, not far from the town where he was born.
+
+<!-- photos: zaporozhtsi-kharkiv -->
+
+Ukrainian researchers reminded the world’s museums where Ripyn came from. Now **the Metropolitan Museum in New York** and the Ateneum, the largest art museum in Finland, call him a Ukrainian artist.
 
 ## Kazymyr Malevych: the artist who turned the art world upside down
 
@@ -120,7 +140,11 @@ Narbut's hundred karbovantsi **came into use on 5 January 1918**. The banknote i
 
 <!-- photos: karbovanets-1917 -->
 
-The trident, a sign of the princes of Kyiv, had no official status then. Today it is **the coat of arms of Ukraine**.
+The trident in the middle of the note is about a thousand years old. It was the sign of Volodymyr the Great, the prince of Kyiv, who stamped it on his coins.
+
+<!-- photos: volodymyr-coin -->
+
+In Narbut's day the trident was not yet an official symbol. Now it is **the coat of arms of Ukraine**: the emblem that stands for the whole country, as the eagle does for the United States.
 
 ## Maria Prymachenko: the painter of fantastic beasts
 
@@ -135,3 +159,9 @@ It all began with a chance find. At seventeen she was minding geese by the river
 Prymachenko wrote the captions for her pictures herself, often in rhyme: “Ada the little dog isn't afraid of a snake” (<span lang="uk">«Собачка Ада не боїться гада»</span>), or “A billion years have flown, and monkeys like these were never known” (<span lang="uk">«Мільярд літ прогуло, а таких мавп не було»</span>). Today you can meet her beasts **on postage stamps and on the walls of buildings in Kyiv**.
 
 <!-- photos: prymachenko-wall -->
+
+## And many more names
+
+We have told you only about the best-known artists of Ukraine. There are many more. **Arkhyp Kuindzhi**, from the city of Mariupol, painted sunsets, and one of them belongs to the Metropolitan Museum in New York. You have already seen works by **Oleksandra Ekster** and **Oleksandr Murashko** at the top of this page.
+
+And how many other gifted Ukrainians paint, sculpt, embroider, take photographs, make films and design buildings! Some of them are at work right now. Look for a favourite of your own among them.
