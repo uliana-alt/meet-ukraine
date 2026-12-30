@@ -104,13 +104,13 @@ On 21 December 1988, a grey and snowy day, Mriya ran along a Kyiv runway for alm
 
 To picture its size, park it beside the airliners you have seen at airports.
 
-| Aircraft         | Wingspan, m | Length, m | Maximum take-off weight, t | Engines |
-| :--------------- | ----------: | --------: | -------------------------: | ------: |
-| **An-225 Mriya** |        88.4 |      84.0 |                        640 |       6 |
-| Airbus A380      |        79.8 |      72.7 |                        575 |       4 |
-| Boeing 747-8     |        68.4 |      76.3 |                        448 |       4 |
-| Airbus A320neo   |        35.8 |      37.6 |                         79 |       2 |
-| Boeing 737-800   |        35.8 |      39.5 |                         79 |       2 |
+| Aircraft         | Length, m | Wingspan, m | Maximum take-off weight, t | Engines |
+| :--------------- | --------: | ----------: | -------------------------: | ------: |
+| **An-225 Mriya** |      84.0 |        88.4 |                        640 |       6 |
+| Boeing 747-8     |      76.3 |        68.4 |                        448 |       4 |
+| Airbus A380      |      72.7 |        79.8 |                        575 |       4 |
+| Boeing 737-800   |      39.5 |        35.8 |                         79 |       2 |
+| Airbus A320neo   |      37.6 |        35.8 |                         79 |       2 |
 
 Fully loaded, Mriya weighed about as much as eight Boeing 737-800s. In 2001 it lifted **253.8 tonnes, the greatest load in the history of aviation**. That is almost twice what the cargo version of the Boeing 747-8 can take.
 
