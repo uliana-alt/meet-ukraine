@@ -102,6 +102,26 @@ sources:
     publisher: 'Raphael Lemkin, National Museum of the Holodomor-Genocide'
     url: https://holodomormuseum.org.ua/wp-content/uploads/2022/12/Lemkin.pdf
     accessed: 2026-12-30
+  - title: 'Russification'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/pages%5CR%5CU%5CRussification.htm
+    accessed: 2026-12-30
+  - title: 'How book smugglers kept Lithuanian language alive'
+    publisher: 'LRT English'
+    url: https://www.lrt.lt/en/news-in-english/19/1366010/how-book-smugglers-kept-lithuanian-language-alive
+    accessed: 2026-12-30
+  - title: 'ООН визнала примус до російської освіти в окупації злочином'
+    publisher: 'Читомо'
+    url: https://chytomo.com/oon-rosijska-osvita-na-okupovanykh-terytoriiakh-zlochyn-proty-liudianosti/
+    accessed: 2026-12-30
+  - title: 'Комісія ООН визнала русифікацію українських дітей на окупованих територіях злочином проти людяності'
+    publisher: 'Гордон'
+    url: https://gordonua.com/ukr/section-war/news-komisiya-oon-vyznala-rusyfikatsiyu-ukrayinskykh-ditey-na-okupovanykh-terytoriyakh-zlochynom-proty-lyudyanosti-15-12-2026.html
+    accessed: 2026-12-30
+  - title: 'Українських дітей в окупації позбавляють права на рідну мову та освіту'
+    publisher: 'Гривна'
+    url: https://grivna.ua/news/ukrayinskyh-ditej-v-okupaciyi-pozbavlyayut-prava-na-ridnu-movu-ta-osvitu-oon-vstanovyla-zlochyn-proty-lyudyanosti
+    accessed: 2026-12-30
 read:
   en:
     - 'https://kyivindependent.com/explainer-why-do-some-ukrainians-speak-russian'

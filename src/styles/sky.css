@@ -3232,6 +3232,45 @@
       font-weight: 400;
     }
 
+    /* Years down the side and what happened beside them */
+    & ol.years {
+      max-inline-size: var(--text);
+      margin-block: 1.5rem 2rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    & ol.years li {
+      position: relative;
+      display: grid;
+      margin: 0;
+      padding-block-end: 1.25rem;
+      padding-inline-start: 2rem;
+      border-inline-start: 3px solid var(--day);
+    }
+
+    & ol.years li:last-child {
+      padding-block-end: 0;
+    }
+
+    & ol.years li::before {
+      position: absolute;
+      inset-block-start: 0.4em;
+      inset-inline-start: calc(-0.5rem - 1.5px);
+      inline-size: 1rem;
+      block-size: 1rem;
+      border-radius: 50%;
+      background: var(--sun);
+      content: '';
+    }
+
+    & ol.years strong {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      font-weight: 400;
+      line-height: 1.2;
+    }
+
     & aside.story h3 {
       font-size: 1.5rem;
     }

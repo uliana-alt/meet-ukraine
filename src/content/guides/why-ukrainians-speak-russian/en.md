@@ -5,7 +5,7 @@ search:
   title: 'Why do some Ukrainians speak Russian at home?'
   description: 'A short answer and the story behind it: banned books, schools, moving to the city. With a map of native languages and the return of Ukrainian to the home.'
 intro: |
-  Because Ukraine was ruled from Russia for a long time, and those rulers made sure that the key to education and a good job was Russian, not Ukrainian. So in the cities many families changed to Russian: it made it easier for their children to study and find their place in life. These families did not stop being Ukrainian.
+  Because Ukraine was ruled from Russia for a long time, and those rulers made sure that the key to education and a good job was Russian, not Ukrainian. Giving up your own language is hard, but many families in the cities had no choice: without Russian, their children could not get an education or earn a living. They were forced to change to Russian, but they did not stop being Ukrainian.
 
   Both the Russian Empire and the Soviet Union held the Ukrainian language back. It has outlived them both. Today most people in the country speak it at home, and more and more families are returning to it. This is how it happened.
 status: draft
@@ -72,13 +72,15 @@ The cities and villages themselves were changing. In the census of 2001, 17.3 pe
 
 <aside class="story">
 
-### Some were taken away, others brought in
+### The Holodomor and resettlement
+
+**The Holodomor.** In 1932–1933 Moscow created a man-made famine in Ukraine. It was a deliberate policy to wipe out the Ukrainian village, where the Ukrainian language was strongest. Millions of people died.
 
 **Out of Ukraine.** In 1930 and 1931 almost 64,000 farming families were taken by force to the Urals, Siberia and the Far East. In October 1947 about 78,000 more were sent from the western regions to Siberia and Kazakhstan.
 
-**Into Ukraine.** By the end of 1933 more than 117,000 people from Russia and Belarus had been brought to villages emptied by the Holodomor, the man-made famine of 1932–1933. Most of them later went back home. In 1944 the Crimean Tatars were deported from Crimea, and more than 51,000 people, mostly from Russia, were settled in their homes. Russians were brought to industrial cities too.
+**Into Ukraine.** By the end of 1933 more than 117,000 people from Russia and Belarus had been brought to villages emptied by the Holodomor. Most of them later went back home. In 1944 the Crimean Tatars were deported from Crimea, and more than 51,000 people, mostly from Russia, were settled in their homes. Russians were brought to industrial cities too.
 
-**This was state policy of the Soviet Union, aimed at destroying the Ukrainian language, the culture and the nation itself.** That is how Raphael Lemkin, the lawyer who created the word “genocide”, described it. To take some people away and bring others in, he wrote, was to destroy the unity of a people.
+**This was state policy of the Soviet Union, aimed at destroying the Ukrainian language, the culture and the nation itself.** Raphael Lemkin, the lawyer who created the word “genocide”, called it genocide and the “longest and broadest experiment in Russification”. The farmers, he wrote, were the keepers of the language, the songs and the spirit of Ukraine, and so the blow fell on them.
 
 </aside>
 
@@ -96,6 +98,23 @@ After a year and a half he was pardoned. The person who found him a job was [Ole
 
 </aside>
 
+## Three hundred years of bans
+
+Ukrainian was held back again and again, under different tsars and different regimes. It has outlived them all.
+
+<ol class="years" role="list">
+<li><strong>1720</strong> <span>Tsar Peter I bans printing books in Ukrainian. Even church books have to match the Russian ones.</span></li>
+<li><strong>1769</strong> <span>The Russian church authorities do not allow the Kyiv Monastery of the Caves to print Ukrainian primers.</span></li>
+<li><strong>1863</strong> <span>The Valuev circular halts the printing of Ukrainian textbooks, religious books and books for ordinary people.</span></li>
+<li><strong>1864</strong> <span>A similar ban in neighbouring Lithuania: the empire does not allow Lithuanian books to be printed in Latin letters. For forty years people carry them across the border in secret.</span></li>
+<li><strong>1876</strong> <span>The Ems decree bans Ukrainian books from abroad, plays, lyrics printed with music, and teaching in Ukrainian.</span></li>
+<li><strong>1914–1918</strong> <span>During the First World War the authorities ban Ukrainian publications.</span></li>
+<li><strong>1932–1933</strong> <span>In the Kuban, Ukrainian schools, newspapers and radio are changed to Russian. In Ukraine the support for Ukrainian is shut down.</span></li>
+<li><strong>1938</strong> <span>Russian becomes compulsory in every school.</span></li>
+<li><strong>1984</strong> <span>Teachers of Russian in villages are paid 15 per cent more.</span></li>
+<li><strong>Since 2022</strong> <span>In the territories occupied by Russia, the Ukrainian language, literature and history are taken out of schools, and textbooks are destroyed. A UN commission has called this a crime against humanity.</span></li>
+</ol>
+
 ## A language does not say who you are
 
 Ireland speaks mostly English, but it is not England. Forty per cent of people there can speak Irish, and fewer than seventy-two thousand use it every day outside school. Yet nobody would call them English because of it. In the same way, a Ukrainian who speaks Russian at home is still a Ukrainian.
@@ -106,7 +125,7 @@ Volodymyr Zelenskyy, too, grew up speaking Russian, in Kryvyi Rih, an industrial
 
 ## Ukrainian comes home
 
-In 2020, 52 per cent of people spoke Ukrainian at home and 25 per cent Russian. By early 2025 **63 per cent spoke Ukrainian and only 13 per cent Russian**. Another 19 per cent speak both equally. The survey does not cover the occupied territories, where Russian was heard more often, so the real change may be a little smaller.
+In 2020, 52 per cent of people spoke Ukrainian at home and 25 per cent Russian. By early 2025 **63 per cent spoke Ukrainian and only 13 per cent Russian**. Another 19 per cent speak both equally. The survey does not cover the territories occupied by Russia, so the real change may be a little smaller. Speaking Ukrainian there is dangerous even now: a UN commission described a schoolgirl who was put under pressure for writing her name in Ukrainian.
 
 Some people changed to Ukrainian in a day. Some, like Liudmyla's husband, do it gradually. And some still speak Russian at home, and that is Ukraine too.
 
