@@ -2393,6 +2393,19 @@
         inset-inline-start: calc(-0.5rem - 1px);
       }
 
+      & li.stem {
+        inset-block-start: var(--axis);
+        inline-size: 14%;
+        padding: 1.25rem 0 0 0;
+        padding-inline-start: 0.75rem;
+        border-inline-start: 2px solid var(--line);
+      }
+
+      & li.stem::before {
+        inset-block-start: -0.5rem;
+        inset-inline-start: calc(-0.5rem - 1px);
+      }
+
       & li.last {
         inset-inline: auto 0;
         text-align: end;

@@ -45,6 +45,11 @@ points
     if (next && next.at < point.at + widthAbove) point.lane = next.lane + 1;
     return point;
   }, undefined);
+// A label under the line gets a stem too when its dot is squeezed between others
+const crowded = (i: number) =>
+  [points[i - 1], points[i + 1]].every(
+    (near) => near && Math.abs(near.at - (points[i]?.at ?? 0)) < 0.05,
+  );
 const lanes = Math.max(0, ...points.map(({ lane }) => lane));
 const height = Math.max(length, points.at(-1)?.top ?? 0) + labelHeight;
 ---
@@ -55,9 +60,13 @@ const height = Math.max(length, points.at(-1)?.top ?? 0) + labelHeight;
     role="list"
     style={`--length: ${length}rem; --height: ${height}rem; --lanes: ${lanes}`}
   >
-    {points.map(({ year, label, at, top, lane }) => (
+    {points.map(({ year, label, at, top, lane }, i) => (
       <li
-        class:list={{ above: lane > 0, last: at === 1 }}
+        class:list={{
+          above: lane > 0,
+          stem: lane === 0 && crowded(i),
+          last: at === 1,
+        }}
         style={`--at: ${at.toFixed(4)}; --top: ${top.toFixed(2)}rem; --lane: ${lane}`}
       >
         <svg
