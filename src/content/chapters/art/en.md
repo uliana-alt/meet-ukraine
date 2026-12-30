@@ -114,6 +114,12 @@ The first of these works went on show in November, a month before the “Black S
 
 At the end of the 1920s Malevych, already famous, came back to Kyiv to work. He became a professor at the Kyiv Art Institute.
 
+### Was Malevich a Russian or a Ukrainian painter?
+
+**Ukrainian.** Kazymyr Malevych, or Kazimir Malevich, was born in Kyiv to a family of Polish descent, and until he was eighteen he lived in different parts of Ukraine. With the boys in the street he spoke Ukrainian. As a grown man **he called himself Ukrainian**: he wrote it in his memoirs, and when the Soviet authorities arrested him, he put it on their form.
+
+He was called Russian for the same reason as Ripyn. Ukraine was under the rule of an empire and had no voice of its own in the world, and Russia claimed its artists. The art historian Oksana Semenik began a campaign for museums to put this right. In 2023 the Stedelijk Museum in Amsterdam, which has a large collection of his works, recognised Malevych as a Ukrainian artist.
+
 ## Sonia Delaunay: Ukrainian colours in Paris
 
 **Sonia Delaunay** was born in Ukraine and became famous in Paris. She painted pictures and designed fabrics and clothes, and whatever she turned her hand to, bright colour came first. In her memoirs she explained where this passion came from:

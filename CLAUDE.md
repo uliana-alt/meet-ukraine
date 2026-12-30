@@ -47,7 +47,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 | 4 | `space` | Korolov, Kondratyuk and others; Ukrainian-made parts for the space industry |
 | 5 | `air` | Sikorsky, Antonov, Mriya |
 | 6 | `digital` | Digital nation |
-| 7 | `art` | Petrykivka, Bilokur, Ripyn (with the question whether he was Russian or Ukrainian answered plainly, as the owner asked), Malevych and the Verbivka embroideries, Sonia Delaunay, Archipenko, Narbut, Prymachenko. The Black Square is a card, not part of the chapter |
+| 7 | `art` | Petrykivka, Bilokur, Ripyn (with the question whether he was Russian or Ukrainian answered plainly, as the owner asked), Malevych (the same question) and the Verbivka embroideries, Sonia Delaunay, Archipenko, Narbut, Prymachenko. The Black Square is a card, not part of the chapter |
 | 8 | `kyiv` | A walk downhill from the Golden Gate to the Dnipro: metro mosaics, Saint Sophia, the House with Chimaeras, tram and funicular, Mohyla Academy, Paton Bridge |
 | 9 | `history` | Approved, not started. «Скільки років Україні?»: Kyivan Rus, Olha, Yaroslav and the daughter who became queen of France, up to today. The page itself must give a good, direct answer to the question near the top, and compare ages with cities and countries readers know |
 | | UNESCO | Asked for on 30 December 2026, not started: a page on the places and traditions of Ukraine that are on UNESCO's lists |
