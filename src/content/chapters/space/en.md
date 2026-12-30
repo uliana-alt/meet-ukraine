@@ -90,7 +90,7 @@ At first the factory made missiles. Later, some of them were taken off combat du
 
 Rockets from Dnipro have even taken off from the ocean. A rocket gets its strongest push from the spinning Earth at the equator, so it can lift more from there. There is little land along the equator, so the Ukrainians, with partners from the United States, Norway and Russia, took an old oil platform and turned it into a spaceport. It sailed from California to the middle of the Pacific, and there **a rocket from Dnipro took off with nothing but water all around**. Between 1999 and 2014 this happened thirty-six times.
 
-In November 1988 the Energia rocket, almost 59 metres tall, carried the space shuttle Buran into orbit. The four boosters around it were made in Dnipro. And in Kyiv an aeroplane was built to carry the shuttle. It was [Mriya](../cards/mriya/), the longest aeroplane in history and the one that lifted the greatest load.
+In November 1988 the Energia rocket, almost 59 metres tall, carried the space shuttle Buran into orbit. The four boosters around it were made in Dnipro. And in Kyiv an aeroplane was built to carry the shuttle. It was [Mriya](../cards/mriya/), the only one of its kind, the longest aeroplane in history and the one that lifted the greatest load.
 
 Dnipro's work has flown on other countries' rockets too. For ten years, from 2013 to 2023, the American rocket Antares set off for the International Space Station on a first stage made here. And the last stage of Europe's Vega rocket was fitted with an engine from Dnipro that weighs sixteen kilograms. You could carry it under your arm.
 

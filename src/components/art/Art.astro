@@ -19,7 +19,7 @@ import { rus } from './rus';
 import { bellTower, cathedral, church, glints, trees } from './lavra';
 import { areas, outlines } from './outlines';
 import { ear } from './wheat';
-import { planePath } from './planes';
+import { type PlaneName, planePath } from './planes';
 import { rocketPaths, type RocketName } from './rockets';
 
 interface Props {
@@ -280,6 +280,18 @@ const spans =
         })),
       )
     : [];
+
+/** Mriya beside aircraft readers have flown on. The figures and their sources are in the
+    table on the page of Mriya. */
+const airliners: {
+  plane: Extract<PlaneName, 'neo' | 'jumbo' | 'mriya'>;
+  span: number;
+  height: number;
+}[] = [
+  { plane: 'neo', span: 35.8, height: 40 },
+  { plane: 'jumbo', span: 68.4, height: 79 },
+  { plane: 'mriya', span: 88.4, height: 87 },
+];
 
 /** Kondratyuk's route: into orbit around the Moon, once over the top, and home. */
 const moonRoute =
@@ -654,6 +666,37 @@ const villagePoints = villageNames.map((slug) => {
           <div>
             <strong>{formatFactValue(data.value, locale, t)}</strong>
             <span>{t(`scale.${plane}`)}</span>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </figure>
+)}
+
+{name === 'airliners' && (
+  <figure class="art art-scale">
+    <figcaption class="title">{t('scale.airliners')}</figcaption>
+    <ul>
+      {airliners.map(({ plane, span, height }) => (
+        <li class={plane}>
+          <svg
+            viewBox={`-44.4 ${-height / 2} 88.8 ${height}`}
+            aria-hidden="true"
+          >
+            <path d={planePath(plane)} />
+          </svg>
+          <div>
+            <strong>
+              {formatFactValue(
+                { type: 'number', value: span, unit: 'meter' },
+                locale,
+                t,
+              )}
+            </strong>
+            <span>
+              {t(plane === 'mriya' ? 'scale.an225' : `scale.${plane}`)}
+            </span>
+            {plane !== 'mriya' && <span>{t(`scale.${plane}.seats`)}</span>}
           </div>
         </li>
       ))}

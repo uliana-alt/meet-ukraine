@@ -27,7 +27,7 @@ status: draft
 
 **A brush from a cat.** In the village of Petrykivka, artists paint flowers with a brush made of cat hair. Nobody ever holds the cat by force, and after its haircut it gets a treat. [More about art](../../art/).
 
-**A plane with thirty-two wheels.** Mriya was the longest aeroplane in history. Once it carried a whole exhibition into the sky above Kyiv: five hundred paintings. [More about aircraft](../../air/).
+**A plane with thirty-two wheels.** Mriya was the longest aeroplane in history, and there was only one in the whole world. Once it carried a whole exhibition into the sky above Kyiv: five hundred paintings. [More about aircraft](../../air/).
 
 **A station under a hill.** Arsenalna, in Kyiv, is more than a hundred metres down. The Statue of Liberty would fit in there, pedestal and all. The ride up on the escalators takes about five minutes. [Take a trip across the whole country](../../overview/).
 

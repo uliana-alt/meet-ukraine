@@ -85,6 +85,10 @@ sources:
     publisher: 'Boeing'
     url: https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737NG_REV_C.pdf
     accessed: 2026-12-27
+  - title: 'Boeing unveils 747 Intercontinental'
+    publisher: 'Al Jazeera'
+    url: https://www.aljazeera.com/amp/economy/2011/2/25/boeing-unveils-747-intercontinental
+    accessed: 2026-12-30
 read:
   en:
     - 'https://australianaviation.com.au/2016/05/massive-crowds-greet-an-225s-arrival-in-perth/'

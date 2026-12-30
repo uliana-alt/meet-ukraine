@@ -1,12 +1,12 @@
 ---
 title: Air
 heading: Aviation in Ukraine
-description: 'Igor Sikorsky, the maker of helicopters, was born in Kyiv. And Kyiv is where Mriya was built, the longest aeroplane in history and the one that lifted the greatest load.'
+description: 'Igor Sikorsky, the maker of helicopters, was born in Kyiv. And Kyiv is where the one and only Mriya was built, the longest aeroplane in history, which lifted the greatest load.'
 search:
   title: 'Ukrainian aviation: Sikorsky, Antonov and the An-225 Mriya'
   description: "Igor Sikorsky's first helicopter in a Kyiv yard, the giants of the Antonov design bureau, and the An-225 Mriya, the longest aeroplane in history."
 intro: |-
-  The helicopter that lifts people out of the sea and the longest aeroplane in history, which also carried the greatest load, come from the same city: Kyiv, the capital of Ukraine. Igor Sikorsky was born here, and his helicopters were the first in the world to be built in large numbers. And it was in Kyiv that engineers built Mriya, the longest aeroplane of all.
+  The helicopter that lifts people out of the sea and the longest aeroplane in history, which also carried the greatest load, come from the same city: Kyiv, the capital of Ukraine. Igor Sikorsky was born here, and his helicopters were the first in the world to be built in large numbers. And it was in Kyiv that engineers built Mriya, **the only aeroplane of its kind in the world**.
 
   Sikorsky built his first helicopter at the age of twelve: a small model, powered by rubber bands, that really flew. Today a helicopter made by his company carries the president of the United States. Meet the people of Kyiv who were already having breakfast in the sky in 1914, and who later taught an aeroplane to carry locomotives and a space shuttle.
 status: ready
@@ -96,7 +96,7 @@ Even so, there was something that would not fit inside a Ruslan.
 
 The Soviet space programme needed an aircraft that could carry a space shuttle, and not inside but on its back.
 
-Kyiv created one in three and a half years. The engineers took the Ruslan, made it longer, extended its wings and gave it six engines instead of four. They split the tail in two, so that the shuttle on top would not block the flow of air to it. The giant stood on thirty-two wheels. It was given a Ukrainian name: **Mriya, which means “dream”** (<span lang="uk">«Мрія»</span>).
+Kyiv created one in three and a half years. The engineers took the Ruslan, made it longer, extended its wings and gave it six engines instead of four. They split the tail in two, so that the shuttle on top would not block the flow of air to it. The giant stood on thirty-two wheels. It was given a Ukrainian name: **Mriya, which means “dream”** (<span lang="uk">«Мрія»</span>). There was only ever one.
 
 <!-- photos: mriya-buran -->
 
@@ -122,7 +122,7 @@ In all, Mriya set **about 240 world records**, and in 2004 it entered Guinness W
 
 Wherever it landed, people came to look. In 2016, in the Australian city of Perth, about fifteen thousand of them stood along the airport fence to watch **a cargo plane deliver a generator**. As Mriya taxied past them, the airport said, you could hear the click of cameras over the roar of its six engines.
 
-In 2022 Russia destroyed Mriya, but destroying the largest aeroplane in the world is not enough to take the dream away from Ukrainians.
+In 2022 Russia destroyed Mriya, but destroying a unique aeroplane, the largest in the world, is not enough to take the dream away from Ukrainians.
 
 ## Kropyvnytskyi, the city that teaches people to fly
 

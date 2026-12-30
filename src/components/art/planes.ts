@@ -37,6 +37,22 @@ const plans = {
     engines: [2.8, 5.4],
     tail: { span: 7, chord: 2.2 },
   },
+  jumbo: {
+    length: 76.3,
+    span: 68.4,
+    body: 6.5,
+    wing: { root: -16, tip: 9, rootChord: 16, tipChord: 4 },
+    engines: [11.7, 20.8],
+    tail: { span: 22, chord: 6 },
+  },
+  neo: {
+    length: 37.6,
+    span: 35.8,
+    body: 4,
+    wing: { root: -5, tip: 3, rootChord: 7, tipChord: 1.6 },
+    engines: [5.8],
+    tail: { span: 12.5, chord: 3 },
+  },
 } satisfies Record<string, Plan>;
 
 export type PlaneName = keyof typeof plans;

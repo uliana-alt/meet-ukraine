@@ -31,9 +31,9 @@ Here is Mriya beside the airliners that you may have flown on.
 | Boeing 737-800   |      39.5 |        35.8 |                         79 |       2 |
 | Airbus A320neo   |      37.6 |        35.8 |                         79 |       2 |
 
-Its wings were longer than two Boeing 737s parked wing tip to wing tip. And here is how aeroplanes designed by people from Kyiv grew, from the Ilya Muromets, which Igor Sikorsky built in 1914, to Mriya.
+Its wings were longer than two Boeing 737s parked wing tip to wing tip.
 
-<!-- art: scale -->
+<!-- art: airliners -->
 
 ## Why “Mriya”
 

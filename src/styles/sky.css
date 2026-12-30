@@ -2821,15 +2821,15 @@
   }
 
   & .art-scale .mriya {
-    color: #fff;
+    color: var(--sun);
   }
 
   & .art-scale .ruslan {
     color: #8fbdf0;
   }
 
-  & .art-scale .muromets {
-    color: var(--sun);
+  & .art-scale :is(.muromets, .neo, .jumbo) {
+    color: #fff;
   }
 
   &

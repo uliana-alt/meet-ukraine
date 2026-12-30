@@ -29,7 +29,7 @@ See for yourself: [Supporting exports of Ukrainian food](https://www.wfp.org/pub
 
 When a helicopter rescues someone at sea, there is a Kyivan to thank: Igor Sikorsky. He was born in Kyiv and built his first helicopter there. His later helicopters were **the first in the world to go into mass production**.
 
-Kyiv is also the birthplace of Mriya, the longest aeroplane in history and the one that lifted the greatest load.
+Kyiv is also the birthplace of Mriya, the longest aeroplane in history and the one that lifted the greatest load. It was unique: only one was ever completed.
 
 <!-- photos: mriya-perth -->
 

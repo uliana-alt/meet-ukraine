@@ -54,7 +54,7 @@ Ukrainian cities are old, too. **Kyiv was already a capital before any document 
 
 ## What Ukrainians can do
 
-- **Fly.** Igor Sikorsky, the maker of helicopters, was born in Kyiv, and Kyiv is where Mriya was built, the longest aeroplane in history and the one that lifted the greatest load. [Air](../air/)
+- **Fly.** Igor Sikorsky, the maker of helicopters, was born in Kyiv, and Kyiv is where the one and only Mriya was built, the longest aeroplane in history, which lifted the greatest load. [Air](../air/)
 - **Reach space.** The programme that launched the first satellite was led by Serhii Korolov, from Zhytomyr. [Space](../space/)
 - **Save lives.** Selman Waksman, from Nova Pryluka, won the Nobel Prize for a cure for tuberculosis. [Science](../science/)
 - **See the world their own way.** Kazymyr Malevych, who painted the “Black Square”, was born and studied in Kyiv, and later taught there. His first teachers were village women. [Art](../art/)

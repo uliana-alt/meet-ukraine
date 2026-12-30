@@ -33,6 +33,7 @@ export const artNames = [
   'mriya',
   'flight',
   'scale',
+  'airliners',
   'notes',
   'vostok',
   'moon',
