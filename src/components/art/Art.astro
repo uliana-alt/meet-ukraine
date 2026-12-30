@@ -293,6 +293,18 @@ const airliners: {
   { plane: 'mriya', span: 88.4, height: 87 },
 ];
 
+/** Flowers of the wreath, along the top of the head. */
+const wreath = Array.from({ length: 9 }, (_, i) => {
+  const angle = ((-168 + i * 19.5) * Math.PI) / 180;
+  return {
+    x: Math.round(44 * Math.cos(angle)),
+    y: Math.round(-10 + 44 * Math.sin(angle)),
+    size: i % 2 ? 9 : 11.5,
+    colour: ['red', 'gold', 'white'][i % 3],
+  };
+});
+const rainbow = ['red', 'orange', 'gold', 'green', 'violet'];
+
 /** Swallows coming home: place, turn and size of each. */
 const swallows = [
   { x: 40, y: 104, turn: -14, size: 0.8 },
@@ -558,6 +570,12 @@ const villageMaps: Record<
     cities: ['kyiv', 'dnipro'],
     label: 'kropyvnytskyi.map',
   },
+  'odesa-map': {
+    village: 'odesa',
+    cities: ['kyiv', 'lviv', 'kharkiv'],
+    label: 'odesa.map',
+    spots: { odesa: { x: -8, y: -38, anchor: 'middle' } },
+  },
   'fastiv-map': {
     village: 'fastiv',
     cities: ['kyiv', 'lviv', 'odesa', 'kharkiv'],
@@ -734,6 +752,111 @@ const villagePoints = villageNames.map((slug) => {
       ))}
     </ul>
   </figure>
+)}
+
+{name === 'masks' && (
+  <svg class="art art-masks" viewBox="0 0 520 250" aria-hidden="true">
+    {(['dog', 'wreath', 'cossack'] as const).map((mask, i) => (
+      <g transform={`translate(${90 + i * 170} 125)`}>
+        <g class="phone">
+          <rect
+            class="body"
+            x="-68"
+            y="-119"
+            width="136"
+            height="238"
+            rx="20"
+          />
+          <rect
+            class="screen"
+            x="-60"
+            y="-108"
+            width="120"
+            height="200"
+            rx="12"
+          />
+          <circle class="button" cx="0" cy="105" r="6.500" />
+          {mask === 'wreath' && (
+            <>
+              <path
+                class="hair"
+                d="M-43 -14C-44 -66 44 -66 43 -14C46 16 48 38 52 60H-52C-48 38 -46 16 -43 -14Z"
+              />
+              <path class="ribbon red" d="M-46 2C-52 24 -46 40 -52 66" />
+              <path class="ribbon gold" d="M-40 6C-45 26 -39 42 -44 66" />
+              <path class="ribbon red" d="M46 2C52 24 46 40 52 66" />
+              <path class="ribbon gold" d="M40 6C45 26 39 42 44 66" />
+            </>
+          )}
+          <path class="shoulders" d="M-50 92C-48 66 -28 58 0 58S48 66 50 92Z" />
+          <rect class="skin" x="-13" y="34" width="26" height="32" rx="10" />
+          <ellipse class="skin" cx="0" cy="-4" rx="37" ry="45" />
+          {mask === 'dog' && (
+            <>
+              <path
+                class="hair"
+                d="M-37 -14C-40 -62 40 -62 37 -14C28 -34 -28 -34 -37 -14Z"
+              />
+              <path
+                class="ear"
+                d="M-22 -44C-44 -66 -60 -42 -56 -8C-54 12 -40 8 -36 -12C-34 -26 -30 -34 -22 -44Z"
+              />
+              <path
+                class="ear"
+                d="M22 -44C44 -66 60 -42 56 -8C54 12 40 8 36 -12C34 -26 30 -34 22 -44Z"
+              />
+              <ellipse class="white" cx="0" cy="13" rx="20" ry="13" />
+              <ellipse class="dark" cx="0" cy="5" rx="9" ry="6.500" />
+              {rainbow.map((colour, nth) => (
+                <path
+                  class={`stripe ${colour}`}
+                  d={`M${-10 + nth * 5} 24V${66 + (nth % 2 ? 4 : 0) + (nth === 2 ? 5 : 0)}`}
+                />
+              ))}
+              <path class="line" d="M-16 20Q-8 28 0 20Q8 28 16 20" />
+            </>
+          )}
+          {mask === 'wreath' && (
+            <>
+              <path
+                class="hair"
+                d="M-37 -10C-36 -56 36 -56 37 -10C26 -34 -26 -34 -37 -10Z"
+              />
+              <path class="line" d="M-13 16Q0 29 13 16" />
+              {wreath.map(({ x, y, size, colour }) => (
+                <g>
+                  <circle class={colour} cx={x} cy={y} r={size} />
+                  <circle
+                    class={colour === 'gold' ? 'red' : 'gold'}
+                    cx={x}
+                    cy={y}
+                    r={size * 0.38}
+                  />
+                </g>
+              ))}
+            </>
+          )}
+          {mask === 'cossack' && (
+            <>
+              <path
+                class="hair"
+                d="M-7 -47C-2 -66 22 -66 36 -48C52 -28 50 0 42 18C44 -6 38 -26 22 -36C12 -42 2 -42 -7 -47Z"
+              />
+              <path
+                class="hair"
+                d="M0 12C-10 4 -24 8 -31 22C-34 32 -34 42 -30 50C-27 38 -22 26 0 20C22 26 27 38 30 50C34 42 34 32 31 22C24 8 10 4 0 12Z"
+              />
+              <circle class="earring" cx="-38" cy="14" r="5" />
+              <path class="line" d="M-8 28Q0 33 8 28" />
+            </>
+          )}
+          <circle class="dark" cx="-14" cy="-9" r="4" />
+          <circle class="dark" cx="14" cy="-9" r="4" />
+          <path class="brow" d="M-21 -20Q-14 -25 -7 -20M7 -20Q14 -25 21 -20" />
+        </g>
+      </g>
+    ))}
+  </svg>
 )}
 
 {name === 'chat' && (

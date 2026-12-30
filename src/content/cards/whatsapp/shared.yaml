@@ -2,7 +2,7 @@ after: democracy
 home: 2
 tags: [founders]
 art: chat
-album: [koum-smiling]
+album: [fastiv-church, fastiv-carriage, koum-smiling]
 apps: [whatsapp]
 sources:
   - title: 'Ян Кум і Фастів'
@@ -49,6 +49,14 @@ sources:
     publisher: 'World Bank'
     url: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=US
     accessed: 2026-12-27
+  - title: '1 грудня — річниця Фастівської Злуки'
+    publisher: 'АрміяInform'
+    url: https://armyinform.com.ua/2021/12/01/1-grudnya-richnyczya-fastivskoyi-zluky/
+    accessed: 2026-12-30
+  - title: 'Fastiv'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: https://www.encyclopediaofukraine.com/pages%5CF%5CA%5CFastiv.htm
+    accessed: 2026-12-30
 read:
   en:
     - 'https://www.forbes.com/sites/parmyolson/2014/02/19/exclusive-inside-story-how-jan-koum-built-whatsapp-into-facebooks-new-19-billion-baby/'

@@ -12,9 +12,19 @@ status: ready
 
 ## The boy from Fastiv
 
-In the house where Koum grew up, people said little on the telephone, because the Soviet state listened in on people's conversations. **One day he would create an app built on the idea that a conversation belongs only to the people having it.**
+Jan Koum comes from Fastiv, a town about sixty kilometres (forty miles) south-west of Kyiv.
 
 <!-- art: fastiv-map -->
+
+It is an old place, first mentioned in 1390, a hundred years before Columbus reached America. Its wooden church is from the eighteenth century.
+
+<!-- photos: fastiv-church -->
+
+And it has its page in the history of Ukraine. In December 1918 there were two Ukrainian republics, one with its capital in Kyiv and the other in the west of the country. **On a train at Fastiv station they agreed to become one country.**
+
+<!-- photos: fastiv-carriage -->
+
+In the house where Koum grew up, people said little on the telephone, because the Soviet state listened in on people's conversations. **One day he would create an app built on the idea that a conversation belongs only to the people having it.**
 
 When Jan was sixteen, he and his mother moved to California. To save money on school supplies, she had brought pens and twenty notebooks from home. Money was short: she looked after other people's children, he swept the floor in a shop, and they bought their food with food stamps from the state.
 

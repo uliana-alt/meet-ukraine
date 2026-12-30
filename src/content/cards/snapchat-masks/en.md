@@ -14,6 +14,8 @@ status: ready
 
 Why do people so rarely call with the camera on? Perhaps they do not like the way they look on the screen, suggested the entrepreneur Viktor Shaburov. He was on a video call himself, with Yurii Monastyrshyn, a student in Odesa. What if a program could change your face while you talked?
 
+<!-- art: odesa-map -->
+
 Monastyrshyn was studying applied mathematics at Odesa University and already had an invitation to a summer internship at Facebook. **He turned Facebook down and set to work on the idea.**
 
 ## “But the boys don't know it's impossible”
@@ -26,7 +28,9 @@ There is another way to see how good these students were. In May 2015 a team fro
 
 ## How to teach people to take a selfie
 
-When ordinary people were given the app, it turned out that the hardest part was not changing a face but showing people how to hold a phone. They held it sideways and complained that nothing worked. The team added a hint: raise your hand. People obediently raised a hand, but it was the other one, the one without the phone.
+When ordinary people were given the app, it turned out that the hardest part was not changing a face but showing people how to hold a phone. They held it sideways, so the masks did not work, and they complained. The team added a hint on the screen: “Raise your hand”. It meant the hand with the phone, to bring the camera up to the face. But people left the phone where it was **and raised their other hand, the empty one**.
+
+<!-- art: selfie -->
 
 “We taught people how to take selfies,” said the lead designer, Lidiia Bohdanovych.
 
