@@ -8,7 +8,7 @@ search:
 intro: |-
   The helicopter that lifts people out of the sea and the longest aeroplane in history, which also carried the greatest load, come from the same city: Kyiv, the capital of Ukraine. Igor Sikorsky was born here, and his helicopters were the first in the world to be built in large numbers. And it was in Kyiv that engineers built Mriya, the longest aeroplane of all.
 
-  Sikorsky began at the age of twelve, with a machine powered by rubber bands. Today a helicopter made by his company carries the president of the United States. Meet the people of Kyiv who were already having breakfast in the sky in 1914, and who later taught an aeroplane to carry locomotives and a space shuttle.
+  Sikorsky built his first helicopter at the age of twelve: a small model, powered by rubber bands, that really flew. Today a helicopter made by his company carries the president of the United States. Meet the people of Kyiv who were already having breakfast in the sky in 1914, and who later taught an aeroplane to carry locomotives and a space shuttle.
 status: ready
 ---
 
