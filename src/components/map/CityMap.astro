@@ -1,5 +1,5 @@
 ---
-import { getPlaces, getPronouncer } from '../../content';
+import { getLargestCities, getPronouncer } from '../../content';
 import { useTranslations } from '../../i18n';
 import { outline, project, size } from './ukraine';
 
@@ -20,20 +20,17 @@ const labels: Record<string, string> = {
   dnipro: 'below',
 };
 const number = new Intl.NumberFormat(locale);
-const cities = (await getPlaces(locale))
-  .filter(({ population }) => population !== undefined)
-  .sort((a, b) => (b.population ?? 0) - (a.population ?? 0))
-  .map((city) => {
-    const { x, y } = project(city.latitude, city.longitude);
-    return {
-      ...city,
-      label: labels[city.slug] ?? city.label,
-      // Shares of the width of the map, so that both can use the same unit.
-      position: `--x: ${((x / size.width) * 100).toFixed(2)}; --y: ${((y / size.width) * 100).toFixed(2)}`,
-      people: number.format(Math.round((city.population ?? 0) / 1000) * 1000),
-      aboutHtml: say.inText(city.about ?? ''),
-    };
-  });
+const cities = (await getLargestCities(locale)).map((city) => {
+  const { x, y } = project(city.latitude, city.longitude);
+  return {
+    ...city,
+    label: labels[city.slug] ?? city.label,
+    // Shares of the width of the map, so that both can use the same unit.
+    position: `--x: ${((x / size.width) * 100).toFixed(2)}; --y: ${((y / size.width) * 100).toFixed(2)}`,
+    people: number.format(Math.round((city.population ?? 0) / 1000) * 1000),
+    aboutHtml: say.inText(city.about ?? ''),
+  };
+});
 ---
 
 <div class="art art-cities">

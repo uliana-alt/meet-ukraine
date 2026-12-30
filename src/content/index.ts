@@ -483,6 +483,29 @@ export async function getPlaces(locale: string) {
     .sort((a, b) => a.name.localeCompare(b.name, locale));
 }
 
+/**
+ * The largest cities, for the map in `overview`. Their stories were approved
+ * with that chapter, so the `status` of a place, which is about its line on
+ * the page `map`, does not hide them.
+ */
+export async function getLargestCities(locale: string) {
+  const places = await getCollection('places');
+  const cities = await Promise.all(
+    places
+      .filter(({ data }) => data.population !== undefined)
+      .map(async ({ id, data }) => {
+        const text =
+          (await getEntry('placeTexts', `${id}/${locale}`)) ??
+          (await getEntry('placeTexts', `${id}/${defaultLocale}`));
+        if (!text?.data.about || !text.data.age)
+          throw new Error(`places: "${id}" has no story for the map of cities`);
+        return { slug: id, ...data, ...text.data };
+      }),
+  );
+  if (cities.length === 0) throw new Error('The map of cities is empty');
+  return cities.sort((a, b) => (b.population ?? 0) - (a.population ?? 0));
+}
+
 /** The privacy page. Counting visits is allowed only once readers can see it. */
 export async function getPrivacy(locale: string) {
   const text = await getEntry('pages', `privacy/${locale}`);
