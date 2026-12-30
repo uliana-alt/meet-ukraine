@@ -3232,6 +3232,10 @@
       font-weight: 400;
     }
 
+    & aside.story h3 {
+      font-size: 1.5rem;
+    }
+
     & aside > :last-child {
       margin-block-end: 0;
     }

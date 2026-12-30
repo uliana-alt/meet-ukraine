@@ -94,6 +94,14 @@ sources:
     publisher: 'Internet Encyclopedia of Ukraine'
     url: http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CC%5CH%5CChubynskyPavlo.htm
     accessed: 2026-12-30
+  - title: 'Примусові виселення населення Української РСР в 1930-х – на початку 1950-х років'
+    publisher: 'Національний університет «Києво-Могилянська академія»'
+    url: https://ekmair.ukma.edu.ua/server/api/core/bitstreams/6a187d53-4aab-477f-b70c-602be303c857/content
+    accessed: 2026-12-30
+  - title: 'Soviet Genocide in Ukraine'
+    publisher: 'Raphael Lemkin, National Museum of the Holodomor-Genocide'
+    url: https://holodomormuseum.org.ua/wp-content/uploads/2022/12/Lemkin.pdf
+    accessed: 2026-12-30
 read:
   en:
     - 'https://kyivindependent.com/explainer-why-do-some-ukrainians-speak-russian'

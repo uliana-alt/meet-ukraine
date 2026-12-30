@@ -60,27 +60,45 @@ More and more people in the cities called themselves Ukrainian:
 | Dnipro  |  16% |  48% |
 | Odesa   |   7% |  17% |
 
-Moscow cut this flowering short. In 1933 it was shut down, and many of those who had made it happen were arrested. It was harshest in the Kuban, a region inside Russia where two thirds of the people were of Ukrainian descent: Ukrainian schools and newspapers there were ordered to change to Russian. Speaking your own language in public became dangerous. From 1938 Russian was compulsory in every school.
+Moscow cut this flowering short. In 1933 it was shut down, and many of those who had made it happen were arrested. It was harshest in the Kuban, a region inside Russia where **two thirds of the people were of Ukrainian descent**: Ukrainian schools and newspapers there were ordered to change to Russian. Speaking your own language in public became dangerous. From 1938 Russian was compulsory in every school.
 
 ## School, the factory and new neighbours
 
-It was not the bans that changed most people's language, but life. Someone from a village came to the city to work or study, and there the institute, the managers and the careers were all in Russian. Ukrainian was called the language of the village, and Russian the one that “everyone understands”. Parents who loved their children chose the language that would make life easier for them.
+It was not the bans that changed most people's language, but life. Someone from a village came to the city to work or study. With Ukrainian they could hardly hope for more than the simplest job, such as cleaning. **Anyone who wanted to study, get a good post and earn a living had to speak Russian.** Ukrainian was called the language of the village, and Russian the one that “everyone understands”. Parents who loved their children chose the language that would make life easier for them.
 
 In the school year of 1958/59 only **26.5 per cent of pupils in Kyiv, 4.1 per cent in Kharkiv and 1.2 per cent in Donetsk** were taught in Ukrainian. In 1959 a law let parents choose the language of the school. It sounds like freedom. But without Russian it was hard to get into an institute or a good job, so the choice was not an equal one. Two of the country's best-known writers, Maksym Rylskyi and Mykola Bazhan, spoke out against the law in the press.
 
-The cities and villages themselves were changing. In the census of 2001, 17.3 per cent of people in Ukraine were Russians. Some Russians had lived here before, but under the Soviet Union there were many more of them, and **this was state policy**. Hundreds of thousands of Ukrainians were taken by force deep into Russia and to Kazakhstan. Russians were moved into Ukraine: to villages emptied by the Holodomor, the man-made famine of 1932–1933, to Crimea, from which the Crimean Tatars were deported in 1944, and to industrial cities.
+The cities and villages themselves were changing. In the census of 2001, 17.3 per cent of people in Ukraine were Russians. Some Russians had lived here before, but under the Soviet Union there were many more of them. This did not happen by itself.
+
+<aside class="story">
+
+### Some were taken away, others brought in
+
+**Out of Ukraine.** In 1930 and 1931 almost 64,000 farming families were taken by force to the Urals, Siberia and the Far East. In October 1947 about 78,000 more were sent from the western regions to Siberia and Kazakhstan.
+
+**Into Ukraine.** By the end of 1933 more than 117,000 people from Russia and Belarus had been brought to villages emptied by the Holodomor, the man-made famine of 1932–1933. Most of them later went back home. In 1944 the Crimean Tatars were deported from Crimea, and more than 51,000 people, mostly from Russia, were settled in their homes. Russians were brought to industrial cities too.
+
+**This was state policy of the Soviet Union, aimed at destroying the Ukrainian language, the culture and the nation itself.** That is how Raphael Lemkin, the lawyer who created the word “genocide”, described it. To take some people away and bring others in, he wrote, was to destroy the unity of a people.
+
+</aside>
 
 ## When a language was an act of courage
 
 At home people spoke Ukrainian freely. But anyone who said aloud that the language was being destroyed risked everything.
 
+<aside class="story">
+
+### Ivan Dziuba: from prisoner to minister
+
 Ivan Dziuba was born in the Donetsk region and spoke Russian until he was seventeen. He became a literary critic, and in 1965 he wrote a book with a question for a title, _Internationalism or Russification?_ (<span lang="uk">«Інтернаціоналізм чи русифікація?»</span>), and sent it straight to the leaders of the republic. People copied it and read it in secret, and in 1968 it was published abroad. Dziuba was dismissed, and in 1972 he was arrested and sentenced to five years in prison.
 
 After a year and a half he was pardoned. The person who found him a job was [Oleh Antonov](../../air/), creator of the largest aircraft in the world. And twenty years after his arrest, in an independent Ukraine, **Ivan Dziuba became minister of culture**.
 
+</aside>
+
 ## A language does not say who you are
 
-Ireland speaks mostly English, but it is not England. Forty per cent of people there can speak Irish, and fewer than seventy-two thousand use it every day outside school. Nobody doubts that Ireland is Ireland. Ukraine has kept its language far better, and the rest is just the same.
+Ireland speaks mostly English, but it is not England. Forty per cent of people there can speak Irish, and fewer than seventy-two thousand use it every day outside school. Yet nobody would call them English because of it. In the same way, a Ukrainian who speaks Russian at home is still a Ukrainian.
 
 It is easy to check. On 1 December 1991 the country was asked whether Ukraine should be independent. A majority said yes **in every region**: in Donetsk, in Odesa, in Crimea.
 
