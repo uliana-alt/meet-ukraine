@@ -20,7 +20,11 @@ We will tell you which one at the end. First, meet the Ukrainians who opened the
 
 ## Yurii Kondratyuk and the route to the Moon
 
-Half a century before astronauts flew to the Moon, **Yurii Kondratyuk**, from Poltava, described how people could get there. This was during the First World War. He had spent just forty days at university before he was called up to the army, and he wrote his calculations in a notebook. When he did not know a scientific term he invented his own, and frankly told his readers so. He called the manuscript “To Whomsoever Will Read in Order to Build”, and it begins like this:
+Half a century before astronauts flew to the Moon, **Yurii Kondratyuk**, from Poltava, described how people could get there. This was during the First World War.
+
+<!-- photos: kondratiuk -->
+
+He had spent just forty days at university before he was called up to the army, and he wrote his calculations in a notebook. When he did not know a scientific term he invented his own, and frankly told his readers so. He called the manuscript “To Whomsoever Will Read in Order to Build”, and it begins like this:
 
 > “Above all, do not be frightened by the theme of this paper.”
 >
@@ -29,8 +33,6 @@ Half a century before astronauts flew to the Moon, **Yurii Kondratyuk**, from Po
 The theme was how to fly to other worlds, and the most important idea in the notebook is a very practical one. Landing on the Moon and taking off again uses a great deal of fuel. So why land the whole ship? **Let it stay in orbit, and send down only the part you need** to land and come back.
 
 Kondratyuk was not his real name. He was born Oleksandr Sharhei. Under Soviet rule it was dangerous to have been an officer in the old army, so in 1921 he took the papers of a man who had died, and he remained Yurii Kondratyuk for the rest of his life.
-
-<!-- photos: kondratiuk -->
 
 He earned his living by building grain stores. In 1929 he published a book at his own expense, **“The Conquest of Interplanetary Space”**, in an edition of two thousand copies. To save money, he set many of the pages in type and printed them himself. In 1972, when people had already been to the Moon, the book came out in Ukrainian in New York.
 
