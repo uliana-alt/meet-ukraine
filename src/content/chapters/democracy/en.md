@@ -1,7 +1,7 @@
 ---
 title: Democracy
 heading: Democracy in Ukraine
-description: 'Ukrainians have been choosing their own leaders since Cossack times. And when those leaders forget about the people, the people come out onto the Maidan and remind them.'
+description: 'The Cossacks, the free warriors of Ukraine, elected their leader every year. In our own time Ukrainians have come out onto the Maidan, the main square of Kyiv, three times to stand up for their freedom, and each time they won.'
 search:
   title: 'Democracy in Ukraine: from the Cossacks to the Maidan'
   description: "How Cossacks chose their leaders, what Pylyp Orlyk's treaty of 1710 promised, and how Ukrainians on the Maidan reminded their rulers whom they serve."
