@@ -60,7 +60,13 @@ He had to pay for his studies. “I wake up early, at about five,” he wrote to
 
 <!-- photos: korolov-hlushko-stamp -->
 
-**The Soviet Union very nearly killed the man who would later open its way into space. In 1938 the Soviet secret police arrested Korolov on invented charges. He was tortured, sentenced to ten years and sent to dig for gold in a labour camp in Kolyma, in the far north-east of Russia. There he fell ill with scurvy and lost almost all his teeth.**
+<div class="turning-point">
+
+The Soviet Union very nearly killed the man who would later open its way into space.
+
+In 1938 the Soviet secret police arrested Korolov on invented charges. He was tortured, sentenced to ten years and sent to dig for gold in a labour camp in Kolyma, in the far north-east of Russia. There he fell ill with scurvy and lost almost all his teeth.
+
+</div>
 
 Later the state decided that it needed an engineer like him, but it did not set him free. Korolov was moved to a prison design bureau, where imprisoned scientists designed aircraft under guard. He was released in 1944, but not declared innocent until April 1957, **six months before his rocket put the first satellite into orbit**.
 
