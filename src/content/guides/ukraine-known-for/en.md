@@ -11,9 +11,9 @@ intro: |-
 status: ready
 ---
 
-## Feeding the world
+## Food for the world
 
-In 2021 food from Ukraine fed about 400 million people abroad, **one in every twenty people on Earth**. And for twenty seasons in a row, from 2005/06 to 2024/25, Ukraine exported more sunflower oil than any other country.
+In 2021 Ukraine fed about 400 million people beyond its borders, **one in every twenty people on Earth**. And for twenty seasons in a row, from 2005/06 to 2024/25, Ukraine exported more sunflower oil than any other country.
 
 <!-- art: sunflower -->
 
