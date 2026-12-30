@@ -739,11 +739,11 @@
 
     &[data-world='ripyn'] {
       --from: #12131c;
-      --sky: #701520;
+      --sky: #2b1c17;
     }
 
     &[data-world='malevych'] {
-      --from: #701520;
+      --from: #2b1c17;
       --sky: #fff;
     }
 
@@ -842,6 +842,39 @@
       & svg:last-child {
         transform: scaleX(-1);
       }
+    }
+  }
+
+  /* The faces of Ripyn's Cossacks come out of the dark and go back into it */
+  & [data-chapter='art'] .part[data-world='ripyn'] {
+    --canvas: clamp(11rem, 27vw, 34rem);
+    padding-block-start: 0;
+
+    & .canvas {
+      display: block;
+      inline-size: 100%;
+      block-size: var(--canvas);
+      object-fit: cover;
+      object-position: 50% 24%;
+      mask-image: linear-gradient(transparent, #000 22% 62%, transparent);
+    }
+
+    /* A museum wall: canvases in gold frames under warm lamps */
+    & .album img {
+      border: clamp(8px, 1.3vw, 16px) solid;
+      border-image: linear-gradient(
+          135deg,
+          #f8dc8a,
+          #b07a1e 28%,
+          #f3cd6c 52%,
+          #8c5a12 78%,
+          #e9bf5a
+        )
+        1;
+      box-shadow:
+        0 0 0 1px #5d3b0c,
+        0 0 7rem 1rem rgb(255 190 110 / 28%),
+        0 1.5rem 2.5rem rgb(0 0 0 / 55%);
     }
   }
 

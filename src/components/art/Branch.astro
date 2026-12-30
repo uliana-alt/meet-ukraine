@@ -1,6 +1,8 @@
 ---
+import { getImage } from 'astro:assets';
 import { useTranslations } from '../../i18n';
 import { daisy, hedgehog, lion } from './beasts';
+import laughing from './laughing-cossack.jpg';
 import { berries, bud, flower, leaf, twig } from './petrykivka';
 import { blooms, disc, openings, rosette } from './worlds';
 
@@ -27,9 +29,9 @@ const opening = `<g transform="translate(-85 -105)">${openings(
     'M95 8C150 8 172 60 150 104 134 138 158 168 122 194 82 216 34 196 34 156 34 126 8 106 12 66 18 26 54 8 95 8Z',
   ],
 )}</g>`;
-/** One of Ripyn's laughing Cossacks, in a gold frame. */
-const cossack =
-  '<path fill="#c98a1d" d="M-80-92H80V92H-80Z"/><path fill="#f7cf62" d="M-73-85H73V85H-73Z"/><path fill="#b9cfdd" d="M-62-74H62V74H-62Z"/><path fill="#c9261f" d="M-62 74C-60 42-34 32 0 32S60 42 62 74Z"/><path fill="#fdf0d0" d="M-14 32L0 62 14 32Z"/><path fill="#e8a27c" d="M-34-26H34V6C34 30 18 46 0 46S-34 30-34 6Z"/><circle cx="-22" cy="6" r="8" fill="#dc6f55"/><circle cx="22" cy="6" r="8" fill="#dc6f55"/><path fill="#5a0d18" d="M-16 16H16C16 32 8 38 0 38S-16 32-16 16Z"/><path fill="#fff" d="M-13 16H13V21H-13Z"/><path fill="#6b3a1c" d="M0 8C-10 2-26 8-34 34-22 28-12 20 0 16 12 20 22 28 34 34 26 8 10 2 0 8Z"/><path fill="#dc8a63" d="M-6-8H6L9 6C5 11-5 11-9 6Z"/><path fill="none" stroke="#3a2012" stroke-width="4" stroke-linecap="round" d="M-24-6Q-17-14-10-6M10-6Q17-14 24-6M-27-18L-10-20M27-18L10-20"/><path fill="#fff" d="M-42-24C-50-36-42-46-36-48-34-62-18-68-8-64 6-72 22-66 28-58 42-58 48-42 42-34 48-28 42-20 34-22 12-28-14-28-34-20-38-18-42-20-42-24Z"/>';
+/** A laughing Cossack from the painting by Ripyn that belongs to the Kharkiv Art Museum, in a gold frame. */
+const face = await getImage({ src: laughing, width: 268, format: 'webp' });
+const cossack = `<path fill="#b9821f" d="M-82-96H82V96H-82Z"/><path fill="#f7cf62" d="M-77-91H77V91H-77Z"/><path fill="#8a5a12" d="M-69-83H69V83H-69Z"/><image href="${face.src}" x="-67" y="-81" width="134" height="162" preserveAspectRatio="xMidYMid slice"/>`;
 
 /** In the order of the sections: every other one hangs below the branch. */
 const blossoms = [

@@ -1,4 +1,6 @@
 ---
+import { Picture } from 'astro:assets';
+import cossacks from '../../content/photos/zaporozhtsi-kharkiv/photo.jpg';
 import { floating, frames } from './worlds';
 
 /** The drawings around a section of the Art chapter. They only decorate, so screen readers skip them. */
@@ -11,6 +13,17 @@ const frame = frames[name];
 const air = floating[name];
 ---
 
+{/* Ripyn needs no ornament: his own Cossacks look out of the dark */}
+{name === 'ripyn' && (
+  <Picture
+    class="canvas"
+    src={cossacks}
+    widths={[800, 1400, 1920]}
+    sizes="100vw"
+    formats={['avif', 'webp']}
+    alt=""
+  />
+)}
 {frame && (
   <>
     <svg class="garland" aria-hidden="true">

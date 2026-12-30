@@ -14,7 +14,7 @@ sections:
     world: petrykivka
   - album: [bilokur, petrusenko, bilokur-stamp, bilokur-house]
     world: bilokur
-  - album: [zaporozhtsi, zaporozhtsi-kharkiv]
+  - album: [ripyn, zaporozhtsi, zaporozhtsi-kharkiv, ripyn-khata, ripyn-hopak]
     world: ripyn
   - album: [malevych, black-square, malevych-suprematism]
     world: malevych
@@ -179,6 +179,10 @@ sources:
   - title: "Finland's largest art museum recognises Illia Riepin as Ukrainian"
     publisher: 'Ukrainska Pravda'
     url: https://www.pravda.com.ua/eng/news/2024/01/30/7439553/
+    accessed: 2026-12-30
+  - title: 'Ukrainian Painters: Ilia Repin'
+    publisher: 'The Eclectic Light Company'
+    url: https://eclecticlight.co/2023/07/18/ukrainian-painters-ilia-repin
     accessed: 2026-12-30
 read:
   en:

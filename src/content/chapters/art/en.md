@@ -62,15 +62,25 @@ From then on Bilokur was no longer alone in her work. She exchanged letters with
 
 **Illia Ripyn**, known to the world as Ilya Repin, was born in 1844 in Chuhuiv, a town near Kharkiv. He came from a Cossack family, and as a teenager he learned to paint in a workshop that made icons. He became famous for a picture in which the Cossacks, the free warriors of Ukraine, laugh so hard that you want to laugh with them.
 
-<!-- photos: zaporozhtsi -->
+<!-- photos: ripyn -->
 
 The idea is said to have come to him at supper in the house of the historian Dmytro Yavornytskyi. The guests were reading an old letter aloud. The Turkish sultan had ordered the Cossacks to submit, and they had sent him back **nothing but mockery**. Everyone at the table roared with laughter, and Ripyn wanted to paint the moment when the Cossacks were writing that letter.
+
+<!-- photos: zaporozhtsi -->
 
 The painting took him **more than ten years**. He studied Cossack weapons and clothes, and Yavornytskyi himself posed as the scribe: he is the one in the middle with a quill in his hand. Ripyn loved the Cossacks for their free spirit. “Nobody in the whole world felt so deeply about freedom, equality and brotherhood,” he said.
 
 Before the first painting was finished, Ripyn had already begun a second. It belongs to **the art museum in Kharkiv**, not far from the town where he was born.
 
 <!-- photos: zaporozhtsi-kharkiv -->
+
+Ripyn painted Ukraine **all his life**. Here is a white village house with a thatched roof, bathed in sunlight. He painted it in 1880, and now it hangs in Kyiv.
+
+<!-- photos: ripyn-khata -->
+
+And he was over eighty when he painted the **hopak**, the fiery dance of the Cossacks.
+
+<!-- photos: ripyn-hopak -->
 
 Ukrainian researchers reminded the world’s museums where Ripyn came from. Now **the Metropolitan Museum in New York** and the Ateneum, the largest art museum in Finland, call him a Ukrainian artist.
 
