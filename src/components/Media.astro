@@ -45,19 +45,15 @@ const [creditStart, creditEnd] = t('photo.sourceOnly').split('{source}');
   )}
   <figcaption>
     {text.caption}
-    <small>
-      {media.kind === 'audio' ? (
-        <>
-          {creditStart}
-          <a href={media.sourceUrl} rel="nofollow">
-            {media.source}
-          </a>
-          {creditEnd} {media.licence}
-        </>
-      ) : (
-        t('media.notice')
-      )}
-    </small>
+    {media.kind === 'audio' && (
+      <small>
+        {creditStart}
+        <a href={media.sourceUrl} rel="nofollow">
+          {media.source}
+        </a>
+        {creditEnd} {media.licence}
+      </small>
+    )}
   </figcaption>
 </figure>
 
