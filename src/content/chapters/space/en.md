@@ -50,7 +50,7 @@ On the last page of his manuscript he imagines that everything has worked out. T
 
 ## Serhii Korolov, the Chief Designer
 
-The first satellite and the first human being were sent into space by a programme led by **Serhii Korolov**, whose name you may have seen spelled Korolyov. He was born in the city of Zhytomyr, and he was a small boy in the town of Nizhyn when he first saw an aeroplane in the sky. At seventeen, in Odesa, he designed his first glider, an aeroplane without an engine. Experts checked the young man's calculations and decided that it was worth building. Then Korolov entered the Kyiv Polytechnic, where Igor Sikorsky had once studied. On the application form, next to “nationality”, he wrote “Ukrainian”.
+The first satellite and the first human being were sent into space by a programme led by **Serhii Korolov**, whose name you may have seen spelled Korolyov. He was born in the city of Zhytomyr, and he was a small boy in the town of Nizhyn when he first saw an aeroplane in the sky. At seventeen, in Odesa, he designed his first glider, an aeroplane without an engine. Experts checked the young man's calculations and decided that it was worth building. Then Korolov entered the Kyiv Polytechnic Institute, where Igor Sikorsky had once studied. On the application form, next to “nationality”, he wrote “Ukrainian”.
 
 <!-- photos: korolov-glider -->
 
