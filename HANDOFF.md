@@ -200,7 +200,7 @@ Tick a line when it is done, and note the answer in `CLAUDE.md` if it is a decis
 - [ ] Connect `meetukraine.com` to GitHub Pages at the domain registrar and in the repository settings
 - [x] Google Search Console: site added and sitemap sent, 29 December 2026. It said “Couldn’t fetch” at first, which is usual for a new site; look again in about a week
 - [ ] Bing Webmaster Tools: add the site and send the sitemap
-- [ ] Sound for names (the owner asked, 30 December 2026): a native speaker reads `../meet-ukraine-sources/recording-list.md`, then the files are cut and a play button is added beside each pronunciation. No Russian recordings: the one for Korolov in English Wikipedia is Russian
+- [ ] Sound for names (the owner asked, 30 December 2026): a native speaker reads `../meet-ukraine-sources/recording-list.md`, then the files are cut and a play button is added beside each pronunciation. The recordings are published under CC0 1.0, free for any use: write this in the files’ own metadata, on the pronunciation page with a link to the licence, and in the README. Get the reader’s agreement first. No Russian recordings: the one for Korolov in English Wikipedia is Russian
 - [ ] Approve the first deployment
 - [ ] Read the launch plan (`../meet-ukraine-launch/launch-plan.md`) and choose a launch date. Suggested: a quiet opening in April 2027 and a public launch on 20 May
 
