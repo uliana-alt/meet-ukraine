@@ -135,7 +135,7 @@ Ukrainian was banned again and again, under different tsars and different regime
 <li><strong>1914–1918</strong> <span>During the First World War the authorities ban Ukrainian publications.</span></li>
 <li><strong>1932–1933</strong> <span>In the Kuban, Ukrainian schools, newspapers and radio are changed to Russian. In Ukraine the support for Ukrainian is shut down.</span></li>
 <li><strong>1938</strong> <span>Russian becomes compulsory in every school.</span></li>
-<li><strong>1984</strong> <span>Teachers of Russian in villages are paid 15 per cent more.</span></li>
+<li><strong>1984</strong> <span>Teachers of Russian in villages are paid 15 per cent more than teachers of Ukrainian.</span></li>
 <li><strong>Since 2022</strong> <span>In the territories occupied by Russia, the Ukrainian language, literature and history are taken out of schools, and textbooks are destroyed. A UN commission has called this a crime against humanity.</span></li>
 </ol>
 
