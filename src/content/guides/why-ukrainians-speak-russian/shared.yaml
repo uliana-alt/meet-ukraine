@@ -1,0 +1,97 @@
+order: 7
+facts: [ukrainian-native-2001]
+teaser: books
+sources:
+  - title: '100 історій про мову: «Рішення моїх батьків перейти на російську не було добровільним»'
+    publisher: 'Іфпортал'
+    url: https://ifportal.net/100-istoriy-pro-movu-rishennia-moikh-batkiv-pereyty-na-rosiysku-ne-bulo-dobrovilnym/
+    accessed: 2026-12-30
+  - title: 'Циркуляр'
+    publisher: 'ZAXID.NET'
+    url: https://zaxid.net/tsirkulyar_n1290518
+    accessed: 2026-12-30
+  - title: 'Емський указ'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/963933.html
+    accessed: 2026-12-30
+  - title: 'Galicia'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CG%5CA%5CGalicia.htm
+    accessed: 2026-12-30
+  - title: 'Ukrainian Insurgent Army'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/pages/U/K/UkrainianInsurgentArmy.htm
+    accessed: 2026-12-30
+  - title: 'Мовний склад населення України'
+    publisher: 'Державний комітет статистики України'
+    url: http://2001.ukrcensus.gov.ua/results/general/language/
+    accessed: 2026-12-30
+  - title: 'Ukrainization'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CU%5CK%5CUkrainization.htm
+    accessed: 2026-12-30
+  - title: 'The curtailment of Ukrainization in the Kuban'
+    publisher: 'National Museum of the Holodomor-Genocide'
+    url: https://holodomormuseum.org.ua/en/novyny/the-curtailment-of-ukrainization-in-the-kuban/
+    accessed: 2026-12-30
+  - title: 'Мова не на часі'
+    publisher: 'Дзеркало тижня'
+    url: https://zn.ua/ukr/HISTORY/mova-ne-na-chasi-317961_.html
+    accessed: 2026-12-30
+  - title: 'How the Russian authorities turned the Ukrainian language into second class'
+    publisher: 'Тексти'
+    url: https://texty.org.ua/articles/109029/i-would-learn-russian-if-only-how-the-russian-authorities-turned-the-ukrainian-language-into-second-class/
+    accessed: 2026-12-30
+  - title: 'Why do some Ukrainians speak Russian?'
+    publisher: 'The Kyiv Independent'
+    url: https://kyivindependent.com/explainer-why-do-some-ukrainians-speak-russian
+    accessed: 2026-12-30
+  - title: 'Russians in Ukraine'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CR%5CU%5CRussiansinUkraine.htm
+    accessed: 2026-12-30
+  - title: 'Przesiedlenia ludności na Ukrainie w latach 1933–1934'
+    publisher: 'Dzieje Najnowsze'
+    url: https://www.dn-ihpan.edu.pl/images/DN2018-50-1/03_Kusnierz.pdf
+    accessed: 2026-12-30
+  - title: 'Порожні домівки та пільги: що передбачала постанова про переселення до Криму'
+    publisher: 'Суспільне Крим'
+    url: https://suspilne.media/crimea/1088342-porozni-domivki-ta-pilgi-so-peredbacala-postanova-pro-pereselenna-do-krimu/
+    accessed: 2026-12-30
+  - title: 'Операція «Захід»: наймасовіша депортація українців на чужину'
+    publisher: 'АрміяInform'
+    url: https://armyinform.com.ua/2019/10/21/operacziya-zahid-najmasovisha-deportacziya-ukrayincziv-na-chuzhynu/
+    accessed: 2026-12-30
+  - title: 'Іван Дзюба: «Інтернаціоналізм чи русифікація?»'
+    publisher: 'Радіо Свобода'
+    url: https://www.radiosvoboda.org/a/ivan-dzyuba-internatsionalizm-chy-rusyfikatsiya/31377798.html
+    accessed: 2026-12-30
+  - title: 'Census of Population 2022, Profile 8: The Irish Language and Education'
+    publisher: 'Central Statistics Office, Ireland'
+    url: https://www.cso.ie/en/releasesandpublications/ep/p-cpp8/censusofpopulation2022profile8-theirishlanguageandeducation/irishlanguageandthegaeltacht/
+    accessed: 2026-12-30
+  - title: '35 років референдуму за незалежність'
+    publisher: 'Слово і діло'
+    url: https://slovoidilo.ua/2026/11/30/infografika/suspilstvo/35-rokiv-referendumu-nezalezhnist-yakoyu-bula-yavka-ta-pidtrymka-rehionax-ukrayiny
+    accessed: 2026-12-30
+  - title: 'Ukrainian presidential candidate challenging language divisions with message of unity'
+    publisher: 'The World'
+    url: https://theworld.org/stories/2019/04/19/ukrainian-presidential-candidate-challenging-language-divisions-message-unity
+    accessed: 2026-12-30
+  - title: 'Від початку повномасштабної війни вдвічі зменшилася частка українців, які вдома розмовляють російською'
+    publisher: 'ZMINA'
+    url: https://zmina.info/news/vid-pochatku-povnomasshtabnoyi-vijny-vdvichi-zmenshylasya-chastka-ukrayincziv-yaki-vdoma-rozmovlyayut-rosijskoyu-kmis/
+    accessed: 2026-12-30
+read:
+  en:
+    - 'https://kyivindependent.com/explainer-why-do-some-ukrainians-speak-russian'
+    - 'https://texty.org.ua/articles/109029/i-would-learn-russian-if-only-how-the-russian-authorities-turned-the-ukrainian-language-into-second-class/'
+    - 'http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CU%5CK%5CUkrainization.htm'
+    - 'http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CR%5CU%5CRussiansinUkraine.htm'
+    - 'https://theworld.org/stories/2019/04/19/ukrainian-presidential-candidate-challenging-language-divisions-message-unity'
+  uk:
+    - 'https://ifportal.net/100-istoriy-pro-movu-rishennia-moikh-batkiv-pereyty-na-rosiysku-ne-bulo-dobrovilnym/'
+    - 'https://zn.ua/ukr/HISTORY/mova-ne-na-chasi-317961_.html'
+    - 'https://www.radiosvoboda.org/a/ivan-dzyuba-internatsionalizm-chy-rusyfikatsiya/31377798.html'
+    - 'https://zaxid.net/tsirkulyar_n1290518'
+    - 'https://zmina.info/news/vid-pochatku-povnomasshtabnoyi-vijny-vdvichi-zmenshylasya-chastka-ukrayincziv-yaki-vdoma-rozmovlyayut-rosijskoyu-kmis/'

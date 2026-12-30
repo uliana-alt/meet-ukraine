@@ -1853,6 +1853,9 @@ const villagePoints = villageNames.map((slug) => {
 {name === 'stove' && <Stove locale={locale} />}
 
 {name === 'referendum' && <Referendum locale={locale} />}
+{name === 'native-language' && (
+  <Referendum locale={locale} show="nativeLanguage" />
+)}
 
 {name === 'ahead' && (
   <ul class="art art-ahead" role="list" data-scroll>

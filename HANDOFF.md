@@ -2,6 +2,8 @@
 
 Start here if you are taking over the project. This page says where things stand and what is not obvious from the code. **Last updated: 26 December 2026.**
 
+**In progress (30 December 2026):** the guide `why-ukrainians-speak-russian`. The owner approved the plan. The Ukrainian draft waits for the owner's edits; the English is rough until then. What is still to verify stands at the top of `../meet-ukraine-sources/language.md`. Tone set by the owner: not a list of wrongs, and no blame for people who speak Russian.
+
 ## Read in this order
 
 | File                                     | What it answers                                              |

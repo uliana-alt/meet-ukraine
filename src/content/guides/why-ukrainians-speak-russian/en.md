@@ -1,0 +1,87 @@
+---
+title: 'Why do some people in Ukraine speak Russian?'
+description: 'How an empire, schools and city life changed the language of Ukrainian families, and how people are taking Ukrainian back.'
+search:
+  title: 'Why do some Ukrainians speak Russian?'
+  description: 'A short answer and the story behind it: banned books, schools, moving to the city. With a map of native languages and the return of Ukrainian to the home.'
+intro: |
+  Because Ukraine was ruled from Russia for a long time, and those rulers made sure that Russian opened doors and Ukrainian closed them. Schools in the big cities taught in Russian, and careers were made in it. Many families changed their language. They did not stop being Ukrainian.
+
+  Ukrainian outlived banned books, an empire and the Soviet Union. Today most people in the country speak it at home, and more and more families are returning to it. This is how it happened.
+status: draft
+---
+
+## One family from Kharkiv
+
+Liudmyla Tkachenko's mother came from a village in the north to study in Kharkiv, a big city in the east of Ukraine. She spoke as people spoke at home: in Ukrainian. She was given to understand that this was not done here. She should speak “normal”, which meant Russian. Liudmyla's father heard the same. They changed to Russian and raised three daughters in it.
+
+In Grandmother's village, people went on speaking Ukrainian.
+
+In 1991 Ukraine became independent, and the parents decided that the whole family would return to its own language. Liudmyla spoke Ukrainian all through her sixth year at school. Her classmates would not have it, and she gave up. She came back to Ukrainian for good as an adult, after 2022. Now she does not change to Russian for anyone, and her husband has followed her.
+
+**Ukrainian, Russian, Ukrainian again: three generations of one family.** Ukraine is full of families like this. To see why, we need to go back a century and a half.
+
+## The language an empire feared
+
+In the nineteenth century most of Ukraine belonged to the Russian Empire. Millions of people here spoke Ukrainian, and great literature was already being written in it. The authorities saw a threat: **a people with its own books may want its own state**.
+
+In 1863 the interior minister, Valuev, ordered a halt to the printing of Ukrainian textbooks, religious books and books for ordinary people. In 1876 Tsar Alexander II went further. He banned bringing in Ukrainian books from abroad, staging plays in Ukrainian and teaching in it at school. The decree was not repealed until 1907.
+
+People went on writing in Ukrainian. The main place where it could be printed freely was Lviv, which then belonged to Austria.
+
+## Why the west is different
+
+The west of Ukraine had another fate. Halychyna, the land around Lviv, was under Austria until 1918. Life was not easy for Ukrainians there either, but **the language had schools**: by 1914 Halychyna had two and a half thousand Ukrainian primary schools, and ten chairs at Lviv University taught in Ukrainian.
+
+Then the region was under Poland, and people had to open Ukrainian schools with their own money. It came under Moscow's rule in 1939, almost two decades later than Kyiv. Armed resistance went on in the west, in the Carpathian Mountains among other places, until 1954, long after the war. Russification had the least time here.
+
+The map shows which language people called their native one in the census of 2001. In the west that is Ukrainian for almost everybody. But look at the centre: in the Cherkasy, Poltava and Vinnytsia regions, **nine people out of ten** named Ukrainian. Villages kept the language everywhere. It was the big cities that changed, most of all in the east and south.
+
+<!-- art: native-language -->
+
+## Ten years when the cities spoke Ukrainian
+
+In the 1920s Ukrainian came to the cities. Schools, theatres, newspapers and universities began to speak it, thanks to teachers, writers and publishers. In the school year of 1932/33, **88 per cent** of all pupils were in Ukrainian schools.
+
+More and more people in the cities called themselves Ukrainian:
+
+| City    | 1923 | 1933 |
+| ------- | ---: | ---: |
+| Kharkiv |  38% |  50% |
+| Kyiv    |  27% |  42% |
+| Dnipro  |  16% |  48% |
+| Odesa   |   7% |  17% |
+
+Moscow cut this flowering short. In 1933 it was shut down, and many of those who had made it happen were arrested. It was harshest in the Kuban, a region inside Russia where two thirds of the people were of Ukrainian descent: Ukrainian schools and newspapers there were ordered to change to Russian. Speaking your own language in public became dangerous. From 1938 Russian was compulsory in every school.
+
+## School, the factory and new neighbours
+
+It was not the bans that changed most people's language, but life. Someone from a village came to the city to work or study, and there the institute, the managers and the careers were all in Russian. Ukrainian was called the language of the village. Parents who loved their children chose the language that would make life easier for them.
+
+In the school year of 1958/59 only **26.5 per cent of pupils in Kyiv, 4.1 per cent in Kharkiv and 1.2 per cent in Donetsk** were taught in Ukrainian. In 1959 a law let parents choose the language of the school. It sounds like freedom. But without Russian it was hard to get into an institute or a good job, so the choice was not an equal one. Two of the country's best-known writers, Maksym Rylskyi and Mykola Bazhan, spoke out against the law in the press.
+
+The cities and villages themselves were changing. In the census of 2001, 17.3 per cent of people in Ukraine were Russians. Some Russians had lived here before, but under the Soviet Union there were many more of them, and **this was state policy**. Hundreds of thousands of Ukrainians were taken by force deep into Russia and to Kazakhstan. Russians were moved into Ukraine: to villages emptied by the Holodomor, the man-made famine of 1932–1933, to Crimea, from which the Crimean Tatars were deported in 1944, and to industrial cities.
+
+## When a language was an act of courage
+
+At home people spoke Ukrainian freely. But anyone who said aloud that the language was being destroyed risked everything.
+
+Ivan Dziuba was born in the Donetsk region and spoke Russian until he was seventeen. He became a literary critic, and in 1965 he wrote a book with a question for a title, _Internationalism or Russification?_ (<span lang="uk">«Інтернаціоналізм чи русифікація?»</span>), and sent it straight to the leaders of the republic. People copied it and read it in secret, and in 1968 it was published abroad. Dziuba was dismissed, and in 1972 he was arrested and sentenced to five years in prison.
+
+After a year and a half he was pardoned. The person who found him a job was [Oleh Antonov](../../air/), creator of the largest aircraft in the world. And twenty years after his arrest, in an independent Ukraine, **Ivan Dziuba became minister of culture**.
+
+## A language does not say who you are
+
+Ireland speaks mostly English, but it is not England. Forty per cent of people there can speak Irish, and fewer than seventy-two thousand use it every day outside school. Nobody doubts that Ireland is Ireland. Ukraine has kept its language far better, and the rest is just the same.
+
+It is easy to check. On 1 December 1991 the country was asked whether Ukraine should be independent. A majority said yes **in every region**: in Donetsk, in Odesa, in Crimea.
+
+Volodymyr Zelenskyy, too, grew up speaking Russian, in Kryvyi Rih, an industrial city in the south. In 2022 Russia began its full-scale invasion and said that it was protecting people who speak Russian. President Zelenskyy stayed in Kyiv and led the defence of the country. Beside him Ukraine is defended by people who speak Ukrainian, Russian and Crimean Tatar at home.
+
+## Ukrainian comes home
+
+In 2020, 52 per cent of people spoke Ukrainian at home and 25 per cent Russian. By early 2025 **63 per cent spoke Ukrainian and only 13 per cent Russian**. Another 19 per cent speak both equally. The survey does not cover the occupied territories, where Russian was heard more often, so the real change may be a little smaller.
+
+Some people changed to Ukrainian in a day. Some, like Liudmyla's husband, do it gradually. And some still speak Russian at home, and that is Ukraine too.
+
+**The language that was once taken from their families, people are taking back.** Word by word.

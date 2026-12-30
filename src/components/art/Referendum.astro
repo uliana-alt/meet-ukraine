@@ -1,33 +1,41 @@
 ---
 import { useTranslations, type UiKey } from '../../i18n';
-import { regions } from './referendum';
+import { nativeUkrainian } from './native-language';
+import { regions as votes } from './referendum';
 
-/** The referendum of 1991 on a map, with the same figures in a list below it. */
+/**
+ * A figure for every region on a map, with the same figures in a list below it:
+ * the referendum of 1991, or native Ukrainian in the census of 2001.
+ */
 interface Props {
   locale: string;
+  show?: 'referendum' | 'nativeLanguage';
 }
 
-const { locale } = Astro.props;
+const { locale, show = 'referendum' } = Astro.props;
+const language = show === 'nativeLanguage';
+const regions = language
+  ? votes.map((region) => ({ ...region, yes: nativeUkrainian[region.id]! }))
+  : votes;
 const t = useTranslations(locale);
-const number = new Intl.NumberFormat(locale, { minimumFractionDigits: 2 });
-const shade = (yes: number) =>
-  Math.round(yes) >= 95 ? 4 : yes >= 90 ? 3 : yes >= 80 ? 2 : 1;
+const number = new Intl.NumberFormat(locale, {
+  minimumFractionDigits: language ? 1 : 2,
+});
+const shade = (yes: number) => {
+  if (language) return yes >= 88 ? 4 : yes >= 67 ? 3 : yes >= 46 ? 2 : 1;
+  return Math.round(yes) >= 95 ? 4 : yes >= 90 ? 3 : yes >= 80 ? 2 : 1;
+};
 const name = (id: string) => t(`referendum.${id}` as UiKey);
-const legend = [
-  [1, '54–57%'],
-  [2, '84–89%'],
-  [3, '90–94%'],
-  [4, '95–99%'],
-];
+const legend = (
+  language
+    ? ['7–30%', '46–54%', '67–84%', '89–98%']
+    : ['54–57%', '84–89%', '90–94%', '95–99%']
+).map((text, index) => [index + 1, text]);
 ---
 
 <figure class="art art-referendum">
-  <figcaption>{t('referendum.title')}</figcaption>
-  <svg
-    viewBox="-675 -450 1332 900"
-    role="img"
-    aria-label={t('referendum.label')}
-  >
+  <figcaption>{t(`${show}.title`)}</figcaption>
+  <svg viewBox="-675 -450 1332 900" role="img" aria-label={t(`${show}.label`)}>
     {regions.map(({ id, yes, path }) => (
       <path data-shade={shade(yes)} d={path}>
         <title>{`${name(id)}: ${number.format(yes)}%`}</title>
@@ -66,6 +74,6 @@ const legend = [
         </div>
       ))}
     </dl>
-    <p>{t('referendum.source')}</p>
+    <p>{t(`${show}.source`)}</p>
   </details>
 </figure>
