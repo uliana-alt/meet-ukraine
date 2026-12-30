@@ -1,6 +1,6 @@
 ---
 title: "Vladimir Horowitz's piano"
-description: 'The great pianist from Kyiv took his own piano on tour. After his death, everyone was allowed to play it.'
+description: 'The great pianist from Kyiv took his own piano on tour. After his death the piano toured America without him, and anyone who wished could play it.'
 search:
   title: 'Vladimir Horowitz, the pianist from Kyiv, and his piano'
 intro: 'A violinist brings a violin to the concert. A pianist plays whatever is standing in the hall. Vladimir Horowitz, who was born in Kyiv, decided otherwise. His piano travelled with him.'

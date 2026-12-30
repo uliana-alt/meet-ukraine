@@ -1,6 +1,6 @@
 ---
 title: 'Golda Meir'
-description: 'The prime minister of Israel was born in Kyiv, near the Bessarabskyi Market. She ran her first campaign at the age of ten.'
+description: 'The prime minister of Israel was born in Kyiv, near the Bessarabskyi Market. At the age of ten she was already raising money for schoolbooks for poorer children.'
 search:
   title: 'Golda Meir was born in Kyiv'
 intro: |-
@@ -14,7 +14,7 @@ status: ready
 
 Golda Mabovitch was born in 1898 on Baseina Street, near the Bessarabskyi Market. Her father was a carpenter and had his workshop on the ground floor of an old house in the courtyard. The family was poor, and for Jews the Russian Empire was a dangerous place as well. So her father left for America, and in 1906 Golda, her mother and her sisters joined him in the city of Milwaukee.
 
-## Her first campaign, at the age of ten
+## Money for schoolbooks
 
 School in Milwaukee was free, but the books were not, and not everybody could afford them. In December 1908 Golda and her friend Regina decided to put that right. They gathered a group of girls, founded the American Young Sisters' Society, sent invitations to the whole district and managed to get hold of a hall.
 

@@ -1,6 +1,6 @@
 ---
 title: 'WhatsApp'
-description: 'The messaging app founded by Jan Koum, from Fastiv, and Brian Acton did without advertising for years. A note on a desk was there as a reminder.'
+description: 'One of the two founders of the app, Jan Koum, grew up in Fastiv, near Kyiv. For years WhatsApp carried no advertising.'
 search:
   title: 'Jan Koum from Fastiv, the co-founder of WhatsApp'
 intro: |-

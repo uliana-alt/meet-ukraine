@@ -390,21 +390,6 @@
       margin-block-start: 2rem;
     }
 
-    & .start {
-      display: inline-block;
-      margin-block-start: 0.75rem;
-      padding: 0.8rem 1.5rem;
-      border-radius: 2rem;
-      background: var(--sun);
-      color: var(--ink);
-      font-size: 1.25rem;
-      text-decoration: none;
-    }
-
-    & .start:is(:hover, :focus-visible) {
-      text-decoration: underline;
-    }
-
     & .wrap {
       padding-block-end: 0;
     }
@@ -3407,6 +3392,22 @@
     }
   }
 
+  /* A link that looks like a button, on the homepage */
+  & .start {
+    display: inline-block;
+    margin-block-start: 0.75rem;
+    padding: 0.8rem 1.5rem;
+    border-radius: 2rem;
+    background: var(--sun);
+    color: var(--ink);
+    font-size: 1.25rem;
+    text-decoration: none;
+  }
+
+  & .start:is(:hover, :focus-visible) {
+    text-decoration: underline;
+  }
+
   /* Homepage: records, and the list of cards */
   & .records,
   & .cards {
@@ -3446,17 +3447,21 @@
     list-style: none;
   }
 
-  & .cards details {
+  & .cards > .all {
     max-inline-size: var(--page);
-    margin: var(--space-m) auto 0;
+    margin: var(--space-l) auto 0;
   }
 
-  & .cards summary {
-    inline-size: fit-content;
-    margin-block-end: var(--space-m);
-    color: var(--sun);
-    font-size: 1.25rem;
-    cursor: pointer;
+  /* The page with every card */
+  & .all-cards {
+    background: linear-gradient(var(--night) 70%, var(--day));
+
+    & h1 {
+      max-inline-size: var(--page);
+      margin: 0 auto 0.4em;
+      font-size: clamp(2.5rem, 6vw, 4.25rem);
+      line-height: 1;
+    }
   }
 
   & .records > h3 {

@@ -7,6 +7,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { activeLocales, useTranslations } from '../i18n';
 import {
   getCards,
+  getHomeCards,
   getChapters,
   getGuides,
   getPlaces,
@@ -78,6 +79,8 @@ export async function getPreviewPages(): Promise<PreviewPage[]> {
           label: t(`card.${shared.data.kind}`),
           art: shared.data.art,
         });
+      if ((await getHomeCards(locale)).hasMore)
+        add('cards', { title: t('cards.title') });
       for (const { slug, text, shared } of await getGuides(locale))
         add(`guides/${slug}`, {
           title: text.data.title,

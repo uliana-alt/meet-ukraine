@@ -1,0 +1,55 @@
+---
+import CardList from '../../../components/CardList.astro';
+import { getCards, getHomeCards, getPronouncer } from '../../../content';
+import { localePaths, useTranslations } from '../../../i18n';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+/** Every card on one page. There is no such page while the homepage shows them all. */
+export async function getStaticPaths() {
+  const pages = (
+    await Promise.all(
+      (await localePaths()).map(async ({ params }) =>
+        (await getHomeCards(params.locale)).hasMore ? [params.locale] : [],
+      ),
+    )
+  ).flat();
+  return pages.map((locale) => ({
+    params: { locale },
+    props: { available: pages },
+  }));
+}
+
+const { locale } = Astro.params;
+const { available } = Astro.props;
+const t = useTranslations(locale);
+const say = await getPronouncer(locale);
+const all = await getCards(locale);
+const groups = (['famous', 'person', 'story'] as const)
+  .map((kind) => ({
+    kind,
+    // The best-known come first, as on the homepage
+    cards: all
+      .filter(({ shared }) => shared.data.kind === kind)
+      .sort((a, b) => (a.shared.data.home ?? 99) - (b.shared.data.home ?? 99)),
+  }))
+  .filter(({ cards }) => cards.length > 0);
+---
+
+<BaseLayout
+  locale={locale}
+  title={t('cards.title')}
+  description={t('cards.description')}
+  path="cards"
+  available={available}
+>
+  <div class="cards all-cards">
+    <h1>{t('cards.title')}</h1>
+    <p class="lead">{t('cards.description')}</p>
+    {groups.map(({ kind, cards }) => (
+      <>
+        <h2>{t(`cards.${kind}`)}</h2>
+        <CardList cards={cards} locale={locale} say={say} />
+      </>
+    ))}
+  </div>
+</BaseLayout>

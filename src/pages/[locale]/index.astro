@@ -3,12 +3,12 @@ import { getRelativeLocaleUrl } from 'astro:i18n';
 import { siteConfig } from '../../../site.config';
 import Art from '../../components/art/Art.astro';
 import HomeMap from '../../components/art/HomeMap.astro';
-import CardTags from '../../components/CardTags.astro';
+import CardList from '../../components/CardList.astro';
 import Records from '../../components/Records.astro';
 import {
-  getCards,
   getChapters,
   getGuides,
+  getHomeCards,
   getPlaces,
   getPronouncer,
   getPronunciation,
@@ -26,14 +26,7 @@ const chapters = (await getChapters(locale)).filter(
 );
 // The first chapter is where the map at the top leads. The others are tiles.
 const [first, ...tiles] = chapters;
-// The best-known things come first; the rest are folded.
-const cards = (await getCards(locale))
-  .filter(({ shared }) => shared.data.after && shared.data.kind === 'famous')
-  .sort((a, b) => (a.shared.data.home ?? 99) - (b.shared.data.home ?? 99));
-const others = cards.filter(({ shared }) => !shared.data.home);
-// One or two are not worth a button, as in the first weeks after the launch.
-const folded = others.length > 2 ? others : [];
-const shown = cards.filter((card) => !folded.includes(card));
+const { shown, hasMore } = await getHomeCards(locale);
 const say = await getPronouncer(locale);
 // In page order, because only the first appearance gets a pronunciation.
 const aboutHtml = say.inText(t('home.about'));
@@ -108,40 +101,17 @@ const guides = [
       </ul>
     </nav>
   )}
-  {cards.length > 0 && (
+  {shown.length > 0 && (
     <section class="cards" aria-labelledby="cards">
       <h2 id="cards">{t('card.famous')}</h2>
       <p class="lead">{t('home.cards')}</p>
-      <ul role="list">
-        {shown.map(({ slug, text, shared }) => (
-          <li>
-            <CardTags tags={shared.data.tags} locale={locale} />
-            <h3>
-              <a href={getRelativeLocaleUrl(locale, `cards/${slug}`)}>
-                {text.data.title}
-              </a>
-            </h3>
-            <p set:html={say.inText(text.data.description)} />
-          </li>
-        ))}
-      </ul>
-      {folded.length > 0 && (
-        <details>
-          <summary>{t('home.moreCards')}</summary>
-          <ul role="list">
-            {folded.map(({ slug, text, shared }) => (
-              <li>
-                <CardTags tags={shared.data.tags} locale={locale} />
-                <h3>
-                  <a href={getRelativeLocaleUrl(locale, `cards/${slug}`)}>
-                    {text.data.title}
-                  </a>
-                </h3>
-                <p set:html={say.inText(text.data.description)} />
-              </li>
-            ))}
-          </ul>
-        </details>
+      <CardList cards={shown} locale={locale} say={say} />
+      {hasMore && (
+        <p class="all">
+          <a class="start" href={getRelativeLocaleUrl(locale, 'cards')}>
+            {t('cards.all')}
+          </a>
+        </p>
       )}
     </section>
   )}

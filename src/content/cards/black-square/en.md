@@ -1,6 +1,6 @@
 ---
 title: 'Black Square'
-description: 'The most famous square in the world was painted by a man from Kyiv. And it is not entirely black.'
+description: 'The most famous square in the world was painted by Kazymyr Malevych, who was born in Kyiv. Look closely: the paint is not entirely black.'
 search:
   title: "Malevych's Black Square: painted by a man from Kyiv"
 intro: |-
