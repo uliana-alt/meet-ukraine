@@ -14,8 +14,6 @@ status: ready
 
 Before Malevych, a painting had always shown something: a person, a field, a jug on a table. He decided that it did not have to: **colour, shape and a white background were enough**. The researcher Tetiana Filevska says that the artist created a new alphabet, and the “Black Square” was its first letter.
 
-<!-- photos: black-square -->
-
 In 1915 Malevych showed the picture at an exhibition in Petrograd. He hung it not in the middle of a wall but high up in a corner. Visitors recognised that spot at once: at home, it was where the icon hung.
 
 ## What is hidden under the black

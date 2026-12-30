@@ -2,7 +2,8 @@ after: art
 home: 4
 tags: [art]
 art: stitches
-album: [black-square, malevych]
+photo: black-square
+album: [malevych]
 sources:
   - title: '145 років тому в Києві народився Казимир Малевич. У чому секрет «Чорного квадрата»'
     publisher: 'Радіо Свобода'
