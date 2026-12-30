@@ -970,8 +970,7 @@
 }
 
 /* Drawings on the cards */
-.art-books .book,
-.art-stitches path {
+.art-books .book {
   opacity: clamp(0, calc((var(--p) - var(--at, 0)) * 8 + 0.2), 1);
 }
 

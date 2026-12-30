@@ -4,9 +4,9 @@ description: 'The most famous square in the world was painted by Kazymyr Malevyc
 search:
   title: "Malevych's Black Square: painted by a man from Kyiv"
 intro: |-
-  The “Black Square” is one of the most famous paintings of the twentieth century. It was painted by **Kazymyr Malevych**, also spelled Kazimir Malevich, who was born in Kyiv, the capital of Ukraine, to a Polish family. He studied drawing in Kyiv and later taught there. With this picture he showed that art does not have to depict anything, and he opened the way for artists all over the world.
+  The “Black Square” is one of the most famous paintings of the twentieth century. It was painted by **Kazymyr Malevych**, also spelled Kazimir Malevich, who was born in Kyiv, the capital of Ukraine, to a Polish family. He studied drawing in Kyiv and later taught there. On this canvas he painted nothing but a black square on a white background, and so showed that art does not have to depict anything. That opened the way for artists all over the world.
 
-  As a boy Malevych lived in Ukrainian villages, and the women there were his first teachers. And his square, seen up close, turns out to be neither so black nor so simple.
+  As a boy Malevych lived in Ukrainian villages. He watched the women there paint birds, horses and flowers, and helped them decorate their stoves. **He later called these women his first teachers of art.**
 status: ready
 ---
 
@@ -28,8 +28,8 @@ A few years later Malevych was teaching in Vitebsk, in Belarus, and the square b
 
 ## Embroidery came first
 
-Even before the “Black Square”, the public had seen embroideries made to Malevych's designs. **They were the work of craftswomen from the Ukrainian village of Verbivka.**
+In 1915, shortly before he showed the “Black Square”, Malevych drew designs for two scarves and a cushion. They were made up of simple geometric shapes, like his paintings. **Craftswomen from the Ukrainian village of Verbivka embroidered them**, and the public saw their work first.
 
-<!-- art: stitches -->
+<!-- art: cushion -->
 
 Their story is told in the chapter [“Art”](../../art/).

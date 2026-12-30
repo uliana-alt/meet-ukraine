@@ -293,6 +293,42 @@ const airliners: {
   { plane: 'mriya', span: 88.4, height: 87 },
 ];
 
+/**
+ * Shapes on the embroidered cushion: colour, centre, size and turn. Our own
+ * composition in the spirit of Suprematism, filled with cross-stitches.
+ */
+const patches = [
+  ['black', 112, 88, 84, 40, -24],
+  ['red', 196, 72, 40, 40, 14],
+  ['gold', 178, 132, 104, 16, -24],
+  ['blue', 92, 156, 58, 26, 32],
+  ['black', 214, 170, 52, 10, -58],
+  ['red', 146, 178, 40, 10, -24],
+  ['green', 66, 112, 12, 46, 12],
+  ['gold', 236, 112, 18, 18, 30],
+] as const;
+const cushion = patches.map(([colour, cx, cy, width, height], index) => {
+  const holds = (patch: (typeof patches)[number], x: number, y: number) => {
+    const angle = (-patch[5] * Math.PI) / 180;
+    const [dx, dy] = [x - patch[1], y - patch[2]];
+    return (
+      Math.abs(dx * Math.cos(angle) - dy * Math.sin(angle)) <= patch[3] / 2 &&
+      Math.abs(dx * Math.sin(angle) + dy * Math.cos(angle)) <= patch[4] / 2
+    );
+  };
+  const reach = Math.hypot(width, height) / 2;
+  let d = '';
+  for (let x = 42; x <= 258; x += 5)
+    for (let y = 42; y <= 200; y += 5)
+      if (
+        Math.hypot(x - cx, y - cy) <= reach &&
+        holds(patches[index]!, x, y) &&
+        !patches.slice(index + 1).some((other) => holds(other, x, y))
+      )
+        d += `M${x - 2} ${y - 2}l4 4m0 -4l-4 4`;
+  return [colour, d] as const;
+});
+
 /** Flowers of the wreath, along the top of the head. */
 const wreath = Array.from({ length: 9 }, (_, i) => {
   const angle = ((-168 + i * 19.5) * Math.PI) / 180;
@@ -2098,22 +2134,25 @@ const villagePoints = villageNames.map((slug) => {
   </svg>
 )}
 
-{name === 'stitches' && (
-  <svg
-    class="art art-stitches"
-    viewBox="0 0 200 200"
-    aria-hidden="true"
-    data-scroll
-  >
-    <rect class="cloth" width="200" height="200" rx="6" />
-    {Array.from({ length: 12 }, (_, row) => (
-      <path
-        style={`--at: ${row * 0.06}`}
-        d={Array.from(
-          { length: 12 },
-          (_, i) => `M${42 + i * 10} ${42 + row * 10}l6 6m0 -6l-6 6`,
-        ).join('')}
-      />
+{name === 'square' && (
+  <svg class="art art-square" viewBox="0 0 200 200" aria-hidden="true">
+    <rect class="canvas" width="200" height="200" />
+    <path class="paint" d="M34 33L167 35L165 168L33 166Z" />
+    <path
+      class="cracks"
+      d="M60 52l12 14l-6 16l16 10M72 66l18 -6l14 12l20 -8M90 60l-4 -14M104 72l-4 22l18 12l-6 20M118 106l22 -6l10 14M124 64l16 10l-4 18M58 110l16 8l-2 20l14 12M74 118l20 -4"
+    />
+  </svg>
+)}
+
+{name === 'cushion' && (
+  <svg class="art art-cushion" viewBox="0 0 300 240" aria-hidden="true">
+    <path
+      class="cloth"
+      d="M22 20Q150 34 278 20Q264 120 278 220Q150 206 22 220Q36 120 22 20Z"
+    />
+    {cushion.map(([colour, d]) => (
+      <path class={colour} d={d} />
     ))}
   </svg>
 )}

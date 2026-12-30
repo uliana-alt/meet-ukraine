@@ -3745,15 +3745,52 @@
     stroke-linejoin: round;
   }
 
-  & .art-stitches .cloth {
-    fill: #f6f1e4;
+  & .art-square {
+    & .canvas {
+      fill: #e9e6dc;
+    }
+
+    & .paint {
+      fill: #17161c;
+    }
+
+    & .cracks {
+      fill: none;
+      stroke: #8d8577;
+      stroke-width: 0.8;
+    }
   }
 
-  & .art-stitches path {
-    fill: none;
-    stroke: #14171c;
-    stroke-width: 2.8;
-    stroke-linecap: round;
+  & .art-cushion {
+    & .cloth {
+      fill: #f6f1e4;
+    }
+
+    & path:not(.cloth) {
+      fill: none;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+    }
+
+    & .black {
+      stroke: #14171c;
+    }
+
+    & .red {
+      stroke: #c8322b;
+    }
+
+    & .gold {
+      stroke: #e0a100;
+    }
+
+    & .blue {
+      stroke: #2458ad;
+    }
+
+    & .green {
+      stroke: #2f7d4a;
+    }
   }
 
   & .art-keys .white {
@@ -3805,7 +3842,7 @@
   }
 
   /* The picture at the top leaves room for the title on the first screen */
-  & .card-photo figure {
+  & :is(.card-photo, .card) figure {
     inline-size: min(100%, 24rem);
     margin: var(--space-m) auto;
   }
