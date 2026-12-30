@@ -35,6 +35,7 @@ export const artNames = [
   'scale',
   'airliners',
   'notes',
+  'swallows',
   'vostok',
   'moon',
   'rockets',

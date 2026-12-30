@@ -16,6 +16,8 @@ Now listen to the original words. A swallow flies up to a house and calls the ma
 
 Why is there a swallow in a winter song? Because the song is older than the winter holiday. Long ago, people in Ukraine celebrated the new year in spring, when the swallows come home. Later the new year was moved to winter, but people went on singing the old words.
 
+<!-- art: swallows -->
+
 <!-- media: shchedryk-dnipro -->
 
 ## Eighteen years on four notes

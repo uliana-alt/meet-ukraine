@@ -293,6 +293,14 @@ const airliners: {
   { plane: 'mriya', span: 88.4, height: 87 },
 ];
 
+/** Swallows coming home: place, turn and size of each. */
+const swallows = [
+  { x: 40, y: 104, turn: -14, size: 0.8 },
+  { x: 178, y: 26, turn: -8, size: 0.62 },
+  { x: 268, y: 84, turn: -20, size: 1.15 },
+  { x: 452, y: 14, turn: -12, size: 0.9 },
+];
+
 /** Kondratyuk's route: into orbit around the Moon, once over the top, and home. */
 const moonRoute =
   'M150 470C300 420 330 260 295 150A100 100 0 0 0 95 150C60 260 60 380 112 462';
@@ -702,6 +710,27 @@ const villagePoints = villageNames.map((slug) => {
       ))}
     </ul>
   </figure>
+)}
+
+{name === 'swallows' && (
+  <svg class="art art-swallows" viewBox="0 0 600 200" aria-hidden="true">
+    {swallows.map(({ x, y, turn, size }) => (
+      <g transform={`translate(${x} ${y}) rotate(${turn}) scale(${size})`}>
+        <g class="swallow">
+          <path class="far" d="M72 37C68 22 53 7 26 -4C39 12 46 26 50 42Z" />
+          <path d="M42 43C26 41 11 36 -6 26C8 40 22 46 38 48ZM42 47C26 49 11 56 -2 68C14 59 28 54 42 51Z" />
+          <path
+            class="belly"
+            d="M36 46C50 53 66 54 78 50C88 47 94 43 95 39L70 36Z"
+          />
+          <path class="throat" d="M80 49.4C89 46.5 94.4 43 95 39L86 38Z" />
+          <path d="M102 39.5L94.5 36C91 30 82 29.500 73 33C59 37 47 41 36 45.500C52 48 72 46 84 42C89 40.400 94 40 102 39.500Z" />
+          <path class="near" d="M76 41C71 60 52 77 18 86C36 71 44 57 52 42Z" />
+          <circle class="eye" cx="90" cy="35.6" r="1.5" />
+        </g>
+      </g>
+    ))}
+  </svg>
 )}
 
 {name === 'notes' && (

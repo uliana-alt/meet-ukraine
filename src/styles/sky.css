@@ -3717,6 +3717,43 @@
     fill: #14171c;
   }
 
+  & .card-page .art-swallows {
+    inline-size: min(88vw, 44rem);
+    overflow: visible;
+    fill: #8fbdf0;
+
+    & .far {
+      fill: #5f93d0;
+    }
+
+    & .near {
+      fill: #a9cdf5;
+    }
+
+    & .belly {
+      fill: #fff;
+    }
+
+    & .throat {
+      fill: #e8743b;
+    }
+
+    & .eye {
+      fill: var(--night);
+    }
+
+    /* They fly in as the reader scrolls */
+    @media (prefers-reduced-motion: no-preference) {
+      @supports (animation-timeline: view()) {
+        & .swallow {
+          animation: swallow linear both;
+          animation-timeline: view();
+          animation-range: entry 0% cover 45%;
+        }
+      }
+    }
+  }
+
   & .art-notes {
     max-inline-size: 60rem;
     margin-inline: auto;
@@ -3932,5 +3969,11 @@
 @keyframes lamp {
   50% {
     opacity: 0;
+  }
+}
+
+@keyframes swallow {
+  from {
+    transform: translate(-90px, 24px);
   }
 }
