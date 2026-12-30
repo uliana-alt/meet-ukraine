@@ -32,7 +32,7 @@ So as not to forget it, Koum kept a note from Acton on his desk: “No Ads! No G
 
 In five years WhatsApp gained 450 million users, more than the whole population of the United States. It was built by **just 32 engineers**. In February 2014 Facebook bought WhatsApp for nineteen billion dollars.
 
-Facebook could have had both of its creators for the price of two salaries. When Koum and Acton left Yahoo, before WhatsApp existed, they had both applied for jobs there, **and Facebook had turned them both down**.
+Facebook could have had both of its creators for the price of two salaries. After leaving Yahoo, Koum and Acton had both applied for jobs there, **and Facebook had turned them both down**.
 
 To sign the deal, Koum went to the social services building **where he had once queued for food stamps**. He signed the papers right there, on its door.
 
