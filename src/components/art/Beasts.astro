@@ -1,0 +1,75 @@
+---
+import { useTranslations } from '../../i18n';
+import {
+  daisy,
+  hedgehog,
+  lion,
+  lionHead,
+  nameless,
+  namelessHead,
+} from './beasts';
+
+/** Beasts that look into the story of Maria Prymachenko from both sides, and wait in a meadow at its end. */
+interface Props {
+  locale: string;
+}
+
+const t = useTranslations(Astro.props.locale);
+const colours = ['#d4302b', '#f7c62f', '#fff', '#f59ab5', '#f0642a'];
+/** Flowers of the meadow: across, up from the ground, size. */
+const meadow = Array.from({ length: 34 }, (_, i) => ({
+  x: 20 + i * 43,
+  y: 462 + ((i * 37) % 70),
+  r: 15 + ((i * 7) % 11),
+  colour: colours[(i * 3) % colours.length] ?? '',
+}));
+---
+
+<div class="beasts" aria-hidden="true">
+  <svg class="peek" viewBox="0 0 300 300" data-scroll set:html={lionHead} />
+  <svg
+    class="peek"
+    viewBox="0 -40 270 380"
+    data-scroll
+    set:html={namelessHead}
+  />
+  <svg class="peek" viewBox="0 0 240 170" data-scroll set:html={hedgehog} />
+</div>
+<figure class="meadow" data-scroll>
+  <svg
+    viewBox="0 0 1440 560"
+    preserveAspectRatio="xMidYMax slice"
+    aria-hidden="true"
+  >
+    <circle class="sun" cx="720" cy="150" r="74"></circle>
+    <g class="rays">
+      {Array.from({ length: 16 }, (_, i) => (
+        <path
+          d="M708 58L720 14 732 58Z"
+          transform={`rotate(${i * 22.5} 720 150)`}
+        />
+      ))}
+    </g>
+    <path
+      class="far"
+      d="M0 420Q240 330 520 400T1040 380T1440 410V560H0Z"
+    ></path>
+    <g class="left">
+      <g transform="translate(150 66)" set:html={lion} />
+    </g>
+    <g class="right">
+      <g transform="translate(1320 44) scale(-0.86 0.86)" set:html={nameless} />
+    </g>
+    <path class="near" d="M0 470Q300 430 720 466T1440 456V560H0Z"></path>
+    <g class="small">
+      <g transform="translate(640 330)" set:html={hedgehog} />
+    </g>
+    {meadow.map(({ x, y, r, colour }) => (
+      <g transform={`translate(${x} ${y})`}>
+        <path class="stem" d={`M0 0Q6 30 0 100`} />
+        <g set:html={daisy(r, colour, '#9f1b3b')} />
+      </g>
+    ))}
+  </svg>
+  <figcaption>{t('beasts.note')}</figcaption>
+</figure>

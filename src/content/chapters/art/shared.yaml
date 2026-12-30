@@ -11,11 +11,13 @@ gallery:
 sections:
   - album:
       [petrykivka-box, petrykivka-brushes, bilokur, petrusenko, bilokur-house]
+    world: petrykivka
   - album: [malevych, black-square, malevych-suprematism]
   - album: [sonia-delaunay, sonia-delaunay-madrid]
   - album: [archipenko, archipenko-walking, archipenko-dance]
   - album: [narbut, karbovanets-1917]
   - album: [prymachenko-stamp, prymachenko-stamps-1999, prymachenko-wall]
+    world: beasts
 sources:
   - title: '«Петриківська весна». Розповідь про таємниці петриківського розпису, який відзначений ЮНЕСКО'
     publisher: 'Радіо Свобода'

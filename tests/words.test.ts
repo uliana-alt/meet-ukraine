@@ -29,6 +29,7 @@ const rules: { word: RegExp; allowed?: string[]; quotes?: boolean }[] = [
   },
   { word: /\bthe Mriya\b/i },
   { word: /ears of wheat|тр(?:и|ьох) колос/i },
+  { word: /borscht|borsht|borsch(?!ch)\b/i },
   // British spelling, but a quotation keeps its own
   { word: /\bairplanes?\b/i, quotes: true },
 ];

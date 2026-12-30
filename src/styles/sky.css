@@ -629,6 +629,167 @@
     }
   }
 
+  /* Sections that look like the art they tell about */
+  & .part[data-world] {
+    position: relative;
+    overflow: clip;
+
+    & > :is(.wrap, .album, .art, figure) {
+      position: relative;
+    }
+
+    /* Room for what grows and looks in at the sides */
+    @media (min-width: 64rem) {
+      --edge: max(
+        clamp(1.25rem, 5vw, 5rem),
+        10rem - max(0rem, (100vw - 80rem) / 2)
+      );
+    }
+  }
+
+  & [data-chapter='art'] .part[data-world='petrykivka'] {
+    --sky: #fbf8ef;
+
+    padding-block-end: 4rem;
+
+    & .garland {
+      display: block;
+      inline-size: 100%;
+      block-size: 124px;
+      margin-block: 1rem 1.5rem;
+    }
+
+    & .vines {
+      display: none;
+      position: absolute;
+      inset: calc(var(--fade) + 10rem) 0 0;
+      justify-content: space-between;
+      mask-image: linear-gradient(
+        #000 calc(var(--p, 1) * (100% + 12rem) - 12rem),
+        transparent calc(var(--p, 1) * (100% + 12rem))
+      );
+
+      @media (min-width: 64rem) {
+        display: flex;
+      }
+
+      & svg {
+        inline-size: 140px;
+        block-size: 100%;
+      }
+
+      & svg:last-child {
+        transform: scaleX(-1);
+      }
+    }
+  }
+
+  & [data-chapter='art'] .part:nth-of-type(2) {
+    --from: #fbf8ef;
+  }
+
+  & [data-chapter='art'] .part[data-world='beasts'] {
+    --sky: #1c3f94;
+
+    padding-block-end: 0;
+    color: #fff;
+
+    & .album :is(figcaption, figcaption *) {
+      color: #fff;
+    }
+
+    & .peek {
+      display: none;
+      position: absolute;
+      inline-size: 15rem;
+      overflow: visible;
+
+      @media (min-width: 64rem) {
+        display: block;
+      }
+
+      &:nth-child(1) {
+        inset-block-start: 22%;
+        inset-inline-end: -5rem;
+        transform: translateX(calc((1 - min(1, var(--p, 1) * 2)) * 12rem))
+          rotate(-14deg);
+      }
+
+      &:nth-child(2) {
+        inset-block-start: 40%;
+        inset-inline-start: -5rem;
+        transform: translateX(calc((1 - min(1, var(--p, 1) * 2)) * -12rem))
+          scaleX(-1) rotate(-12deg);
+      }
+
+      &:nth-child(3) {
+        inline-size: 12rem;
+        inset-block-start: 60%;
+        inset-inline-end: -3rem;
+        transform: translateX(calc((1 - min(1, var(--p, 1) * 2)) * 12rem));
+      }
+    }
+
+    & .meadow {
+      margin: 1rem 0 0;
+      background: #2f8f4a;
+
+      & svg {
+        display: block;
+        inline-size: 100%;
+        block-size: clamp(20rem, 39vw, 56rem);
+        background: #1c3f94;
+
+        /* On a phone, the lion and the hedgehog have the meadow to themselves */
+        @media (max-width: 40rem) {
+          inline-size: 42rem;
+          block-size: 16.4rem;
+          margin-inline-start: -3.6rem;
+        }
+      }
+
+      & .sun,
+      & .rays {
+        fill: #f7c62f;
+      }
+
+      & .far {
+        fill: #1f6b3a;
+      }
+
+      & .near {
+        fill: #2f8f4a;
+      }
+
+      & .stem {
+        fill: none;
+        stroke: #17532b;
+        stroke-width: 4;
+      }
+
+      & .left {
+        transform: translateX(calc((1 - min(1, var(--p, 1) * 1.6)) * -700px));
+      }
+
+      & .right {
+        transform: translateX(calc((1 - min(1, var(--p, 1) * 1.6)) * 700px));
+      }
+
+      & .small {
+        transform: translateY(calc((1 - min(1, var(--p, 1) * 1.6)) * 200px));
+      }
+
+      & figcaption {
+        max-inline-size: none;
+        margin: 0;
+        padding: 0.75rem var(--bar);
+        background: #17532b;
+        color: #fff;
+        text-align: center;
+      }
+    }
+  }
+
   /* The Kyiv chapter: underground, a morning on the hill, evening by the river */
   & [data-chapter='kyiv'] .part {
     color: var(--ink);

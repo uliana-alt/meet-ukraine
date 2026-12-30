@@ -64,6 +64,8 @@ export const collections = {
             album: z.array(reference('photos')).default([]),
             art: z.enum(artNames).optional(),
             facts: z.array(reference('facts')).default([]),
+            /** The section looks like the art it tells about. */
+            world: z.enum(['petrykivka', 'beasts']).optional(),
             /** Links to the apps this section mentions. */
             apps: z.array(z.enum(appNames)).default([]),
           }),

@@ -2,6 +2,8 @@
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import Intro from '../../components/Intro.astro';
 import Art from '../../components/art/Art.astro';
+import Beasts from '../../components/art/Beasts.astro';
+import PaintedWall from '../../components/art/PaintedWall.astro';
 import Album from '../../components/Album.astro';
 import AppLinks from '../../components/AppLinks.astro';
 import CardTeaser from '../../components/CardTeaser.astro';
@@ -127,11 +129,13 @@ const shownFacts = (art: string | undefined, facts: { id: string }[]) =>
         )}
       </div>
     </div>
-    {sections.map(({ photo, art, facts, apps }, index) => (
+    {sections.map(({ photo, art, facts, apps, world }, index) => (
       <section
         class="part"
         data-pinned={art && pinnedArt.includes(art) ? '' : undefined}
+        data-world={world}
       >
+        {world === 'petrykivka' && <PaintedWall />}
         {/* Pictures stand inside the section, after its first paragraph */}
         <div class="wrap">
           <Fragment set:html={sectionsHtml[index]?.opening} />
@@ -176,6 +180,7 @@ const shownFacts = (art: string | undefined, facts: { id: string }[]) =>
           <Art name={art} locale={locale} />
         )}
         <Album slugs={sectionsHtml[index]?.left ?? []} locale={locale} />
+        {world === 'beasts' && <Beasts locale={locale} />}
       </section>
     ))}
     <div class="wrap sources">
