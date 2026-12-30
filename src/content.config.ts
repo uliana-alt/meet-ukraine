@@ -49,6 +49,8 @@ export const collections = {
       core: z.boolean(),
       cover: reference('photos').optional(),
       art: z.enum(artNames).optional(),
+      /** A simpler drawing for the tiles that lead here, if `art` is too detailed or missing. */
+      teaser: z.enum([...artNames, ...iconNames]).optional(),
       /** A photo between the intro and the first words of a chapter. */
       leadPhoto: reference('photos').optional(),
       /** Works of art that hang side by side under the title, instead of the drawing. */
@@ -109,6 +111,8 @@ export const collections = {
       tags: z.array(z.enum(cardTags)).min(1),
       photo: reference('photos').optional(),
       art: z.enum([...artNames, ...iconNames]).optional(),
+      /** A simpler drawing for the tiles that lead here, if `art` is too detailed or missing. */
+      teaser: z.enum([...artNames, ...iconNames]).optional(),
       /** A large photo at the top of the page, instead of the drawing. */
       cover: reference('photos').optional(),
       /** Photos shown where the text says `<!-- photos: one, two -->`. */
@@ -136,6 +140,8 @@ export const collections = {
       facts: z.array(reference('facts')).min(1),
       /** A drawing between the intro and the text. */
       art: z.enum(artNames).optional(),
+      /** A simpler drawing for the tiles that lead here, if `art` is too detailed or missing. */
+      teaser: z.enum([...artNames, ...iconNames]).optional(),
       /** Photos shown where the text says `<!-- photos: one, two -->`. */
       album: z.array(reference('photos')).default([]),
       /** One for each `##`, if given: a drawing, and a small one for each `###`. */

@@ -1,6 +1,7 @@
 order: 0
 core: true
 art: europe
+teaser: country
 sections:
   - album: [wheat-field]
   - art: overlay

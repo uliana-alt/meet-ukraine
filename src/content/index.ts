@@ -277,10 +277,11 @@ export async function getReadingOrder(locale: string) {
       (place(a) === place(b) ? 0 : place(a) - place(b)) ||
       a.slug.localeCompare(b.slug, 'en'),
   );
-  return [...guides, ...chapters, ...sorted].map(({ text }) => ({
+  return [...guides, ...chapters, ...sorted].map(({ text, shared }) => ({
     path: pathOf(text),
     title: text.data.title,
     description: text.data.description,
+    art: shared.data.teaser ?? shared.data.art,
   }));
 }
 

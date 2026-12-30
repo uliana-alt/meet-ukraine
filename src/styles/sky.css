@@ -38,9 +38,9 @@
   & .read-next {
     position: relative;
     display: flex;
-    gap: var(--space-m);
+    flex-wrap: wrap;
+    gap: clamp(1.5rem, 4vw, 3.5rem);
     align-items: center;
-    justify-content: space-between;
     padding: clamp(2rem, 5vw, 3.5rem) var(--bar);
     background: var(--sun);
     color: var(--ink);
@@ -62,7 +62,7 @@
       margin-block: 0.4rem 0.75rem;
       color: inherit;
       font-family: var(--font-heading);
-      font-size: clamp(2.25rem, 6vw, 4rem);
+      font-size: clamp(2.25rem, 4.2vw, 3.25rem);
       line-height: 1.1;
       text-decoration: none;
       text-wrap: balance;
@@ -83,18 +83,77 @@
       outline-offset: -0.75rem;
     }
 
-    & svg {
+    & .words {
+      /* The button moves below when there is less room than this */
+      flex: 1 1 20rem;
+    }
+
+    & .button {
+      display: inline-flex;
       flex: none;
-      inline-size: clamp(3.5rem, 9vw, 6.5rem);
-      padding: clamp(0.75rem, 2vw, 1.5rem);
-      border-radius: 50%;
+      margin-inline-start: auto;
+      gap: 0.75rem;
+      align-items: center;
+      padding: 1rem 2rem;
+      border-radius: 3rem;
       background: var(--night);
+      color: #fff;
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    & .button svg {
+      inline-size: 1.5rem;
       transition: transform 0.2s;
       fill: none;
-      stroke: #fff;
-      stroke-width: 4;
+      stroke: var(--sun);
+      stroke-width: 5;
       stroke-linecap: round;
       stroke-linejoin: round;
+    }
+
+    /* A window into the next page, like a tile on the homepage */
+    & .picture {
+      flex: none;
+      inline-size: clamp(14rem, 28vw, 24rem);
+      padding: 1.5rem;
+      overflow: clip;
+      border-radius: 1.5rem;
+      background: linear-gradient(var(--night), var(--day));
+      color: #fff;
+      box-shadow: 0 1rem 2.5rem rgb(13 31 61 / 30%);
+      transition: rotate 0.3s;
+      rotate: -2deg;
+    }
+
+    & .picture .art {
+      display: block;
+      inline-size: 100%;
+      block-size: clamp(10rem, 22vw, 16rem);
+      margin: 0;
+    }
+
+    /* The rows of wheat are drawn small, for a whole screen of them */
+    & .picture .art-field {
+      scale: 1.7;
+    }
+
+    @media (max-width: 48rem) {
+      flex-flow: column;
+      align-items: stretch;
+
+      & .words {
+        flex: none;
+      }
+
+      & .button {
+        align-self: end;
+      }
+
+      & .picture {
+        inline-size: 100%;
+        rotate: none;
+      }
     }
 
     &:hover a {
@@ -102,16 +161,20 @@
       text-decoration-thickness: 0.06em;
     }
 
-    &:hover svg {
-      transform: translateX(0.5rem);
+    &:hover .button svg {
+      transform: translateX(0.4rem);
     }
 
-    &:dir(rtl) svg {
+    &:hover .picture {
+      rotate: none;
+    }
+
+    &:dir(rtl) .button svg {
       scale: -1 1;
     }
 
     @media (prefers-reduced-motion: reduce) {
-      & svg {
+      & :is(.button svg, .picture) {
         transition: none;
       }
     }
@@ -2655,7 +2718,7 @@
   }
 
   /* On a small tile only the phone itself */
-  & .chapters .art-phone {
+  & :is(.chapters, .read-next) .art-phone {
     transform: scale(1.5);
 
     & :is(g, text, .link) {
@@ -2843,7 +2906,7 @@
     pointer-events: none;
   }
 
-  & .chapters .art .plane {
+  & :is(.chapters, .read-next) .art .plane {
     animation: none;
     fill: #fff;
   }

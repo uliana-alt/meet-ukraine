@@ -1,6 +1,7 @@
 order: 5
 core: true
 art: mriya
+teaser: helicopter
 leadPhoto: white-house
 sections:
   - album: [sikorsky, sikorsky-grand]

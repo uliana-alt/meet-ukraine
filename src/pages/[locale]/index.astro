@@ -95,9 +95,8 @@ const guides = [
       <ul role="list">
         {tiles.map(({ slug, text, shared }, index) => (
           <li>
-            {/* The aircraft is already on the map above */}
             <Art
-              name={slug === 'air' ? 'helicopter' : shared.data.art!}
+              name={shared.data.teaser ?? shared.data.art!}
               locale={locale}
             />
             <h3>

@@ -3,6 +3,7 @@ import { getRelativeLocaleUrl } from 'astro:i18n';
 import { getReadingOrder } from '../content';
 import { pageAfter } from '../content/reading-order';
 import { useTranslations } from '../i18n';
+import Art from './art/Art.astro';
 
 interface Props {
   /** The address of the page this stands on, after the language. */
@@ -17,13 +18,22 @@ const next = pageAfter(await getReadingOrder(locale), path);
 
 {next && (
   <nav class="read-next" aria-labelledby="read-next">
-    <div>
+    {next.art && (
+      <div class="picture" inert>
+        <Art name={next.art} locale={locale} />
+      </div>
+    )}
+    <div class="words">
       <p id="read-next">{t('next.label')}</p>
       <a href={getRelativeLocaleUrl(locale, next.path)}>{next.title}</a>
       <p>{next.description}</p>
     </div>
-    <svg viewBox="0 0 48 48" aria-hidden="true">
-      <path d="M6 24h34M26 10l14 14-14 14" />
-    </svg>
+    {/* The title is the link and covers the whole block. This only looks like a button. */}
+    <span class="button" aria-hidden="true">
+      {t('next.button')}
+      <svg viewBox="0 0 48 48">
+        <path d="M6 24h34M26 10l14 14-14 14" />
+      </svg>
+    </span>
   </nav>
 )}
