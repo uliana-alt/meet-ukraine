@@ -92,4 +92,4 @@ In 1817 tsarist Russia closed the academy. But in 1991, as soon as Ukraine becam
 
 Until then big bridges had been held together by thousands of rivets, because welded ones often cracked. The engineer **Yevhen Paton** set out to prove that a welded bridge could be safe. He was almost eighty, and people did not believe him. But he did the calculations, ran the tests and in the end convinced them all. The American Welding Society put the bridge on its list of **outstanding welded structures**, and cars still cross it today.
 
-Here, by the Dnipro, the walk ends. If you remember only one thing about Kyiv, let it be this: it is more than a thousand years old, it was there when the Ukrainian state began, and today **it is the living capital of a free country**.
+Here, by the Dnipro, the walk ends. If you remember only one thing about Kyiv, let it be this: **a city more than a thousand years old is today the living capital of a free country**.
