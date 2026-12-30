@@ -14,7 +14,7 @@ status: ready
 
 One of the creators of [WhatsApp](https://www.whatsapp.com/), which people use all over the world, grew up in Fastiv, a town near Kyiv. His name is **Jan Koum**, or <span lang="uk">Ян Кум</span> in Ukrainian. He was sixteen when he moved to America with his mother, and at first they were so poor that he queued for food stamps. In February 2014 he sold WhatsApp for nineteen billion dollars, and to sign the deal he went back to the very building where he had once stood in that queue.
 
-When he was a child, in the Soviet Union, his parents said very little on the telephone, because they were afraid the state was listening. **In Ukraine today it is the other way round: the phone serves the person, and the state fits inside it.** This is how Ukrainians did it.
+When he was a child, in the Soviet Union, his parents said very little on the telephone, and they were right: the state listened in on people's conversations. **In Ukraine today it is the other way round: the state serves people, and it does so through their phones.** This is how Ukrainians did it.
 
 ## Kateryna Yushchenko and a language for the first computers
 
