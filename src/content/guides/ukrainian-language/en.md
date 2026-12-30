@@ -5,7 +5,7 @@ search:
   title: 'The Ukrainian language: how it survived the bans'
   description: 'Banned books and schools, the Executed Renaissance, the Holodomor, Russification. With a timeline of bans, a map of native languages and the return of Ukrainian to the home.'
 intro: |
-  **The Ukrainian language was banned for three hundred years, and today most people in Ukraine speak it at home.** The country was ruled from Russia for a long time, and those rulers set out to destroy the language: they banned books, closed schools, and punished and exiled people who stood up for it. Many families were forced to change to Russian. They never stopped being Ukrainian.
+  **The Ukrainian language was banned for three hundred years, and today most people in Ukraine speak it at home.** The country was ruled from Russia for a long time, and those rulers set out to destroy the language: they banned books, closed schools, and punished and exiled people who stood up for it. Many families were forced to start speaking Russian. They never stopped being Ukrainian.
 
   The Russian Empire and the Soviet Union are gone, and the Ukrainian language has outlived them both. People kept it alive: in the villages, in the west of the country and in books printed abroad. This is their story.
 status: ready
