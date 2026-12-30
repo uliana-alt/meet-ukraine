@@ -37,7 +37,7 @@ export const releases: Release[] = [
     ],
   },
   {
-    from: '2027-02-02',
+    from: '2026-12-30',
     pages: ['guides/ukrainian-language', 'cards/why-ukrainians-speak-russian'],
   },
 ];
