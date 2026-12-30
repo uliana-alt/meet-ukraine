@@ -31,9 +31,9 @@ Ukraine is full of families like this one. To see why, we have to go back a cent
 
 In the nineteenth century most of Ukraine was under the rule of the Russian Empire. Millions of people here spoke Ukrainian, and great works of literature were already being written in it. The authorities saw this as a threat: **a people with its own books may want its own state**.
 
-In 1863 the interior minister of the Russian Empire, Valuev, ordered a halt to the printing of Ukrainian textbooks, religious books and books for ordinary people. In 1876 Tsar Alexander II went further. He banned bringing in Ukrainian books from abroad, staging plays in Ukrainian and teaching in it at school.
+In 1863 Valuev, the Russian Empire’s minister of internal affairs, ordered a halt to the printing of Ukrainian textbooks, religious books and books for ordinary people. In 1876 Tsar Alexander II went further. He banned bringing in Ukrainian books from abroad, staging plays in Ukrainian and teaching in it at school.
 
-**In 1875, 30 Ukrainian books were published in the lands under the empire; in 1877 only two, and in 1880 not one.** People who worked for Ukrainian culture were punished. In Kyiv a newspaper and a learned society were closed, and several teachers were dismissed from the university. The tsar ordered two scholars to be sent out of Ukraine as “dangerous agitators”.
+**In 1875, 30 Ukrainian books were published in the lands under the empire; in 1877 only two, and in 1880 not one.** People who worked for Ukrainian culture were punished. In Kyiv the authorities closed a society of scholars who collected Ukrainian songs and studied how people in Ukraine lived, together with the newspaper they ran. Several teachers were dismissed from the university. The tsar ordered two scholars to be sent out of Ukraine as “dangerous agitators”.
 
 One was Pavlo Chubynskyi, who collected folk songs and customs. He wrote the words that are now the national anthem of Ukraine. The other was Mykhailo Drahomanov, a historian at Kyiv University. He went abroad, and in 1878, at an international literary congress in Paris, he told the audience that the Russian Empire had banned a whole language. The bans lasted almost thirty years.
 
