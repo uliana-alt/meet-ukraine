@@ -1,30 +1,31 @@
 ---
-title: Using our work
-description: 'You can use the texts and drawings of Meet Ukraine for free, with a link to us. What you may do, and how to credit us.'
-intro: 'We want as many people as possible to get to know Ukraine. So you are welcome to use the texts and drawings on this site for free, without asking. We only want one thing in return: a link to us.'
+title: Terms of use
+description: 'The terms on which the texts, drawings, maps and charts of Meet Ukraine may be used, and how the source must be credited.'
+intro: 'The texts, drawings, maps and charts on Meet Ukraine may be used free of charge and without prior permission, provided that the source is credited.'
 status: draft
 ---
 
-## What you can do
+## Permitted use
 
-- republish our texts, in full or in part
+Provided that the source is credited, you may:
+
+- reproduce and distribute the materials, in full or in part
 - translate them into other languages
-- shorten and adapt them
-- use our drawings, maps and charts
-- put any of this in articles, books, videos, lessons and social media posts, even if you earn money from them
+- shorten, adapt and add to them
+- use them in the media, books, videos, teaching materials and social media, including for commercial purposes
 
-## How to credit us
+## Crediting the source
 
-**Online**, link to the page you took the material from. For example: “Source: Meet Ukraine”, with the name leading to that page.
+**Online**, the credit must be an active link to the page from which the material was taken. Example: “Source: Meet Ukraine”.
 
-**In print, in a video or in a talk**, give the name and address of the site: Meet Ukraine, meetukraine.com.
+**In print, in videos and in public talks**, the name and address of the site must be given: Meet Ukraine, meetukraine.com.
 
-If you changed or translated something, say so beside the credit. And please don’t present as ours anything we did not write.
+If the material has been translated, shortened or changed, this must be stated beside the credit. The credit must not suggest that Meet Ukraine endorses the user or is responsible for the changes.
 
-## What belongs to other people
+## Materials by other authors
 
-The photographs, paintings and videos on this site were made by other people, so our permission does not cover them. Under each photograph you will find its author, source and licence: please follow the terms of that licence. Videos belong to the channels that published them, and quotations to their authors.
+This permission does not cover photographs, reproductions of works of art, videos or quotations. The rights to them belong to their authors or other rights holders. The author, source and licence are given under each photograph and reproduction, which may be used only on the terms of that licence.
 
-## If you have a question
+## Contact
 
-Would you like to use something in another way, or are you unsure who owns it? Just ask us.
+Please send questions about the use of materials to the email address of the site.
