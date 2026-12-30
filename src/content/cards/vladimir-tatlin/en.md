@@ -1,6 +1,6 @@
 ---
 title: 'Was Vladimir Tatlin Russian or Ukrainian?'
-description: 'The artist grew up in Kharkiv and became famous for his design of a tower. He also made his own bandura, a Ukrainian string instrument, and played it.'
+description: 'He designed a famous tower, built a flying machine and earned his living in Europe by playing the bandura, a traditional Ukrainian instrument.'
 search:
   title: 'Was Vladimir Tatlin Russian or Ukrainian? The artist with a bandura'
 intro: |-
