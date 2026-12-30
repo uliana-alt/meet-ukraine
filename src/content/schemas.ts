@@ -36,6 +36,7 @@ export const artNames = [
   'airliners',
   'notes',
   'swallows',
+  'chat',
   'vostok',
   'moon',
   'rockets',
@@ -70,6 +71,7 @@ export const artNames = [
   'bilokur-map',
   'ripyn-map',
   'kropyvnytskyi-map',
+  'fastiv-map',
   'lavra',
 ] as const;
 export type ArtName = (typeof artNames)[number];

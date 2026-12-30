@@ -1,8 +1,8 @@
-teaser: phone
 after: democracy
 home: 2
 tags: [founders]
-album: [koum-stage]
+art: chat
+album: [koum-smiling]
 apps: [whatsapp]
 sources:
   - title: 'Ян Кум і Фастів'
@@ -24,10 +24,6 @@ sources:
   - title: 'Facebook turned down WhatsApp co-founder for job'
     publisher: 'The Irish Times'
     url: https://www.irishtimes.com/business/technology/facebook-turned-down-whatsapp-co-founder-for-job-1.1700017
-    accessed: 2026-12-26
-  - title: 'Jan Koum'
-    publisher: 'Computer History Museum'
-    url: https://computerhistory.org/?p=5320
     accessed: 2026-12-26
   - title: 'WhatsApp introduces ads, fulfilling a plan its cofounders hated so much they left over it'
     publisher: 'Fortune'

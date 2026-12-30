@@ -522,10 +522,21 @@ const field = Array.from({ length: 60 }, (_, i) => {
     at: ((i * 23) % 60) / 70 - 0.2,
   };
 });
+interface NameSpot {
+  x: number;
+  y: number;
+  anchor: string;
+}
 /** Where a less known place is, with cities that help to find it. */
 const villageMaps: Record<
   string,
-  { village: string; cities: string[]; label: UiKey }
+  {
+    village: string;
+    cities: string[];
+    label: UiKey;
+    /** Names that need another spot on this map */
+    spots?: Record<string, NameSpot>;
+  }
 > = {
   'petrykivka-map': {
     village: 'petrykivka',
@@ -546,6 +557,12 @@ const villageMaps: Record<
     village: 'kropyvnytskyi',
     cities: ['kyiv', 'dnipro'],
     label: 'kropyvnytskyi.map',
+  },
+  'fastiv-map': {
+    village: 'fastiv',
+    cities: ['kyiv', 'lviv', 'odesa', 'kharkiv'],
+    label: 'fastiv.map',
+    spots: { kyiv: { x: 28, y: 4, anchor: 'start' } },
   },
 };
 const villageMap = villageMaps[name];
@@ -569,9 +586,15 @@ const otherPlaces = [
     latitude: 48.5,
     longitude: 32.267,
   },
+  {
+    slug: 'fastiv',
+    name: t('fastiv.town'),
+    latitude: 50.077,
+    longitude: 29.918,
+  },
 ];
 /** Where each name stands beside its dot, so that names keep apart and stay inside the border. */
-const nameSpots: Record<string, { x: number; y: number; anchor: string }> = {
+const nameSpots: Record<string, NameSpot> = {
   kyiv: { x: -28, y: 14, anchor: 'end' },
   lviv: { x: 28, y: 14, anchor: 'start' },
   odesa: { x: -4, y: -28, anchor: 'middle' },
@@ -581,6 +604,7 @@ const nameSpots: Record<string, { x: number; y: number; anchor: string }> = {
   bohdanivka: { x: 24, y: 72, anchor: 'end' },
   chuhuiv: { x: 20, y: 76, anchor: 'middle' },
   kropyvnytskyi: { x: 0, y: -34, anchor: 'middle' },
+  fastiv: { x: -26, y: 34, anchor: 'end' },
 };
 const villageNames = villageMap
   ? [villageMap.village, ...villageMap.cities]
@@ -590,7 +614,7 @@ const allPoints = villageMap
   : [];
 const villagePoints = villageNames.map((slug) => {
   const point = allPoints.find((place) => place.slug === slug);
-  const spot = nameSpots[slug];
+  const spot = villageMap?.spots?.[slug] ?? nameSpots[slug];
   if (!point || !spot) throw new Error(`${name}: no place for "${slug}"`);
   return {
     name: point.name,
@@ -710,6 +734,32 @@ const villagePoints = villageNames.map((slug) => {
       ))}
     </ul>
   </figure>
+)}
+
+{name === 'chat' && (
+  <svg class="art art-chat" viewBox="0 0 600 300" aria-hidden="true">
+    <g class="bubble one">
+      <path d="M52 12H300a28 28 0 0 1 28 28V72a28 28 0 0 1 -28 28H72L28 118C38 106 26 92 24 76V40A28 28 0 0 1 52 12Z" />
+      <path class="words" d="M60 42H282M60 70H214" />
+    </g>
+    <g class="bubble two">
+      <path d="M548 104H376a28 28 0 0 0 -28 28V164a28 28 0 0 0 28 28H528L572 210C562 198 574 184 576 168V132A28 28 0 0 0 548 104Z" />
+      <path
+        class="heart"
+        d="M412 170C388 154 386 142 390 134C395 125 407 126 412 136C417 126 429 125 434 134C438 142 436 154 412 170Z"
+      />
+      <path
+        class="ticks"
+        d="M494 152L504 163L524 139M514 159L518 163L538 139"
+      />
+    </g>
+    <g class="bubble three">
+      <path d="M52 196H190a28 28 0 0 1 28 28V244a28 28 0 0 1 -28 28H72L28 290C38 278 26 264 24 248V224A28 28 0 0 1 52 196Z" />
+      <circle class="dot" cx="84" cy="234" r="10" />
+      <circle class="dot" cx="121" cy="234" r="10" />
+      <circle class="dot" cx="158" cy="234" r="10" />
+    </g>
+  </svg>
 )}
 
 {name === 'swallows' && (

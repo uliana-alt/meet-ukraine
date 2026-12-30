@@ -68,8 +68,10 @@ const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
       <CardTags tags={card.shared.data.tags} locale={locale} />
     </div>
     {photo && <Photo slug={photo.id} locale={locale} priority />}
-    {/* With photos in the text, the drawing stays on the homepage only */}
-    {art && !cover && album.length === 0 && <Art name={art} locale={locale} />}
+    {/* With photos in the text, most drawings stay on the homepage only */}
+    {art && !cover && (album.length === 0 || art === 'chat') && (
+      <Art name={art} locale={locale} />
+    )}
     <div class="wrap">
       <p>{t(`card.${card.shared.data.kind}`)}</p>
       <h1 style={`--letters: ${longestWord}`}>{title}</h1>

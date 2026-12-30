@@ -1,0 +1,9 @@
+kind: photo
+file: ./photo.jpg
+author: afromusing
+source: Wikimedia Commons
+sourceUrl: https://commons.wikimedia.org/wiki/File:Jan_Koum.jpg
+licence: CC BY 2.0
+licenceUrl: https://creativecommons.org/licenses/by/2.0/
+changes: cropped
+maxWidth: 420

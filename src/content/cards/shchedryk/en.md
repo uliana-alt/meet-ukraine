@@ -46,7 +46,7 @@ Both songs are alive today. With one, the world waits for Christmas. In the othe
 
 ## The words of “Shchedryk” in English
 
-This is a plain translation, to show the meaning. It is not made for singing.
+The English words that choirs sing, “Hark! How the bells…”, tell a different story. This is what the Ukrainian song says, in a plain translation that is not made for singing.
 
 > Shchedryk, shchedryk, a New Year's song,
 > a little swallow came flying,
