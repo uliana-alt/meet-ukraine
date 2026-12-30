@@ -82,7 +82,13 @@ And he was over eighty when he painted the **hopak**, the fiery dance of the Cos
 
 <!-- photos: ripyn-hopak -->
 
-Ukrainian researchers reminded the world’s museums where Ripyn came from. Now **the Metropolitan Museum in New York** and the Ateneum, the largest art museum in Finland, call him a Ukrainian artist.
+### Was Repin a Russian or a Ukrainian painter?
+
+**Ukrainian.** Illia Ripyn, or Ilya Repin, was born in Ukraine, lived there for his first nineteen years and painted Ukraine all his life. His family had lived around Chuhuiv since the seventeenth century. He often went back home, loved to sing Ukrainian songs, and signed his painting “Evening Party” (<span lang="uk">«Вечорниці»</span>) in Ukrainian. In his will he asked to be buried in Chuhuiv, the town of his birth.
+
+Why, then, was he called Russian for so long? Ukraine was occupied and had no voice of its own in the world, and for years Russia claimed **Ukrainian heritage** as its own. Ripyn is a striking example. The Academy of Arts was in the capital of the empire, St Petersburg, so he went there to study, as many other Ukrainians did, and Russia began to call him a Russian painter.
+
+Ukrainians wrote to the world’s museums and told them where Ripyn came from. The journalist Anna Lodyhina sent church records about his father and grandfather to Finland. Now **the Metropolitan Museum in New York** and the Ateneum, the largest art museum in Finland, call Ripyn a Ukrainian artist.
 
 ## Kazymyr Malevych: the artist who turned the art world upside down
 

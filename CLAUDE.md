@@ -33,7 +33,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 - `tests/words.test.ts` keeps out words the site never uses, such as Russian letters and old spellings. Add a word there when the owner rejects one.
 - Never use Russian: not in content, UI, locales, placeholders or sample text.
 - In Ukrainian, write «Совєцький Союз» and «совєцький», never «Радянський» (owner, 28 December 2026). Titles of sources and exact quotations stay as they are.
-- Use Ukrainian-based spellings: Kyiv, Kharkiv, Lviv, Chornozem, Mriya. Do not show the Russian-based ones even as examples of what not to write. The only exception is the guide “Kyiv or Kiev?”, because people search for that question: it lists the right names beside the old ones, Chornobyl among them. The guide “Ukraine or the Ukraine?” likewise shows the form with the article (owner, December 2026). It is “borshch”, without a T at the end (owner, 30 December 2026). Keep established English forms of personal names (Sikorsky). Exception: use "Korolov", and mention the familiar spelling "Korolyov" once so readers recognise him.
+- Use Ukrainian-based spellings: Kyiv, Kharkiv, Lviv, Chornozem, Mriya. Do not show the Russian-based ones even as examples of what not to write. The only exception is the guide “Kyiv or Kiev?”, because people search for that question: it lists the right names beside the old ones, Chornobyl among them. The guide “Ukraine or the Ukraine?” likewise shows the form with the article (owner, December 2026). It is “borshch”, without a T at the end (owner, 30 December 2026). Keep established English forms of personal names (Sikorsky). The painter is Illia Ripyn («Ілля Ріпин»), and the familiar “Ilya Repin” stands beside it so that readers recognise him. Exception: use "Korolov", and mention the familiar spelling "Korolyov" once so readers recognise him.
 - Every number, date, record and "first" or "largest" claim needs a source. Never invent facts, quotes or sources. Mark anything unverified `TODO: verify` and keep it out of the published build.
 
 ## Chapters
@@ -47,7 +47,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 | 4 | `space` | Korolov, Kondratyuk and others; Ukrainian-made parts for the space industry |
 | 5 | `air` | Sikorsky, Antonov, Mriya |
 | 6 | `digital` | Digital nation |
-| 7 | `art` | Petrykivka, Malevych and the Verbivka embroideries, Sonia Delaunay, Archipenko, Narbut, Prymachenko. The Black Square is a card, not part of the chapter |
+| 7 | `art` | Petrykivka, Bilokur, Ripyn (with the question whether he was Russian or Ukrainian answered plainly, as the owner asked), Malevych and the Verbivka embroideries, Sonia Delaunay, Archipenko, Narbut, Prymachenko. The Black Square is a card, not part of the chapter |
 | 8 | `kyiv` | A walk downhill from the Golden Gate to the Dnipro: metro mosaics, Saint Sophia, the House with Chimaeras, tram and funicular, Mohyla Academy, Paton Bridge |
 | 9 | `history` | Approved, not started. «Скільки років Україні?»: Kyivan Rus, Olha, Yaroslav and the daughter who became queen of France, up to today. The page itself must give a good, direct answer to the question near the top, and compare ages with cities and countries readers know |
 | | UNESCO | Asked for on 30 December 2026, not started: a page on the places and traditions of Ukraine that are on UNESCO's lists |
