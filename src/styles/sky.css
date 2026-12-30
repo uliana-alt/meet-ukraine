@@ -2918,8 +2918,42 @@
 
   /* A link to an outside source at the end of a part */
   & .proof {
+    --tip: 1.75rem;
+
+    position: relative;
+    isolation: isolate;
+    inline-size: fit-content;
+    margin-block: 1.5rem;
+    margin-inline: auto max(0px, 100% - var(--text));
+    padding-block: 0.7rem;
+    padding-inline: 1.5rem calc(var(--tip) + 0.75rem);
     font-size: 1.125rem;
-    text-align: end;
+
+    /* The arrow is a layer of its own, so that it never cuts a focus ring */
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: var(--sun);
+      clip-path: polygon(
+        0 0,
+        calc(100% - var(--tip)) 0,
+        100% 50%,
+        calc(100% - var(--tip)) 100%,
+        0 100%
+      );
+    }
+
+    &:dir(rtl)::before {
+      transform: scaleX(-1);
+    }
+
+    & p {
+      margin: 0;
+      font-size: inherit;
+      line-height: 1.4;
+    }
   }
 
   /* The map and the list of pronunciations */
