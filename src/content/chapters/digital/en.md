@@ -8,7 +8,7 @@ search:
 intro: |-
   In Ukraine a passport, taxes and even a wedding fit into a phone. It was the first country in the world to give the passport on a smartphone the same legal force as the paper one, and more than twenty-four million people use Diia, the state's own app.
 
-  Ukrainians have changed the phones of the rest of the world, too. One of the creators of WhatsApp grew up near Kyiv, the capital of Ukraine, and GitLab, where programmers write software together, was started by a developer from Kharkiv. Meet the people who made the state easy to use, and a mathematician who was inventing a language for computers when a single one still filled a room.
+  Ukrainians have changed the phones of the rest of the world, too. One of the creators of WhatsApp grew up near Kyiv, the capital of Ukraine. GitLab, a service where programmers all over the world write software together, was started by a developer from Kharkiv. Meet the people who made the state easy to use, and a mathematician who was inventing a language for computers when a single one still filled a room.
 status: ready
 ---
 
