@@ -111,19 +111,94 @@ const slabs = edges
   .map((x, i) => `M${x} ${i % 2 ? 0 : 300}h500v300h-500Z`)
   .join('');
 const bolts = edges.flatMap((x) => [x + 60, x + 250, x + 440]);
+/** The pores of the concrete: dots drawn as lines of no length, so that hundreds stay light. */
+const pores = [0, 1, 2].map((kind) =>
+  Array.from({ length: 420 }, (_, i) => {
+    const seed = kind * 1000 + i;
+    return `M${Math.round(-1500 + random(seed) * 4000)} ${Math.round(random(seed + 0.5) * 600)}h0`;
+  }).join(''),
+);
+/** Rain has left dark streaks under the joints and the bolts. */
+const streaks = Array.from({ length: 34 }, (_, i) => {
+  const x = -1450 + i * 118 + random(i + 40) * 70;
+  const y = i % 3 ? 0 : 300;
+  const width = 7 + random(i + 80) * 20;
+  const length = 70 + random(i + 120) * 170;
+  return `M${round(x)} ${y}h${round(width)}q-2 ${round(length * 0.6)} ${round(-width / 2)} ${round(length)}q${round(-width / 2)} ${round(-length * 0.4)} ${round(-width / 2)} ${round(-length)}Z`;
+}).join('');
+/** A lump of concrete with uneven sides. */
+const lump = (x: number, y: number, size: number, seed: number) =>
+  `M${line(
+    Array.from({ length: 7 }, (_, i): Point => {
+      const angle = (i / 7) * Math.PI * 2;
+      const reach = size * (0.7 + random(seed + i) * 0.5);
+      return [x + Math.cos(angle) * reach, y + Math.sin(angle) * reach * 0.7];
+    }),
+  )}Z`;
+/** Pieces have broken off where the slabs meet. */
+const chips = edges.flatMap((x, i) => [
+  lump(x + 4, 300, 20 + random(i) * 16, i * 11),
+  lump(x + 190 + random(i + 3) * 150, i % 2 ? 300 : 2, 13, i * 17),
+]);
+/** What fell out of the hole lies along the foot of the wall. */
+const rubble = Array.from({ length: 46 }, (_, i) => {
+  const near = i < 22;
+  const x = near ? 250 + random(i + 7) * 500 : -1400 + random(i + 9) * 3800;
+  const size = near ? 11 + random(i + 5) * 22 : 6 + random(i + 5) * 10;
+  return { d: lump(x, 594 - size * 0.4, size, i * 13), pale: i % 3 === 0 };
+});
+const grass = Array.from({ length: 260 }, (_, i) => {
+  const x = -1500 + i * 15.4 + random(i) * 12;
+  const height = 12 + random(i + 0.3) * 30;
+  const lean = (random(i + 0.7) - 0.5) * 20;
+  return `M${round(x)} 602q0 ${round(-height * 0.6)} ${round(lean)} ${round(-height)}`;
+}).join('');
 const petals = Array.from({ length: 10 }, (_, i) => i * 36);
 ---
 
 <svg class="art art-yi" viewBox="0 0 1000 600" aria-hidden="true">
+  <defs>
+    <linearGradient id="yi-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.22"></stop>
+      <stop offset="0.55" stop-color="#fff" stop-opacity="0"></stop>
+      <stop offset="1" stop-color="#1c2636" stop-opacity="0.34"></stop>
+    </linearGradient>
+  </defs>
   <g>
     <rect class="wall" x="-2000" width="5000" height="600"></rect>
     <path class="slab" d={slabs}></path>
+    <path class="stain" d={streaks}></path>
+    {pores.map((d, i) => (
+      <path class:list={['pore', `pore-${i}`]} d={d} />
+    ))}
     <path class="joint" d={joints}></path>
+    <path class="shine" d={joints} transform="translate(4 4)"></path>
+    {chips.map((d) => (
+      <>
+        <path class="chip-light" d={d} transform="translate(2 3)" />
+        <path class="chip" d={d} />
+      </>
+    ))}
+    <rect
+      class="light"
+      x="-2000"
+      width="5000"
+      height="600"
+      fill="url(#yi-light)"
+    ></rect>
     {bolts.flatMap((x) =>
       [60, 240, 360, 540].map((y) => (
         <circle class="hole" cx={x} cy={y} r="5" />
       )),
     )}
+    {cracks.map((points) => (
+      <path
+        class="crack glint"
+        d={`M${points}`}
+        pathLength="1"
+        transform="translate(3 3)"
+      />
+    ))}
     {cracks.map((points) => (
       <path class="crack" d={`M${points}`} pathLength="1" />
     ))}
@@ -133,7 +208,12 @@ const petals = Array.from({ length: 10 }, (_, i) => i * 36);
         d={`M${line(hole)}Z`}
         transform="translate(7 0)"
       ></path>
-      <path class="sky" d={`M${line(hole)}Z`}></path>
+      <path class="rim" d={`M${line(hole)}Z`}></path>
+      <path
+        class="sky"
+        d={`M${line(hole)}Z`}
+        transform="translate(500 305) scale(0.93 0.95) translate(-500 -300)"
+      ></path>
     </g>
     {plants.map(({ d, leaves, at }) => (
       <g>
@@ -149,6 +229,10 @@ const petals = Array.from({ length: 10 }, (_, i) => i * 36);
         ))}
       </g>
     ))}
+    {rubble.map(({ d, pale }) => (
+      <path class:list={['lump', { pale }]} d={d} />
+    ))}
+    <path class="grass" d={grass}></path>
     <path
       class="letter"
       d="M405 236H595V252Q548 254 545 284V498Q548 530 600 533V549H400V533Q452 530 455 498V284Q452 254 405 252Z"
@@ -184,30 +268,92 @@ const petals = Array.from({ length: 10 }, (_, i) => i * 36);
   }
 
   .wall {
-    fill: #a3adb8;
+    fill: #9c9a94;
   }
 
   .slab {
-    fill: #adb7c1;
+    fill: #aba8a0;
+  }
+
+  .stain {
+    fill: #55534e;
+    opacity: 0.17;
+  }
+
+  .pore {
+    fill: none;
+    stroke: #5f5d58;
+    stroke-width: 3;
+    stroke-linecap: round;
+    opacity: 0.55;
+  }
+
+  .pore-1 {
+    stroke: #d6d3ca;
+    stroke-width: 4;
+  }
+
+  .pore-2 {
+    stroke-width: 6;
+    opacity: 0.28;
   }
 
   .joint {
     fill: none;
-    stroke: #7c8794;
-    stroke-width: 5;
+    stroke: #56544f;
+    stroke-width: 6;
+  }
+
+  .shine,
+  .chip-light {
+    fill: none;
+    stroke: #d8d5cc;
+    stroke-width: 2;
+    opacity: 0.7;
+  }
+
+  .chip {
+    fill: #6d6a64;
   }
 
   .hole {
-    fill: #7c8794;
+    fill: #4c4a46;
+  }
+
+  .rim {
+    fill: #cfccc2;
+  }
+
+  .lump {
+    fill: #7f7c75;
+    stroke: #55534e;
+    stroke-width: 1.5;
+    stroke-linejoin: round;
+
+    &.pale {
+      fill: #c2bfb5;
+    }
+  }
+
+  .grass {
+    fill: none;
+    stroke: #2f9a5c;
+    stroke-width: 4;
+    stroke-linecap: round;
   }
 
   .crack {
     fill: none;
-    stroke: #3e4a5a;
-    stroke-width: 4;
+    stroke: #35332f;
+    stroke-width: 5;
     stroke-linejoin: round;
     stroke-dasharray: 1;
     stroke-dashoffset: calc(1 - 0.3 - 0.7 * var(--grown));
+  }
+
+  .glint {
+    stroke: #dedbd2;
+    stroke-width: 2;
   }
 
   .gap {
@@ -216,7 +362,7 @@ const petals = Array.from({ length: 10 }, (_, i) => i * 36);
   }
 
   .edge {
-    fill: #5d6978;
+    fill: #4c4a46;
   }
 
   .sky {

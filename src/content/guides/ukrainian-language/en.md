@@ -155,13 +155,13 @@ The map shows which language people called their native one in the census of 200
 
 <!-- art: native-language -->
 
-## A language does not say who you are
+## Speaking Russian does not make people Russian
 
 Ireland speaks mostly English, but it is not England. Forty per cent of people there can speak Irish, and fewer than seventy-two thousand use it every day outside school. Yet nobody would call them English because of it. In the same way, a Ukrainian who speaks Russian at home is still a Ukrainian.
 
 It is easy to check. On 1 December 1991 the country was asked whether Ukraine should be independent. A majority said yes **in every region**: in Donetsk, in Odesa, in Crimea.
 
-Volodymyr Zelenskyy, too, grew up speaking Russian, in Kryvyi Rih, an industrial city in the south. In 2022 Russia began its full-scale invasion and said that it was protecting people who speak Russian. President Zelenskyy stayed in Kyiv and led the defence of the country. Beside him Ukraine is defended by people who speak Ukrainian, Russian and Crimean Tatar at home.
+Volodymyr Zelenskyy, the President of Ukraine, also grew up speaking Russian, in Kryvyi Rih, an industrial city in the south. In 2022 Russia began its full-scale invasion and said that it was protecting people who speak Russian. Zelenskyy stayed in Kyiv and led the defence of the country. Beside him Ukraine is defended by people who speak Ukrainian, Russian and Crimean Tatar at home.
 
 ## Ukrainian comes home
 
