@@ -58,6 +58,6 @@ In 2016 Mriya flew to Perth, in Australia. About fifteen thousand people stood a
 
 Standing beside Mriya, you could easily feel what people are capable of. It was imagined, built and taught to fly in Kyiv, and nobody has ever made another.
 
-In 2022 Russia destroyed the aeroplane, but **its records and people's love for it remain**.
+In 2022 Russia deliberately destroyed the aeroplane, but **its records and people's love for it can never be destroyed**.
 
 You can read about Kyiv's other giants, and see Mriya in a table beside today's Boeings, in the chapter [“Air”](../../air/).

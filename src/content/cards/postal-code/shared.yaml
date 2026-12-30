@@ -3,6 +3,10 @@ tags: [engineering]
 art: postcode
 facts: [postal-codes]
 sources:
+  - title: 'Postal Codes, written answer of 9 April 1984'
+    publisher: 'UK Parliament, Hansard'
+    url: https://api.parliament.uk/historic-hansard/written-answers/1984/apr/09/postal-codes
+    accessed: 2026-12-30
   - title: 'The World’s First Postal (Zip) Code'
     publisher: 'Ukrainian Philatelic and Numismatic Society'
     url: https://mail.upns.org/en/85-first-postal-zip-code
