@@ -52,9 +52,15 @@ const unbroken =
 const markup =
   /(<(head|script|style|svg|pre|code|textarea|title)\b[\s\S]*?<\/\2>|<!--[\s\S]*?-->|<(?:"[^"]*"|'[^']*'|[^'">])*>)/;
 
-function inText(text: string) {
+/** In a heading, no line ends with a short English word: “and / the helicopter”. */
+const headingRule = new RegExp(
+  `(${start}(?:an?|the|and|or|of|in|to|at|on|by|for|with|from)) (?=\\S|$)`,
+  'giu',
+);
+
+function inText(text: string, heading: boolean) {
   if (!text.trim()) return text;
-  const joined = rules.reduce(
+  const joined = (heading ? [...rules, headingRule] : rules).reduce(
     (result, rule) => result.replace(rule, `$1${nbsp}`),
     text,
   );
@@ -64,9 +70,13 @@ function inText(text: string) {
 export function keepTogether(html: string) {
   let result = '';
   let rest = html;
+  // Not `h1`: it is so large that two words may not fit on a phone.
+  let heading = false;
   for (let match = markup.exec(rest); match; match = markup.exec(rest)) {
-    result += inText(rest.slice(0, match.index)) + match[0];
+    result += inText(rest.slice(0, match.index), heading) + match[0];
+    const tag = /^<(\/?)h[23]\b/.exec(match[0]);
+    if (tag) heading = !tag[1];
     rest = rest.slice(match.index + match[0].length);
   }
-  return result + inText(rest);
+  return result + inText(rest, heading);
 }

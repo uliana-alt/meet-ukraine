@@ -22,6 +22,13 @@ test('numbers stay with what they count', () => {
   );
 });
 
+test('in English headings short words stay with the next word', () => {
+  assert.equal(
+    shown('<h2>Sikorsky and the helicopter in a yard</h2><p>in the yard</p>'),
+    '<h2>Sikorsky and_the_helicopter in_a_yard</h2><p>in the yard</p>',
+  );
+});
+
 test('a line never begins with a dash', () => {
   assert.equal(shown('Київ — місто'), 'Київ_— місто');
 });
