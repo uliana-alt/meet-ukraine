@@ -125,22 +125,22 @@ sources:
     publisher: 'Guinness World Records'
     url: https://www.guinnessworldrecords.com/world-records/largest-aircraft-by-wingspan
     accessed: 2026-12-27
-  - title: 'Roc'
-    publisher: 'Stratolaunch'
-    url: https://stratolaunch.com/vehicles/roc
-    accessed: 2026-12-27
-  - title: '5 things to know about the enormous Stratolaunch aircraft'
-    publisher: 'Boston.com'
-    url: https://www.boston.com/news/national-news/2017/06/01/5-things-to-know-about-the-enormous-stratolaunch-aircraft/
-    accessed: 2026-12-27
   - title: '747-8 Airplane Characteristics for Airport Planning'
     publisher: 'Boeing'
     url: https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-8_Rev_E.pdf
     accessed: 2026-12-27
-  - title: '777-200LR/-300ER/-Freighter Airplane Characteristics for Airport Planning'
-    publisher: 'Boeing'
-    url: https://www.boeing.com/content/dam/boeing/v2/airports/acaps/777-200LR-300ER-F_Rev_G.pdf
-    accessed: 2026-12-27
+  - title: 'A380'
+    publisher: 'Airbus'
+    url: https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a380
+    accessed: 2026-12-30
+  - title: 'A320neo'
+    publisher: 'Airbus'
+    url: https://aircraft.airbus.com/en/aircraft/a320-family/a320neo
+    accessed: 2026-12-30
+  - title: 'Airbus A380'
+    publisher: 'Wikipedia'
+    url: https://en.wikipedia.org/wiki/Airbus_A380
+    accessed: 2026-12-30
   - title: '737-600/-700/-800/-900 Airplane Characteristics for Airport Planning'
     publisher: 'Boeing'
     url: https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737NG_REV_C.pdf

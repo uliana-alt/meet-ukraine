@@ -102,14 +102,14 @@ Kyiv created one in three and a half years. The engineers took the Ruslan, made 
 
 On 21 December 1988, a grey and snowy day, Mriya ran along a Kyiv runway for almost a kilometre and disappeared into the clouds. Three months later it set **110 world records in a single flight**. In June it arrived at the Paris Air Show with the Buran shuttle on its back, and from then on nobody looked at anything else.
 
-To picture its size, park it beside the airliners you have seen at airports, and beside the American Stratolaunch Roc, which has the widest wings in the world.
+To picture its size, park it beside the airliners you have seen at airports.
 
 | Aircraft         | Wingspan, m | Length, m | Maximum take-off weight, t | Engines |
 | :--------------- | ----------: | --------: | -------------------------: | ------: |
 | **An-225 Mriya** |        88.4 |      84.0 |                        640 |       6 |
-| Stratolaunch Roc |       117.3 |      72.5 |                        590 |       6 |
+| Airbus A380      |        79.8 |      72.7 |                        575 |       4 |
 | Boeing 747-8     |        68.4 |      76.3 |                        448 |       4 |
-| Boeing 777-300ER |        64.8 |      73.9 |                        352 |       2 |
+| Airbus A320neo   |        35.8 |      37.6 |                         79 |       2 |
 | Boeing 737-800   |        35.8 |      39.5 |                         79 |       2 |
 
 Fully loaded, Mriya weighed about as much as eight Boeing 737-800s. In 2001 it lifted **253.8 tonnes, the greatest load in the history of aviation**. That is almost twice what the cargo version of the Boeing 747-8 can take.
