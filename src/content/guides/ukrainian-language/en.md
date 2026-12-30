@@ -78,8 +78,8 @@ This is the name (<span lang="uk">«Розстріляне відродженн�
 - **Liudmyla Starytska-Cherniakhivska**, writer. Veronika Cherniakhivska, shot in 1938, was her daughter. She herself died in 1941 on the way to exile in Kazakhstan, in her seventies
 - **Yevhen Pluzhnyk**, poet. Died in 1936 in a camp on the Solovets Islands, aged 37
 - **Serhii Yefremov**, literary scholar. Died in prison in 1939, aged 62
-- **Zinaida Tulub**, writer. Ten years in camps, then exile; could return to Kyiv only in 1955
-- **Ostap Vyshnia**, humorist. Released from the camps in 1943
+- **Zinaida Tulub**, writer. Ten years in the camps of Kolyma in the far north-east of Russia, then exile in Kazakhstan; could return to Kyiv only in 1955
+- **Ostap Vyshnia**, humorist. Arrested in December 1933 and sentenced to be shot; the sentence was then changed to ten years in camps. He spent almost all of that time in the camps of Komi in the north of Russia, and was released in 1943
 - **Borys Antonenko-Davydovych**, writer. Lost his freedom in 1935, for more than twenty years
 
 Kurbas, Kulish, Zerov and Pidmohylnyi were killed **on one day, 3 November 1937**, at Sandarmokh in the north of Russia.
