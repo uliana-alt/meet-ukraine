@@ -1,6 +1,6 @@
 ---
 title: 'The Big Bang'
-description: 'George Gamow, from Odesa, explained how matter appeared in the first minutes of the universe, and hid a joke in the paper.'
+description: 'The physicist George Gamow, who grew up in Odesa, explained how matter appeared at the beginning of the universe.'
 search:
   title: 'The Big Bang and George Gamow from Odesa'
 intro: 'One of the most important papers about the beginning of the universe was published on 1 April. One of its three authors was there as a joke. The joker was George Gamow, a physicist who grew up in Odesa.'

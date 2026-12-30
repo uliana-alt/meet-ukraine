@@ -1,6 +1,6 @@
 ---
 title: 'Was Kazimir Malevich Russian or Ukrainian?'
-description: 'The author of the “Black Square” answered this question himself, more than once.'
+description: 'The painter of the “Black Square” was born in Kyiv and called himself Ukrainian.'
 search:
   title: 'Was Kazimir Malevich Russian or Ukrainian? His own answer'
 intro: |-

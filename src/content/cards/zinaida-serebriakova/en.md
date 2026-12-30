@@ -1,6 +1,6 @@
 ---
 title: 'Was Zinaida Serebriakova Russian or Ukrainian?'
-description: 'Her best-loved pictures show the women of a village near Kharkiv. Its name means “not boring”.'
+description: 'The painter was born in Neskuchne, a village near Kharkiv. Her best-known pictures show the women who worked in its fields.'
 search:
   title: 'Was Zinaida Serebriakova Russian or Ukrainian?'
 intro: |-

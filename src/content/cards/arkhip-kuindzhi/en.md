@@ -1,6 +1,6 @@
 ---
 title: 'Was Arkhip Kuindzhi Russian or Ukrainian?'
-description: 'Thirteen thousand people came to see an exhibition with a single painting: a Ukrainian night by a man from Mariupol.'
+description: 'The painter from Mariupol became famous for his Ukrainian nights. Thirteen thousand people came to an exhibition of just one of them.'
 search:
   title: 'Was Arkhip Kuindzhi Russian or Ukrainian? The painter of night'
 intro: |-

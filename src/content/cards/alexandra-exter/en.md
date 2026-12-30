@@ -1,6 +1,6 @@
 ---
 title: 'Was Alexandra Exter Russian or Ukrainian?'
-description: 'She was a friend of Picasso, and in her home in Paris Ukrainian embroidery hung beside his drawings.'
+description: 'The artist grew up in Kyiv and opened her own studio there. In Paris she was a friend of Picasso, and Ukrainian embroidery hung in her home.'
 search:
   title: 'Was Alexandra Exter Russian or Ukrainian? The artist from Kyiv'
 intro: |-

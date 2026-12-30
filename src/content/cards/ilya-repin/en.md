@@ -1,6 +1,6 @@
 ---
 title: 'Was Ilya Repin Russian or Ukrainian?'
-description: 'A boy from a Ukrainian town near Kharkiv became a world-famous painter. An empire put its own name on him.'
+description: 'The world-famous painter was born in Chuhuiv, near Kharkiv. His best-known picture shows Ukrainian Cossacks.'
 search:
   title: 'Was Ilya Repin Russian or Ukrainian? A painter from Chuhuiv'
 intro: |-
