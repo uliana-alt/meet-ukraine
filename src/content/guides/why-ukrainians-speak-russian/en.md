@@ -39,19 +39,11 @@ One was Pavlo Chubynskyi, who collected folk songs and customs. **He wrote the w
 
 People went on writing in Ukrainian. The main place where it could be printed freely was Lviv, which was then under Austrian rule.
 
-## Why the west is different
+## The 1920s: people make the authorities reckon with Ukrainian
 
-The west of Ukraine had another fate. Halychyna, the land around Lviv, was under Austria until 1918. Life was not easy for Ukrainians there either, but **the language had schools**: by 1914 Halychyna had two and a half thousand Ukrainian primary schools, and ten chairs at Lviv University taught in Ukrainian.
+After the revolution of 1917 Ukraine fought for its independence for several years. Soviet rule, brought from Russia, won, but the villages did not submit and went on resisting. **To hold on, it had to give way and recognise the language of the people.** In 1923 schools were given two years to change to Ukrainian, and officials two years to learn it.
 
-Then the region was under Poland, and people had to open Ukrainian schools with their own money. It came under Moscow's rule in 1939, almost two decades later than Kyiv. People in the west, in the Carpathian Mountains among other places, resisted Soviet rule with arms until 1954, long after the Second World War. Russification had the least time here.
-
-The map shows which language people called their native one in the census of 2001. In the west that is Ukrainian for almost everybody. But look at the centre: in the Cherkasy, Poltava and Vinnytsia regions, **nine people out of ten** named Ukrainian. Villages kept the language everywhere. It was the big cities that changed, most of all in the east and south.
-
-<!-- art: native-language -->
-
-## The 1920s: the cities change to Ukrainian
-
-In these ten years schools, theatres, newspapers and universities changed to Ukrainian, thanks to teachers, writers and publishers. In the school year of 1932/33, **88 per cent** of all pupils were in Ukrainian schools.
+The door was open only a little, but Ukrainian culture walked in at its full height. Teachers, writers and publishers set to work, and theatres, newspapers and universities began to speak Ukrainian. In the school year of 1932/33, **88 per cent** of all pupils were in Ukrainian schools.
 
 More and more people in the cities called themselves Ukrainian:
 
@@ -116,6 +108,16 @@ Ukrainian was held back again and again, under different tsars and different reg
 <li><strong>1984</strong> <span>Teachers of Russian in villages are paid 15 per cent more.</span></li>
 <li><strong>Since 2022</strong> <span>In the territories occupied by Russia, the Ukrainian language, literature and history are taken out of schools, and textbooks are destroyed. A UN commission has called this a crime against humanity.</span></li>
 </ol>
+
+## Why the west is different
+
+The west of Ukraine had another fate. Halychyna, the land around Lviv, was under Austria until 1918. Life was not easy for Ukrainians there either, but **the language had schools**: by 1914 Halychyna had two and a half thousand Ukrainian primary schools, and ten chairs at Lviv University taught in Ukrainian.
+
+Then the region was under Poland, and people had to open Ukrainian schools with their own money. It came under Moscow's rule in 1939, almost two decades later than Kyiv. People in the west, in the Carpathian Mountains among other places, resisted Soviet rule with arms until 1954, long after the Second World War. Russification had the least time here.
+
+The map shows which language people called their native one in the census of 2001. In the west that is Ukrainian for almost everybody. But look at the centre: in the Cherkasy, Poltava and Vinnytsia regions, **nine people out of ten** named Ukrainian. Villages kept the language everywhere. It was the big cities that changed, most of all in the east and south.
+
+<!-- art: native-language -->
 
 ## A language does not say who you are
 
