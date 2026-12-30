@@ -1279,30 +1279,6 @@ const villagePoints = villageMap
   </svg>
 )}
 
-{name === 'bell' && (
-  <svg
-    class="art art-bell"
-    viewBox="0 0 320 420"
-    aria-hidden="true"
-    data-scroll
-  >
-    {[90, 125, 160, 195, 230].map((r, i) => (
-      <circle
-        class="ring"
-        cx="160"
-        cy="190"
-        r={r}
-        style={`--at: ${0.08 + i * 0.16}`}
-      />
-    ))}
-    <path d="M60 76H260V86H60Z" />
-    <g class="swing">
-      <circle class="clapper" cx="160" cy="262" r="13" />
-      <path d="M152 84H168V106C194 110 206 132 208 166C210 206 216 226 232 246V256H88V246C104 226 110 206 112 166C114 132 126 110 152 106Z" />
-    </g>
-  </svg>
-)}
-
 {name === 'phone' && (
   <svg
     class="art art-opener art-phone"
@@ -1386,29 +1362,6 @@ const villagePoints = villageMap
         d="M-13 -6a7 7 0 1 0 0.100 0ZM-13 -2a3 3 0 1 1 -0.100 0ZM-6 -1H14V6H11V3H8V7H5V3H-6Z"
       />
     </g>
-  </svg>
-)}
-
-{name === 'well' && (
-  <svg
-    class="art art-well"
-    viewBox="0 0 400 340"
-    aria-hidden="true"
-    data-scroll
-  >
-    <path class="roof" d="M110 84L200 24L290 84Z" />
-    <path
-      class="wood"
-      d="M128 84h10v136h-10ZM262 84h10v136h-10ZM122 112h170v9H122Z"
-    />
-    <path class="wood" d="M292 100h6v34h16v6h-22Z" />
-    <g class="bucket">
-      <path class="rope" d="M200 -100V150" />
-      <path d="M182 150H218L213 186H187Z" />
-      <path class="rope" d="M183 151Q200 128 217 151" />
-    </g>
-    <path class="shaft" d="M112 204H288V320H112Z" />
-    <path class="logs" d="M104 204H296M104 233H296M104 262H296M104 291H296" />
   </svg>
 )}
 

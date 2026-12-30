@@ -1511,11 +1511,6 @@
   }
 
   & .art-council,
-  & .art-bell {
-    max-block-size: 80svh;
-    margin-block-end: var(--space-l);
-  }
-
   & .art-council {
     & .wall {
       fill: #c08a52;
@@ -1890,14 +1885,6 @@
     fill: var(--wheat);
   }
 
-  & .art-bell {
-    fill: var(--sun);
-  }
-
-  & .art-bell .ring {
-    stroke: var(--wheat);
-  }
-
   /* The sky turns pale where the phone ends, so the text can follow close below */
   & .opener:has(.art-phone) {
     --phone: min(56svh, 57.5vw);
@@ -2152,40 +2139,6 @@
 
   & .art-pointer .found {
     fill: var(--night);
-  }
-
-  & .art-well {
-    inline-size: min(84vw, 26rem);
-    margin: 0 auto var(--space-l);
-  }
-
-  & .art-well .roof {
-    fill: #a5502b;
-  }
-
-  & .art-well .wood {
-    fill: #6b4226;
-  }
-
-  & .art-well .shaft {
-    fill: #8a5a35;
-  }
-
-  & .art-well .logs {
-    fill: none;
-    stroke: #6b4226;
-    stroke-width: 7;
-    stroke-linecap: round;
-  }
-
-  & .art-well .bucket {
-    fill: var(--day);
-  }
-
-  & .art-well .rope {
-    fill: none;
-    stroke: var(--ink);
-    stroke-width: 2.5;
   }
 
   & .art-carousel {

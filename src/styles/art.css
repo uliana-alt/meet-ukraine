@@ -259,28 +259,12 @@
   translate: 0 calc(sin(var(--p) * 1440deg) * 6px);
 }
 
-.art-bell .swing {
-  transform-origin: 160px 84px;
-  rotate: calc(sin(var(--p) * 1440deg) * 12deg);
-}
-
-.art-bell .ring {
-  fill: none;
-  stroke-width: 2;
-  opacity: clamp(0, calc((var(--p) - var(--at)) * 6), 0.6);
-}
-
 .art-pointer .route {
   fill: none;
 }
 
 .art-pointer .found {
   opacity: clamp(0, calc((var(--p) - 0.9) * 12), 1);
-}
-
-/* The bucket comes up as the reader scrolls */
-.art-well .bucket {
-  translate: 0 calc((1 - var(--p)) * 90px);
 }
 
 .art-carousel .luggage {

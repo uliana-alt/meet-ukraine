@@ -138,6 +138,7 @@ The owner chose the interactive scrolling story, “the sky” (December 2026): 
 
 ### Photos
 
+- The site stays small and fast: publish and keep nothing that no page uses (owner, 30 December 2026). `tests/unused.test.ts` finds leftovers, and `integrations/unused-images.ts` keeps full-size originals out of the built site.
 - Use Astro's image tools for responsive AVIF/WebP. Do not commit huge originals. Host video elsewhere.
 - Every photo needs an author, source and licence in its metadata. The build should fail if any is missing.
 - Photos are optional. Where there is none, use a drawing or nothing, not a grey box.

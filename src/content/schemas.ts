@@ -51,10 +51,8 @@ export const artNames = [
   'news',
   'council',
   'tents',
-  'bell',
   'phone',
   'pointer',
-  'well',
   'carousel',
   'vows',
   'books',
@@ -91,7 +89,6 @@ export const pinnedArt: ArtName[] = [
   'soil',
   'chumak',
   'council',
-  'bell',
   'pointer',
 ];
 
