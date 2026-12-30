@@ -65,7 +65,7 @@ Homepage (rebuilt in December 2026): first a few sentences about the country bes
 
 Its block of records: everything where Ukraine is the first, the largest, the deepest or the best (asked for by the owner in December 2026). Each one needs a source and must still be true today.
 
-Cards carry a tag at the top, such as “Ukrainian engineering”. A tag must be true of the story: a person who left as a child is “Born in Ukraine”.
+Cards carry a tag at the top, such as “Ukrainian engineering”, and no second line like “It's actually Ukrainian” beside it (owner, 30 December 2026). A tag must be true of the story: a person who left as a child is “Born in Ukraine”.
 
 Cards that answer “Was … Russian or Ukrainian?” about artists people search for (owner, 30 December 2026): `ilya-repin`, `kazimir-malevich`, `ivan-aivazovsky`, `arkhip-kuindzhi`, `vladimir-tatlin`, `alexandra-exter`, `zinaida-serebriakova`. Each says, in its own words, that Russia claimed Ukrainian heritage while it ruled Ukraine, as empires often do with their colonies. Never repeat sentences between these cards or from `art`: search engines drop copies.
 

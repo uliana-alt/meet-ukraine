@@ -28,9 +28,7 @@ There is another way to see how good these students were. In May 2015 a team fro
 
 ## How to teach people to take a selfie
 
-When ordinary people were given the app, it turned out that the hardest part was not changing a face but showing people how to hold a phone. They held it sideways, so the masks did not work, and they complained. The team added a hint on the screen: “Raise your hand”. It meant the hand with the phone, to bring the camera up to the face. But people left the phone where it was **and raised their other hand, the empty one**.
-
-<!-- art: selfie -->
+When ordinary people were given the app, it turned out that the hardest part was not changing a face but showing people how to hold a phone. They held it sideways, so the masks did not work, and they complained. So the team began to show them how, right there on the screen.
 
 “We taught people how to take selfies,” said the lead designer, Lidiia Bohdanovych.
 

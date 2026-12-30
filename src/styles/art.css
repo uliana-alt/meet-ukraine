@@ -983,11 +983,6 @@
   opacity: clamp(0, calc((var(--p) - 0.9) * 12), 1);
 }
 
-.art-selfie .raised {
-  transform-origin: 198px 150px;
-  rotate: calc((1 - var(--p)) * 60deg);
-}
-
 /* Sunset behind the bell tower of the Lavra, with the slogan as real text */
 .art-lavra {
   position: relative;

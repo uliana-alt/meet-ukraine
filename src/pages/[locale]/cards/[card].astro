@@ -16,7 +16,7 @@ import {
   getPronouncer,
   splitPictures,
 } from '../../../content';
-import { localePaths, useTranslations } from '../../../i18n';
+import { localePaths } from '../../../i18n';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 
 export async function getStaticPaths() {
@@ -33,7 +33,6 @@ export async function getStaticPaths() {
 
 const { locale } = Astro.params;
 const { card } = Astro.props;
-const t = useTranslations(locale);
 const { title, description, intro, search, status } = card.text.data;
 const { album, apps, art, cover, photo, read, sources } = card.shared.data;
 const guide = (await getGuides(locale)).find(
@@ -75,7 +74,6 @@ const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
         <Art name={art} locale={locale} />
       )}
     <div class="wrap">
-      <p>{t(`card.${card.shared.data.kind}`)}</p>
       <h1 style={`--letters: ${longestWord}`}>{title}</h1>
       <Intro html={introHtml} />
       <Fragment set:html={blocks[0]?.html ?? last?.html} />

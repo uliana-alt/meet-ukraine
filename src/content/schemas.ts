@@ -63,7 +63,6 @@ export const artNames = [
   'spread',
   'river',
   'checkbox',
-  'selfie',
   'stitches',
   'keys',
   'petrykivka',

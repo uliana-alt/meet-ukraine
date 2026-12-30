@@ -3745,26 +3745,6 @@
     stroke-linejoin: round;
   }
 
-  & .art-selfie .body {
-    fill: #3f74c4;
-  }
-
-  & .art-selfie .arm {
-    fill: none;
-    stroke: #7fa6e0;
-    stroke-width: 15;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-  }
-
-  & .art-selfie .fingers {
-    stroke-width: 6;
-  }
-
-  & .art-selfie .phone {
-    fill: var(--sun);
-  }
-
   & .art-stitches .cloth {
     fill: #f6f1e4;
   }
