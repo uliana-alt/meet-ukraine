@@ -146,6 +146,11 @@ places:
       means: 'Contracts Square, once a place of trade fairs',
     }
   - { word: 'Korolivka', ukrainian: 'Королі́вка', say: 'ko-ro-LEEV-kah' }
+  - {
+      word: 'Kropyvnytskyi',
+      ukrainian: 'Кропивни́цький',
+      say: 'kro-pihv-NIHTS-kee',
+    }
   - { word: 'Kyiv', ukrainian: 'Ки́їв', say: 'KEE-iv' }
   - { word: 'Lviv', ukrainian: 'Львів', say: 'LVEEV' }
   - {

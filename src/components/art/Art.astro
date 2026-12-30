@@ -509,21 +509,45 @@ const field = Array.from({ length: 60 }, (_, i) => {
     at: ((i * 23) % 60) / 70 - 0.2,
   };
 });
-/** Where a village is, with cities that help to find it. */
-const villageMaps: Record<string, { village: string; cities: string[] }> = {
-  'petrykivka-map': { village: 'petrykivka', cities: ['kyiv', 'dnipro'] },
-  'bilokur-map': { village: 'bohdanivka', cities: ['kyiv', 'poltava'] },
+/** Where a less known place is, with cities that help to find it. */
+const villageMaps: Record<
+  string,
+  { village: string; cities: string[]; label: UiKey }
+> = {
+  'petrykivka-map': {
+    village: 'petrykivka',
+    cities: ['kyiv', 'dnipro'],
+    label: 'petrykivka.map',
+  },
+  'bilokur-map': {
+    village: 'bohdanivka',
+    cities: ['kyiv', 'poltava'],
+    label: 'bilokur.map',
+  },
+  'kropyvnytskyi-map': {
+    village: 'kropyvnytskyi',
+    cities: ['kyiv', 'dnipro'],
+    label: 'kropyvnytskyi.map',
+  },
 };
 const villageMap = villageMaps[name];
-/** Bohdanivka is not on the map of places, so its position stands here. */
-const bohdanivka = {
-  slug: 'bohdanivka',
-  name: t('bilokur.village'),
-  latitude: 50.218,
-  longitude: 32.013,
-};
+/** These are not on the map of places, so their positions stand here. */
+const otherPlaces = [
+  {
+    slug: 'bohdanivka',
+    name: t('bilokur.village'),
+    latitude: 50.218,
+    longitude: 32.013,
+  },
+  {
+    slug: 'kropyvnytskyi',
+    name: t('kropyvnytskyi.city'),
+    latitude: 48.5,
+    longitude: 32.267,
+  },
+];
 const villagePoints = villageMap
-  ? [...(await getPlaces(locale)), bohdanivka]
+  ? [...(await getPlaces(locale)), ...otherPlaces]
       .filter(({ slug }) =>
         [villageMap.village, ...villageMap.cities].includes(slug),
       )
@@ -535,6 +559,8 @@ const villagePoints = villageMap
         before: slug !== 'dnipro' && slug !== 'poltava',
         below: slug === 'dnipro',
         under: slug === 'bohdanivka',
+        // Beside the dot, this long name would cross the border.
+        above: slug === 'kropyvnytskyi',
       }))
   : [];
 ---
@@ -1935,24 +1961,26 @@ const villagePoints = villageMap
     class="art art-village"
     viewBox={`0 0 ${size.width} ${size.height}`}
     role="img"
-    aria-label={t(name === 'bilokur-map' ? 'bilokur.map' : 'petrykivka.map')}
+    aria-label={t(villageMap.label)}
   >
     <path d={outline} />
-    {villagePoints.map(({ name, x, y, village, before, below, under }) => (
-      <g
-        class:list={{ village }}
-        transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`}
-      >
-        <circle r={village ? 17 : 10} />
-        <text
-          x={under ? 24 : before ? -28 : 28}
-          y={under ? 72 : below ? 34 : 14}
-          text-anchor={before ? 'end' : 'start'}
+    {villagePoints.map(
+      ({ name, x, y, village, before, below, under, above }) => (
+        <g
+          class:list={{ village }}
+          transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`}
         >
-          {name}
-        </text>
-      </g>
-    ))}
+          <circle r={village ? 17 : 10} />
+          <text
+            x={above ? 0 : under ? 24 : before ? -28 : 28}
+            y={above ? -34 : under ? 72 : below ? 34 : 14}
+            text-anchor={above ? 'middle' : before ? 'end' : 'start'}
+          >
+            {name}
+          </text>
+        </g>
+      ),
+    )}
   </svg>
 )}
 

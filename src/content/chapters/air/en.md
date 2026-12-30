@@ -128,6 +128,8 @@ In 2022 Russia destroyed Mriya, but destroying the largest aeroplane in the worl
 
 An aeroplane has to be built, but somebody also has to learn to fly it. In Kropyvnytskyi, in the very middle of Ukraine, a flight academy has been teaching this since 1951. It has its own training aircraft, simulators and two airfields.
 
+<!-- art: kropyvnytskyi-map -->
+
 **More than 110,000 people from 80 countries** have graduated from it as pilots, air traffic controllers and engineers. Foreigners still enrol today, and there is a preparatory department just for them. The pilot of your next flight may have learned to fly in Ukraine too.
 
 ## Ukrainian machines in the sky today

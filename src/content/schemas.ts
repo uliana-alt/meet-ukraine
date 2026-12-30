@@ -67,6 +67,7 @@ export const artNames = [
   'petrykivka',
   'petrykivka-map',
   'bilokur-map',
+  'kropyvnytskyi-map',
   'lavra',
 ] as const;
 export type ArtName = (typeof artNames)[number];
