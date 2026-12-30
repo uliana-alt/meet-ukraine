@@ -133,5 +133,3 @@ An aeroplane has to be built, but somebody also has to learn to fly it. In Kropy
 ## Ukrainian machines in the sky today
 
 Helicopters are still saving people, lifting them off ships, cliffs and rooftops. And Ruslans from Kyiv still carry loads that are too big for other aeroplanes.
-
-It all began with a boy in Kyiv who built a helicopter powered by rubber bands when he was twelve. **He did not give up when his first real machine failed to fly, and thirty years later he gave the helicopter to the whole world.**
