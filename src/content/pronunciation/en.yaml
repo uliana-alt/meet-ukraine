@@ -484,6 +484,11 @@ people:
       say: 'hrih-HOH-ree sko-vo-ro-DAH',
     }
   - {
+      word: 'Lidiia Bohdanovych',
+      ukrainian: 'Лі́дія Богдано́вич',
+      say: 'LEE-dee-yah boh-dah-NOH-vich',
+    }
+  - {
       word: 'Bohdan Stupka',
       ukrainian: 'Богда́н Сту́пка',
       say: 'boh-DAHN STOOP-kah',
