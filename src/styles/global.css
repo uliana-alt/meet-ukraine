@@ -75,6 +75,23 @@ blockquote p {
 }
 
 /* Added by src/keep-together.ts, for example around “An-225”. */
+/* The arrow after a link to another site */
+.external::after {
+  --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 8 8 2M3 2h5v5' fill='none' stroke='%23000' stroke-width='1.4'/%3E%3C/svg%3E");
+
+  content: '';
+  display: inline-block;
+  inline-size: 0.6em;
+  block-size: 0.6em;
+  margin-inline-start: 0.15em;
+  background: currentcolor;
+  mask: var(--arrow) center / contain no-repeat;
+
+  &:dir(rtl) {
+    transform: scaleX(-1);
+  }
+}
+
 .unbroken {
   white-space: nowrap;
 }

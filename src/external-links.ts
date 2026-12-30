@@ -1,6 +1,19 @@
+/** A small arrow after the text shows that the link leads to another site. */
+const arrow = '<span class="external" aria-hidden="true"></span>';
+
+/** The arrow never stands alone on a new line, so the last word goes with it. */
+function withArrow(content: string) {
+  // Pictures need no arrow, and the buttons of apps have their own.
+  if (/<(?:img|picture|svg)\b|↗/.test(content)) return content;
+  const last = /[^\s<>]{1,24}$/.exec(content)?.[0];
+  return last && !/[^\s<>]$/.test(content.slice(0, -last.length))
+    ? `${content.slice(0, -last.length)}<span class="unbroken">${last}${arrow}</span>`
+    : content + arrow;
+}
+
 /**
- * Makes links that leave the site open in a new tab, and says so to people
- * who use a screen reader. A link may bring its own `rel`, such as `nofollow`; it is kept. `note` is that text in the language of the page.
+ * Makes links that leave the site open in a new tab, shows an arrow beside
+ * them, and says so to people who use a screen reader. A link may bring its own `rel`, such as `nofollow`; it is kept. `note` is that text in the language of the page.
  */
 export function openInNewTab(html: string, note: string) {
   return html.replace(
@@ -17,7 +30,7 @@ export function openInNewTab(html: string, note: string) {
       const own = / rel="([^"]*)"/.exec(named)?.[1];
       const rel = own ? `noopener ${own}` : 'noopener';
       const rest = named.replace(/ rel="[^"]*"/, '');
-      return `<a${rest} target="_blank" rel="${rel}">${content}${hidden}</a>`;
+      return `<a${rest} target="_blank" rel="${rel}">${withArrow(content)}${hidden}</a>`;
     },
   );
 }

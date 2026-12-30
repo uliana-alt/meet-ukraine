@@ -132,7 +132,7 @@ The owner chose the interactive scrolling story, “the sky” (December 2026): 
 - No holes in the page: the space above a heading stays moderate, also after a photo or drawing. `npm run gaps` measures every page; run it after any change to the layout or to photos (owner, 29 December 2026).
 - Text uses the width of the page, gaps are moderate, and titles do not shout. Tables are welcome for comparing figures (owner, December 2026).
 - A page shows up to five sources worth reading under “Find out more”, chosen for each language (`read`), and folds the rest (owner, December 2026).
-- Links to other sites open in a new tab. Links in photo credits (source and licence) are also `nofollow` (owner, 28 December 2026).
+- Links to other sites open in a new tab and carry a small arrow, so that a reader knows the link leads to the site itself, not to a page here about it (owner, 30 December 2026). `src/external-links.ts` adds both. Links in photo credits (source and licence) are also `nofollow` (owner, 28 December 2026).
 - Never put text inside images. The one exception is the social preview images, because each language has its own.
 - Mobile first. Meet WCAG 2.2 AA: contrast, keyboard use, alt text in every language, `prefers-reduced-motion`.
 

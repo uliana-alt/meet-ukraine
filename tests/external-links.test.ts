@@ -5,7 +5,7 @@ import { openInNewTab } from '../src/external-links.ts';
 test('a link to another site opens in a new tab and says so', () => {
   assert.equal(
     openInNewTab('<a href="https://a.org/">A</a>', 'new tab'),
-    '<a href="https://a.org/" target="_blank" rel="noopener">A<span class="visually-hidden"> (new tab)</span></a>',
+    '<a href="https://a.org/" target="_blank" rel="noopener"><span class="unbroken">A<span class="external" aria-hidden="true"></span></span><span class="visually-hidden"> (new tab)</span></a>',
   );
 });
 
@@ -15,8 +15,18 @@ test('a label gets the note, because it replaces the text', () => {
       '<a href="https://a.org/" aria-label="A: Site">Site</a>',
       'new tab',
     ),
-    '<a href="https://a.org/" aria-label="A: Site (new tab)" target="_blank" rel="noopener">Site</a>',
+    '<a href="https://a.org/" aria-label="A: Site (new tab)" target="_blank" rel="noopener"><span class="unbroken">Site<span class="external" aria-hidden="true"></span></span></a>',
   );
+});
+
+test('a picture and a button with its own arrow get no second arrow', () => {
+  for (const content of ['<img src="a.jpg">', 'Site <span>↗</span>'])
+    assert.ok(
+      !openInNewTab(
+        `<a href="https://a.org/">${content}</a>`,
+        'new tab',
+      ).includes('class="external"'),
+    );
 });
 
 test('links within the site stay in the same tab', () => {
