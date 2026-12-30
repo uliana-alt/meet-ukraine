@@ -31,7 +31,9 @@ Ukraine is full of families like this. To see why, we need to go back a century 
 
 In the nineteenth century most of Ukraine was under the rule of the Russian Empire. Millions of people here spoke Ukrainian, and great literature was already being written in it. The authorities saw a threat: **a people with its own books may want its own state**.
 
-In 1863 the interior minister, Valuev, ordered a halt to the printing of Ukrainian textbooks, religious books and books for ordinary people. In 1876 Tsar Alexander II went further. He banned bringing in Ukrainian books from abroad, staging plays in Ukrainian and teaching in it at school. The decree was not repealed until 1907.
+In 1863 the interior minister of the Russian Empire, Valuev, ordered a halt to the printing of Ukrainian textbooks, religious books and books for ordinary people. In 1876 Tsar Alexander II went further. He banned bringing in Ukrainian books from abroad, staging plays in Ukrainian and teaching in it at school.
+
+The following year not one Ukrainian book appeared. And people were punished for caring about things Ukrainian: a Kyiv newspaper and a learned society were closed, and Mykhailo Drahomanov and others were dismissed from Kyiv University. The tsar ordered Drahomanov himself and Pavlo Chubynskyi, who studied folk songs, to be sent out of Ukraine as “dangerous agitators”. **Chubynskyi wrote the words that are now the national anthem of Ukraine.** And Drahomanov went abroad and in 1878 defended the Ukrainian language at a literary congress in Paris. The bans lasted almost thirty years.
 
 People went on writing in Ukrainian. The main place where it could be printed freely was Lviv, which was then under Austrian rule.
 
@@ -39,7 +41,7 @@ People went on writing in Ukrainian. The main place where it could be printed fr
 
 The west of Ukraine had another fate. Halychyna, the land around Lviv, was under Austria until 1918. Life was not easy for Ukrainians there either, but **the language had schools**: by 1914 Halychyna had two and a half thousand Ukrainian primary schools, and ten chairs at Lviv University taught in Ukrainian.
 
-Then the region was under Poland, and people had to open Ukrainian schools with their own money. It came under Moscow's rule in 1939, almost two decades later than Kyiv. Armed resistance went on in the west, in the Carpathian Mountains among other places, until 1954, long after the war. Russification had the least time here.
+Then the region was under Poland, and people had to open Ukrainian schools with their own money. It came under Moscow's rule in 1939, almost two decades later than Kyiv. People in the west, in the Carpathian Mountains among other places, resisted Soviet rule with arms until 1954, long after the Second World War. Russification had the least time here.
 
 The map shows which language people called their native one in the census of 2001. In the west that is Ukrainian for almost everybody. But look at the centre: in the Cherkasy, Poltava and Vinnytsia regions, **nine people out of ten** named Ukrainian. Villages kept the language everywhere. It was the big cities that changed, most of all in the east and south.
 

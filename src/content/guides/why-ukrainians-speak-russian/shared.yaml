@@ -86,6 +86,14 @@ sources:
     publisher: 'Реаліст'
     url: https://realist.online/ukr/society/istorija-vchit-hovoriti-jak-minjajetsja-movna-identichnist-v-ukrajini
     accessed: 2026-12-30
+  - title: 'Ems Ukase'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CM%5CEmsUkase.htm
+    accessed: 2026-12-30
+  - title: 'Chubynsky, Pavlo'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CC%5CH%5CChubynskyPavlo.htm
+    accessed: 2026-12-30
 read:
   en:
     - 'https://kyivindependent.com/explainer-why-do-some-ukrainians-speak-russian'
