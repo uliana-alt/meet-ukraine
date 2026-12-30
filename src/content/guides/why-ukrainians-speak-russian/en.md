@@ -5,9 +5,9 @@ search:
   title: 'Why do some Ukrainians speak Russian at home?'
   description: 'A short answer and the story behind it: banned books, schools, moving to the city. With a map of native languages and the return of Ukrainian to the home.'
 intro: |
-  Because Ukraine was ruled from Russia for a long time, and those rulers made sure that Russian opened doors and Ukrainian closed them. Schools in the big cities taught in Russian, and careers were made in it. Many families changed their language. They did not stop being Ukrainian.
+  Because Ukraine was ruled from Russia for a long time, and those rulers made sure that the key to education and a good job was Russian, not Ukrainian. So in the cities many families changed to Russian: it made it easier for their children to study and find their place in life. These families did not stop being Ukrainian.
 
-  Ukrainian outlived banned books, an empire and the Soviet Union. Today most people in the country speak it at home, and more and more families are returning to it. This is how it happened.
+  Both the Russian Empire and the Soviet Union held the Ukrainian language back. It has outlived them both. Today most people in the country speak it at home, and more and more families are returning to it. This is how it happened.
 status: draft
 ---
 
