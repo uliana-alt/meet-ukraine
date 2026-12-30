@@ -13,7 +13,7 @@ status: draft
 
 ## One family from Kharkiv
 
-Liudmyla Tkachenko's mother came from a village in the north to study in Kharkiv, a big city in the east of Ukraine. She spoke as people spoke at home: in Ukrainian. She was given to understand that this was not done here. She should speak “normal”, which meant Russian. Liudmyla's father heard the same. They changed to Russian and spoke it with their three daughters too.
+Liudmyla Tkachenko's mother came from a village in the north to study in Kharkiv, a big city in the east of Ukraine. She had always spoken Ukrainian, but in the city she was given to understand that this was not done. She should speak “normal”, which meant Russian. Liudmyla's father heard the same. They changed to Russian and spoke it with their three daughters too.
 
 In Grandmother's village, people went on speaking Ukrainian.
 
