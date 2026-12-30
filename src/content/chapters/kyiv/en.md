@@ -6,7 +6,7 @@ search:
   title: 'Kyiv on foot: from the Golden Gate to the Dnipro'
   description: 'A walk downhill through Kyiv: metro mosaics, Saint Sophia, the House with Chimaeras, the funicular, the Mohyla Academy and the Paton Bridge.'
 intro: |-
-  **Kyiv** is the capital of Ukraine, a big city on the banks of the Dnipro River. Almost **three million people** live here, more than in the city of Paris itself. Over a thousand years ago Kyiv was already the capital of a mighty state, Kyivan Rus, long before anyone wrote down the names of Berlin or Moscow. And Anna, the daughter of a prince of Kyiv, became queen of France.
+  **Kyiv** is the capital of Ukraine, a big city on the banks of the Dnipro River. Almost **three million people** live here, more than in the city of Paris itself. Over a thousand years ago Kyiv was already the capital of a mighty state, Kyivan Rus, long before anyone wrote down the names of Berlin or Moscow. And Anna, the daughter of a ruler of Kyiv, became queen of France.
 
   Today, in a single day, you can visit a cathedral about a thousand years old, go down into the deepest metro station in Europe and ride a funicular up the green hills. Let us take a walk: from the Golden Gate, the city's ancient entrance, down to the river itself.
 status: ready
@@ -16,13 +16,13 @@ The walk begins at the **Golden Gate**. A thousand years ago this was the grand 
 
 A timeline makes it easier to see how long ago that was. Here is **the age of Kyiv** beside cities you probably know.
 
-## Zoloti Vorota metro station: an underground palace with princes
+## Zoloti Vorota metro station: an underground palace with the rulers of old Kyiv
 
-**The Kyiv metro is worth seeing even when you have nowhere to go.** Zoloti Vorota, “Golden Gate”, looks like an ancient church: arches, heavy chandeliers, and mosaics of the princes who ruled Kyiv a thousand years ago.
+**The Kyiv metro is worth seeing even when you have nowhere to go.** Zoloti Vorota, “Golden Gate”, looks like an ancient church: arches, heavy chandeliers, and mosaics of the people who ruled Kyiv a thousand years ago.
 
 <!-- photos: zoloti-vorota-mosaic -->
 
-The princes are there in spite of the authorities. The station was built in 1989, when Ukraine was still part of the Soviet Union. The officials of the day would never have allowed ancient princes and churches in the metro, and the architect, **Vadym Zhezherin**, knew it. He showed his superiors only the ornament, and the artists kept the faces of the princes covered with paper.
+The princes are there in spite of the authorities. The station was built in 1989, when Ukraine was still part of the Soviet Union. The officials of the day would never have allowed ancient rulers and churches in the metro, and the architect, **Vadym Zhezherin**, knew it. He showed his superiors only the ornament, and the artists kept the faces of the princes covered with paper.
 
 The paper came off the day before the opening, when it was too late to forbid anything. The official who had come to inspect the station stood speechless with delight. And the first passengers, Zhezherin remembers, walked along the platform **singing Ukrainian folk songs**. Less than two years later, Ukraine was independent.
 
@@ -40,7 +40,7 @@ The walls have also kept some seven thousand inscriptions, scratched by visitors
 
 ### Anna of Kyiv, queen of France
 
-**In the eleventh century Kyiv was part of high European politics, and kings came here to look for brides.** Prince Yaroslav the Wise, under whom the city flourished, married his daughters to the rulers of three countries: France, Hungary and Norway.
+**In the eleventh century Kyiv was part of high European politics, and kings came here to look for brides.** Yaroslav the Wise, the ruler under whom the city flourished, married his daughters to the kings of three countries: France, Hungary and Norway. His own title was _kniaz_ (<span lang="uk">«князь»</span>). English books usually translate it as “prince”, but some historians say that “king” is closer.
 
 The best known of them is **Anna**. In 1051 she became the wife of King Henry I of France, and after he died in 1060 she helped their young son to rule. It may have been Anna who brought from Kyiv a handwritten Gospel book, on which **kings of France later swore their oaths**.
 

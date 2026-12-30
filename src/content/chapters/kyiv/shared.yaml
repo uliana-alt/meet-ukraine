@@ -164,6 +164,15 @@ sources:
     publisher: 'Library of Congress'
     url: https://guides.loc.gov/residence-act
     accessed: 2026-12-27
+  - title: 'The Kingdom of Rus’: Introduction. The Problem with Names'
+    publisher: 'Christian Raffensperger, Cambridge University Press'
+    url: https://www.cambridge.org/core/books/kingdom-of-rus/introduction-the-problem-with-names/A4FEB4BECA0DB981B78639A1E074EF09
+    accessed: 2026-12-30
+  - title: 'Review of Raffensperger, The Kingdom of Rus’'
+    publisher: 'The Medieval Review'
+    url: https://scholarworks.iu.edu/journals/index.php/tmr/article/view/28000
+    accessed: 2026-12-30
+
 read:
   en:
     - 'https://www.gu.se/en/news/researchers-document-thousand-year-old-graffiti-in-kyiv'

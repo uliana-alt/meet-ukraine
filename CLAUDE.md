@@ -34,6 +34,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 - Never use Russian: not in content, UI, locales, placeholders or sample text.
 - In Ukrainian, write «Совєцький Союз» and «совєцький», never «Радянський» (owner, 28 December 2026). Titles of sources and exact quotations stay as they are.
 - Use Ukrainian-based spellings: Kyiv, Kharkiv, Lviv, Chornozem, Mriya. Do not show the Russian-based ones even as examples of what not to write. The only exception is the guide “Kyiv or Kiev?”, because people search for that question: it lists the right names beside the old ones, Chornobyl among them. The guide “Ukraine or the Ukraine?” likewise shows the form with the article (owner, December 2026). It is “borshch”, without a T at the end (owner, 30 December 2026). Keep established English forms of personal names (Sikorsky). The painter is Illia Ripyn («Ілля Ріпин»), and the familiar “Ilya Repin” stands beside it so that readers recognise him. Exception: use "Korolov", and mention the familiar spelling "Korolyov" once so readers recognise him.
+- In English, call a Kyivan «князь» a “ruler”, not a “prince”: readers take a prince for a king’s son. Do not state “king” as a fact, because historians disagree (owner, 30 December 2026). The Ukrainian keeps «князь».
 - Every number, date, record and "first" or "largest" claim needs a source. Never invent facts, quotes or sources. Mark anything unverified `TODO: verify` and keep it out of the published build.
 
 ## Chapters
