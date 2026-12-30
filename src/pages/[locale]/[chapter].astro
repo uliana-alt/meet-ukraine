@@ -3,7 +3,7 @@ import { getRelativeLocaleUrl } from 'astro:i18n';
 import Intro from '../../components/Intro.astro';
 import Art from '../../components/art/Art.astro';
 import Beasts from '../../components/art/Beasts.astro';
-import PaintedWall from '../../components/art/PaintedWall.astro';
+import World from '../../components/art/World.astro';
 import Album from '../../components/Album.astro';
 import AppLinks from '../../components/AppLinks.astro';
 import CardTeaser from '../../components/CardTeaser.astro';
@@ -135,7 +135,7 @@ const shownFacts = (art: string | undefined, facts: { id: string }[]) =>
         data-pinned={art && pinnedArt.includes(art) ? '' : undefined}
         data-world={world}
       >
-        {world === 'petrykivka' && <PaintedWall />}
+        {world && <World name={world} />}
         {/* Pictures stand inside the section, after its first paragraph */}
         <div class="wrap">
           <Fragment set:html={sectionsHtml[index]?.opening} />

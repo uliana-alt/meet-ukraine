@@ -65,7 +65,17 @@ export const collections = {
             art: z.enum(artNames).optional(),
             facts: z.array(reference('facts')).default([]),
             /** The section looks like the art it tells about. */
-            world: z.enum(['petrykivka', 'beasts']).optional(),
+            world: z
+              .enum([
+                'petrykivka',
+                'bilokur',
+                'malevych',
+                'delaunay',
+                'archipenko',
+                'narbut',
+                'beasts',
+              ])
+              .optional(),
             /** Links to the apps this section mentions. */
             apps: z.array(z.enum(appNames)).default([]),
           }),

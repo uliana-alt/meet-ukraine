@@ -592,43 +592,6 @@
     padding-block-end: 0;
   }
 
-  /* The Art chapter: a sunny yard, a studio in Paris, a dark gallery, a yellow banknote and a morning */
-  & [data-chapter='art'] .part {
-    color: var(--ink);
-
-    &:nth-of-type(1) {
-      --from: var(--day);
-      --sky: var(--dawn);
-    }
-
-    &:nth-of-type(2) {
-      --from: var(--dawn);
-      --sky: var(--day);
-      color: #fff;
-    }
-
-    &:nth-of-type(3) {
-      --from: var(--day);
-      --sky: var(--haze);
-    }
-
-    &:nth-of-type(4) {
-      --from: var(--haze);
-      --sky: var(--night);
-      color: #fff;
-    }
-
-    &:nth-of-type(5) {
-      --from: var(--night);
-      --sky: var(--haze);
-    }
-
-    &:nth-of-type(6) {
-      --from: var(--haze);
-      --sky: var(--dawn);
-    }
-  }
-
   /* Sections that look like the art they tell about */
   & .part[data-world] {
     position: relative;
@@ -647,10 +610,89 @@
     }
   }
 
-  & [data-chapter='art'] .part[data-world='petrykivka'] {
-    --sky: #fbf8ef;
+  /* The colour of each world, and of the one before it */
+  & [data-chapter='art'] .part {
+    color: var(--ink);
 
+    &[data-world='petrykivka'] {
+      --from: var(--day);
+      --sky: #fbf8ef;
+    }
+
+    &[data-world='bilokur'] {
+      --from: #fbf8ef;
+      --sky: #12131c;
+    }
+
+    &[data-world='malevych'] {
+      --from: #12131c;
+      --sky: #fff;
+    }
+
+    &[data-world='delaunay'] {
+      --from: #fff;
+      --sky: #fdf0dc;
+    }
+
+    &[data-world='archipenko'] {
+      --from: #fdf0dc;
+      --sky: #4a2a1e;
+    }
+
+    &[data-world='narbut'] {
+      --from: #4a2a1e;
+      --sky: #f1e7c9;
+    }
+
+    &[data-world='beasts'] {
+      --from: #f1e7c9;
+      --sky: #1c3f94;
+    }
+
+    &:is(
+      [data-world='bilokur'],
+      [data-world='archipenko'],
+      [data-world='beasts']
+    ) {
+      &,
+      & .album :is(figcaption, figcaption *) {
+        color: #fff;
+      }
+    }
+  }
+
+  & [data-chapter='art'] .part[data-world] {
     padding-block-end: 4rem;
+
+    & .air {
+      display: block;
+      inline-size: 100%;
+      block-size: clamp(9rem, 18vw, 20rem);
+      margin-block: 1rem 2rem;
+    }
+
+    & .drift {
+      transform: translateX(calc((0.5 - var(--p, 0.5)) * var(--d) * 1px));
+    }
+
+    & .turn {
+      transform: rotate(calc(var(--p, 0) * var(--d) * 1deg));
+    }
+
+    & .peek {
+      display: none;
+      position: absolute;
+      overflow: visible;
+
+      @media (min-width: 64rem) {
+        display: block;
+      }
+
+      &.drift {
+        transform: translateY(calc((0.5 - var(--p, 0.5)) * 9rem))
+          rotate(calc((0.5 - var(--p, 0.5)) * 24deg));
+      }
+    }
 
     & .garland {
       display: block;
@@ -684,29 +726,11 @@
     }
   }
 
-  & [data-chapter='art'] .part:nth-of-type(2) {
-    --from: #fbf8ef;
-  }
-
   & [data-chapter='art'] .part[data-world='beasts'] {
-    --sky: #1c3f94;
-
     padding-block-end: 0;
-    color: #fff;
-
-    & .album :is(figcaption, figcaption *) {
-      color: #fff;
-    }
 
     & .peek {
-      display: none;
-      position: absolute;
       inline-size: 15rem;
-      overflow: visible;
-
-      @media (min-width: 64rem) {
-        display: block;
-      }
 
       &:nth-child(1) {
         inset-block-start: 22%;

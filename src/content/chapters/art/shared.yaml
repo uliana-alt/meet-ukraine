@@ -9,13 +9,18 @@ gallery:
   - malevych-supremus
   - murashko-flowers
 sections:
-  - album:
-      [petrykivka-box, petrykivka-brushes, bilokur, petrusenko, bilokur-house]
+  - album: [petrykivka-box, petrykivka-brushes]
     world: petrykivka
+  - album: [bilokur, petrusenko, bilokur-house]
+    world: bilokur
   - album: [malevych, black-square, malevych-suprematism]
+    world: malevych
   - album: [sonia-delaunay, sonia-delaunay-madrid]
+    world: delaunay
   - album: [archipenko, archipenko-walking, archipenko-dance]
+    world: archipenko
   - album: [narbut, karbovanets-1917]
+    world: narbut
   - album: [prymachenko-stamp, prymachenko-stamps-1999, prymachenko-wall]
     world: beasts
 sources:

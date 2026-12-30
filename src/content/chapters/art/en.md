@@ -32,7 +32,7 @@ In 2013 UNESCO added Petrykivka painting to its list of humanity's intangible cu
 
 <!-- photos: petrykivka-box -->
 
-### Kateryna Bilokur: the villager whose flowers hang in a museum
+## Kateryna Bilokur: the villager whose flowers hang in a museum
 
 **Kateryna Bilokur**, from the village of Bohdanivka in the Kyiv region, never went to art school. She taught herself to paint.
 
@@ -56,7 +56,7 @@ That same year her **first solo exhibition**, eleven paintings, opened in Poltav
 
 ## Kazymyr Malevych: the artist who turned the art world upside down
 
-**Kazymyr Malevych**, whose name you may have seen spelled Kazimir Malevich, was one of the founders of abstract art. He was born in Kyiv and grew up in Ukrainian villages, because his father worked in sugar factories and the family moved often. The boy watched the village women painting their houses and helped them decorate their stoves. He later said that they had been his first teachers. Later he studied drawing in Kyiv.
+**Kazymyr Malevych**, whose name you may have seen spelled Kazimir Malevich, was one of the founders of abstract art. He was born in Kyiv and grew up in Ukrainian villages, because his father worked in sugar factories and the family moved often. The boy watched the village women painting their houses and helped them decorate their stoves. He later said that they had been his first teachers. He went on to study drawing in Kyiv.
 
 <!-- photos: malevych -->
 
