@@ -1,6 +1,6 @@
 claim: 'In the census of 2001, 67.5 percent of the population of Ukraine named Ukrainian as their native language.'
 value: { type: number, value: 67.5, unit: percent }
-verified: false
+verified: true
 sources:
   - title: 'Мовний склад населення України'
     publisher: 'Державний комітет статистики України'

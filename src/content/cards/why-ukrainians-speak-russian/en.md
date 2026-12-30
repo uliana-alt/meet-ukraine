@@ -7,12 +7,12 @@ intro: |-
   **Because their families were forced to change to Russian.** For more than two hundred years most of Ukraine was ruled from Russia, first by the empire, then by the Soviet Union. Those rulers banned Ukrainian books, closed schools and punished people who stood up for their language.
 
   Now people are taking it back. At the start of 2025, 63 per cent spoke Ukrainian at home, and only 13 per cent spoke Russian alone.
-status: draft
+status: ready
 ---
 
 ## How they were forced
 
-In the cities you could not get an education or a good job without Russian. In the 1930s people who wrote and created in Ukrainian **were shot or sent to camps**. To protect their children, parents began to speak Russian to them. Those children grew up and spoke Russian to children of their own.
+In the cities you could not get an education or a good job without Russian. In the 1930s people who wrote and created in Ukrainian **were executed or sent to camps**. To protect their children, parents began to speak Russian to them. Those children grew up and spoke Russian to children of their own.
 
 ## Does it make them Russian?
 

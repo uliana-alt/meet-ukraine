@@ -36,6 +36,10 @@ export const releases: Release[] = [
       'cards/golda-meir',
     ],
   },
+  {
+    from: '2027-02-02',
+    pages: ['guides/ukrainian-language', 'cards/why-ukrainians-speak-russian'],
+  },
 ];
 
 /** Today's date in Kyiv, such as `2027-05-20`. */

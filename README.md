@@ -88,7 +88,7 @@ Drafts appear in `npm run dev` and `npm run build:drafts`, never in the publishe
 7. Add its places to `src/content/places/`, with coordinates from Wikidata.
 8. Add `search` with a title of up to 60 characters and a description of up to 160, and run `npm run previews`.
 9. Update [HANDOFF.md](HANDOFF.md).
-10. When a person has checked the facts, set them to `verified: true` and the texts to `status: ready`.
+10. A figure or date found word for word in an official source may be set to `verified: true` by whoever checked it, Claude included; keep the passage in the source document. Where the source is weak or sources disagree, the owner decides. When the owner has approved the texts, set them to `status: ready`.
 
 A card works the same way, in `src/content/cards/<slug>/`, with `after` naming the chapter it follows. A card that only a guide leads to, such as each invention, has `guide` instead. Its `art` can be a small drawing from `icons.ts`. `kind` says what a card is about: `famous` (the default, shown on the homepage), `person` or `story`. It can also list `apps`. `tags` are shown at the top, such as “Ukrainian engineering”: choose from `cardTags` in `src/content/schemas.ts`, and add the words to `src/i18n/ui/` for a new one. Give it at least one fact: the build then refuses to publish the card until a person has checked it. The homepage shows six `famous` cards: those with `home` 1 to 3 always, and three others that change on every visit (`getHomeCards`); the page `cards` lists them all; the full block appears after the chapter.
 

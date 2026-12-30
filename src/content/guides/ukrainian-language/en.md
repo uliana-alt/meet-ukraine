@@ -8,7 +8,7 @@ intro: |
   **The Ukrainian language was banned for three hundred years, and today most people in Ukraine speak it at home.** The country was ruled from Russia for a long time, and those rulers set out to destroy the language: they banned books, closed schools, and punished and exiled people who stood up for it. Many families were forced to change to Russian. They never stopped being Ukrainian.
 
   The Russian Empire and the Soviet Union are gone, and the Ukrainian language has outlived them both. People kept it alive: in the villages, in the west of the country and in books printed abroad. This is their story.
-status: draft
+status: ready
 ---
 
 <aside class="story">
@@ -61,7 +61,7 @@ Moscow cut this flowering short. It had made the concession only to stay in powe
 
 This is the name (<span lang="uk">«Розстріляне відродження»</span>) for the generation that created the new Ukrainian literature, theatre and art of the 1920s. It comes from an anthology that the literary scholar Yurii Lavrinenko compiled in 1959. In the 1930s the Soviet authorities killed many of these people and sent others to camps or into exile. These are only some of the names.
 
-**Shot in 1937 and 1938:**
+**Executed in 1937 and 1938:**
 
 - **Les Kurbas**, theatre director, aged 50
 - **Mykola Kulish**, playwright, aged 44
@@ -75,11 +75,11 @@ This is the name (<span lang="uk">«Розстріляне відродженн�
 
 **Sent to prisons and camps, or into exile:**
 
-- **Liudmyla Starytska-Cherniakhivska**, writer. Veronika Cherniakhivska, shot in 1938, was her daughter. She herself died in 1941 on the way to exile in Kazakhstan, in her seventies
+- **Liudmyla Starytska-Cherniakhivska**, writer. Veronika Cherniakhivska, executed in 1938, was her daughter. She herself died in 1941 on the way to exile in Kazakhstan, in her seventies
 - **Yevhen Pluzhnyk**, poet. Died in 1936 in a camp on the Solovets Islands, aged 37
 - **Serhii Yefremov**, literary scholar. Died in prison in 1939, aged 62
 - **Zinaida Tulub**, writer. Ten years in the camps of Kolyma in the far north-east of Russia, then exile in Kazakhstan; could return to Kyiv only in 1955
-- **Ostap Vyshnia**, humorist. Arrested in December 1933 and sentenced to be shot; the sentence was then changed to ten years in camps. He spent almost all of that time in the camps of Komi in the north of Russia, and was released in 1943
+- **Ostap Vyshnia**, humorist. Arrested in December 1933 and sentenced to death; the sentence was then changed to ten years in camps. He spent almost all of that time in the camps of Komi in the north of Russia, and was released in 1943
 - **Borys Antonenko-Davydovych**, writer. Lost his freedom in 1935, for more than twenty years
 
 Kurbas, Kulish, Zerov and Pidmohylnyi were killed **on one day, 3 November 1937**, at Sandarmokh in the north of Russia.

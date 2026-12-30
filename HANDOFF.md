@@ -2,7 +2,7 @@
 
 Start here if you are taking over the project. This page says where things stand and what is not obvious from the code. **Last updated: 26 December 2026.**
 
-**Approved in Ukrainian by the owner (30 December 2026):** the guide `ukrainian-language` (“How the Ukrainian language survived”) and the short card `why-ukrainians-speak-russian`, which leads to it. The English has been polished to match and waits for the owner's reading. Both stay `draft` until the owner names a publication date and confirms the fact `ukrainian-native-2001`. What is still weakly sourced stands at the top of `../meet-ukraine-sources/language.md`. Tone set by the owner: not a list of wrongs, and no blame for people who speak Russian.
+**Approved in Ukrainian by the owner (30 December 2026):** the guide `ukrainian-language` (“How the Ukrainian language survived”) and the short card `why-ukrainians-speak-russian`, which leads to it. The English has been polished to match and waits for the owner's reading (the English card is approved). Both are `ready` and come out on Tuesday 2 February 2027 (`schedule.ts`). Before that day `live` must be moved to `main`, with the owner's approval. What is still weakly sourced stands at the top of `../meet-ukraine-sources/language.md`. Tone set by the owner: not a list of wrongs, and no blame for people who speak Russian.
 
 ## Read in this order
 
@@ -259,7 +259,7 @@ Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner'
 - **Text leads, photos are optional.** We have no exclusive photos, so drawings are made in code and the writing carries the site.
 - **Two designs were built and compared.** The other one, a Ukrainian avant-garde poster style, is in commit `4a9af4f`.
 - **Only typefaces by Ukrainian designers.** The owner rejected Fixel. Kyiv\*Type may not be modified, so do not subset or convert its files.
-- **Facts are kept apart from the text**, each with its source, so one correction updates every language. A person must confirm each one before it can be published.
+- **Facts are kept apart from the text**, each with its source, so one correction updates every language. Each one must be confirmed before it can be published: Claude may confirm what stands word for word in an official source, and the owner decides the doubtful ones (30 December 2026).
 - **Two sources, two stories:** where sources disagree, the text avoids the detail or uses the cautious version. The verification log says which.
 
 ## Easy to get wrong
