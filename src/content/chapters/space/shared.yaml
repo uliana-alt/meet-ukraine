@@ -4,7 +4,7 @@ art: vostok
 sections:
   - art: moon
     album: [kondratiuk, kondratiuk-book]
-  - album: [korolov-glider, sputnik]
+  - album: [korolov-glider, korolov-hlushko-stamp, sputnik]
   - art: rockets
     facts: [energia-height, zenit-height, antares-height, vega-height]
   - album: [churiumov, herasymenko]

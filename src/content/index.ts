@@ -317,9 +317,9 @@ export function splitOpening(html: string) {
 }
 
 /**
- * Splits text at `<!-- photos: one, two -->`, `<!-- art: name -->` and, on cards,
- * `<!-- media: name -->`, which show those photos, that drawing or recording there. `known` is the section's `album`: a photo
- * outside it is a mistake.
+ * Splits text at `<!-- photos: one, two -->`, `<!-- art: name -->` and
+ * `<!-- media: name -->`, which show those photos, that drawing or that recording
+ * there. `known` is the section's `album`: a photo outside it is a mistake.
  */
 export function splitPictures(html: string, known: string[]) {
   const [first = '', ...others] = html.split(

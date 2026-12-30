@@ -6,6 +6,7 @@ import Album from '../../components/Album.astro';
 import AppLinks from '../../components/AppLinks.astro';
 import CardTeaser from '../../components/CardTeaser.astro';
 import FactList from '../../components/FactList.astro';
+import Media from '../../components/Media.astro';
 import Photo from '../../components/Photo.astro';
 import SourceList from '../../components/SourceList.astro';
 import {
@@ -130,21 +131,27 @@ const shownFacts = (art: string | undefined, facts: { id: string }[]) =>
         {art && !artAfterText.includes(art) && (
           <Art name={art} locale={locale} />
         )}
-        {sectionsHtml[index]?.blocks.map(({ html, photos, art: drawing }) => (
-          <>
-            <Album slugs={photos} locale={locale} />
-            {drawing && <Art name={drawing} locale={locale} />}
-            <div class="wrap">
-              <Fragment set:html={html} />
-            </div>
-          </>
-        ))}
+        {sectionsHtml[index]?.blocks.map(
+          ({ html, photos, art: drawing, media }) => (
+            <>
+              <Album slugs={photos} locale={locale} />
+              {drawing && <Art name={drawing} locale={locale} />}
+              {media && <Media slug={media} locale={locale} />}
+              <div class="wrap">
+                <Fragment set:html={html} />
+              </div>
+            </>
+          ),
+        )}
         <Album
           slugs={sectionsHtml[index]?.last?.photos ?? []}
           locale={locale}
         />
         {sectionsHtml[index]?.last?.art && (
           <Art name={sectionsHtml[index].last.art} locale={locale} />
+        )}
+        {sectionsHtml[index]?.last?.media && (
+          <Media slug={sectionsHtml[index].last.media} locale={locale} />
         )}
         {/* An empty block here would add its margins to those of the picture above */}
         {(sectionsHtml[index]?.last?.html.trim() ||

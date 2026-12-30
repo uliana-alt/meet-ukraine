@@ -54,11 +54,13 @@ The first satellite and the first human being were sent into space by a programm
 
 <!-- photos: korolov-glider -->
 
-He had to pay for his studies. “I wake up early, at about five,” he wrote to his mother. “I run to the newspaper office, pick up the papers, and then race off to Solomianka to deliver them. That is how I earn my eight karbovantsi.”
+He had to pay for his studies. “I wake up early, at about five,” he wrote to his mother. “I run to the newspaper office, pick up the papers, and then race off to Solomianka to deliver them. That is how I earn my eight karbovantsi.” Solomianka is a district of Kyiv, and karbovantsi were the money of the time.
 
 **Valentyn Hlushko** was growing up in Odesa in those same years. He was learning the violin, and at about sixteen he published an article called “The Earth's Conquest of the Moon”. **One day Korolov would build rockets, and Hlushko would build the engines for them.**
 
-**The Soviet Union very nearly killed the man who would later open its way into space.** In 1938 the Soviet secret police arrested Korolov on invented charges. He was tortured, sentenced to ten years and sent to dig for gold in a labour camp in Kolyma, in the far north-east of Russia. There he fell ill with scurvy and lost almost all his teeth.
+<!-- photos: korolov-hlushko-stamp -->
+
+**The Soviet Union very nearly killed the man who would later open its way into space. In 1938 the Soviet secret police arrested Korolov on invented charges. He was tortured, sentenced to ten years and sent to dig for gold in a labour camp in Kolyma, in the far north-east of Russia. There he fell ill with scurvy and lost almost all his teeth.**
 
 Later the state decided that it needed an engineer like him, but it did not set him free. Korolov was moved to a prison design bureau, where imprisoned scientists designed aircraft under guard. He was released in 1944, but not declared innocent until April 1957, **six months before his rocket put the first satellite into orbit**.
 
@@ -131,9 +133,11 @@ He had brought along a Ukrainian flag and the _Kobzar_, a book of poems by Taras
 
 Now let us return to August 1962 and the man who began to sing in orbit.
 
+<!-- photos: popovych-orbit -->
+
 **Pavlo Popovych** was the first Ukrainian in space. He chose the song for Korolov: the Chief Designer, whose name could not be spoken in public, loved it. They say that Korolov asked for it himself, and sang along from the ground.
 
-<!-- photos: popovych-orbit -->
+<!-- media: solovianenko-sky -->
 
 “Why am I not a falcon, why can't I fly?” For more than a century Ukrainians had sung this with their feet on the ground. But Popovych was already flying, so he sang it differently:
 
