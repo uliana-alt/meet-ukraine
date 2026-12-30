@@ -22,6 +22,8 @@ It is an old place, first mentioned in 1390, a hundred years before Columbus rea
 
 In the house where Koum grew up, people said little on the telephone, because the Soviet state listened in on people's conversations. **One day he would create an app built on the idea that a conversation belongs only to the people having it.**
 
+<!-- photos: fastiv-centre -->
+
 When Jan was sixteen, he and his mother moved to California. To save money on school supplies, she had brought pens and twenty notebooks from home. Money was short: she looked after other people's children, he swept the floor in a shop, and they bought their food with food stamps from the state.
 
 <!-- photos: koum-smiling -->
