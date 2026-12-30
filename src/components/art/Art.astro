@@ -298,6 +298,13 @@ const moonStops: {
 ];
 
 const rockets: RocketName[] = ['energia', 'zenit', 'antares', 'vega'];
+/** First and last flight. Of Antares, those with the stage from Dnipro. */
+const rocketYears: Record<RocketName, string> = {
+  energia: '1987–1988',
+  zenit: '1999–2014',
+  antares: '2013–2023',
+  vega: '2012–2024',
+};
 const heights =
   name === 'rockets'
     ? await Promise.all(
@@ -695,6 +702,7 @@ const villagePoints = villageMap
               <path class="dnipro" d={dnipro} />
             </svg>
             <strong>{t(`rockets.${rocket}`)}</strong>
+            <span class="years">{rocketYears[rocket]}</span>
             <span>{t(`rockets.${rocket}Says`)}</span>
             <span>{formatFactValue(data.value, locale, t)}</span>
           </li>

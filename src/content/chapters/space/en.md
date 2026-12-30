@@ -18,6 +18,8 @@ It was an old Ukrainian song that opens with a question: “Why am I not a falco
 
 We will tell you which one at the end. First, meet the Ukrainians who opened the way into space.
 
+The Soviet space programme amazed the whole world, and **a great part of it was the work of Ukrainians**. Serhii Korolov led it, and Valentyn Hlushko designed the engines for his rockets. The city of Dnipro built rockets of its own, Kharkiv developed control systems for rockets and spacecraft, and Kyiv made the equipment that let spacecraft dock automatically.
+
 ## Yurii Kondratyuk and the route to the Moon
 
 Half a century before astronauts flew to the Moon, **Yurii Kondratyuk**, from Poltava, described how people could get there. This was during the First World War.
@@ -86,11 +88,11 @@ The first of them was DS-2. It went into orbit on 16 March 1962, only four and a
 
 At first the factory made missiles. Later, some of them were taken off combat duty and given peaceful work: carrying satellites. The converted rocket was named Dnipro, like the city. In November 2013 it put **32 satellites into orbit in a single launch**, a world record at the time.
 
-Rockets from Dnipro have even taken off from the ocean. A rocket gets its strongest push from the spinning Earth at the equator, so it can lift more from there. There is little land along the equator, so the Ukrainians, with partners from the United States, Norway and Russia, took an old oil platform and turned it into a spaceport. It sailed from California to the middle of the Pacific, and there **a rocket from Dnipro took off with nothing but water all around**. This happened thirty-six times.
+Rockets from Dnipro have even taken off from the ocean. A rocket gets its strongest push from the spinning Earth at the equator, so it can lift more from there. There is little land along the equator, so the Ukrainians, with partners from the United States, Norway and Russia, took an old oil platform and turned it into a spaceport. It sailed from California to the middle of the Pacific, and there **a rocket from Dnipro took off with nothing but water all around**. Between 1999 and 2014 this happened thirty-six times.
 
 In November 1988 the Energia rocket, almost 59 metres tall, carried the space shuttle Buran into orbit. The four boosters around it were made in Dnipro. And in Kyiv an aeroplane was built to carry the shuttle. It was [Mriya](../cards/mriya/), the longest aeroplane in history and the one that lifted the greatest load.
 
-Dnipro's work has flown on other countries' rockets too. For ten years the American rocket Antares set off for the International Space Station on a first stage made here. And the last stage of Europe's Vega rocket was fitted with an engine from Dnipro that weighs sixteen kilograms. You could carry it under your arm.
+Dnipro's work has flown on other countries' rockets too. For ten years, from 2013 to 2023, the American rocket Antares set off for the International Space Station on a first stage made here. And the last stage of Europe's Vega rocket was fitted with an engine from Dnipro that weighs sixteen kilograms. You could carry it under your arm.
 
 ## Kharkiv steers, Kyiv welds
 
