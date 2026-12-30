@@ -170,9 +170,12 @@ const structuredData = {
     </main>
     {privacy && (
       <footer class="site">
-        <a href={`${getRelativeLocaleUrl(locale)}#chapters`}>
-          {t('chapter.all')}
-        </a>
+        {/* The homepage lists the chapters itself */}
+        {path !== '' && (
+          <a href={`${getRelativeLocaleUrl(locale)}#chapters`}>
+            {t('chapter.all')}
+          </a>
+        )}
         <a href={getRelativeLocaleUrl(locale, 'privacy')}>
           {privacy.data.title}
         </a>
