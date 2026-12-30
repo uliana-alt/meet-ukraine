@@ -60,6 +60,7 @@ const sections = (plan ?? []).map(({ art, tiles }, index) => {
     tiles: items.map((html, i) => ({ html, icon: icons[tiles[i]!] })),
   };
 });
+const { art } = guide.shared.data;
 ---
 
 <BaseLayout
@@ -73,11 +74,10 @@ const sections = (plan ?? []).map(({ art, tiles }, index) => {
   draft={status === 'draft'}
 >
   <article class="wrap guide-page">
+    {art === 'yi' && <Art name={art} locale={locale} />}
     <h1>{title}</h1>
     <Intro html={introHtml} />
-    {guide.shared.data.art && (
-      <Art name={guide.shared.data.art} locale={locale} />
-    )}
+    {art && art !== 'yi' && <Art name={art} locale={locale} />}
     {plan ? (
       <>
         <Fragment set:html={lead} />

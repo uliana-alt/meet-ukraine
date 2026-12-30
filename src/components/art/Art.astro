@@ -8,6 +8,7 @@ import { getPlacePoints } from '../../content';
 import IslandMap from './IslandMap.astro';
 import RouteMap from './RouteMap.astro';
 import CityShares from './CityShares.astro';
+import Yi from './Yi.astro';
 import Referendum from './Referendum.astro';
 import Room from './Room.astro';
 import Stove from './Stove.astro';
@@ -1854,6 +1855,8 @@ const villagePoints = villageNames.map((slug) => {
 {name === 'stove' && <Stove locale={locale} />}
 
 {name === 'city-shares' && <CityShares locale={locale} />}
+
+{name === 'yi' && <Yi />}
 
 {name === 'referendum' && <Referendum locale={locale} />}
 {name === 'native-language' && (

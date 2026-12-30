@@ -1,6 +1,7 @@
 order: 7
 facts: [ukrainian-native-2001]
-teaser: books
+art: yi
+album: [narbut-abetka]
 sources:
   - title: '100 історій про мову: «Рішення моїх батьків перейти на російську не було добровільним»'
     publisher: 'Іфпортал'
@@ -205,6 +206,26 @@ sources:
   - title: 'Українських дітей в окупації позбавляють права на рідну мову та освіту'
     publisher: 'Гривна'
     url: https://grivna.ua/news/ukrayinskyh-ditej-v-okupaciyi-pozbavlyayut-prava-na-ridnu-movu-ta-osvitu-oon-vstanovyla-zlochyn-proty-lyudyanosti
+    accessed: 2026-12-30
+  - title: 'Orthography'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrthography.htm
+    accessed: 2026-12-30
+  - title: 'Narbut, Heorhii'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: http://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CN%5CA%5CNarbutHeorhii.htm
+    accessed: 2026-12-30
+  - title: '“Ї” symbolises Ukraine’s independence: resistance paints Ukrainian letter in temporarily Russia-occupied Mariupol'
+    publisher: 'Espreso'
+    url: https://global.espreso.tv/i-symbolises-ukraines-independence-resistance-paints-ukrainian-letter-in-temporarily-russia-occupied-mariupol
+    accessed: 2026-12-30
+  - title: 'У кримських містах з’явилися нові символи українського спротиву'
+    publisher: 'Укрінформ'
+    url: https://www.ukrinform.ua/rubric-crimea/3602263-u-krimskih-mistah-zavilisa-novi-simvoli-ukrainskogo-sprotivu.html
+    accessed: 2026-12-30
+  - title: 'Голодомор за півроку вбив 3 мільйони українців — демографи'
+    publisher: 'Укрінформ'
+    url: https://www.ukrinform.ua/rubric-society/2350600-golodomor-za-pivroku-vbiv-3-miljoni-ukrainciv-demografi.html
     accessed: 2026-12-30
 read:
   en:

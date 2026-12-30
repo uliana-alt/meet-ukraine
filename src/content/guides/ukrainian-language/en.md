@@ -43,6 +43,10 @@ People went on writing in Ukrainian. The main place where it could be printed fr
 
 After the revolution of 1917 Ukraine fought for its independence for several years. Soviet rule, brought from Russia, won, but the villages did not submit and went on resisting. **To hold on, it had to give way and recognise the language of the people.** In 1923 it issued orders: within two years schools had to change to Ukrainian, and officials had to learn it.
 
+During the struggle for independence the artist Heorhii Narbut had already drawn a Ukrainian alphabet. Every letter in it is a picture of its own.
+
+<!-- photos: narbut-abetka -->
+
 The door was open only a little, but Ukrainian culture walked in at its full height. Teachers, writers and publishers set to work, and theatres, newspapers and universities began to speak Ukrainian. In the school year of 1932/33, **88 per cent** of all pupils were in Ukrainian schools.
 
 In ten years the cities themselves changed: more and more people in them called themselves Ukrainian.
@@ -74,9 +78,9 @@ This is the name (<span lang="uk">«Розстріляне відродженн�
 - **Liudmyla Starytska-Cherniakhivska**, writer. Veronika Cherniakhivska, shot in 1938, was her daughter. She herself died in 1941 on the way to exile in Kazakhstan, in her seventies
 - **Yevhen Pluzhnyk**, poet. Died in 1936 in a camp on the Solovets Islands, aged 37
 - **Serhii Yefremov**, literary scholar. Died in prison in 1939, aged 62
-- **Zinaida Tulub**, writer. Ten years in camps, then exile; could return to Kyiv only in 1955. Died aged 73
-- **Ostap Vyshnia**, humorist. Released from the camps in 1943, died aged 66
-- **Borys Antonenko-Davydovych**, writer. Lost his freedom in 1935, for more than twenty years. Died aged 84
+- **Zinaida Tulub**, writer. Ten years in camps, then exile; could return to Kyiv only in 1955
+- **Ostap Vyshnia**, humorist. Released from the camps in 1943
+- **Borys Antonenko-Davydovych**, writer. Lost his freedom in 1935, for more than twenty years
 
 Kurbas, Kulish, Zerov and Pidmohylnyi were killed **on one day, 3 November 1937**, at Sandarmokh in the north of Russia.
 
@@ -98,7 +102,7 @@ The cities and villages themselves were changing. In the census of 2001, 17.3 pe
 
 These were two of the many policies of the Soviet Union aimed at wiping out the Ukrainian language and culture.
 
-**The Holodomor.** In 1932–1933 Moscow created a man-made famine in Ukraine. It was a deliberate policy to wipe out the Ukrainian village, where the Ukrainian language was strongest. Millions of people died.
+**The Holodomor.** In 1932–1933 Moscow created a man-made famine in Ukraine. It was a deliberate policy to wipe out the Ukrainian village, where the Ukrainian language was strongest. **In this way Russia killed 3.9 million people**, nine out of ten of them in villages.
 
 **Out of Ukraine.** In 1930 and 1931 almost 64,000 farming families were taken by force to the Urals, Siberia and the Far East. In October 1947 about 78,000 more were sent from the western regions to Siberia and Kazakhstan.
 
@@ -134,6 +138,7 @@ Ukrainian was banned again and again, under different tsars and different regime
 <li><strong>1876</strong> <span>The Ems decree bans Ukrainian books from abroad, plays, lyrics printed with music, and teaching in Ukrainian.</span></li>
 <li><strong>1914–1918</strong> <span>During the First World War the authorities ban Ukrainian publications.</span></li>
 <li><strong>1932–1933</strong> <span>In the Kuban, Ukrainian schools, newspapers and radio are changed to Russian. In Ukraine the support for Ukrainian is shut down.</span></li>
+<li><strong>1933</strong> <span>The Ukrainian letter Ґ (G) is taken out of the alphabet, and the spelling is brought closer to Russian. Ґ did not return until 1990.</span></li>
 <li><strong>1938</strong> <span>Russian becomes compulsory in every school.</span></li>
 <li><strong>1984</strong> <span>Teachers of Russian in villages are paid 15 per cent more than teachers of Ukrainian.</span></li>
 <li><strong>Since 2022</strong> <span>In the territories occupied by Russia, the Ukrainian language, literature and history are taken out of schools, and textbooks are destroyed. A UN commission has called this a crime against humanity.</span></li>
@@ -162,5 +167,7 @@ Volodymyr Zelenskyy, too, grew up speaking Russian, in Kryvyi Rih, an industrial
 In 2020, 52 per cent of people spoke Ukrainian at home and 25 per cent Russian. By early 2025 **63 per cent spoke Ukrainian and only 13 per cent Russian**. Another 19 per cent speak both equally. The survey does not cover the territories occupied by Russia, so the real change may be a little smaller. Speaking Ukrainian there is dangerous even now: a UN commission described a schoolgirl who was put under pressure for writing her name in Ukrainian.
 
 Some people changed to Ukrainian in a day. Some, like Liudmyla's husband, do it gradually. And some still speak Russian at home, and that is Ukraine too.
+
+In the occupied cities **the letter Ї** (yi), which Russian does not have, has become a sign of resistance. People paint it on walls in Mariupol and put it up at night in Crimea.
 
 **The language that was once taken from their families, people are taking back.** Word by word.

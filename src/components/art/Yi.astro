@@ -1,0 +1,277 @@
+---
+/** The letter Ї, which only Ukrainian has, grows through a concrete wall and blossoms. */
+
+/** The same “random” number between 0 and 1 for the same seed, so every build draws one picture. */
+const random = (seed: number) => {
+  const value = Math.sin(seed * 127.1 + 11.7) * 43758.5453;
+  return value - Math.floor(value);
+};
+const round = (value: number) => Math.round(value * 10) / 10;
+type Point = [number, number];
+const line = (points: Point[]) =>
+  points.map(([x, y]) => `${round(x)} ${round(y)}`).join('L');
+
+/** The hole in the wall: a ragged ring around the letter. */
+const hole = Array.from({ length: 26 }, (_, i): Point => {
+  const angle = (i / 26) * Math.PI * 2;
+  const reach = i % 2 ? 0.86 + random(i) * 0.1 : 1 + random(i) * 0.16;
+  return [
+    500 + Math.cos(angle) * 185 * reach,
+    // Flat at the bottom, where the letter stands
+    Math.min(541, 305 + Math.sin(angle) * 235 * reach),
+  ];
+});
+
+/** Cracks run from the hole to the edges, bending as they go. */
+const cracks = [0, 2, 5, 11, 13, 16, 19, 22].map((from, i) => {
+  const [x, y] = hole[from]!;
+  const angle = Math.atan2(y - 305, x - 500);
+  const points: Point[] = [[x, y]];
+  for (let step = 1; step <= 18; step++) {
+    const turn = angle + (random(i * 23 + step) - 0.5) * 1.5;
+    const [px, py] = points.at(-1)!;
+    points.push([px + Math.cos(turn) * 48, py + Math.sin(turn) * 40]);
+  }
+  return line(points);
+});
+
+/** Stems leave the foot of the letter and climb over the wall. */
+const stems: { path: [Point, Point, Point, Point]; at: number }[] = [
+  {
+    path: [
+      [500, 515],
+      [250, 560],
+      [330, 260],
+      [110, 215],
+    ],
+    at: 0.1,
+  },
+  {
+    path: [
+      [500, 515],
+      [760, 560],
+      [660, 280],
+      [890, 200],
+    ],
+    at: 0.14,
+  },
+  {
+    path: [
+      [500, 490],
+      [300, 500],
+      [220, 420],
+      [70, 440],
+    ],
+    at: 0.18,
+  },
+  {
+    path: [
+      [500, 490],
+      [700, 500],
+      [800, 400],
+      [935, 425],
+    ],
+    at: 0.22,
+  },
+];
+const along = ([a, b, c, d]: [Point, Point, Point, Point], t: number): Point =>
+  [0, 1].map(
+    (k) =>
+      (1 - t) ** 3 * a[k]! +
+      3 * (1 - t) ** 2 * t * b[k]! +
+      3 * (1 - t) * t ** 2 * c[k]! +
+      t ** 3 * d[k]!,
+  ) as Point;
+const plants = stems.map(({ path, at }) => ({
+  at,
+  d: `M${path[0].join(' ')}C${path.slice(1).flat().join(' ')}`,
+  end: path[3],
+  leaves: Array.from({ length: 11 }, (_, i) => {
+    const t = 0.24 + i * 0.062;
+    const [x, y] = along(path, t);
+    const [nx, ny] = along(path, t + 0.01);
+    const turn = (Math.atan2(ny - y, nx - x) * 180) / Math.PI;
+    return {
+      place: `translate(${round(x)} ${round(y)}) rotate(${round(turn + (i % 2 ? 48 : -48))})`,
+      at: at + t * 0.3,
+    };
+  }),
+}));
+
+/** The two dots of the letter are the largest blossoms. */
+const blossoms = [
+  { x: 438, y: 150, size: 1, at: 0.3 },
+  { x: 562, y: 150, size: 1, at: 0.36 },
+  ...plants.map(({ end: [x, y], at }) => ({ x, y, size: 0.62, at: at + 0.32 })),
+];
+const petals = Array.from({ length: 10 }, (_, i) => i * 36);
+---
+
+<svg
+  class="art art-yi"
+  viewBox="-400 0 1800 600"
+  preserveAspectRatio="xMidYMid slice"
+  aria-hidden="true"
+>
+  <g>
+    <rect class="wall" x="-400" width="1800" height="600"></rect>
+    <path class="slab" d="M-246 0H246V296H-246ZM754 304H1246V600H754Z"></path>
+    <path
+      class="joint"
+      d="M-250 0V600M250 0V600M750 0V600M1250 0V600M-400 300H1400"
+    ></path>
+    {[-330, -190, 0, 190, 310, 690, 810, 1000, 1190, 1330].flatMap((x) =>
+      [60, 240, 360, 540].map((y) => (
+        <circle class="hole" cx={x} cy={y} r="5" />
+      )),
+    )}
+    {cracks.map((points) => (
+      <path class="crack" d={`M${points}`} pathLength="1" />
+    ))}
+    <g class="gap">
+      <path
+        class="edge"
+        d={`M${line(hole)}Z`}
+        transform="translate(7 0)"
+      ></path>
+      <path class="sky" d={`M${line(hole)}Z`}></path>
+    </g>
+    {plants.map(({ d, leaves, at }) => (
+      <g>
+        <path class="stem" d={d} pathLength="1" style={`--at: ${at}`} />
+        {leaves.map((leaf) => (
+          <g transform={leaf.place}>
+            <path
+              class="leaf"
+              d="M0 0Q14 -17 42 0Q14 17 0 0Z"
+              style={`--at: ${round(leaf.at * 100) / 100}`}
+            />
+          </g>
+        ))}
+      </g>
+    ))}
+    <path
+      class="letter"
+      d="M405 236H595V252Q548 254 545 284V498Q548 530 600 533V549H400V533Q452 530 455 498V284Q452 254 405 252Z"
+    ></path>
+    {blossoms.map(({ x, y, size, at }) => (
+      <g transform={`translate(${x} ${y}) scale(${size})`}>
+        <g class="blossom" style={`--at: ${at}`}>
+          {petals.map((turn) => (
+            <path
+              d="M0 0C-20 -22 -13 -56 0 -58C13 -56 20 -22 0 0Z"
+              transform={`rotate(${turn})`}
+            />
+          ))}
+          <circle r="17" />
+        </g>
+      </g>
+    ))}
+  </g>
+</svg>
+
+<style>
+  .art-yi {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+    aspect-ratio: 5 / 3;
+    border-radius: 0.75rem;
+
+    /* From 0 to 1, each part in its turn. Without motion it is all there at once. */
+    & :is(.stem, .leaf, .blossom, .crack, .gap) {
+      --grown: clamp(0, calc((var(--bloom, 1) - var(--at, 0)) * 3), 1);
+    }
+  }
+
+  .wall {
+    fill: #a3adb8;
+  }
+
+  .slab {
+    fill: #adb7c1;
+  }
+
+  .joint {
+    fill: none;
+    stroke: #7c8794;
+    stroke-width: 5;
+  }
+
+  .hole {
+    fill: #7c8794;
+  }
+
+  .crack {
+    fill: none;
+    stroke: #3e4a5a;
+    stroke-width: 4;
+    stroke-linejoin: round;
+    stroke-dasharray: 1;
+    stroke-dashoffset: calc(1 - 0.3 - 0.7 * var(--grown));
+  }
+
+  .gap {
+    transform: scale(calc(0.86 + 0.14 * var(--grown)));
+    transform-origin: 500px 305px;
+  }
+
+  .edge {
+    fill: #5d6978;
+  }
+
+  .sky {
+    fill: #1f5bb5;
+  }
+
+  .letter {
+    fill: var(--sun);
+  }
+
+  .stem {
+    fill: none;
+    stroke: #1f7a4a;
+    stroke-width: 8;
+    stroke-linecap: round;
+    stroke-dasharray: 1.1;
+    stroke-dashoffset: calc(1.1 - 1.1 * var(--grown));
+  }
+
+  .leaf {
+    fill: #2f9a5c;
+    transform: scale(var(--grown));
+  }
+
+  .blossom {
+    transform: scale(calc(0.25 + 0.75 * var(--grown)))
+      rotate(calc(60deg * var(--grown)));
+
+    & path {
+      fill: #fff;
+      stroke: #e3e9f1;
+      stroke-width: 1.5;
+    }
+
+    & circle {
+      fill: var(--sun);
+    }
+  }
+
+  @property --bloom {
+    syntax: '<number>';
+    inherits: true;
+    initial-value: 1;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .art-yi {
+      animation: bloom 5s 0.3s ease-out backwards;
+    }
+  }
+
+  @keyframes bloom {
+    from {
+      --bloom: 0;
+    }
+  }
+</style>

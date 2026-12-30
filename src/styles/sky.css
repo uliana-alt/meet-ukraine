@@ -2420,7 +2420,7 @@
   /* A guide with photos: larger headings, and drawings that fit on the screen */
   & .guide-page:has(> .album) {
     & h2 {
-      margin-block: 3.5rem 0.5rem;
+      margin-block: 1.75rem 0.5rem;
       font-size: clamp(1.9rem, 4vw, 2.75rem);
       line-height: 1.1;
     }
@@ -3115,6 +3115,19 @@
   /* The map and the list of pronunciations */
   & .guide-page {
     padding-block: 10svh 3rem;
+
+    /* A drawing above the title stays low, so that the title is on the first screen */
+    &:has(> .art-yi:first-child) {
+      padding-block-start: 1.5rem;
+    }
+
+    & > .art-yi.art-yi {
+      margin-block-end: 2rem;
+
+      @media (width >= 48rem) {
+        aspect-ratio: 3 / 1;
+      }
+    }
 
     & h1 {
       margin-block: 0 0.4em;
