@@ -15,7 +15,7 @@ status: ready
 
 In 2021 Ukraine fed about 400 million people beyond its borders, **one in every twenty people on Earth**. And for twenty seasons in a row, from 2005/06 to 2024/25, Ukraine exported more sunflower oil than any other country.
 
-<!-- photos: poppy-field -->
+<!-- photos: kasova-hora -->
 
 The secret is chornozem, a deep, dark and very fertile soil. Ukraine's black soils cover an area larger than Italy, and the ancient Athenians were already eating bread made from grain grown here. [How Ukraine became a breadbasket](../../land/)
 

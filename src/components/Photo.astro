@@ -70,17 +70,13 @@ const [creditStart, creditEnd] = t(
       <small>
         {creditStart}
         {photo.sourceUrl ? (
-          <a href={photo.sourceUrl} rel="nofollow">
-            {photo.source}
-          </a>
+          <a href={photo.sourceUrl}>{photo.source}</a>
         ) : (
           photo.source
         )}
         {creditEnd}{' '}
         {photo.licenceUrl ? (
-          <a href={photo.licenceUrl} rel="nofollow">
-            {photo.licence}
-          </a>
+          <a href={photo.licenceUrl}>{photo.licence}</a>
         ) : (
           photo.licence
         )}

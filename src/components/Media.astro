@@ -48,9 +48,7 @@ const [creditStart, creditEnd] = t('photo.sourceOnly').split('{source}');
     {media.kind === 'audio' && (
       <small>
         {creditStart}
-        <a href={media.sourceUrl} rel="nofollow">
-          {media.source}
-        </a>
+        <a href={media.sourceUrl}>{media.source}</a>
         {creditEnd} {media.licence}
       </small>
     )}

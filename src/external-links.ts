@@ -13,7 +13,9 @@ function withArrow(content: string) {
 
 /**
  * Makes links that leave the site open in a new tab, shows an arrow beside
- * them, and says so to people who use a screen reader. A link may bring its own `rel`, such as `nofollow`; it is kept. `note` is that text in the language of the page.
+ * them, and says so to people who use a screen reader: `note` is that text in
+ * the language of the page. Every such link is `nofollow`, unless it is written
+ * with `rel="follow"`.
  */
 export function openInNewTab(html: string, note: string) {
   return html.replace(
@@ -28,7 +30,7 @@ export function openInNewTab(html: string, note: string) {
         ? ''
         : `<span class="visually-hidden"> (${note})</span>`;
       const own = / rel="([^"]*)"/.exec(named)?.[1];
-      const rel = own ? `noopener ${own}` : 'noopener';
+      const rel = own === 'follow' ? 'noopener' : 'noopener nofollow';
       const rest = named.replace(/ rel="[^"]*"/, '');
       return `<a${rest} target="_blank" rel="${rel}">${withArrow(content)}${hidden}</a>`;
     },
