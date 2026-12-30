@@ -47,9 +47,9 @@ The map shows which language people called their native one in the census of 200
 
 <!-- art: native-language -->
 
-## Ten years when the cities spoke Ukrainian
+## The 1920s: the cities change to Ukrainian
 
-In the 1920s Ukrainian came to the cities. Schools, theatres, newspapers and universities began to speak it, thanks to teachers, writers and publishers. In the school year of 1932/33, **88 per cent** of all pupils were in Ukrainian schools.
+In these ten years schools, theatres, newspapers and universities changed to Ukrainian, thanks to teachers, writers and publishers. In the school year of 1932/33, **88 per cent** of all pupils were in Ukrainian schools.
 
 More and more people in the cities called themselves Ukrainian:
 
