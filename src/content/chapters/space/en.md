@@ -18,7 +18,7 @@ It was an old Ukrainian song that opens with a question: “Why am I not a falco
 
 We will tell you which one at the end. First, meet the Ukrainians who opened the way into space.
 
-The Soviet space programme amazed the whole world, and a great part of it was the work of Ukrainians. Serhii Korolov led it, and Valentyn Hlushko designed the engines for his rockets. **Without these two Ukrainians, the rocket that carried the first satellite and the first human being into orbit would not have existed.** The city of Dnipro built rockets of its own, Kharkiv developed control systems for rockets and spacecraft, and Kyiv made the equipment that let spacecraft dock automatically.
+The Soviet space programme amazed the whole world, and a great part of it was the work of Ukrainians. Serhii Korolov led it, and Valentyn Hlushko designed the engines for his rockets. **Without Ukrainians, the rocket that carried the first satellite and the first human being into orbit would not have existed.** The city of Dnipro built rockets of its own, Kharkiv developed control systems for rockets and spacecraft, and Kyiv made the equipment that let spacecraft dock automatically.
 
 ## Yurii Kondratyuk and the route to the Moon
 
