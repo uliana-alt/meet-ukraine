@@ -23,6 +23,7 @@ export const artNames = [
   'cities',
   'referendum',
   'native-language',
+  'city-shares',
   'harvest',
   'rus',
   'rankings',

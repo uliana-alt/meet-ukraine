@@ -45,14 +45,9 @@ After the revolution of 1917 Ukraine fought for its independence for several yea
 
 The door was open only a little, but Ukrainian culture walked in at its full height. Teachers, writers and publishers set to work, and theatres, newspapers and universities began to speak Ukrainian. In the school year of 1932/33, **88 per cent** of all pupils were in Ukrainian schools.
 
-More and more people in the cities called themselves Ukrainian:
+In ten years the cities themselves changed: more and more people in them called themselves Ukrainian.
 
-| City    | 1923 | 1933 |
-| ------- | ---: | ---: |
-| Kharkiv |  38% |  50% |
-| Kyiv    |  27% |  42% |
-| Dnipro  |  16% |  48% |
-| Odesa   |   7% |  17% |
+<!-- art: city-shares -->
 
 Moscow cut this flowering short. In 1933 it was shut down, and many of those who had made it happen were arrested. It was harshest in the Kuban, a region inside Russia where **two thirds of the people were of Ukrainian descent**: Ukrainian schools and newspapers there were ordered to change to Russian. Speaking your own language in public became dangerous. From 1938 Russian was compulsory in every school.
 
