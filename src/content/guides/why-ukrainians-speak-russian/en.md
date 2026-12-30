@@ -71,7 +71,7 @@ This is the name (<span lang="uk">«Розстріляне відродженн�
 
 **Sent to prisons and camps, or into exile:**
 
-- **Liudmyla Starytska-Cherniakhivska**, writer, Veronika’s mother. Died in 1941 on the way to exile in Kazakhstan, in her seventies
+- **Liudmyla Starytska-Cherniakhivska**, writer. Veronika Cherniakhivska, shot in 1938, was her daughter. She herself died in 1941 on the way to exile in Kazakhstan, in her seventies
 - **Yevhen Pluzhnyk**, poet. Died in 1936 in a camp on the Solovets Islands, aged 37
 - **Serhii Yefremov**, literary scholar. Died in prison in 1939, aged 62
 - **Zinaida Tulub**, writer. Ten years in camps, then exile; could return to Kyiv only in 1955. Died aged 73
@@ -96,13 +96,15 @@ The cities and villages themselves were changing. In the census of 2001, 17.3 pe
 
 ### The Holodomor and resettlement
 
+These were two of the many policies of the Soviet Union aimed at wiping out the Ukrainian language and culture.
+
 **The Holodomor.** In 1932–1933 Moscow created a man-made famine in Ukraine. It was a deliberate policy to wipe out the Ukrainian village, where the Ukrainian language was strongest. Millions of people died.
 
 **Out of Ukraine.** In 1930 and 1931 almost 64,000 farming families were taken by force to the Urals, Siberia and the Far East. In October 1947 about 78,000 more were sent from the western regions to Siberia and Kazakhstan.
 
 **Into Ukraine.** By the end of 1933 more than 117,000 people from Russia and Belarus had been brought to villages emptied by the Holodomor. Most of them later went back home. In 1944 the Crimean Tatars were deported from Crimea, and more than 51,000 people, mostly from Russia, were settled in their homes. Russians were brought to industrial cities too.
 
-**This was state policy of the Soviet Union, aimed at destroying the Ukrainian language, the culture and the nation itself.** Raphael Lemkin, the lawyer who created the word “genocide”, called it genocide and the “longest and broadest experiment in Russification”. The farmers, he wrote, were the keepers of the language, the songs and the spirit of Ukraine, and so the blow fell on them.
+Raphael Lemkin, the lawyer who created the word “genocide”, called this policy **genocide of the Ukrainian nation** and the “longest and broadest experiment in Russification”. The farmers, he wrote, were the keepers of the language, the songs and the spirit of Ukraine, and so the blow fell on them.
 
 </aside>
 
