@@ -3815,13 +3815,14 @@
 /* The Mriya on the homepage flies along its route and arrives at Kyiv */
 @media (prefers-reduced-motion: no-preference) {
   .home-map .flight {
-    animation: arrive 6s cubic-bezier(0.3, 0.1, 0.2, 1) both;
+    animation: arrive 5s cubic-bezier(0.2, 0.5, 0.3, 1) both;
   }
 }
 
+/* It starts where the map is already visible, so that it moves from the first moment */
 @keyframes arrive {
   from {
-    transform: translate(-1100px, -875px);
+    transform: translate(-760px, -605px);
   }
 }
 

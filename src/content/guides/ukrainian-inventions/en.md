@@ -20,7 +20,7 @@ Kharkiv, 1932. A single system covered all of what was then Soviet Ukraine, abou
 
 ### The kidney transplant
 
-On 3 April 1933 the surgeon Yurii Voronyi became the first to give one person the kidney of another. It happened in Kherson or in Kharkiv, twenty-one years before the famous transplant in Boston. [Science](../../science/)
+On 3 April 1933 the surgeon Yurii Voronyi became the first to give one person the kidney of another. It happened in Kherson, twenty-one years before the famous transplant in Boston. [Science](../../science/)
 
 ### The pointer in programming
 

@@ -99,7 +99,7 @@ His son Yurii was thirteen. The story goes that he promised at his father's grav
 
 <!-- photos: yurii-voronyi -->
 
-On 3 April 1933, at nine in the evening, Yurii Voronyi did something that nobody had done before: **he gave one human being the kidney of another**. It happened in Kherson or in Kharkiv; the sources disagree. A young woman was dying of poisoning: her kidneys had failed, and there was no other hope. The transplanted kidney came to life and began to work. She lived for two more days.
+On 3 April 1933, at nine in the evening, Yurii Voronyi did something that nobody had done before: **he gave one human being the kidney of another**. It happened in Kherson, in the south of Ukraine. A young woman was dying of poisoning: her kidneys had failed, and there was no other hope. The transplanted kidney came to life and began to work. She lived for two more days.
 
 It took medicine more than twenty years to make such operations save lives. But that evening proved the most important thing: a transplanted kidney can work.
 

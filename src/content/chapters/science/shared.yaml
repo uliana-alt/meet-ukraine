@@ -11,6 +11,10 @@ sections:
   - album: [filatov, amosov]
   - {}
 sources:
+  - title: 'Surgeon Yurii Voronoy (1895–1961) – a pioneer in the history of clinical transplantation'
+    publisher: 'Transplant International'
+    url: https://conteudos.sbn.org.br/museu/Artigos_Historicos/matevossian2009.pdf
+    accessed: 2026-12-30
   - title: 'From the Devs: Improved Map Generation'
     publisher: 'Civilization VII, Firaxis Games'
     url: https://2k.com/games/civilization/civ-vii/game-guide/gameplay/map-generation/
