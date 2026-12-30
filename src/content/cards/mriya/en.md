@@ -17,6 +17,8 @@ The designers started with the Ruslan, the largest aeroplane in the world at the
 
 To bear such a weight, the aeroplane was given thirty-two wheels: seven pairs on each side and four at the front. The rear ones could steer, so a giant 84 metres long **could turn round on a runway 56 metres wide**. And it could land at ordinary airfields.
 
+<!-- photos: mriya-wheels -->
+
 ## How big it was
 
 Here is Mriya beside the airliners that you may have flown on.
@@ -29,17 +31,23 @@ Here is Mriya beside the airliners that you may have flown on.
 | Boeing 737-800   |      39.5 |        35.8 |                         79 |       2 |
 | Airbus A320neo   |      37.6 |        35.8 |                         79 |       2 |
 
-Its wings were longer than two Boeing 737s parked wing tip to wing tip.
+Its wings were longer than two Boeing 737s parked wing tip to wing tip. And here is how aeroplanes designed by people from Kyiv grew, from the Ilya Muromets, which Igor Sikorsky built in 1914, to Mriya.
+
+<!-- art: scale -->
 
 ## Why “Mriya”
 
 The aeroplane was very nearly called “Liudmyla”, to make a pair with “Ruslan”. But the chief designer, Petro Balabuiev, gave it a Ukrainian name instead: Mriya (<span lang="uk">«Мрія»</span>). At the time that was a bold step. It became **the first Soviet aeroplane with a Ukrainian name**.
+
+<!-- photos: mriya-name -->
 
 ## The first flight
 
 Take-off was planned for 20 December 1988, but the weather got in the way. The next day it was no better, with low cloud, wind and snow. Captain Oleksandr Halunenko and his crew taxied out to the runway all the same. After 950 metres the aeroplane left the ground, and it flew for an hour and fourteen minutes.
 
 After landing, Halunenko told the journalists that he had no complaints at all. If the designers went on building aeroplanes like this, he joked, there would be no need for test pilots.
+
+<!-- photos: mriya-first-flights -->
 
 Three months later Mriya broke **110 world records in a single flight**. And in May it took Buran on its back and carried it 2,700 kilometres (1,700 miles) without landing, all the way to Kyiv.
 
@@ -71,6 +79,8 @@ In 2016 Mriya flew to Perth, in Australia. About fifteen thousand people stood a
 <!-- photos: mriya-perth -->
 
 Standing beside Mriya, you could easily feel what people are capable of. It was imagined, built and taught to fly in Kyiv, and it was one of a kind: **no other Mriya ever took to the air**.
+
+<!-- photos: mriya-hostomel -->
 
 In 2022 Russia deliberately destroyed the aeroplane, but **its records and people's love for it can never be destroyed**.
 

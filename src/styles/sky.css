@@ -3601,7 +3601,7 @@
   }
 
   & .card .art:not(.art-notes),
-  & .card-page .art:not(.art-notes) {
+  & .card-page .art:not(.art-notes, .art-scale) {
     inline-size: min(84vw, 34rem);
     max-block-size: 50svh;
     margin: 0 auto var(--space-m);
