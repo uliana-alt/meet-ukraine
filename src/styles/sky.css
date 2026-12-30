@@ -2249,6 +2249,14 @@
     margin: 1rem auto var(--space-l);
   }
 
+  /* The same yellow behind the map as in the chapter on democracy */
+  & .guide-page > .art-referendum {
+    margin-block: 1.5rem 2rem;
+    padding: clamp(0.75rem, 3vw, 2rem);
+    border-radius: 0.75rem;
+    background: var(--sun);
+  }
+
   /* More photos, one under another. Two in a row are never wanted */
   & :is(.part, .card-page, .guide-page) > .album {
     display: grid;
