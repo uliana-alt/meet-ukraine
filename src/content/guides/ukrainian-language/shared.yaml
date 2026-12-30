@@ -231,6 +231,18 @@ sources:
     publisher: 'АрміяInform'
     url: https://armyinform.com.ua/2020/11/13/13-lystopada-narodyvsya-ostap-vyshnya/
     accessed: 2026-12-30
+  - title: 'Ukrainian Books Are Under Russian Attack'
+    publisher: 'UkraineWorld'
+    url: https://ukraineworld.org/en/articles/analysis/ukrainian-books-are-under-russian-attack
+    accessed: 2026-12-30
+  - title: 'Від «Фактор-Друку» до мільйонів спалених книжок: хто відповість за геноцидну політику РФ'
+    publisher: 'Факти ICTV'
+    url: https://fakty.com.ua/ua/ukraine/20261116-vid-faktor-druku-do-miljoniv-spalenyh-knyzhok-hto-vidpovist-za-genotsydnu-polityku-rf/
+    accessed: 2026-12-30
+  - title: 'Близько 13 мільйонів книжок знищено російськими ударами в Україні за літо — The Guardian'
+    publisher: 'Слово і діло'
+    url: https://www.slovoidilo.ua/2026/10/05/novyna/suspilstvo/13-miljoniv-knyzhok-znyshheno-rosijskymy-udaramy-ukrayini-lito-the-guardian
+    accessed: 2026-12-30
 read:
   en:
     - 'https://kyivindependent.com/explainer-why-do-some-ukrainians-speak-russian'

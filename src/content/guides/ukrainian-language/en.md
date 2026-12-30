@@ -90,7 +90,7 @@ Moscow was cruellest to the Kuban, a region inside Russia where **two thirds of 
 
 ## School, the factory and new neighbours
 
-On top of bans and arrests came pressure every day. Someone from a village came to the city to work or study. With Ukrainian they could hardly hope for more than the simplest job, such as cleaning. **Anyone who wanted to study, get a good post and earn a living had to speak Russian.** Ukrainian was called the language of the village, and Russian the one that “everyone understands”. Parents saw what awaited a child who spoke Ukrainian, and were forced to speak Russian to them.
+On top of bans and arrests came pressure every day. Someone from a village came to the city to work or study. With Ukrainian they could hardly hope for more than the simplest job, such as cleaning. **Anyone who wanted to study, get a good post and earn a living had to speak Russian.** Ukrainian was called the language of the village, and everything from the village was called uneducated, coarse, something to be ashamed of. Russian, on the other hand, was the language that “everyone understands” (<span lang="uk">«общєпонятна»</span>). Parents saw what awaited a child who spoke Ukrainian, and were forced to speak Russian to them.
 
 In the school year of 1958/59 only **26.5 per cent of pupils in Kyiv, 4.1 per cent in Kharkiv and 1.2 per cent in Donetsk** were taught in Ukrainian. In 1959 a law let parents choose the language of the school. It sounds like freedom. But without Russian it was hard to get into an institute or a good job, so the choice was not an equal one. Two of the country's best-known writers, Maksym Rylskyi and Mykola Bazhan, spoke out against the law in the press.
 
@@ -126,9 +126,9 @@ After a year and a half he was pardoned. The person who found him a job was [Ole
 
 </aside>
 
-## Three hundred years of bans
+## Three hundred years of war on a language
 
-Ukrainian was banned again and again, under different tsars and different regimes. It has outlived them all.
+Ukrainian was banned, pushed out of schools, and now its books are being burned as well. Different tsars and different regimes did this, and the language has outlived them all.
 
 <ol class="years" role="list">
 <li><strong>1720</strong> <span>Tsar Peter I bans printing books in Ukrainian. Even church books have to match the Russian ones.</span></li>
@@ -142,6 +142,7 @@ Ukrainian was banned again and again, under different tsars and different regime
 <li><strong>1938</strong> <span>Russian becomes compulsory in every school.</span></li>
 <li><strong>1984</strong> <span>Teachers of Russian in villages are paid 15 per cent more than teachers of Ukrainian.</span></li>
 <li><strong>Since 2022</strong> <span>In the territories occupied by Russia, the Ukrainian language, literature and history are taken out of schools, and textbooks are destroyed. A UN commission has called this a crime against humanity.</span></li>
+<li><strong>2026</strong> <span>Russia strikes book warehouses, publishers and the great book market in Kyiv. In the summer and autumn between 10 and 13 million books burn, about a third of what Ukraine prints in a year.</span></li>
 </ol>
 
 ## Why the west is different
