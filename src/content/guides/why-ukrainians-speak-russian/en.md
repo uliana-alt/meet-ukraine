@@ -33,15 +33,15 @@ In the nineteenth century most of Ukraine was under the rule of the Russian Empi
 
 In 1863 the interior minister of the Russian Empire, Valuev, ordered a halt to the printing of Ukrainian textbooks, religious books and books for ordinary people. In 1876 Tsar Alexander II went further. He banned bringing in Ukrainian books from abroad, staging plays in Ukrainian and teaching in it at school.
 
-The following year not one Ukrainian book appeared. And people who worked for Ukrainian culture were punished. In Kyiv a newspaper and a learned society were closed, and several teachers were dismissed from the university. The tsar ordered two scholars to be sent out of Ukraine as “dangerous agitators”.
+**In 1875, 30 Ukrainian books were published under the empire; in 1877 only two, and in 1880 not one.** People who worked for Ukrainian culture were punished. In Kyiv a newspaper and a learned society were closed, and several teachers were dismissed from the university. The tsar ordered two scholars to be sent out of Ukraine as “dangerous agitators”.
 
-One was Pavlo Chubynskyi, who collected folk songs and customs. **He wrote the words that are now the national anthem of Ukraine.** The other was Mykhailo Drahomanov, a historian at Kyiv University. He went abroad, and in 1878, at an international literary congress in Paris, he told writers that a whole language had been banned in the Russian Empire. The bans lasted almost thirty years.
+One was Pavlo Chubynskyi, who collected folk songs and customs. He wrote the words that are now the national anthem of Ukraine. The other was Mykhailo Drahomanov, a historian at Kyiv University. He went abroad, and in 1878, at an international literary congress in Paris, he told writers that a whole language had been banned in the Russian Empire. The bans lasted almost thirty years.
 
 People went on writing in Ukrainian. The main place where it could be printed freely was Lviv, which was then under Austrian rule.
 
 ## The 1920s: people make the authorities reckon with Ukrainian
 
-After the revolution of 1917 Ukraine fought for its independence for several years. Soviet rule, brought from Russia, won, but the villages did not submit and went on resisting. **To hold on, it had to give way and recognise the language of the people.** In 1923 schools were given two years to change to Ukrainian, and officials two years to learn it.
+After the revolution of 1917 Ukraine fought for its independence for several years. Soviet rule, brought from Russia, won, but the villages did not submit and went on resisting. **To hold on, it had to give way and recognise the language of the people.** In 1923 it issued orders: within two years schools had to change to Ukrainian, and officials had to learn it.
 
 The door was open only a little, but Ukrainian culture walked in at its full height. Teachers, writers and publishers set to work, and theatres, newspapers and universities began to speak Ukrainian. In the school year of 1932/33, **88 per cent** of all pupils were in Ukrainian schools.
 
@@ -49,7 +49,40 @@ In ten years the cities themselves changed: more and more people in them called 
 
 <!-- art: city-shares -->
 
-Moscow cut this flowering short. In 1933 it was shut down, and many of those who had made it happen were arrested. It was harshest in the Kuban, a region inside Russia where **two thirds of the people were of Ukrainian descent**: Ukrainian schools and newspapers there were ordered to change to Russian. Speaking your own language in public became dangerous. From 1938 Russian was compulsory in every school.
+Moscow cut this flowering short. It had needed the concession only to hold on to power. As early as 1926 Stalin wrote to the leaders of Ukraine that he saw a danger in the movement for Ukrainian culture: a struggle against Moscow. In 1933 the policy was ended, and many of the people who had created this culture were arrested.
+
+<aside class="story">
+
+### The Executed Renaissance
+
+This is the name (<span lang="uk">«Розстріляне відродження»</span>) for the generation that created the new Ukrainian literature, theatre and art of the 1920s. It comes from an anthology that the literary scholar Yurii Lavrinenko compiled in 1959. In the 1930s the Soviet authorities killed many of these people and sent others to camps or into exile. These are only some of the names.
+
+**Shot in 1937 and 1938:**
+
+- **Les Kurbas**, theatre director, aged 50
+- **Mykola Kulish**, playwright, aged 44
+- **Mykola Zerov**, poet and translator, aged 47
+- **Valerian Pidmohylnyi**, writer, aged 36
+- **Mykhail Semenko**, poet, founder of Ukrainian futurism, aged 44
+- **Maik Yohansen**, poet and linguist, aged 41, the day before his birthday
+- **Mykhailo Boichuk**, painter, aged 54, and his students **Ivan Padalka**, aged 42, and **Vasyl Sedliar**, aged 38
+- **Sofiia Nalepynska-Boichuk**, artist, aged 53
+- **Veronika Cherniakhivska**, poet and translator, aged 38
+
+**Sent to prisons and camps, or into exile:**
+
+- **Liudmyla Starytska-Cherniakhivska**, writer, Veronika’s mother. Died in 1941 on the way to exile in Kazakhstan, in her seventies
+- **Yevhen Pluzhnyk**, poet. Died in 1936 in a camp on the Solovets Islands, aged 37
+- **Serhii Yefremov**, literary scholar. Died in prison in 1939, aged 62
+- **Zinaida Tulub**, writer. Ten years in camps, then exile; could return to Kyiv only in 1955. Died aged 73
+- **Ostap Vyshnia**, humorist. Released from the camps in 1943, died aged 66
+- **Borys Antonenko-Davydovych**, writer. Lost his freedom in 1935, for more than twenty years. Died aged 84
+
+Kurbas, Kulish, Zerov and Pidmohylnyi were killed **on one day, 3 November 1937**, at Sandarmokh in the north of Russia.
+
+</aside>
+
+It was harshest in the Kuban, a region inside Russia where **two thirds of the people were of Ukrainian descent**: Ukrainian schools and newspapers there were ordered to change to Russian. Speaking your own language in public became dangerous. From 1938 Russian was compulsory in every school.
 
 ## School, the factory and new neighbours
 
