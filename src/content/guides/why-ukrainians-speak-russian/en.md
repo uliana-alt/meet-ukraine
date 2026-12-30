@@ -13,11 +13,11 @@ status: draft
 
 ## One family from Kharkiv
 
-Liudmyla Tkachenko's mother came from a village in the north to study in Kharkiv, a big city in the east of Ukraine. She had always spoken Ukrainian, but in the city she was given to understand that this was not done. She should speak “normal”, which meant Russian. Liudmyla's father heard the same. They changed to Russian and spoke it with their three daughters too.
+Liudmyla Tkachenko's mother came from a village in the north to study in Kharkiv, a big city in the east of Ukraine. She had always spoken Ukrainian, but in the city she was told at once that this was “not done” here and that she should speak “normal”, which meant Russian. Liudmyla's father heard the same. They changed to Russian and spoke it with their three daughters too.
 
 In Grandmother's village, people went on speaking Ukrainian.
 
-In 1991 Ukraine became independent, and the parents decided that the whole family would return to its own language. Liudmyla spoke Ukrainian all through her sixth year at school. Her classmates would not have it, and she gave up. She came back to Ukrainian for good as an adult, after 2022. Now she does not change to Russian for anyone, and her husband has followed her.
+In 1991 Ukraine became independent, and the parents decided that the whole family would return to its own language. Liudmyla spoke Ukrainian all through her sixth year at school. Her classmates put her in her place: Ukrainian, really? Where did you come from, so clever? And she went back to Russian. She came back to Ukrainian for good as an adult, after 2022. Now she does not change to Russian for anyone, and her husband has followed her.
 
 **Ukrainian, Russian, Ukrainian again: three generations of one family.** Ukraine is full of families like this. To see why, we need to go back a century and a half.
 
