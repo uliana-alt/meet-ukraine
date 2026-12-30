@@ -137,15 +137,21 @@
 
   & .horizon-sky {
     position: absolute;
-    inset-block-start: 4rem;
-    inset-inline-end: var(--bar);
-    inline-size: min(75%, 19rem);
-    overflow: visible;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
     fill: #fff;
+    pointer-events: none;
+
+    /* Where the aircraft and the satellite fade out, clear of the links */
+    --size: 0.72;
+    --plane-end: 45vw, 105px;
+    --satellite-end: 64vw, 80px;
 
     @media (min-width: 40rem) {
-      inset-block-start: 1rem;
-      inline-size: 26rem;
+      --size: 1;
+      --plane-end: 30vw, 100px;
+      --satellite-end: 70vw, 30px;
     }
 
     & circle {
@@ -153,7 +159,7 @@
     }
 
     & .satellite {
-      transform: translate(300px, 30px);
+      transform: translate(82vw, 100px) scale(var(--size));
       animation: orbit 24s linear infinite;
     }
 
@@ -168,7 +174,7 @@
     }
 
     & .aircraft {
-      transform: translate(130px, 104px);
+      transform: translate(14vw, 150px) scale(var(--size));
       animation: climb 24s linear infinite;
     }
   }
@@ -2878,13 +2884,13 @@
     font-size: 1.125rem;
   }
 
-  /* The map and the list of pronunciations */
   /* A link to an outside source at the end of a part */
   & .proof {
     font-size: 1.125rem;
     text-align: end;
   }
 
+  /* The map and the list of pronunciations */
   & .guide-page {
     padding-block: 10svh 3rem;
 
@@ -3598,9 +3604,14 @@
   }
 
   & .sources {
-    padding-block: 2.5rem var(--space-l);
+    padding-block: 2.5rem 3rem;
 
-    /* On a chapter the list stands in a block of the same name */
+    /* A guide and a card leave their own space below. On a chapter the list
+       stands in a block of the same name. */
+    :is(.guide-page, .card-page) > & {
+      padding-block: 1rem 0;
+    }
+
     & .sources {
       padding-block: 0;
     }
@@ -3707,7 +3718,7 @@
 /* They fly opposite ways and only ever climb, then start again out of sight. */
 @keyframes climb {
   from {
-    transform: translate(-20px, 180px);
+    transform: translate(-2vw, 240px) scale(var(--size));
   }
 
   0%,
@@ -3721,13 +3732,13 @@
   }
 
   to {
-    transform: translate(400px, 10px);
+    transform: translate(var(--plane-end)) scale(var(--size));
   }
 }
 
 @keyframes orbit {
   from {
-    transform: translate(250px, 35px);
+    transform: translate(96vw, 130px) scale(var(--size));
   }
 
   0%,
@@ -3741,6 +3752,6 @@
   }
 
   to {
-    transform: translate(-60px, 0);
+    transform: translate(var(--satellite-end)) scale(var(--size));
   }
 }

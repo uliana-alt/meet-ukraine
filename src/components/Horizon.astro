@@ -4,14 +4,19 @@ import { planePath } from './art/planes';
 import { ear, rows, width } from './art/wheat';
 
 const strips = Array.from({ length: 8 }, (_, i) => i * width);
-const stars = Array.from({ length: 22 }, (_, i) => ({
-  cx: (i * 157 + (i % 5) * 61) % 420,
-  cy: (i * 43 + (i % 3) * 37) % 165,
-  r: 0.8 + (i % 3) * 0.5,
-}));
+/* Across the whole sky, but below the links on the left. */
+const stars = Array.from({ length: 34 }, (_, i) => {
+  const x = (i * 37 + (i % 5) * 11) % 100;
+  const y = (i * 43 + (i % 3) * 37) % 150;
+  return {
+    cx: `${x}%`,
+    cy: x < 60 ? 80 + y / 2 : 15 + y,
+    r: 0.8 + (i % 3) * 0.5,
+  };
+});
 ---
 
-<svg class="horizon-sky" viewBox="0 0 420 170" aria-hidden="true">
+<svg class="horizon-sky" aria-hidden="true">
   {stars.map((star) => (
     <circle {...star} />
   ))}

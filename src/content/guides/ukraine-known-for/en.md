@@ -117,7 +117,11 @@ See for yourself: [Ukraine’s referendum on independence](https://www.csce.gov/
 
 - **The largest country** entirely in Europe
 - **The deepest metro station in Europe**, Arsenalna in Kyiv. It is so deep that the Statue of Liberty would fit inside, pedestal and all
-- **The longest gypsum cave in the world**, Optymistychna
+- **The longest gypsum cave in the world**, Optymistychna, in the Ternopil region. It is more than 260 kilometres long
+- **The greatest load ever lifted by an aircraft**: 253.8 tonnes, carried by Mriya in 2001
+- **The longest cargo ever flown**: two wind turbine blades, 42 metres each, which Mriya took from China to Denmark
+- **The first aeroplane with four engines**, built in 1913 by Igor Sikorsky, from Kyiv
+- **The first kidney transplant from one person to another**, performed in 1933 by the surgeon Yurii Voronyi
 
 <div class="proof">
 
