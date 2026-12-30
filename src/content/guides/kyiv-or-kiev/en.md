@@ -43,7 +43,7 @@ So say Kyiv, and write Kyiv. It is one short word, and to a Ukrainian it says: *
 
 ## The eldest brother's city
 
-The name most likely means “Kyi's city”. An old chronicle tells of three brothers, Kyi, Shchek and Khoryv, and their sister, Lybid. Each brother lived on a hill of his own. Together they founded a city and named it **after the eldest**. Shchek's hill, the chronicler adds, is called Shchekavytsia, and Khoryv's is Khoryvytsia.
+The name most likely means “Kyi's city”. An old chronicle tells of three brothers, Kyi, Shchek and Khoryv, and their sister, Lybid. Each brother lived on a hill of his own. Together they founded a city and named it **after the eldest**. The chronicler adds that two hills are named after the other brothers: Shchekavytsia after Shchek, and Khoryvytsia after Khoryv.
 
 ## Under other names
 

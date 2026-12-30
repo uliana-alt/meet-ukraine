@@ -246,22 +246,25 @@ export async function getCards(locale: string) {
   return inLanguage(items, texts, locale);
 }
 
+/** How many cards the homepage shows. The first ones never change. */
+export const homeCards = { shown: 6, fixed: 3 };
+
 /**
- * The best-known things for the homepage, in the order of `home`. The page
- * with every card is worth a link only when it shows more than these.
+ * The famous things for the homepage, in the order of `home`: those it shows,
+ * and the others, which take turns in the places after the fixed ones. The page
+ * with every card is worth a link only when it shows more than the homepage.
  */
 export async function getHomeCards(locale: string) {
   const all = await getCards(locale);
   const famous = all
-    .filter(({ shared }) => shared.data.after && shared.data.kind === 'famous')
+    .filter(({ shared }) => shared.data.kind === 'famous')
     .sort((a, b) => (a.shared.data.home ?? 99) - (b.shared.data.home ?? 99));
-  const others = famous.filter(({ shared }) => !shared.data.home);
-  // One or two do not need a page of their own, as in the first weeks after the launch.
-  const shown =
-    others.length > 2
-      ? famous.filter((card) => !others.includes(card))
-      : famous;
-  return { shown, hasMore: all.length > shown.length };
+  const shown = famous.slice(0, homeCards.shown);
+  return {
+    shown,
+    others: famous.slice(homeCards.shown),
+    hasMore: all.length > shown.length,
+  };
 }
 
 /** Guides to show in one language, in order. */

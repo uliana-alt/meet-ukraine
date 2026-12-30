@@ -106,7 +106,7 @@ export const collections = {
       kind: z.enum(['famous', 'person', 'story']).default('famous'),
       /** The guide that leads to this card. The card links back to it. */
       guide: reference('guides').optional(),
-      /** Its place among the cards the homepage shows first. The others are folded. */
+      /** Its place among the cards the homepage shows first. The others take turns. */
       home: z.int().positive().optional(),
       tags: z.array(z.enum(cardTags)).min(1),
       photo: reference('photos').optional(),

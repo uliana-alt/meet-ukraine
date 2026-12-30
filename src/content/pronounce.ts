@@ -55,6 +55,8 @@ export function createPronouncer(entries: Pronunciation[]) {
           if (words.every((word) => seen.has(word))) return match;
           words.forEach((word) => seen.add(word));
           const say = words.map((word) => sounds.get(word)).join(' ');
+          // “Shchek (SHCHEK)” would tell the reader nothing.
+          if (key(say) === words.join(' ')) return match;
           return `${match} <span class="say">(${say})</span>`;
         });
       }

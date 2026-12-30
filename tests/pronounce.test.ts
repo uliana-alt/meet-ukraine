@@ -73,3 +73,8 @@ test('a first name is left alone when another surname follows it', () => {
     'Jan Koum <span class="say">(yahn KOOM)</span>',
   );
 });
+
+test('a name that is said as it is written gets no note', () => {
+  const page = createPronouncer([{ word: 'Shchek', say: 'SHCHEK' }]);
+  assert.equal(page.inText('Kyi, Shchek'), 'Kyi, Shchek');
+});

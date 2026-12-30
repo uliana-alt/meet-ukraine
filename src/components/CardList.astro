@@ -1,28 +1,45 @@
 ---
 import { getRelativeLocaleUrl } from 'astro:i18n';
-import type { Card, getPronouncer } from '../content';
+import { getPronouncer, type Card } from '../content';
 import CardTags from './CardTags.astro';
 
 /** Cards as a list of titles, each with its tags and one sentence. */
 interface Props {
   cards: Card[];
+  /** Cards that wait, hidden, for their turn. */
+  others?: Card[];
   locale: string;
   say: Awaited<ReturnType<typeof getPronouncer>>;
 }
 
-const { cards, locale, say } = Astro.props;
+const { cards, others = [], locale, say } = Astro.props;
+const items = [
+  ...cards.map((card) => ({
+    card,
+    html: say.inText(card.text.data.description),
+    waits: false,
+  })),
+  // Each of these may be the only one to show a name, so it says it itself.
+  ...(await Promise.all(
+    others.map(async (card) => ({
+      card,
+      html: (await getPronouncer(locale)).inText(card.text.data.description),
+      waits: true,
+    })),
+  )),
+];
 ---
 
 <ul role="list">
-  {cards.map(({ slug, text, shared }) => (
-    <li>
+  {items.map(({ card: { slug, text, shared }, html, waits }) => (
+    <li hidden={waits}>
       <CardTags tags={shared.data.tags} locale={locale} />
       <h3>
         <a href={getRelativeLocaleUrl(locale, `cards/${slug}`)}>
           {text.data.title}
         </a>
       </h3>
-      <p set:html={say.inText(text.data.description)} />
+      <p set:html={html} />
     </li>
   ))}
 </ul>

@@ -9,6 +9,7 @@ import {
   getChapters,
   getGuides,
   getHomeCards,
+  homeCards,
   getPlaces,
   getPronouncer,
   getPronunciation,
@@ -26,7 +27,7 @@ const chapters = (await getChapters(locale)).filter(
 );
 // The first chapter is where the map at the top leads. The others are tiles.
 const [first, ...tiles] = chapters;
-const { shown, hasMore } = await getHomeCards(locale);
+const { shown, others, hasMore } = await getHomeCards(locale);
 const say = await getPronouncer(locale);
 // In page order, because only the first appearance gets a pronunciation.
 const aboutHtml = say.inText(t('home.about'));
@@ -105,7 +106,24 @@ const guides = [
     <section class="cards" aria-labelledby="cards">
       <h2 id="cards">{t('card.famous')}</h2>
       <p class="lead">{t('home.cards')}</p>
-      <CardList cards={shown} locale={locale} say={say} />
+      <CardList cards={shown} others={others} locale={locale} say={say} />
+      {others.length > 0 && <script
+        is:inline
+        define:vars={{ fixed: homeCards.fixed }}
+      >
+        // Other cards on every visit, chosen before the list is drawn
+        const list = document.querySelector('.cards > ul');
+        const turns = [...list.children].slice(fixed);
+        const places = turns.filter((card) => !card.hidden).length;
+        for (let i = turns.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [turns[i], turns[j]] = [turns[j], turns[i]];
+        }
+        turns.forEach((card, i) => {
+          card.hidden = i >= places;
+          list.append(card);
+        });
+      </script>}
       {hasMore && (
         <p class="all">
           <a class="start" href={getRelativeLocaleUrl(locale, 'cards')}>
