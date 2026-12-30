@@ -1,9 +1,9 @@
 ---
 title: 'Mriya'
-description: 'The longest aeroplane in history was built in Kyiv. It lifted the greatest load ever flown, and it drew crowds wherever it landed.'
+description: 'The longest aeroplane in history was built in Kyiv. There was only one, it lifted the greatest load ever flown, and it drew crowds wherever it landed.'
 search:
   title: 'An-225 Mriya: the longest aeroplane in history and its records'
-intro: 'Mriya, or the An-225, is the longest aeroplane in history, and it lifted the greatest load that any aircraft has ever carried. It was created in Kyiv, the capital of Ukraine, and given a Ukrainian name that means “dream”: something you want with all your heart. It set about 240 world records and carried things that nobody else could take. Wherever it landed, people gathered to look at it.'
+intro: 'Mriya, or the An-225, is the longest aeroplane in history, and it lifted the greatest load that any aircraft has ever carried. **There was only one in the world.** It was created in Kyiv, the capital of Ukraine, and given a Ukrainian name that means “dream”: something you want with all your heart. It set about 240 world records and carried things that nobody else could take. Wherever it landed, people gathered to look at it.'
 status: ready
 ---
 
@@ -56,7 +56,7 @@ In 2016 Mriya flew to Perth, in Australia. About fifteen thousand people stood a
 
 <!-- photos: mriya-perth -->
 
-Standing beside Mriya, you could easily feel what people are capable of. It was imagined, built and taught to fly in Kyiv, and nobody has ever made another.
+Standing beside Mriya, you could easily feel what people are capable of. It was imagined, built and taught to fly in Kyiv, and it was one of a kind: **no other Mriya ever took to the air**.
 
 In 2022 Russia deliberately destroyed the aeroplane, but **its records and people's love for it can never be destroyed**.
 
