@@ -27,7 +27,7 @@ const cracks = [0, 2, 5, 11, 13, 16, 19, 22].map((from, i) => {
   const [x, y] = hole[from]!;
   const angle = Math.atan2(y - 305, x - 500);
   const points: Point[] = [[x, y]];
-  for (let step = 1; step <= 18; step++) {
+  for (let step = 1; step <= 48; step++) {
     const turn = angle + (random(i * 23 + step) - 0.5) * 1.5;
     const [px, py] = points.at(-1)!;
     points.push([px + Math.cos(turn) * 48, py + Math.sin(turn) * 40]);
@@ -104,23 +104,22 @@ const blossoms = [
   { x: 562, y: 150, size: 1, at: 0.36 },
   ...plants.map(({ end: [x, y], at }) => ({ x, y, size: 0.62, at: at + 0.32 })),
 ];
+/** The wall is wider than the picture: a wide screen simply shows more of it. */
+const edges = Array.from({ length: 10 }, (_, i) => -2250 + i * 500);
+const joints = `${edges.map((x) => `M${x} 0V600`).join('')}M-2000 300H3000`;
+const slabs = edges
+  .map((x, i) => `M${x} ${i % 2 ? 0 : 300}h500v300h-500Z`)
+  .join('');
+const bolts = edges.flatMap((x) => [x + 60, x + 250, x + 440]);
 const petals = Array.from({ length: 10 }, (_, i) => i * 36);
 ---
 
-<svg
-  class="art art-yi"
-  viewBox="-400 0 1800 600"
-  preserveAspectRatio="xMidYMid slice"
-  aria-hidden="true"
->
+<svg class="art art-yi" viewBox="0 0 1000 600" aria-hidden="true">
   <g>
-    <rect class="wall" x="-400" width="1800" height="600"></rect>
-    <path class="slab" d="M-246 0H246V296H-246ZM754 304H1246V600H754Z"></path>
-    <path
-      class="joint"
-      d="M-250 0V600M250 0V600M750 0V600M1250 0V600M-400 300H1400"
-    ></path>
-    {[-330, -190, 0, 190, 310, 690, 810, 1000, 1190, 1330].flatMap((x) =>
+    <rect class="wall" x="-2000" width="5000" height="600"></rect>
+    <path class="slab" d={slabs}></path>
+    <path class="joint" d={joints}></path>
+    {bolts.flatMap((x) =>
       [60, 240, 360, 540].map((y) => (
         <circle class="hole" cx={x} cy={y} r="5" />
       )),

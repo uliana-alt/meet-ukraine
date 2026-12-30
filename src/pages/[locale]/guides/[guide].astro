@@ -73,8 +73,8 @@ const { art } = guide.shared.data;
   available={guide.available}
   draft={status === 'draft'}
 >
+  {art === 'yi' && <Art name={art} locale={locale} />}
   <article class="wrap guide-page">
-    {art === 'yi' && <Art name={art} locale={locale} />}
     <h1>{title}</h1>
     <Intro html={introHtml} />
     {art && art !== 'yi' && <Art name={art} locale={locale} />}

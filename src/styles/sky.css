@@ -3120,22 +3120,20 @@
     }
   }
 
+  /* A drawing from edge to edge above the title, low enough to keep the title on the first screen */
+  & .art-yi:has(+ .guide-page) {
+    aspect-ratio: auto;
+    block-size: min(60vw, clamp(14rem, 46svh, 28rem));
+    border-radius: 0;
+
+    & + .guide-page {
+      padding-block-start: 2rem;
+    }
+  }
+
   /* The map and the list of pronunciations */
   & .guide-page {
     padding-block: 10svh 3rem;
-
-    /* A drawing above the title stays low, so that the title is on the first screen */
-    &:has(> .art-yi:first-child) {
-      padding-block-start: 1.5rem;
-    }
-
-    & > .art-yi.art-yi {
-      margin-block-end: 2rem;
-
-      @media (width >= 48rem) {
-        aspect-ratio: 3 / 1;
-      }
-    }
 
     & h1 {
       margin-block: 0 0.4em;
