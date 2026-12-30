@@ -68,7 +68,12 @@ const longestWord = Math.max(...title.split(/\s/).map((word) => word.length));
     </div>
     {photo && (
       <div class="wrap card-photo">
-        <Photo slug={photo.id} locale={locale} priority />
+        <Photo
+          slug={photo.id}
+          locale={locale}
+          priority
+          sizes="min(100vw, 24rem)"
+        />
       </div>
     )}
     {/* With photos in the text, most drawings stay on the homepage only */}

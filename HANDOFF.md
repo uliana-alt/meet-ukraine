@@ -59,7 +59,7 @@ If two files disagree, `CLAUDE.md` wins.
 - [x] The owner confirmed the facts of the first 17 pages and of the homepage records on 29 December 2026. The facts of later pages are still `verified: false`
 - [x] The 17 pages are translated into English, checked against the Ukrainian by a separate review, and corrected (29 December 2026)
 - [ ] `cards/prozorro`, written on 30 December 2026 at the owner’s request: the owner has not read it yet. It is a draft and in no publishing group, so it stays hidden. Not yet found: a free photo, and the stress of Sokolovskyi for the pronunciation
-- [ ] For now work only on pages that are already published, not on hidden drafts (owner, 30 December 2026). The owner reads the English texts. Approved so far: `overview`, `democracy`, `land`, `science` (29 December 2026), `space`, `air`, `digital`, `art`, `kyiv`, guides `ukraine-known-for` and `kyiv-or-kiev`, the homepage, cards `mriya`, `shchedryk`, `whatsapp`, `snapchat-masks` and `black-square` (30 December 2026). The owner decided to publish the others as they are and polish them later
+- [ ] For now work only on pages that are already published, not on hidden drafts (owner, 30 December 2026). The owner reads the English texts. Approved so far: `overview`, `democracy`, `land`, `science` (29 December 2026), `space`, `air`, `digital`, `art`, `kyiv`, guides `ukraine-known-for` and `kyiv-or-kiev`, the homepage, cards `mriya`, `shchedryk`, `whatsapp`, `snapchat-masks`, `black-square` and `golda-meir`, and the Ukrainian homepage (30 December 2026). **Every published page is now approved**. The owner decided to publish the others as they are and polish them later
 - [ ] Seven new cards “Was … Russian or Ukrainian?” are drafts (30 December 2026): the owner reads them, then they get `ready` and a date in `schedule.ts`
 - [x] Copyright of the works by Archipenko, Bilokur and Prymachenko in `art`: on 29 December 2026 the owner decided to accept the risk and keep them. If a rights holder objects, take the work out at once
 - [x] `kondratiuk-book`: the book names its publisher, the Ukrainian Engineers’ Society of America, New York, 1972, and no cover artist. The publisher is now credited
@@ -242,6 +242,7 @@ All of these are first drafts for the owner to read, with sources in `../meet-uk
 1. The owner's list above.
 2. At launch: connect the domain to GitHub Pages with the Cloudflare proxy off, wait for GitHub's certificate, then turn the proxy on with SSL set to Full. Check that visits are counted once, that visitors from the EU are not excluded (Web Analytics, Manage site).
 3. Recordings for the pronunciation list, which need a Ukrainian speaker.
+4. Idea for later (owner, 30 December 2026): Kahoot trivia quizzes about Ukraine, made from the facts on the pages. Before building, check whether an embedded quiz sets cookies: if it does, link to the quiz on Kahoot instead, because the site uses no cookies.
 
 Before launch: set `indexable` to `true` in `site.config.ts`, and get the owner's approval to deploy.
 
