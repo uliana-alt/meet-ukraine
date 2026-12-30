@@ -9,16 +9,64 @@ interface Props {
 
 const { slugs, locale } = Astro.props;
 const facts = await Promise.all(slugs.map((slug) => getFact(slug, locale)));
-const points = facts.map(({ value, text }) => {
+const years = facts.map(({ value, text }) => {
   if (value.type !== 'date') throw new Error('A timeline needs dates');
-  return { year: String(value.value).slice(0, 4), label: text.label };
+  return { year: Number(String(value.value).slice(0, 4)), label: text.label };
 });
+
+/** The line is drawn to scale. On a narrow screen it runs down the page, and labels that
+    would collide move down and are joined to their dots. Lengths are in rem. */
+const length = 36;
+const labelHeight = 5.1;
+
+/** On a wide screen labels stand under the line, or above it where there is no room.
+    Widths are shares of the line. */
+const widthBelow = 0.13;
+const widthAbove = 0.25;
+
+const first = years[0]?.year ?? 0;
+const span = Math.max((years.at(-1)?.year ?? 0) - first, 1);
+
+let down = 0;
+let freeBelow = 0;
+const points = years.map(({ year, label }) => {
+  const at = (year - first) / span;
+  const top = Math.max(at * length, down);
+  down = top + labelHeight;
+  const above = at > 0 && at < 1 && at < freeBelow;
+  if (!above) freeBelow = at + widthBelow;
+  return { year, label, at, top, lane: above ? 1 : 0 };
+});
+// Of two neighbours above the line, the earlier one stands higher
+points
+  .filter(({ lane }) => lane > 0)
+  .reverse()
+  .reduce<(typeof points)[number] | undefined>((next, point) => {
+    if (next && next.at < point.at + widthAbove) point.lane = next.lane + 1;
+    return point;
+  }, undefined);
+const lanes = Math.max(0, ...points.map(({ lane }) => lane));
+const height = Math.max(length, points.at(-1)?.top ?? 0) + labelHeight;
 ---
 
 {points.length > 0 && (
-  <ol class="timeline" role="list">
-    {points.map(({ year, label }) => (
-      <li>
+  <ol
+    class="timeline"
+    role="list"
+    style={`--length: ${length}rem; --height: ${height}rem; --lanes: ${lanes}`}
+  >
+    {points.map(({ year, label, at, top, lane }) => (
+      <li
+        class:list={{ above: lane > 0, last: at === 1 }}
+        style={`--at: ${at.toFixed(4)}; --top: ${top.toFixed(2)}rem; --lane: ${lane}`}
+      >
+        <svg
+          viewBox={`0 0 3 ${length}`}
+          aria-hidden="true"
+          style={`inset-block-start: ${(-top).toFixed(2)}rem`}
+        >
+          <path d={`M0 ${(at * length).toFixed(2)}L2.6 ${top.toFixed(2)}`} />
+        </svg>
         <strong>{year}</strong>
         <span>{label}</span>
       </li>

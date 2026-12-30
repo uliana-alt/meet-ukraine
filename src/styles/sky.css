@@ -2282,36 +2282,62 @@
     }
   }
 
-  /* Years on a line: across the page, or down it on a narrow screen */
+  /* Years on a line drawn to scale: across the page, or down it on a narrow screen */
   & .timeline {
-    display: grid;
-    margin-block: 2.5rem 2rem;
+    --line: #5b8fd6;
+
+    position: relative;
+    block-size: var(--height);
+    margin-block: 3rem 2rem;
     padding: 0;
     list-style: none;
 
-    & li {
-      display: grid;
-      position: relative;
-      align-content: start;
-      gap: 0.3rem;
-      padding: 0 0 1.75rem 2rem;
-      border-inline-start: 3px solid #5b8fd6;
-      line-height: 1.35;
+    &::before {
+      position: absolute;
+      inset-block-start: 0.9rem;
+      inset-inline-start: 0.5rem;
+      inline-size: 3px;
+      block-size: var(--length);
+      background: var(--line);
+      content: '';
     }
 
-    & li:last-child {
-      padding-block-end: 0;
+    & li {
+      position: absolute;
+      inset-block-start: var(--top);
+      inset-inline: 0;
+      margin: 0;
+      padding-inline-start: 4rem;
+      line-height: 1.35;
     }
 
     & li::before {
       position: absolute;
-      inset-block-start: 0.35rem;
-      inset-inline-start: calc(-0.625rem - 1.5px);
-      inline-size: 1.25rem;
-      block-size: 1.25rem;
+      inset-block-start: calc(var(--at) * var(--length) - var(--top) + 0.4rem);
+      inset-inline-start: calc(0.5rem + 1.5px - 0.5rem);
+      inline-size: 1rem;
+      block-size: 1rem;
+      z-index: 1;
       border-radius: 50%;
       background: var(--sun);
       content: '';
+    }
+
+    & svg {
+      position: absolute;
+      inset-inline-start: calc(0.5rem + 1.5px);
+      inline-size: 3rem;
+      block-size: var(--length);
+      margin-block-start: 0.9rem;
+      overflow: visible;
+      fill: none;
+      stroke: var(--line);
+      stroke-width: 0.08;
+    }
+
+    & strong,
+    & span {
+      display: block;
     }
 
     & strong {
@@ -2324,20 +2350,56 @@
       font-size: 1.0625rem;
     }
 
-    @media (width >= 60rem) {
-      grid-auto-columns: 1fr;
-      grid-auto-flow: column;
+    @media (width >= 64rem) {
+      --floor: 6rem;
+      --axis: calc(var(--lanes) * var(--floor) + 1rem);
 
-      & li,
-      & li:last-child {
-        padding: 1.5rem 0.9rem 0 0;
-        border-block-start: 3px solid #5b8fd6;
-        border-inline-start: 0;
+      block-size: calc(var(--axis) + 8rem);
+
+      &::before {
+        inset-block-start: calc(var(--axis) - 1.5px);
+        inset-inline-start: 0;
+        inline-size: 100%;
+        block-size: 3px;
+      }
+
+      & svg {
+        display: none;
+      }
+
+      & li {
+        inset-block-start: calc(var(--axis) + 1.25rem);
+        inset-inline: calc(var(--at) * 100%) auto;
+        inline-size: 13%;
+        padding: 0;
       }
 
       & li::before {
-        inset-block-start: calc(-0.625rem - 1.5px);
-        inset-inline-start: 0;
+        inset-block-start: -1.75rem;
+        inset-inline-start: -0.5rem;
+      }
+
+      /* Labels above the line stand on a thin stem */
+      & li.above {
+        inset-block-start: calc(var(--axis) - var(--lane) * var(--floor));
+        inline-size: 25%;
+        block-size: calc(var(--lane) * var(--floor));
+        padding-inline-start: 0.75rem;
+        border-inline-start: 2px solid var(--line);
+      }
+
+      & li.above::before {
+        inset-block: auto -0.5rem;
+        inset-inline-start: calc(-0.5rem - 1px);
+      }
+
+      & li.last {
+        inset-inline: auto 0;
+        text-align: end;
+      }
+
+      & li.last::before {
+        inset-inline: auto -0.5rem;
       }
     }
   }
