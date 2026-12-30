@@ -2,7 +2,7 @@
 
 Start here if you are taking over the project. This page says where things stand and what is not obvious from the code. **Last updated: 26 December 2026.**
 
-**Approved in Ukrainian by the owner (30 December 2026):** the guide `ukrainian-language` (“How the Ukrainian language survived”) and the short card `why-ukrainians-speak-russian`, which leads to it. The English has been polished to match and waits for the owner's reading (the English card is approved). Both are `ready` and were published on 30 December 2026, as the owner asked. What is still weakly sourced stands at the top of `../meet-ukraine-sources/language.md`. Tone set by the owner: not a list of wrongs, and no blame for people who speak Russian.
+**Approved by the owner in both languages (30 December 2026):** the guide `ukrainian-language` (“How the Ukrainian language survived”) and the short card `why-ukrainians-speak-russian`, which leads to it. Both are `ready` and were published on 30 December 2026, as the owner asked. What is still weakly sourced stands at the top of `../meet-ukraine-sources/language.md`. Tone set by the owner: not a list of wrongs, and no blame for people who speak Russian.
 
 ## Read in this order
 
