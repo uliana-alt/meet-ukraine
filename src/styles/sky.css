@@ -3216,6 +3216,15 @@
       background: var(--wheat);
     }
 
+    /* One person's or family's story, quieter than the yellow notes */
+    & aside.story {
+      background: rgb(255 255 255 / 55%);
+    }
+
+    & aside > h2:first-child {
+      margin-block-start: 0;
+    }
+
     & aside h3 {
       margin-block: 0 0.4em;
       font-family: var(--font-heading);

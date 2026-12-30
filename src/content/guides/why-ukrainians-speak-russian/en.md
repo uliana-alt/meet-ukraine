@@ -11,6 +11,8 @@ intro: |
 status: draft
 ---
 
+<aside class="story">
+
 ## One family from Kharkiv
 
 Liudmyla Tkachenko's mother came from a village in the north to study in Kharkiv, a big city in the east of Ukraine. She had always spoken Ukrainian, but in the city she was told at once that this was “not done” here and that she should speak “normal”, which meant Russian. Liudmyla's father heard the same. They changed to Russian and spoke it with their three daughters too.
@@ -19,15 +21,19 @@ In Grandmother's village, people went on speaking Ukrainian.
 
 In 1991 Ukraine became independent, and the parents decided that the whole family would return to its own language. Liudmyla spoke Ukrainian all through her sixth year at school. Her classmates put her in her place: Ukrainian, really? Where did you come from, so clever? And she went back to Russian. She came back to Ukrainian for good as an adult, after 2022. Now she does not change to Russian for anyone, and her husband has followed her.
 
-**Ukrainian, Russian, Ukrainian again: three generations of one family.** Ukraine is full of families like this. To see why, we need to go back a century and a half.
+**Ukrainian, Russian, Ukrainian again: three generations of one family.**
+
+</aside>
+
+Ukraine is full of families like this. To see why, we need to go back a century and a half.
 
 ## The language an empire feared
 
-In the nineteenth century most of Ukraine belonged to the Russian Empire. Millions of people here spoke Ukrainian, and great literature was already being written in it. The authorities saw a threat: **a people with its own books may want its own state**.
+In the nineteenth century most of Ukraine was under the rule of the Russian Empire. Millions of people here spoke Ukrainian, and great literature was already being written in it. The authorities saw a threat: **a people with its own books may want its own state**.
 
 In 1863 the interior minister, Valuev, ordered a halt to the printing of Ukrainian textbooks, religious books and books for ordinary people. In 1876 Tsar Alexander II went further. He banned bringing in Ukrainian books from abroad, staging plays in Ukrainian and teaching in it at school. The decree was not repealed until 1907.
 
-People went on writing in Ukrainian. The main place where it could be printed freely was Lviv, which then belonged to Austria.
+People went on writing in Ukrainian. The main place where it could be printed freely was Lviv, which was then under Austrian rule.
 
 ## Why the west is different
 
