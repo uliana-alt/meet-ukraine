@@ -141,9 +141,11 @@ const measure = `(async () => {
     return { title: e.textContent.trim(), gap: above.length ? Math.round(box.top - Math.max(...above.map((o) => o.box.bottom))) : 0 };
   });
   const name = (e) => e.tagName.toLowerCase() + ' “' + (e.alt ?? e.textContent).trim().replace(/\\s+/g, ' ').slice(0, 50) + '”';
+  // On a computer a full-width photo may reach behind the scroll bar. Phones have none.
+  const spare = screen.width > 600 ? 16 : 1;
   const outside = [...document.querySelectorAll('h1, h2, h3, p, li, table, blockquote, figcaption')]
     .filter((e) => !e.closest('svg, .visually-hidden') && e.getBoundingClientRect().width > 1)
-    .filter((e) => { const box = e.getBoundingClientRect(); return box.right > screen.width + 1 || box.left < -1; })
+    .filter((e) => { const box = e.getBoundingClientRect(); return box.right > screen.width + spare || box.left < -spare; })
     .map(name);
   const { violations } = await axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'] });
   const mistakes = violations.map((v) => v.id + ': ' + v.help + ' (' + v.nodes.length + '×, ' + v.nodes[0].target.join(' ') + ')');
