@@ -20,6 +20,6 @@ No. In Ireland most people speak English at home, and that has not made them Eng
 
 ## What is changing now
 
-As late as 2020 a quarter of people spoke Russian at home. In five years that share has almost halved: many families have decided to speak Ukrainian, though it is not easy.
+As late as 2020 a quarter of people spoke Russian at home. In five years that share has almost halved: many families have decided to speak Ukrainian, hard as it is for an adult to change the language of everyday life.
 
 Who banned Ukrainian, who saved it, and why did the west of the country keep it best? Read the long story: [How the Ukrainian language survived](../../guides/ukrainian-language/).
