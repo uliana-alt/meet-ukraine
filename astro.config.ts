@@ -2,6 +2,7 @@ import sitemap from '@astrojs/sitemap';
 import { defineConfig, fontProviders } from 'astro/config';
 import trailingSlash from './integrations/trailing-slash';
 import translations from './integrations/translations';
+import unusedImages from './integrations/unused-images';
 import { siteConfig } from './site.config';
 import { activeLocales, defaultLocale, locales } from './src/i18n/locales';
 
@@ -79,6 +80,7 @@ export default defineConfig({
   integrations: [
     trailingSlash(),
     translations(locales, defaultLocale),
+    unusedImages(),
     sitemap({
       // The root page only redirects.
       filter: (page) => page !== rootPage,

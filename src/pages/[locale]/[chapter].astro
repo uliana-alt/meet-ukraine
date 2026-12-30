@@ -102,7 +102,16 @@ const shownFacts = (art: string | undefined, facts: { id: string }[]) =>
         {gallery.length > 0 && (
           <div class="gallery">
             {gallery.map(({ id }) => (
-              <Photo slug={id} locale={locale} priority />
+              <Photo
+                slug={id}
+                locale={locale}
+                priority
+                sizes={
+                  gallery.length > 1
+                    ? '(min-width: 48rem) 28vw, 70vw'
+                    : undefined
+                }
+              />
             ))}
           </div>
         )}

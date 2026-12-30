@@ -9,13 +9,24 @@ interface Props {
   locale: string;
   /** Set for the photo visible first on a page, so it loads at once. */
   priority?: boolean;
+  /** How wide the photo is shown, if not over the full screen or in the column. */
+  sizes?: string;
 }
 
-const { slug, locale, priority = false } = Astro.props;
+const { slug, locale, priority = false, sizes } = Astro.props;
 const t = useTranslations(locale);
 const photo = await getPhoto(slug, locale);
 if (photo.kind === 'placeholder' && !siteConfig.includeDrafts)
   throw new Error(`Photo "${slug}" is still a placeholder`);
+/** The widest a photo is shown in a column of text, 56rem. */
+const column = 896;
+const shown = photo.kind === 'photo' ? (photo.maxWidth ?? column) : column;
+/** For ordinary screens and for sharp ones, which need twice as many pixels. */
+const widths = priority
+  ? [480, 960, 1600, 2400]
+  : [...new Set([480, 960, shown, shown * 2])]
+      .filter((width) => width <= shown * 2)
+      .sort((a, b) => a - b);
 const named = photo.kind === 'photo' ? photo.author : '';
 const author = named === 'unknown' ? t('photo.unknownAuthor') : named;
 /** The words around the source, which is a link. */
@@ -37,9 +48,10 @@ const [creditStart, creditEnd] = t(
     <Picture
       src={photo.file}
       alt={photo.text.alt}
-      formats={['avif', 'webp']}
-      widths={[480, 960, 1600, 2400]}
-      sizes="100vw"
+      formats={['avif']}
+      fallbackFormat="webp"
+      widths={widths}
+      sizes={sizes ?? (priority ? '100vw' : `min(100vw, ${shown}px)`)}
       loading={priority ? 'eager' : 'lazy'}
       fetchpriority={priority ? 'high' : 'auto'}
     />
