@@ -26,6 +26,10 @@ const spaces: [before: string, after: string][] = [
   [`${start}(?:${months})`, `(?=\\d{1,2}${end})`],
   // “Boeing 747”, but not “In 1989”
   ['\\p{Lu}\\p{L}{3,}', `(?=\\d{1,3}(?![\\d.,]\\d|\\d))`],
+  // “Airbus A320neo”
+  ['\\p{Lu}\\p{L}{3,}', '(?=\\p{Lu}\\d)'],
+  // “Length, m” at the head of a column
+  ['\\p{L},', '(?=(?:km²?|m²?|kg|t|ha|км²?|м²?|кг|т|га)\\s*$)'],
   // “Louis XIV”. A single I is left out: in English it is also a word.
   ['\\p{L}', `(?=[IVX]{2,}${end})`],
   // “W. Smith”, «Т. Шевченко»

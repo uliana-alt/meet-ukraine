@@ -886,6 +886,23 @@
     padding-inline: 0.6em;
   }
 
+  /* Five columns of numbers fit on a phone only when they stand closer */
+  @media (max-width: 40rem) {
+    &
+      :is(.part, .guide-page, .card-page)
+      table:has(td:nth-child(5)):has(td:first-child > strong)
+      :is(th, td) {
+      padding-inline: 0.25em;
+    }
+
+    &
+      :is(.part, .guide-page, .card-page)
+      table:has(td:nth-child(5))
+      :is(th, td):not(:first-child) {
+      padding-inline-start: 0.25em;
+    }
+  }
+
   & :is(.part, .guide-page, .card-page) th {
     font-size: 0.85em;
     font-weight: 400;

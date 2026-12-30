@@ -20,6 +20,9 @@ test('numbers stay with what they count', () => {
     shown('a Boeing 747 and Louis XIV'),
     'a Boeing_747 and Louis_XIV',
   );
+  assert.equal(shown('Airbus A320neo'), 'Airbus_A320neo');
+  assert.equal(shown('<th>Length, m</th>'), '<th>Length,_m</th>');
+  assert.equal(shown('<th>маса, т</th>'), '<th>маса,_т</th>');
 });
 
 test('in English headings short words stay with the next word', () => {
