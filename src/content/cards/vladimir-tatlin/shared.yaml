@@ -1,0 +1,17 @@
+after: art
+kind: person
+tags: [art]
+album: [tatlin]
+sources:
+  - title: 'Tatlin: Materials as art'
+    publisher: 'The Ukrainian Week'
+    url: https://ukrainianweek.com/tatlin-materials-as-art/
+    accessed: 2026-12-30
+  - title: 'Tatlin, Vladimir'
+    publisher: 'Encyclopedia of Ukraine'
+    url: https://www.encyclopediaofukraine.com/pages%5CT%5CA%5CTatlinVladimir.htm
+    accessed: 2026-12-30
+  - title: 'Vladimir Tatlin’s Ukraine Dreaming'
+    publisher: 'Hyperallergic'
+    url: https://hyperallergic.com/vladimir-tatlin-ukraine-dreaming/
+    accessed: 2026-12-30

@@ -63,6 +63,8 @@ Its block of records: everything where Ukraine is the first, the largest, the de
 
 Cards carry a tag at the top, such as “Ukrainian engineering”. A tag must be true of the story: a person who left as a child is “Born in Ukraine”.
 
+Cards that answer “Was … Russian or Ukrainian?” about artists people search for (owner, 30 December 2026): `ilya-repin`, `kazimir-malevich`, `ivan-aivazovsky`, `arkhip-kuindzhi`, `vladimir-tatlin`, `alexandra-exter`, `zinaida-serebriakova`. Each says, in its own words, that Russia claimed Ukrainian heritage while it ruled Ukraine, as empires often do with their colonies. Never repeat sentences between these cards or from `art`: search engines drop copies.
+
 Guides: short pages that answer what people type into search engines, such as “What is Ukraine known for?” (asked for by the owner in December 2026). They lead to the chapters.
 
 The guide `ukraine-in-rankings` holds world rankings, each beside the places of countries readers know. `overview` only links to it, to stay short (owner, December 2026).

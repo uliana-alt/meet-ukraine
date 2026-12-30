@@ -1,0 +1,8 @@
+kind: photo
+file: ./photo.jpg
+author: 'Ілля Ріпин'
+source: Wikimedia Commons
+sourceUrl: 'https://commons.wikimedia.org/wiki/File:Kuindzhi_by_Repin.jpg'
+licence: Public domain
+maxWidth: 480
+artwork: true
