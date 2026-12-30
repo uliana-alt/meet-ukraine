@@ -1,7 +1,7 @@
 ---
 import { useTranslations } from '../../i18n';
 
-/** The share of Ukrainians in four cities before and after the 1920s, as pairs of bars. */
+/** The share of Ukrainians in four cities before and after the 1920s: one rising line for each city. */
 interface Props {
   locale: string;
 }
@@ -9,31 +9,47 @@ interface Props {
 const { locale } = Astro.props;
 const t = useTranslations(locale);
 const percent = new Intl.NumberFormat(locale, { style: 'percent' });
-/** Source: “Ukrainization”, Internet Encyclopedia of Ukraine. The largest share of 1933 first. */
+/** Source: “Ukrainization”, Internet Encyclopedia of Ukraine. `shift` keeps two close labels apart. */
 const cities = [
-  { key: 'ages.kharkiv', shares: { 1923: 38, 1933: 50 } },
-  { key: 'ages.dnipro', shares: { 1923: 16, 1933: 48 } },
-  { key: 'ages.kyiv', shares: { 1923: 27, 1933: 42 } },
-  { key: 'ages.odesa', shares: { 1923: 7, 1933: 17 } },
+  { key: 'ages.kharkiv', from: 38, to: 50, shift: -6 },
+  { key: 'ages.dnipro', from: 16, to: 48, shift: 8 },
+  { key: 'ages.kyiv', from: 27, to: 42, shift: 0 },
+  { key: 'ages.odesa', from: 7, to: 17, shift: 0 },
 ] as const;
-/** The longest bar, in percent, takes the whole width. */
-const longest = 50;
+const start = 85;
+const end = 410;
+const y = (share: number) => 530 - share * 9;
 ---
 
 <figure class="art art-city-shares">
   <figcaption>{t('cityShares.title')}</figcaption>
-  <ul role="list">
-    {cities.map(({ key, shares }) => (
+  <svg viewBox="0 0 620 500" aria-hidden="true">
+    <text x={start} y="28" text-anchor="middle">
+      1923
+    </text>
+    <text x={end} y="28" text-anchor="middle">
+      1933
+    </text>
+    <path class="axis" d={`M${start} 45V485M${end} 45V485`}></path>
+    {cities.map(({ key, from, to, shift }) => (
+      <g>
+        <path d={`M${start} ${y(from)}L${end} ${y(to)}`} />
+        <circle cx={start} cy={y(from)} r="7" />
+        <circle cx={end} cy={y(to)} r="7" />
+        <text x={start - 16} y={y(from) + 9} text-anchor="end">
+          {percent.format(from / 100)}
+        </text>
+        <text class="to" x={end + 18} y={y(to) + 9 + shift}>
+          {percent.format(to / 100)} {t(key)}
+        </text>
+      </g>
+    ))}
+  </svg>
+  <ul class="visually-hidden">
+    {cities.map(({ key, from, to }) => (
       <li>
-        <strong>{t(key)}</strong>
-        <dl>
-          {Object.entries(shares).map(([year, share]) => (
-            <div style={`--share: ${share / longest}`}>
-              <dt>{year}</dt>
-              <dd>{percent.format(share / 100)}</dd>
-            </div>
-          ))}
-        </dl>
+        {t(key)}: 1923, {percent.format(from / 100)}; 1933,{' '}
+        {percent.format(to / 100)}
       </li>
     ))}
   </ul>
@@ -41,7 +57,7 @@ const longest = 50;
 
 <style>
   .art-city-shares {
-    max-inline-size: var(--text);
+    max-inline-size: 36rem;
     margin-block: 1.5rem 2rem;
   }
 
@@ -51,74 +67,35 @@ const longest = 50;
     font-weight: 700;
   }
 
-  ul {
-    display: grid;
-    gap: 1.25rem;
-    margin: 0;
-    padding: 0;
-    list-style: none;
+  svg {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+    direction: ltr;
   }
 
-  li {
-    display: grid;
-    gap: 0.35rem;
-    margin: 0;
+  text {
+    fill: currentcolor;
+    font-size: 26px;
   }
 
-  strong {
-    font-family: var(--font-heading);
-    font-size: 1.5rem;
-    font-weight: 400;
-    line-height: 1.2;
-  }
-
-  dl {
-    display: grid;
-    gap: 2px;
-    margin: 0;
-  }
-
-  dl div {
-    display: grid;
-    grid-template-columns: 3rem 1fr;
-    align-items: center;
-  }
-
-  dt {
-    font-size: 1.125rem;
-  }
-
-  /* The bar leaves room for its figure at the end */
-  dd {
-    display: flex;
-    gap: 0.5rem;
-    align-items: center;
-    margin: 0;
-    font-size: 1.125rem;
-    white-space: nowrap;
-  }
-
-  dd::before {
-    inline-size: calc((100% - 4rem) * var(--share));
-    block-size: 1.25rem;
-    border-start-end-radius: 4px;
-    border-end-end-radius: 4px;
-    background: #5b8fd6;
-    content: '';
-  }
-
-  dl div:last-child dd {
+  .to {
     font-weight: 700;
   }
 
-  dl div:last-child dd::before {
-    background: #1a4a94;
+  path {
+    fill: none;
+    stroke: #1a4a94;
+    stroke-width: 4;
   }
 
-  @media (forced-colors: active) {
-    dd::before {
-      background: CanvasText;
-      forced-color-adjust: none;
-    }
+  .axis {
+    stroke: currentcolor;
+    stroke-width: 1;
+    opacity: 0.35;
+  }
+
+  circle {
+    fill: #1a4a94;
   }
 </style>
