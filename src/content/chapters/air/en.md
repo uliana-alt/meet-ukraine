@@ -22,7 +22,7 @@ That helicopter was built by a company called Sikorsky. **It is named after a ma
 
 <!-- photos: sikorsky -->
 
-At nineteen, by now a student at the Kyiv Polytechnic, Sikorsky decided to build a real helicopter, one that could lift a person. He went to Paris to buy the engine. It produced twenty-five horsepower, about as much as a small motorcycle does today. His first helicopter never left the ground. The second, a year later, managed to lift itself, but not a pilot as well.
+At nineteen, by now a student at the Kyiv Polytechnic Institute, Sikorsky decided to build a real helicopter, one that could lift a person. He went to Paris to buy the engine. It produced twenty-five horsepower, about as much as a small motorcycle does today. His first helicopter never left the ground. The second, a year later, managed to lift itself, but not a pilot as well.
 
 The idea was sound, but the engines of the time were too weak for it. So **he put the helicopter aside for almost thirty years** and turned to aeroplanes.
 
@@ -40,7 +40,7 @@ Sikorsky's next aeroplane, the Ilya Muromets, had heating, electric light and a 
 
 They took off on 30 June, at about one in the morning. At seven the crew had breakfast in the cabin: fruit, sandwiches and hot coffee. Sikorsky later wrote that it was probably the first time in history that anyone had eaten on board an aeroplane.
 
-There was no radio on board, but there were two telegrams, one for his family and one for the factory. Over Vitebsk Sikorsky dropped them to the ground in a metal case, with some money and a request to send them on. Both arrived.
+There was no radio on board, but there were two telegrams, one for his family and one for the factory. Over the city of Vitebsk, in Belarus, Sikorsky dropped them to the ground in a metal case, with some money and a request to send them on. Both arrived.
 
 Later that day a fuel pipe burst, and a flame twice as long as a man is tall reached the wing. Two of the crew climbed outside and beat it out with their own overcoats. They landed in a field, repaired the aeroplane and took off again at four in the morning. Soon they were in cloud and rain, flying blind.
 
