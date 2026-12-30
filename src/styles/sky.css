@@ -1898,13 +1898,26 @@
     stroke: var(--wheat);
   }
 
+  /* The sky turns pale where the phone ends, so the text can follow close below */
+  & .opener:has(.art-phone) {
+    --phone: min(56svh, 57.5vw);
+    --above: calc(12svh + 7rem);
+
+    background: linear-gradient(
+      var(--night),
+      var(--day) calc(var(--above) + var(--phone) * 0.45),
+      #a9cdec calc(var(--above) + var(--phone)),
+      var(--dawn)
+    );
+  }
+
   /* In the flow, under the title, however many lines the title takes */
   & .opener .art-phone {
     justify-self: center;
     inline-size: 100%;
     block-size: auto;
-    max-block-size: 48svh;
-    margin-block: 2.5rem 22svh;
+    max-block-size: var(--phone);
+    margin-block: 2.5rem 3.5rem;
 
     & + .intro {
       margin-block-start: 0;
