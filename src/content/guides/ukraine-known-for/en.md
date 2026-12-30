@@ -5,67 +5,67 @@ search:
   title: 'What is Ukraine known for? Grain, engineering, space, music'
   description: 'The country that feeds hundreds of millions gave the world its longest aeroplane, the designer of the first satellite and Carol of the Bells.'
 intro: |-
-  Ukraine feeds hundreds of millions of people around the world. Its engineers built the longest aeroplane in history and opened the way into space for all humanity, the whole world sings a Ukrainian carol every December, and its citizens decide for themselves who is in power.
+  Ukraine feeds hundreds of millions of people around the world. Its engineers built the longest aeroplane in history and helped to open the way to space. Every December the whole world sings a Ukrainian carol. And when their freedom was at stake, Ukrainians stood up for it and won.
 
-  You have already heard, seen and held quite a few Ukrainian things. Here is what is most worth knowing about this country.
+  You have probably seen, heard or even used something Ukrainian without knowing it. Here are the things Ukraine is best known for, and a few that deserve to be.
 status: ready
 ---
 
 ## Feeding the world
 
-In 2021 Ukrainian food was feeding about 400 million people abroad, **one in every twenty people on Earth**. And for twenty seasons in a row, from 2005/06 to 2024/25, Ukraine sold the world more sunflower oil than any other country.
+In 2021 food from Ukraine fed about 400 million people abroad, **one in every twenty people on Earth**. And for twenty seasons in a row, from 2005/06 to 2024/25, Ukraine exported more sunflower oil than any other country.
 
 <!-- art: sunflower -->
 
-What makes this possible is chornozem, a deep, dark and very fertile soil. Ukraine's black soils cover more land than the whole of Italy, and grain from here was already being shipped to ancient Athens. [How Ukraine became a breadbasket](../../land/)
+The secret is chornozem, a deep, dark and very fertile soil. Ukraine's black soils cover an area larger than Italy, and the ancient Athenians were already eating bread made from grain grown here. [How Ukraine became a breadbasket](../../land/)
 
-## Engineering that put people in the sky
+## Engineering that took people into the sky
 
-For the helicopter that rescues people from the sea, the world can thank Igor Sikorsky. He was born in Kyiv and built his first helicopter there, and his later machines were **the first in the world to be built in large numbers**.
+When a helicopter rescues someone at sea, there is a Kyivan to thank: Igor Sikorsky. He was born in Kyiv and built his first helicopter there. His later helicopters were **the first in the world to go into mass production**.
 
-The same city created Mriya, the longest aeroplane in history and the one that lifted the greatest load.
+Kyiv is also the birthplace of Mriya, the longest aeroplane in history and the one that lifted the greatest load.
 
 <!-- photos: mriya-perth -->
 
 [How Kyiv taught the world to fly](../../air/)
 
-## The way into space
+## The way to space
 
-**The first satellite and the first human being** were put into orbit by rockets built under Serhii Korolov, who came from Zhytomyr. The first welding ever done in space was carried out by an apparatus made in Kyiv. And rockets from the city of Dnipro have lifted more than 1,100 spacecraft into orbit.
+**The first satellite and the first human being** travelled into orbit on rockets created under Serhii Korolov, who was born in Zhytomyr. The first welding in space was done with a machine made in Kyiv. And rockets from the city of Dnipro have carried more than 1,100 spacecraft into orbit.
 
 <!-- photos: sputnik -->
 
-[The Ukrainians who opened the way into space](../../space/)
+[The Ukrainians who opened the way to space](../../space/)
 
 ## Songs that the whole world sings
 
-You have heard “Carol of the Bells” in the film “Home Alone”, and you hear it every December. It is a Ukrainian song, “Shchedryk” (<span lang="uk">«Щедрик»</span>), and the composer Mykola Leontovych **spent eighteen years perfecting it**. [The story of “Shchedryk”](../../cards/shchedryk/)
+You hear “Carol of the Bells” every December, and you may remember it from the film “Home Alone”. It is a Ukrainian song called “Shchedryk” (<span lang="uk">«Щедрик»</span>). The composer Mykola Leontovych **spent eighteen years perfecting it**. [The story of “Shchedryk”](../../cards/shchedryk/)
 
 <!-- media: shchedryk-dnipro -->
 
-The tune of “Hava Nagila”, without which no Jewish wedding is complete, comes from Ukraine too. It was born in Sadhora, now part of the city of Chernivtsi. [The story of “Hava Nagila”](../../cards/hava-nagila/)
+“Hava Nagila”, a favourite at Jewish weddings, has its roots in Ukraine too. The tune comes from Sadhora, now part of the city of Chernivtsi. [The story of “Hava Nagila”](../../cards/hava-nagila/)
 
 ## Art, from painted eggs to the “Black Square”
 
-Kazymyr Malevych, who painted the “Black Square”, was born and studied in Kyiv, and later taught there. His first teachers were village women. Oleksandr Dovzhenko's silent film “Earth”, shot in the Poltava region, was **voted one of the twelve best films of all time** in Brussels in 1958.
+Kazymyr Malevych, who painted the “Black Square”, was born in Kyiv, studied there and later came back to teach. His first teachers were village women. In 1958, in Brussels, Oleksandr Dovzhenko's silent film “Earth”, shot in the Poltava region, was **voted one of the twelve best films of all time**.
 
-And before Easter, Ukrainians decorate eggs called pysanky. They draw a pattern on the egg in hot wax and dip it in dye, one colour after another. Both pysanky and Petrykivka painting are on UNESCO's list of intangible heritage.
+Before Easter, Ukrainians make pysanky, decorated eggs. They draw a pattern in hot wax and dip the egg in dye, one colour after another. Pysanky are on UNESCO's list of intangible cultural heritage, and so is Petrykivka painting, a style of bright folk flowers.
 
 <!-- photos: pysanky -->
 
 [Artists worth knowing](../../art/)
 
-## A state in your phone
+## A government in your phone
 
-Ukraine was **the first country in the world to give the passport on your phone the same legal force as the paper one**. In the Diia app you can register the birth of a child, sell a car and even get married.
+Ukraine was **the first country in the world to make a passport on your phone as valid as a paper one**. In the Diia app, Ukrainians can register the birth of a child, sell a car and even get married.
 
 <!-- art: phone -->
 
-The messaging app on your phone may have roots here too: Jan Koum, one of the two creators of WhatsApp, grew up near Kyiv. [The country that lives in a phone](../../digital/)
+You may have something with Ukrainian roots on your own phone: Jan Koum, one of the two founders of WhatsApp, grew up near Kyiv. [A country that fits in your phone](../../digital/)
 
 ## Freedom that people stand up for
 
-In 1991 **more than ninety per cent** of those who went to the polls voted for independence, and there was a majority in every region. Since then, whenever those in power have forgotten whom they serve, Ukrainians have come out onto the Maidan, the main square of the capital, and got what they came for.
+In 1991 **more than ninety per cent** of voters chose independence, with a majority in every region. Since then, whenever a government has forgotten who it works for, Ukrainians have gathered on the Maidan, the main square in Kyiv, and have won.
 
 <!-- photos: orange-maidan -->
 
@@ -73,8 +73,8 @@ In 1991 **more than ninety per cent** of those who went to the polls voted for i
 
 ## Records
 
-- **The largest country** that lies entirely in Europe
-- **The deepest metro station in Europe**, Arsenalna in Kyiv. The Statue of Liberty would fit inside it, pedestal and all
+- **The largest country** entirely in Europe
+- **The deepest metro station in Europe**, Arsenalna in Kyiv. It is so deep that the Statue of Liberty would fit inside, pedestal and all
 - **The longest gypsum cave in the world**, Optymistychna
 
-To find out how old the country is and what its cities are like, read [“Ukraine in the world”](../../overview/).
+How old is Ukraine, and what are its cities like? Read [“Ukraine in the world”](../../overview/).
