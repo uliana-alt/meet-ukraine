@@ -280,7 +280,8 @@ export async function getGuides(locale: string) {
 
 /**
  * Every page to read in one language, one after another: the guides, the
- * chapters, then the cards in the order of the chapters they follow.
+ * chapters, then the cards in the order of the chapters they follow. A card
+ * with `follows` comes straight after the card it names.
  */
 export async function getReadingOrder(locale: string) {
   const [guides, chapters, cards] = await Promise.all([
@@ -293,9 +294,12 @@ export async function getReadingOrder(locale: string) {
   );
   const place = ({ shared }: Card) =>
     order.get(shared.data.after?.id ?? '') ?? Infinity;
+  const group = ({ slug, shared }: Card) => shared.data.follows?.id ?? slug;
   const sorted = [...cards].sort(
     (a, b) =>
       (place(a) === place(b) ? 0 : place(a) - place(b)) ||
+      group(a).localeCompare(group(b), 'en') ||
+      Number(!!a.shared.data.follows) - Number(!!b.shared.data.follows) ||
       a.slug.localeCompare(b.slug, 'en'),
   );
   return [...guides, ...chapters, ...sorted].map(({ text, shared }) => ({

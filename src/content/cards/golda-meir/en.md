@@ -26,8 +26,6 @@ School in Milwaukee was free, but the books were not, and not everybody could af
 
 Sixty years later, the girl who had raised money for schoolbooks **became the head of Israel's government**. That same autumn, in 1969, she visited her old school in Milwaukee. One class greeted her in headbands the children had made themselves, each with a Star of David.
 
-<!-- photos: golda-meir -->
-
 ## Remembered in both cities
 
 The school in Milwaukee where books were once so scarce is now named after Golda Meir. In Kyiv there is a plaque to her on Baseina Street, and the city archive keeps the record of her birth. It is **on the national list of unique documents**, as is the birth record of Taras Shevchenko, the most famous Ukrainian poet.

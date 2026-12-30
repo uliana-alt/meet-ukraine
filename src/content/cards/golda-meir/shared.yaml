@@ -2,7 +2,8 @@ after: democracy
 home: 6
 tags: [born]
 art: books
-album: [golda-1917, golda-meir]
+photo: golda-meir
+album: [golda-1917]
 sources:
   - title: '10 фактів із життя Голди Меїр. Як киянка стала залізною леді Ізраїлю'
     publisher: 'Телеграф'
