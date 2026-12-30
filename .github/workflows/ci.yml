@@ -24,4 +24,7 @@ jobs:
       - run: npm ci
       - run: npm run check
       - run: npm run build:drafts
+      - run: npm run check:site
+        env:
+          INCLUDE_DRAFTS: 'true'
       - run: npm run build

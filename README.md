@@ -4,15 +4,17 @@ A multilingual, text-led website that introduces Ukraine. **Taking over? Start w
 
 Requires Node 24.16 or later. New to this? See [RUNNING.md](RUNNING.md) for step-by-step instructions.
 
-| Command                | What it does                            |
-| ---------------------- | --------------------------------------- |
-| `npm ci`               | Install dependencies                    |
-| `npm run dev`          | Start the local development server      |
-| `npm run check`        | Check formatting, linting, types, tests |
-| `npm run format`       | Format all files                        |
-| `npm run build`        | Build the site into `dist/`             |
-| `npm run build:drafts` | The same, with drafts                   |
-| `npm run preview`      | Preview the built site                  |
+| Command                 | What it does                                                                |
+| ----------------------- | --------------------------------------------------------------------------- |
+| `npm ci`                | Install dependencies                                                        |
+| `npm run dev`           | Start the local development server                                          |
+| `npm run check`         | Check formatting, linting, types, tests                                     |
+| `npm run format`        | Format all files                                                            |
+| `npm run build`         | Build the site into `dist/`                                                 |
+| `npm run build:drafts`  | The same, with drafts                                                       |
+| `npm run preview`       | Preview the built site                                                      |
+| `npm run check:site`    | Check the built site: links, gaps, phone width, accessibility. Needs Chrome |
+| `npm run check:sources` | Ask whether pages on other sites still exist. Runs monthly on GitHub        |
 
 The site name, address and base path are set in `site.config.ts`. To build for a subfolder: `BASE_PATH=/repo-name/ npm run build`.
 

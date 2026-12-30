@@ -30,6 +30,7 @@ The dream idea belongs only to this overall concept and to the Mriya aircraft. C
 - When a chapter mentions a Ukrainian app, or one with a Ukrainian founder, link to its website, App Store and Google Play pages (`apps` in `shared.yaml`, addresses in `src/content/apps.ts`).
 - Write for a reader who knows nothing about the subject. Each part opens with the one thing worth remembering, says why it matters, and only then tells the story; names and details that do not serve that thing are left out (owner, 28 December 2026).
 - Chapters are full stories, not captions. Sections may have no photo.
+- `tests/words.test.ts` keeps out words the site never uses, such as Russian letters and old spellings. Add a word there when the owner rejects one.
 - Never use Russian: not in content, UI, locales, placeholders or sample text.
 - In Ukrainian, write «Совєцький Союз» and «совєцький», never «Радянський» (owner, 28 December 2026). Titles of sources and exact quotations stay as they are.
 - Use Ukrainian-based spellings: Kyiv, Kharkiv, Lviv, Chornozem, Mriya. Do not show the Russian-based ones even as examples of what not to write. The only exception is the guide “Kyiv or Kiev?”, because people search for that question: it lists the right names beside the old ones, Chornobyl among them. The guide “Ukraine or the Ukraine?” likewise shows the form with the article (owner, December 2026). Keep established English forms of personal names (Sikorsky). Exception: use "Korolov", and mention the familiar spelling "Korolyov" once so readers recognise him.
@@ -129,7 +130,7 @@ The owner chose the interactive scrolling story, “the sky” (December 2026): 
 - Our own recordings of names are free for anyone to use anywhere, for any purpose, and the site says so where they are played or listed (owner, 30 December 2026). Licence: CC0 1.0. The person who reads them must agree to this before recording.
 - Photos stand in the middle of the page, one under another, never two in a row (owner, 28 December 2026).
 - Photos and drawings stand inside a section, after its heading and first paragraph, never before the heading (owner, 28 December 2026).
-- No holes in the page: the space above a heading stays moderate, also after a photo or drawing. `npm run gaps` measures every page; run it after any change to the layout or to photos (owner, 29 December 2026).
+- No holes in the page: the space above a heading stays moderate, also after a photo or drawing. `npm run check:site` measures every page of the built site, and finds broken links, text that sticks out of a phone screen and accessibility mistakes. It also runs before every publication (owner, 29 and 30 December 2026).
 - Text uses the width of the page, gaps are moderate, and titles do not shout. Tables are welcome for comparing figures (owner, December 2026).
 - A page shows up to five sources worth reading under “Find out more”, chosen for each language (`read`), and folds the rest (owner, December 2026).
 - Links to other sites open in a new tab and carry a small arrow, so that a reader knows the link leads to the site itself, not to a page here about it (owner, 30 December 2026). `src/external-links.ts` adds both. Links in photo credits (source and licence) are also `nofollow` (owner, 28 December 2026).

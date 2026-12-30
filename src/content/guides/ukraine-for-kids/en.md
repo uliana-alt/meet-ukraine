@@ -3,7 +3,7 @@ title: 'Ukraine for kids'
 description: 'A cat who helps artists, a plane with thirty-two wheels, a very deep metro station, and some questions for the classroom.'
 search:
   title: 'Ukraine for kids: fun facts and a quiz'
-  description: "Simple facts about Ukraine with sources, for children and teachers: the flag, the language, Europe's deepest metro station, the Mriya plane, and a quiz."
+  description: "Simple facts about Ukraine with sources, for children and teachers: the flag, the language, Europe's deepest metro station, Mriya, the longest aeroplane, and a quiz."
 intro: 'This page is for children, their parents and their teachers. It has short answers, a few surprises and a quiz. You can read it out loud.'
 status: draft
 ---
@@ -27,7 +27,7 @@ status: draft
 
 **A brush from a cat.** In the village of Petrykivka, artists paint flowers with a brush made of cat hair. Nobody ever holds the cat by force, and after its haircut it gets a treat. [More about art](../../art/).
 
-**A plane with thirty-two wheels.** The Mriya was the heaviest aircraft in history. Once it carried a whole exhibition into the sky above Kyiv: five hundred paintings. [More about aircraft](../../air/).
+**A plane with thirty-two wheels.** Mriya was the longest aeroplane in history. Once it carried a whole exhibition into the sky above Kyiv: five hundred paintings. [More about aircraft](../../air/).
 
 **A station under a hill.** Arsenalna, in Kyiv, is more than a hundred metres down. The Statue of Liberty would fit in there, pedestal and all. The ride up on the escalators takes about five minutes. [Take a trip across the whole country](../../overview/).
 
@@ -45,7 +45,7 @@ status: draft
 
 1. Which is bigger, Ukraine or France?
 2. Who helps the artists of Petrykivka to make their brushes?
-3. How many wheels did the Mriya have?
+3. How many wheels did Mriya have?
 4. Which bird flies up to the house in the song “Shchedryk”?
 5. How many letters are there in the Ukrainian alphabet?
 6. Which insect was given golden shoes?
