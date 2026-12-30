@@ -78,3 +78,10 @@ test('a name that is said as it is written gets no note', () => {
   const page = createPronouncer([{ word: 'Shchek', say: 'SHCHEK' }]);
   assert.equal(page.inText('Kyi, Shchek'), 'Kyi, Shchek');
 });
+
+test('a name marked as silent gets no pronunciation', () => {
+  const { inHtml } = createPronouncer([{ word: 'Kulish', say: 'koo-LEESH' }]);
+  const silent = '<span data-silent>Kulish</span>';
+  assert.equal(inHtml(silent), silent);
+  assert.match(inHtml('Kulish'), /koo-LEESH/);
+});

@@ -84,7 +84,7 @@ Drafts appear in `npm run dev` and `npm run build:drafts`, never in the publishe
 3. Put each number and date that is shown as a figure in `src/content/facts/<slug>/`, with its source and `verified: false`. A section's photo and drawing appear after its first paragraph, and the photos in `album` after its text, one under another, never side by side. In a table, make the first cell bold (`**…**`) to colour a row about Ukraine.
 4. Keep the source document `../meet-ukraine-sources/<slug>.md` as you go, outside this repository.
 5. Give the chapter its colours in `src/styles/sky.css`.
-6. Add its new Ukrainian names and words to `src/content/pronunciation/en.yaml`, with the stress checked in a Ukrainian source. The pages then show the pronunciation at the first appearance by themselves.
+6. Add its new Ukrainian names and words to `src/content/pronunciation/en.yaml`, with the stress checked in a Ukrainian source. The pages then show the pronunciation at the first appearance by themselves. To leave it out in one place, such as a list of names, wrap the name: `<span data-silent>Kulish</span>`.
 7. Add its places to `src/content/places/`, with coordinates from Wikidata.
 8. Add `search` with a title of up to 60 characters and a description of up to 160, and run `npm run previews`.
 9. Update [HANDOFF.md](HANDOFF.md).

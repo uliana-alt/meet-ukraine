@@ -64,7 +64,7 @@ This is the name (<span lang="uk">«Розстріляне відродженн�
 **Executed in 1937 and 1938:**
 
 - **Les Kurbas**, theatre director, aged 50
-- **Mykola Kulish**, playwright, aged 44
+- <strong data-silent>Mykola Kulish</strong>, playwright, aged 44
 - **Mykola Zerov**, poet and translator, aged 47
 - **Valerian Pidmohylnyi**, writer, aged 36
 - **Mykhail Semenko**, poet, founder of Ukrainian futurism, aged 44
@@ -82,7 +82,7 @@ This is the name (<span lang="uk">«Розстріляне відродженн�
 - **Ostap Vyshnia**, humorist. Arrested in December 1933 and sentenced to death; the sentence was then changed to ten years in camps. He spent almost all of that time in the camps of Komi in the north of Russia, and was released in 1943
 - **Borys Antonenko-Davydovych**, writer. Lost his freedom in 1935, for more than twenty years
 
-Kurbas, Kulish, Zerov and Pidmohylnyi were killed **on one day, 3 November 1937**, at Sandarmokh in the north of Russia.
+Kurbas, <span data-silent>Kulish</span>, Zerov and Pidmohylnyi were killed **on one day, 3 November 1937**, at Sandarmokh in the north of Russia.
 
 </aside>
 

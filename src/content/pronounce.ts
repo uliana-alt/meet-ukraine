@@ -9,6 +9,7 @@ export interface Pronunciation {
   say: string;
 }
 
+/** Also skipped: other languages (`lang`) and names marked with `data-silent`. */
 const skipped = /^(h[1-6]|code|pre)$/;
 const key = (word: string) => word.toLowerCase();
 
@@ -64,7 +65,10 @@ export function createPronouncer(entries: Pronunciation[]) {
       if (skipping) {
         if (tag === skipping) depth += closing ? -1 : 1;
         if (depth === 0) skipping = '';
-      } else if (!closing && (skipped.test(tag) || part.includes(' lang='))) {
+      } else if (
+        !closing &&
+        (skipped.test(tag) || / (lang=|data-silent)/.test(part))
+      ) {
         skipping = tag;
         depth = 1;
       }
