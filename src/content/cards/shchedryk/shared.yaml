@@ -59,12 +59,32 @@ sources:
     publisher: 'Library of Congress'
     url: https://blogs.loc.gov/loc/2014/11/trending-a-white-christmas/
     accessed: 2026-12-27
+  - title: 'Carol of the Bells: the song that made the world speak about Ukraine'
+    publisher: 'The Kyiv Independent'
+    url: https://kyivindependent.com/carol-of-the-bells-the-song-that-made-the-world-speak-about-ukraine
+    accessed: 2026-12-30
+  - title: 'Культурна дипломатія Симона Петлюри: тріумф української пісні в Європі'
+    publisher: 'LB.ua'
+    url: https://lb.ua/news/2016/08/11/342333_kulturna_diplomatiya_simona.html
+    accessed: 2026-12-30
+  - title: 'Paris Peace Conference'
+    publisher: 'Internet Encyclopedia of Ukraine'
+    url: https://www.encyclopediaofukraine.com/pages%5CP%5CA%5CParisPeaceConference.htm
+    accessed: 2026-12-30
+  - title: 'Paris Peace Conference, 1919, Volume V: a Ukrainian delegate asks for munitions'
+    publisher: 'Office of the Historian, U.S. Department of State'
+    url: https://history.state.gov/historicaldocuments/frus1919Parisv05/d79
+    accessed: 2026-12-30
+  - title: 'Illusion of a friendly empire: Russia, the West and Ukraine’s independence a century ago'
+    publisher: 'Euromaidan Press'
+    url: https://euromaidanpress.com/2017/09/02/illusion-of-a-friendly-empire-russia-the-west-and-ukraines-independence-a-century-ago/
+    accessed: 2026-12-30
 read:
   en:
     - 'https://kyivindependent.com/from-a-ukrainian-village-to-home-alone-carol-of-the-bells'
     - 'https://www.hppr.org/2022-12-02/100-years-ago-carol-of-the-bells-came-to-america-from-ukraine'
     - 'https://ui.org.ua/en/sectors-en/carol-of-the-bells-at-carnegie-hall/'
-    - 'https://zn.ua/eng/the-incredible-secret-of-shchedryk-from-ancient-symbols-to-modern-trends.html'
+    - 'https://kyivindependent.com/carol-of-the-bells-the-song-that-made-the-world-speak-about-ukraine'
     - 'https://www.classical-music.com/features/articles/carol-of-the-bells-lyrics-and-music/'
   uk:
     - 'https://glavcom.ua/country/culture/shlyahami-triumfu-shchedrika-do-100-richchya-amerikanskoji-premjeri-ukrajinskoji-rizdvyanoji-pisni--809471.html'
