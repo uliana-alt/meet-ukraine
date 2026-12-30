@@ -140,19 +140,14 @@ const chips = edges.flatMap((x, i) => [
   lump(x + 4, 300, 20 + random(i) * 16, i * 11),
   lump(x + 190 + random(i + 3) * 150, i % 2 ? 300 : 2, 13, i * 17),
 ]);
-/** What fell out of the hole lies along the foot of the wall. */
-const rubble = Array.from({ length: 46 }, (_, i) => {
-  const near = i < 22;
-  const x = near ? 250 + random(i + 7) * 500 : -1400 + random(i + 9) * 3800;
-  const size = near ? 11 + random(i + 5) * 22 : 6 + random(i + 5) * 10;
-  return { d: lump(x, 594 - size * 0.4, size, i * 13), pale: i % 3 === 0 };
-});
-const grass = Array.from({ length: 260 }, (_, i) => {
-  const x = -1500 + i * 15.4 + random(i) * 12;
-  const height = 12 + random(i + 0.3) * 30;
-  const lean = (random(i + 0.7) - 0.5) * 20;
-  return `M${round(x)} 602q0 ${round(-height * 0.6)} ${round(lean)} ${round(-height)}`;
-}).join('');
+/** What fell out of the hole lies in a heap below it, highest in the middle. */
+const rubble = Array.from({ length: 34 }, (_, i) => {
+  const x = 270 + random(i + 7) * 460;
+  const middle = 1 - Math.abs(x - 500) / 260;
+  const size = 9 + random(i + 5) * 9 + middle * 9;
+  const y = 596 - random(i + 3) * 26 * middle - size * 0.35;
+  return { d: lump(x, y, size, i * 13), pale: i % 3 === 0, y };
+}).sort((a, b) => a.y - b.y);
 const petals = Array.from({ length: 10 }, (_, i) => i * 36);
 ---
 
@@ -232,7 +227,6 @@ const petals = Array.from({ length: 10 }, (_, i) => i * 36);
     {rubble.map(({ d, pale }) => (
       <path class:list={['lump', { pale }]} d={d} />
     ))}
-    <path class="grass" d={grass}></path>
     <path
       class="letter"
       d="M405 236H595V252Q548 254 545 284V498Q548 530 600 533V549H400V533Q452 530 455 498V284Q452 254 405 252Z"
@@ -333,13 +327,6 @@ const petals = Array.from({ length: 10 }, (_, i) => i * 36);
     &.pale {
       fill: #c2bfb5;
     }
-  }
-
-  .grass {
-    fill: none;
-    stroke: #2f9a5c;
-    stroke-width: 4;
-    stroke-linecap: round;
   }
 
   .crack {
