@@ -36,6 +36,10 @@ sources:
     publisher: 'Monoskop'
     url: https://monoskop.org/Unovis
     accessed: 2026-12-27
+  - title: 'Микола Мурашко. Останній джедай'
+    publisher: 'Укрінформ'
+    url: https://www.ukrinform.ua/rubric-culture/3247070-mikola-murasko-ostannij-dzedaj.html
+    accessed: 2026-12-30
 read:
   en:
     - 'https://www.tate.org.uk/art/artists/kazimir-malevich-1561/five-ways-look-malevichs-black-square'

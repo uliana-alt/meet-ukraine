@@ -1,0 +1,185 @@
+---
+import { useTranslations } from '../../i18n';
+import { berries, bud, flower, leaf, paint, twig } from './petrykivka';
+
+/** A whitewashed room before a holiday: the stove and the window are painted with flowers, which open as the reader scrolls. */
+interface Props {
+  locale: string;
+}
+
+const t = useTranslations(Astro.props.locale);
+
+/** What is painted, its place, its turn, and when it opens (from 0 to 1). */
+type Piece = [html: string, x: number, y: number, turn: number, at: number];
+/** The same piece on both sides of the middle of the stove. */
+const middle = 480;
+const both = (
+  make: (side: 1 | -1) => string,
+  x: number,
+  y: number,
+  turn: number,
+  at: number,
+): Piece[] => [
+  [make(1), middle + x, y, turn, at],
+  [make(-1), middle - x, y, -turn, at],
+];
+
+const pieces: Piece[] = [
+  // The tall bunch on the chimney
+  ...both((side) => twig(96, 'orange', side), 12, 150, 14, 0.3),
+  ...both((side) => twig(84, 'blue', side), 34, 214, 42, 0.26),
+  ...both(() => leaf(82), 26, 226, 74, 0.18),
+  ...both(() => leaf(74), 24, 286, 66, 0.12),
+  ...both(() => leaf(58), 18, 142, 52, 0.26),
+  ...both(() => bud(27, 'crimson', 'orange'), 62, 160, 32, 0.3),
+  ...both(() => flower(27, 'blue', 'yellow'), 84, 252, 0, 0.22),
+  ...both(() => berries(5.4), 38, 262, -12, 0.2),
+  [bud(34, 'red', 'yellow'), middle, 104, 0, 0.34],
+  [flower(48, 'red', 'yellow', 11), middle, 200, 0, 0.16],
+  // The garland over the mouth of the stove
+  ...both((side) => twig(62, 'green', side), 152, 420, 8, 0.4),
+  ...both(() => leaf(50), 62, 366, 78, 0.36),
+  ...both(() => leaf(46), 128, 384, 118, 0.38),
+  ...both(() => flower(21, 'orange', 'crimson'), 124, 380, 0, 0.4),
+  ...both(() => flower(17, 'crimson', 'yellow'), 156, 440, 0, 0.44),
+  ...both(() => bud(17, 'blue', 'yellow'), 156, 510, 180, 0.46),
+  ...both(() => leaf(40), 156, 452, 160, 0.42),
+  [flower(24, 'red', 'yellow'), middle, 362, 0, 0.34],
+  // The warm bench beside it
+  [leaf(48), 742, 500, 82, 0.5],
+  [leaf(48), 780, 500, -82, 0.5],
+  [flower(24, 'red', 'yellow'), 761, 500, 0, 0.5],
+  [bud(17, 'blue', 'yellow'), 700, 500, 90, 0.55],
+  [bud(17, 'blue', 'yellow'), 822, 500, -90, 0.55],
+  // Around the window
+  [leaf(56), 150, 126, 76, 0.1],
+  [leaf(56), 150, 126, -76, 0.1],
+  [flower(26, 'crimson', 'orange'), 150, 122, 0, 0.08],
+  [bud(16, 'orange', 'crimson'), 66, 138, -60, 0.14],
+  [bud(16, 'orange', 'crimson'), 234, 138, 60, 0.14],
+  [twig(120, 'green', -1), 52, 330, 4, 0.12],
+  [twig(120, 'green', 1), 248, 330, -4, 0.12],
+  [flower(19, 'blue', 'yellow'), 54, 338, 0, 0.16],
+  [flower(19, 'blue', 'yellow'), 246, 338, 0, 0.16],
+];
+/** The running border: a drop to the left, a drop to the right, a berry. */
+const border = (from: number, to: number, y: number) =>
+  Array.from({ length: Math.floor((to - from) / 22) }, (_, i) => ({
+    x: from + 11 + i * 22,
+    y,
+    colour: i % 2 ? paint.red : paint.blue,
+  }));
+const borders = [
+  ...border(0, 960, 22),
+  ...border(298, 662, 330),
+  ...border(664, 884, 456),
+];
+---
+
+<svg
+  class="art art-stove"
+  viewBox="0 0 960 640"
+  role="img"
+  aria-label={t('stove.label')}
+  data-scroll
+>
+  <defs>
+    <linearGradient id="stove-side" x1="0" x2="1">
+      <stop stop-color="#e4e6e6"></stop>
+      <stop offset="0.18" stop-color="#fff"></stop>
+      <stop offset="0.8" stop-color="#fff"></stop>
+      <stop offset="1" stop-color="#dfe2e4"></stop>
+    </linearGradient>
+    <radialGradient id="stove-fire" cy="0.9" r="0.9">
+      <stop stop-color="#ffb52e"></stop>
+      <stop offset="0.45" stop-color="#a63d16"></stop>
+      <stop offset="1" stop-color="#2a1410"></stop>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="640" fill="#f3efe4"></rect>
+  <path fill="#b9794b" d="M0 566H960V640H0Z"></path>
+  <path fill="#a4673c" d="M0 566H960V574H0Z"></path>
+  {/* The window */}
+  <rect x="78" y="156" width="144" height="170" rx="4" fill="#2a63b5"></rect>
+  <rect x="90" y="168" width="120" height="146" fill="#bfe0f3"></rect>
+  <path fill="#7fb069" d="M90 284q34-26 66-8t54-10v48H90Z"></path>
+  <path fill="#2a63b5" d="M146 168h8v146h-8ZM90 222h120v7H90Z"></path>
+  <rect x="66" y="326" width="168" height="12" rx="3" fill="#2a63b5"></rect>
+  {/* A bench with pots */}
+  <path
+    fill="#8a5a34"
+    d="M22 470H272V486H22ZM40 486h16v84H40ZM238 486h16v84h-16Z"
+  ></path>
+  <g fill="#b5552e">
+    <path d="M70 470c-22-20-20-50 0-60v-8h36v8c20 10 22 40 0 60Z"></path>
+    <path d="M150 470c-16-14-15-38 0-46v-6h28v6c15 8 16 32 0 46Z"></path>
+  </g>
+  <path
+    fill="none"
+    stroke="#f6d77a"
+    stroke-width="4"
+    stroke-linecap="round"
+    d="M60 434q7-8 14 0t14 0t14 0t14 0M143 444q6-7 11 0t11 0t11 0t9 0"
+  ></path>
+  {/* The stove: chimney, body, warm bench */}
+  <path fill="url(#stove-side)" d="M372 36H588L628 316H332Z"></path>
+  <rect x="284" y="314" width="392" height="32" rx="5" fill="#fff"></rect>
+  <rect x="296" y="346" width="368" height="224" fill="url(#stove-side)"></rect>
+  <rect x="664" y="440" width="222" height="130" fill="url(#stove-side)"></rect>
+  <rect x="660" y="430" width="234" height="14" rx="5" fill="#fff"></rect>
+  <path fill="#d9d3c5" d="M296 346H664V350H296ZM664 444H886V447H664Z"></path>
+  <path fill="#cfc8b8" d="M386 540V450a94 74 0 0 1 188 0V540Z"></path>
+  <path fill="url(#stove-fire)" d="M396 540V452a84 66 0 0 1 168 0V540Z"></path>
+  <g fill="#5b2f1a">
+    <rect x="424" y="526" width="112" height="12" rx="6"></rect>
+    <rect
+      x="436"
+      y="514"
+      width="92"
+      height="11"
+      rx="5"
+      transform="rotate(-7 482 520)"
+    ></rect>
+  </g>
+  <path
+    fill="#ff8a1f"
+    d="M442 518c-10-30 12-36 10-62 20 14 18 28 26 8 14 16 6 24 22 14 14 16 8 30 2 40Z"
+  ></path>
+  <path
+    fill="#ffd84d"
+    d="M460 518c-6-18 10-20 8-36 14 10 12 20 20 14 8 8 4 16 0 22Z"
+  ></path>
+  <rect x="372" y="538" width="216" height="14" rx="4" fill="#fff"></rect>
+  <path fill="#d9d3c5" d="M372 550H588V554H372Z"></path>
+  {borders.map(({ x, y, colour }) => (
+    <g transform={`translate(${x} ${y})`}>
+      <path fill={colour} d="M0 6C-9 4-10-4-6-6-1-6 0 0 0 6Z" />
+      <path fill={colour} d="M0 6C9 4 10-4 6-6 1-6 0 0 0 6Z" />
+      <circle fill={paint.green} cx="11" cy="3" r="2" />
+    </g>
+  ))}
+  {pieces.map(([html, x, y, turn, at]) => (
+    <g transform={`translate(${x} ${y}) rotate(${turn})`}>
+      <g class="bloom" style={`--at: ${at}`} set:html={html} />
+    </g>
+  ))}
+  {/* The one who gives the hair for the brushes */}
+  <g fill="#e08a3c">
+    <path d="M700 431c-6-34 22-52 60-50 44 2 72 18 70 50Z"></path>
+    <path d="M690 431c-14-12-12-34 2-42l2-15 13 9q8-2 15 0l12-9 2 16c13 11 10 31-4 41Z"></path>
+    <path
+      fill="none"
+      stroke="#e08a3c"
+      stroke-width="12"
+      stroke-linecap="round"
+      d="M822 424c18 8 6 0-20 2-24 2-44 2-58-2"
+    ></path>
+  </g>
+  <path
+    fill="none"
+    stroke="#8c4a17"
+    stroke-width="3"
+    stroke-linecap="round"
+    d="M697 405q5 5 10 0M718 405q5 5 10 0M709 414q4 4 7 0M764 384q-5 10 0 20M784 386q-5 10 0 20M804 393q-5 9 0 17"
+  ></path>
+</svg>

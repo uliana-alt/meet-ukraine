@@ -6,7 +6,7 @@ search:
   title: 'Ukrainian art: Petrykivka, Malevych, Prymachenko'
   description: "From the painted walls of Petrykivka to Malevych, Sonia Delaunay, Archipenko and Maria Prymachenko: the people and villages behind Ukraine's art."
 intro: |-
-  Ukraine gave the world artists who changed the art of the twentieth century. **Kazymyr Malevych**, who painted the “Black Square”, was born in Kyiv, the capital of Ukraine, and his first teachers were village women. **Sonia Delaunay** brought the colours of Ukrainian weddings to Paris. **Alexander Archipenko**, from Kyiv, taught sculpture to speak through empty space: in his works, openings take the place of a head or a body.
+  Ukraine gave the world artists who changed the art of the twentieth century. **Kazymyr Malevych**, who painted the “Black Square”, was born in Kyiv, the capital of Ukraine, studied drawing there and later came back to teach. His first teachers, though, were village women. **Sonia Delaunay** brought the colours of Ukrainian weddings to Paris. **Alexander Archipenko**, from Kyiv, taught sculpture to speak through empty space: in his works, openings take the place of a head or a body.
 
   Their art began at home. Ukrainian women were painting their houses, stoves and cloth long before those patterns reached museums. Meet the craftswomen whose brushes are made of cat hair, the artist who designed the money of a young state, and the village woman whose fantastic beasts went to the World's Fair in Paris.
 status: ready
@@ -16,19 +16,21 @@ status: ready
 
 Petrykivka is a village near the city of Dnipro, and its style of painting has made it famous all over the world. Here every woman knew how to decorate her own home with it.
 
-<!-- art: petrykivka-map -->
-
-Before a big holiday the women whitewashed their walls and painted them with new patterns. Then people went visiting and compared whose stove was the finest. The highest praise of all was: **“Her house is like a church”** (<span lang="uk">«у неї в хаті, як у церкві»</span>).
-
-<!-- photos: petrykivka-box -->
-
 They mixed their paints with egg yolk and put them on with their fingers and with thin brushes made of cat hair. Petrykivka's artists still use such brushes today. One of them, **Nataliia Rybak**, explains that you must never hold the cat by force. You snip a little fur, very gently, from under a paw and under the chin, and afterwards the cat receives “a tasty fee” (<span lang="uk">«смачний гонорар»</span>).
 
 <!-- photos: petrykivka-brushes -->
 
+Before a big holiday the women whitewashed their walls and painted them with new patterns. Then people went visiting and compared whose stove was the finest. The highest praise of all was: **“Her house is like a church”** (<span lang="uk">«у неї в хаті, як у церкві»</span>).
+
+<!-- art: stove -->
+
 In time the women of Petrykivka moved on to paper and began to sell their work. The village still tells how this saved the family of the artist **Nadiia Bilokin**. One year, when the harvest failed, she and her husband painted a whole sackful of paper and took it to the fair in Poltava. The bright sheets were gone in no time, and the couple went home with flour, wheat, a small cart and **a cow**.
 
+<!-- art: petrykivka-map -->
+
 In 2013 UNESCO added Petrykivka painting to its list of humanity's intangible cultural heritage.
+
+<!-- photos: petrykivka-box -->
 
 ### Kateryna Bilokur: the villager whose flowers hang in a museum
 
@@ -54,7 +56,7 @@ That same year her **first solo exhibition**, eleven paintings, opened in Poltav
 
 ## Kazymyr Malevych: the artist who turned the art world upside down
 
-**Kazymyr Malevych**, whose name you may have seen spelled Kazimir Malevich, was one of the founders of abstract art. He was born in Kyiv and grew up in Ukrainian villages, because his father worked in sugar factories and the family moved often. The boy watched the village women painting their houses and helped them decorate their stoves. He later said that they had been his first teachers.
+**Kazymyr Malevych**, whose name you may have seen spelled Kazimir Malevich, was one of the founders of abstract art. He was born in Kyiv and grew up in Ukrainian villages, because his father worked in sugar factories and the family moved often. The boy watched the village women painting their houses and helped them decorate their stoves. He later said that they had been his first teachers. Later he studied drawing in Kyiv.
 
 <!-- photos: malevych -->
 
@@ -71,6 +73,8 @@ The movement that Malevych started is called **Suprematism**. In it, simple geom
 Suprematism was taking shape in embroidery as well as in painting. In that same year, 1915, the artists **Nataliia Davydova** and **Oleksandra Ekster** (also known as Alexandra Exter), who ran a workshop in the Ukrainian village of Verbivka, asked Malevych for designs. The village embroiderers turned them into cushions and handbags.
 
 The first of these works went on show in November, a month before the “Black Square”. That is why the art historian Charlotte Douglas notes that Suprematism first appeared in public **“not as paintings, but as needlework or sketches for needlework”**.
+
+At the end of the 1920s Malevych, already famous, came back to Kyiv to work. He became a professor at the Kyiv Art Institute.
 
 ## Sonia Delaunay: Ukrainian colours in Paris
 

@@ -4,9 +4,9 @@ description: 'The most famous square in the world was painted by a man from Kyiv
 search:
   title: "Malevych's Black Square: painted by a man from Kyiv"
 intro: |-
-  The “Black Square” is one of the most famous paintings of the twentieth century. It was painted by **Kazymyr Malevych**, also spelled Kazimir Malevich, who was born in Kyiv, the capital of Ukraine, to a Polish family. With this picture he showed that art does not have to depict anything, and he opened the way for artists all over the world.
+  The “Black Square” is one of the most famous paintings of the twentieth century. It was painted by **Kazymyr Malevych**, also spelled Kazimir Malevich, who was born in Kyiv, the capital of Ukraine, to a Polish family. He studied drawing in Kyiv and later taught there. With this picture he showed that art does not have to depict anything, and he opened the way for artists all over the world.
 
-  Malevych grew up in Ukrainian villages and learned to paint from village women. And his square, seen up close, turns out to be neither so black nor so simple.
+  As a boy Malevych lived in Ukrainian villages, and the women there were his first teachers. And his square, seen up close, turns out to be neither so black nor so simple.
 status: ready
 ---
 

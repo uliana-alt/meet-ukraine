@@ -378,6 +378,23 @@ export async function getPronouncer(locale: string) {
   );
 }
 
+/**
+ * Names and positions for the small maps inside the stories. The `status` of a
+ * place is about its text on the big map, so it does not matter here.
+ */
+export async function getPlacePoints(locale: string) {
+  return Promise.all(
+    (await getCollection('places')).map(async ({ id, data }) => {
+      const text =
+        (await getEntry('placeTexts', `${id}/${locale}`)) ??
+        (await getEntry('placeTexts', `${id}/${defaultLocale}`));
+      if (!text) throw new Error(`places: "${id}" has no text`);
+      const { latitude, longitude } = data;
+      return { slug: id, name: text.data.name, latitude, longitude };
+    }),
+  );
+}
+
 /** Places on the map, each with the visible pages that mention it. */
 export async function getPlaces(locale: string) {
   const [chapters, cards, places] = await Promise.all([

@@ -47,7 +47,7 @@ The tune of “Hava Nagila”, without which no Jewish wedding is complete, come
 
 ## Art, from painted eggs to the “Black Square”
 
-Kazymyr Malevych, who painted the “Black Square”, was born in Kyiv and learned to paint from village women. Oleksandr Dovzhenko's silent film “Earth”, shot in the Poltava region, was **voted one of the twelve best films of all time** in Brussels in 1958.
+Kazymyr Malevych, who painted the “Black Square”, was born and studied in Kyiv, and later taught there. His first teachers were village women. Oleksandr Dovzhenko's silent film “Earth”, shot in the Poltava region, was **voted one of the twelve best films of all time** in Brussels in 1958.
 
 And before Easter, Ukrainians decorate eggs called pysanky. They draw a pattern on the egg in hot wax and dip it in dye, one colour after another. Both pysanky and Petrykivka painting are on UNESCO's list of intangible heritage.
 

@@ -63,6 +63,7 @@ export const artNames = [
   'stitches',
   'keys',
   'petrykivka',
+  'stove',
   'petrykivka-map',
   'bilokur-map',
   'kropyvnytskyi-map',

@@ -57,7 +57,7 @@ Ukrainian cities are old, too. **Kyiv was already a capital before any document 
 - **Fly.** Igor Sikorsky, the maker of helicopters, was born in Kyiv, and Kyiv is where Mriya was built, the longest aeroplane in history and the one that lifted the greatest load. [Air](../air/)
 - **Reach space.** The programme that launched the first satellite was led by Serhii Korolov, from Zhytomyr. [Space](../space/)
 - **Save lives.** Selman Waksman, from Nova Pryluka, won the Nobel Prize for a cure for tuberculosis. [Science](../science/)
-- **See the world their own way.** Kazymyr Malevych, who painted the “Black Square”, was born in Kyiv and learned to paint from village women. [Art](../art/)
+- **See the world their own way.** Kazymyr Malevych, who painted the “Black Square”, was born and studied in Kyiv, and later taught there. His first teachers were village women. [Art](../art/)
 - **Make a state easy to use.** Ukraine was the first country in the world to give the passport on your phone the same legal force as the paper one. [Digital nation](../digital/)
 - **Stand up for freedom.** More than once, Ukrainians have gone out to the Maidan, Kyiv's main square, to remind those in power whom they serve. [Democracy](../democracy/)
 

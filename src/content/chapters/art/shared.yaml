@@ -133,6 +133,14 @@ sources:
     publisher: 'EBSCO'
     url: https://www.ebsco.com/research-starters/visual-arts/malevich-introduces-suprematism
     accessed: 2026-12-28
+  - title: 'Malevich as a Professor of the Kiev Bauhaus'
+    publisher: 'Art Dependence'
+    url: https://artdependence.com/articles/malevich-as-a-professor-of-the-kiev-bauhaus/
+    accessed: 2026-12-30
+  - title: 'Микола Мурашко. Останній джедай'
+    publisher: 'Укрінформ'
+    url: https://www.ukrinform.ua/rubric-culture/3247070-mikola-murasko-ostannij-dzedaj.html
+    accessed: 2026-12-30
 read:
   en:
     - 'https://www.mdpi.com/2076-0752/11/6/110'

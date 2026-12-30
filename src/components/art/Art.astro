@@ -4,11 +4,12 @@ import { backPetals, crumbs, frontPetals, heart, seeds } from './sunflower';
 import { getFact } from '../../content';
 import CityMap from '../map/CityMap.astro';
 import { outline, project, size } from '../map/ukraine';
-import { getPlaces } from '../../content';
+import { getPlacePoints } from '../../content';
 import IslandMap from './IslandMap.astro';
 import RouteMap from './RouteMap.astro';
 import Referendum from './Referendum.astro';
 import Room from './Room.astro';
+import Stove from './Stove.astro';
 import type { ArtName } from '../../content/schemas';
 import { useTranslations, type UiKey } from '../../i18n';
 import { formatFactValue } from '../../i18n/format';
@@ -521,7 +522,7 @@ const villageMaps: Record<
   },
   'bilokur-map': {
     village: 'bohdanivka',
-    cities: ['kyiv', 'poltava'],
+    cities: ['kyiv', 'lviv', 'odesa', 'kharkiv'],
     label: 'bilokur.map',
   },
   'kropyvnytskyi-map': {
@@ -546,23 +547,34 @@ const otherPlaces = [
     longitude: 32.267,
   },
 ];
-const villagePoints = villageMap
-  ? [...(await getPlaces(locale)), ...otherPlaces]
-      .filter(({ slug }) =>
-        [villageMap.village, ...villageMap.cities].includes(slug),
-      )
-      .map(({ slug, name, latitude, longitude }) => ({
-        name,
-        ...project(latitude, longitude),
-        village: slug === villageMap.village,
-        // The names of these two would run into each other on the right.
-        before: slug !== 'dnipro' && slug !== 'poltava',
-        below: slug === 'dnipro',
-        under: slug === 'bohdanivka',
-        // Beside the dot, this long name would cross the border.
-        above: slug === 'kropyvnytskyi',
-      }))
+/** Where each name stands beside its dot, so that names keep apart and stay inside the border. */
+const nameSpots: Record<string, { x: number; y: number; anchor: string }> = {
+  kyiv: { x: -28, y: 14, anchor: 'end' },
+  lviv: { x: 28, y: 14, anchor: 'start' },
+  odesa: { x: -4, y: -28, anchor: 'middle' },
+  kharkiv: { x: -28, y: 14, anchor: 'end' },
+  dnipro: { x: 28, y: 34, anchor: 'start' },
+  petrykivka: { x: -28, y: 14, anchor: 'end' },
+  bohdanivka: { x: 24, y: 72, anchor: 'end' },
+  kropyvnytskyi: { x: 0, y: -34, anchor: 'middle' },
+};
+const villageNames = villageMap
+  ? [villageMap.village, ...villageMap.cities]
   : [];
+const allPoints = villageMap
+  ? [...(await getPlacePoints(locale)), ...otherPlaces]
+  : [];
+const villagePoints = villageNames.map((slug) => {
+  const point = allPoints.find((place) => place.slug === slug);
+  const spot = nameSpots[slug];
+  if (!point || !spot) throw new Error(`${name}: no place for "${slug}"`);
+  return {
+    name: point.name,
+    ...project(point.latitude, point.longitude),
+    village: slug === villageMap?.village,
+    spot,
+  };
+});
 ---
 
 {name === 'mriya' && (
@@ -1553,6 +1565,8 @@ const villagePoints = villageMap
 
 {name === 'room' && <Room locale={locale} />}
 
+{name === 'stove' && <Stove locale={locale} />}
+
 {name === 'referendum' && <Referendum locale={locale} />}
 
 {name === 'ahead' && (
@@ -1917,23 +1931,17 @@ const villagePoints = villageMap
     aria-label={t(villageMap.label)}
   >
     <path d={outline} />
-    {villagePoints.map(
-      ({ name, x, y, village, before, below, under, above }) => (
-        <g
-          class:list={{ village }}
-          transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`}
-        >
-          <circle r={village ? 17 : 10} />
-          <text
-            x={above ? 0 : under ? 24 : before ? -28 : 28}
-            y={above ? -34 : under ? 72 : below ? 34 : 14}
-            text-anchor={above ? 'middle' : before ? 'end' : 'start'}
-          >
-            {name}
-          </text>
-        </g>
-      ),
-    )}
+    {villagePoints.map(({ name, x, y, village, spot }) => (
+      <g
+        class:list={{ village }}
+        transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`}
+      >
+        <circle r={village ? 17 : 10} />
+        <text x={spot.x} y={spot.y} text-anchor={spot.anchor}>
+          {name}
+        </text>
+      </g>
+    ))}
   </svg>
 )}
 

@@ -2017,6 +2017,16 @@
     }
   }
 
+  & .art-stove {
+    max-inline-size: 60rem;
+    margin: 0 auto var(--space-l);
+    border-radius: 6px;
+
+    & .bloom {
+      transform: scale(clamp(0, (var(--p, 1) - var(--at)) * 6, 1));
+    }
+  }
+
   & .art-village {
     max-inline-size: 44rem;
     margin: 0 auto var(--space-l);
