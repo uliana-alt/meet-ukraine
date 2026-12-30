@@ -18,14 +18,20 @@ const stars = Array.from({ length: 34 }, (_, i) => {
 
 <svg class="horizon-sky" aria-hidden="true">
   {stars.map((star) => (
-    <circle {...star} />
+    <circle class="star" {...star} />
   ))}
   <g class="satellite">
     <path d="M11 -3L68 -8M11 2L70 12M9 7L62 30M6 10L48 43" />
-    <circle r="12" />
+    <circle class="signal" r="12" />
+    <circle class="signal" r="12" />
+    <circle class="ball" r="12" />
   </g>
   <g class="aircraft">
-    <path d={planePath('mriya')} transform="rotate(68)" />
+    <g class="heading">
+      <path class="trail" d="M-15 34H-12L-13.5 330ZM12 34H15L13.5 330Z" />
+      <path d={planePath('mriya')} />
+      <circle class="lamp" cy="34" r="2.5" />
+    </g>
   </g>
 </svg>
 <svg

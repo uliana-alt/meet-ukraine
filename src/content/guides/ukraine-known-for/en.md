@@ -115,18 +115,12 @@ See for yourself: [Ukraine’s referendum on independence](https://www.csce.gov/
 
 ## Records
 
-- **The largest country** entirely in Europe
-- **The deepest metro station in Europe**, Arsenalna in Kyiv. It is so deep that the Statue of Liberty would fit inside, pedestal and all
-- **The longest gypsum cave in the world**, Optymistychna, in the Ternopil region. It is more than 260 kilometres long
-- **The greatest load ever lifted by an aircraft**: 253.8 tonnes, carried by Mriya in 2001
-- **The longest cargo ever flown**: two wind turbine blades, 42 metres each, which Mriya took from China to Denmark
-- **The first aeroplane with four engines**, built in 1913 by Igor Sikorsky, from Kyiv
-- **The first kidney transplant from one person to another**, performed in 1933 by the surgeon Yurii Voronyi
-
-<div class="proof">
-
-See for yourself: [The deepest metro stations in the world](https://www.worldatlas.com/society/deepest-metro-stations-in-the-world-58534.html), WorldAtlas.
-
-</div>
+- **The largest country** entirely in Europe ([WorldAtlas](https://www.worldatlas.com/maps/ukraine))
+- **The deepest metro station in Europe**, Arsenalna in Kyiv. It is so deep that the Statue of Liberty would fit inside, pedestal and all ([WorldAtlas](https://www.worldatlas.com/society/deepest-metro-stations-in-the-world-58534.html))
+- **The longest gypsum cave in the world**, Optymistychna, in the Ternopil region. It is more than 260 kilometres long ([Guinness World Records](https://www.guinnessworldrecords.com/world-records/114190-longest-gypsum-cave))
+- **The greatest load ever lifted by an aircraft**: 253.8 tonnes, carried by Mriya in 2001 ([World Air Sports Federation](https://ciam.fai.org/record/15193))
+- **The longest cargo ever flown**: two wind turbine blades, 42 metres each, which Mriya took from China to Denmark ([Guinness World Records](https://www.guinnessworldrecords.com/world-records/113917-longest-cargo-piece-flown-by-aircraft))
+- **The first aeroplane with four engines**, built in 1913 by Igor Sikorsky, from Kyiv ([The Franklin Institute](https://fi.edu/en/news/case-files-igor-sikorsky))
+- **The first kidney transplant from one person to another**, performed in 1933 by the surgeon Yurii Voronyi ([Hektoen International](https://hekint.org/2023/08/03/yurii-voronoy-ukrainian-kidney-transplant-pioneer/))
 
 How old is Ukraine, and what are its cities like? Read [“Ukraine in the world”](../../overview/).

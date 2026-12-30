@@ -143,28 +143,34 @@
     fill: #fff;
     pointer-events: none;
 
-    /* Where the aircraft and the satellite fade out, clear of the links */
+    /* The aircraft points the way it flies: steeper on a narrow screen */
     --size: 0.72;
-    --plane-end: 45vw, 105px;
-    --satellite-end: 64vw, 80px;
+    --heading: 64deg;
 
     @media (min-width: 40rem) {
       --size: 1;
-      --plane-end: 30vw, 100px;
-      --satellite-end: 70vw, 30px;
+      --heading: 80deg;
     }
 
-    & circle {
+    & .star {
       opacity: 0.7;
+      animation: twinkle 5s ease-in-out infinite alternate;
+    }
+
+    & .star:nth-child(3n) {
+      animation-duration: 3.5s;
+    }
+
+    & .star:nth-child(3n + 1) {
+      animation-delay: -2s;
     }
 
     & .satellite {
       transform: translate(82vw, 100px) scale(var(--size));
-      animation: orbit 24s linear infinite;
+      animation: orbit 54s linear infinite;
     }
 
-    & .satellite circle {
-      opacity: 1;
+    & .ball {
       fill: #dbe8f8;
     }
 
@@ -173,9 +179,35 @@
       stroke-width: 1.5;
     }
 
+    /* The first satellite was heard all over the world */
+    & .signal {
+      fill: none;
+      stroke: var(--sun);
+      stroke-width: 1.5;
+      opacity: 0;
+      animation: signal 4s ease-out infinite;
+    }
+
+    & .signal + .signal {
+      animation-delay: 0.6s;
+    }
+
     & .aircraft {
       transform: translate(14vw, 150px) scale(var(--size));
-      animation: climb 24s linear infinite;
+      animation: climb 54s linear infinite;
+    }
+
+    & .heading {
+      transform: rotate(var(--heading));
+    }
+
+    & .trail {
+      opacity: 0.3;
+    }
+
+    & .lamp {
+      fill: var(--sun);
+      animation: lamp 2s step-end infinite;
     }
   }
 
@@ -204,7 +236,7 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
-    & :is(.horizon-sky, .horizon-wheat) g {
+    & :is(.horizon-sky, .horizon-wheat) :is(g, circle) {
       animation: none;
     }
   }
@@ -3716,42 +3748,52 @@
 }
 
 /* They fly opposite ways and only ever climb, then start again out of sight. */
+/* Both cross the whole sky, one after the other, and leave it at the top */
 @keyframes climb {
-  from {
-    transform: translate(-2vw, 240px) scale(var(--size));
-  }
-
   0%,
+  16% {
+    transform: translate(-60px, 250px) scale(var(--size));
+  }
+
+  96%,
   100% {
-    opacity: 0;
-  }
-
-  8%,
-  88% {
-    opacity: 1;
-  }
-
-  to {
-    transform: translate(var(--plane-end)) scale(var(--size));
+    transform: translate(calc(100vw + 360px * var(--size)), -5px)
+      scale(var(--size));
   }
 }
 
 @keyframes orbit {
-  from {
-    transform: translate(96vw, 130px) scale(var(--size));
+  0% {
+    transform: translate(calc(100vw + 20px), 140px) scale(var(--size));
   }
 
-  0%,
+  52%,
   100% {
-    opacity: 0;
+    transform: translate(38vw, -90px) scale(var(--size));
   }
+}
 
-  8%,
-  88% {
-    opacity: 1;
-  }
-
+@keyframes twinkle {
   to {
-    transform: translate(var(--satellite-end)) scale(var(--size));
+    opacity: 0.2;
+  }
+}
+
+@keyframes signal {
+  from {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+
+  60%,
+  to {
+    opacity: 0;
+    transform: scale(4);
+  }
+}
+
+@keyframes lamp {
+  50% {
+    opacity: 0;
   }
 }

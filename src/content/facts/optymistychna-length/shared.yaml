@@ -2,6 +2,10 @@ claim: 'The Optymistychna cave in the Ternopil region is more than 260 kilometre
 value: { type: number, value: 260, unit: kilometer }
 verified: true
 sources:
+  - title: 'Longest gypsum cave'
+    publisher: 'Guinness World Records'
+    url: https://www.guinnessworldrecords.com/world-records/114190-longest-gypsum-cave
+    accessed: 2026-12-30
   - title: 'Подорож ніби на іншу планету'
     publisher: 'Телеграф'
     url: https://news.telegraf.com.ua/ukr/ukraina/2025-06-13/5911909-podorozh-nibi-na-inshu-planetu-de-v-ukraini-znayti-naydovshu-pecheru-svitu-z-labirintami-y-ozerami
